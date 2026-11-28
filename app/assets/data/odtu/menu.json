@@ -1,64 +1,5 @@
 {
  "days": {
-  "2026-10-14": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "kcal": 175,
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "img": "dishes/0f31587819.jpg",
-      "kcal": 452,
-      "key": "0f31587819",
-      "name": "Kıymalı Tirit"
-     },
-     {
-      "img": "dishes/38d8401ff1.jpg",
-      "kcal": 332,
-      "key": "38d8401ff1",
-      "name": "Zeytinyağlı Barbunya Pilaki"
-     },
-     {
-      "img": "dishes/7d496ec144.jpg",
-      "kcal": 350,
-      "key": "7d496ec144",
-      "name": "Muhallebili Kemal Paşa"
-     }
-    ],
-    "kcal": 1309
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "kcal": 175,
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "kcal": 512,
-      "key": "65973fad08",
-      "name": "Zülbiye Kebabı"
-     },
-     {
-      "img": "dishes/3617fa4e71.jpg",
-      "kcal": 206,
-      "key": "3617fa4e71",
-      "name": "Mamzana"
-     },
-     {
-      "img": "dishes/7d496ec144.jpg",
-      "kcal": 350,
-      "key": "7d496ec144",
-      "name": "Muhallebili Kemal Paşa"
-     }
-    ],
-    "kcal": 1243
-   }
-  },
   "2026-10-15": {
    "dinner": {
     "items": [
@@ -2722,5 +2663,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-11-28T14:47:45+03:00"
+ "updated": "2026-11-29T01:10:13+03:00"
 }

@@ -144,6 +144,11 @@
      {
       "key": "dea73a3f81",
       "name": "Roka Salatası"
+     },
+     {
+      "img": "dishes/65dfdea3d4.jpg",
+      "key": "65dfdea3d4",
+      "name": "Garnitür Patates Püresi"
      }
     ]
    },
@@ -1011,5 +1016,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-11-28T14:47:45+03:00"
+ "updated": "2026-11-29T01:10:13+03:00"
 }

@@ -1,36 +1,5 @@
 {
  "days": {
-  "2026-10-14": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/7599097195.jpg",
-      "kcal": 90,
-      "key": "7599097195",
-      "name": "Domates Çorba"
-     },
-     {
-      "img": "dishes/5dfc480937.jpg",
-      "kcal": 350,
-      "key": "5dfc480937",
-      "name": "Patlıcan Musakka"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 297,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 140,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ],
-    "kcal": 877
-   }
-  },
   "2026-10-15": {
    "lunch": {
     "items": [
@@ -964,5 +933,5 @@
   }
  },
  "university": "trabzon",
- "updated": "2026-11-28T14:47:45+03:00"
+ "updated": "2026-11-29T01:10:13+03:00"
 }

@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-10-14": {
-   "lunch": {
-    "items": [
-     {
-      "key": "7480a44193",
-      "name": "Çeşminigar Çorba"
-     },
-     {
-      "key": "f3113a340b",
-      "name": "Yoğurtlu Köfte Kebabı"
-     },
-     {
-      "img": "dishes/97a7f04327.jpg",
-      "key": "97a7f04327",
-      "name": "Piyaz"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ]
-   }
-  },
   "2026-10-15": {
    "lunch": {
     "items": [
@@ -648,5 +624,5 @@
   }
  },
  "university": "omu",
- "updated": "2026-11-28T14:47:45+03:00"
+ "updated": "2026-11-29T01:10:13+03:00"
 }

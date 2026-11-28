@@ -1,59 +1,5 @@
 {
  "days": {
-  "2026-10-14": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/5abbdce7b9.jpg",
-      "kcal": 162,
-      "key": "5abbdce7b9",
-      "name": "Sebze Çorba"
-     },
-     {
-      "img": "dishes/f14f3ecb53.jpg",
-      "kcal": 393,
-      "key": "f14f3ecb53",
-      "name": "Tavuklu Çökertme Kebabı"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 349,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "kcal": 331,
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 62,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
-      "img": "dishes/7637343502.jpg",
-      "kcal": 239,
-      "key": "7637343502",
-      "name": "Zeytinyağlı Kereviz"
-     },
-     {
-      "kcal": 81,
-      "key": "d54f07080c",
-      "name": "Ege Salata"
-     },
-     {
-      "img": "dishes/e430bca6db.jpg",
-      "kcal": 65,
-      "key": "e430bca6db",
-      "name": "Haydari"
-     }
-    ],
-    "kcal": 1682
-   }
-  },
   "2026-10-15": {
    "lunch": {
     "items": [
@@ -1098,5 +1044,5 @@
   }
  },
  "university": "gtu",
- "updated": "2026-11-28T14:47:45+03:00"
+ "updated": "2026-11-29T01:10:13+03:00"
 }
