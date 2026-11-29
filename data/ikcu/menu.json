@@ -1588,6 +1588,7 @@
       "name": "Beşamelli Tavuk"
      },
      {
+      "img": "dishes/d93774ad02.jpg",
       "key": "d93774ad02",
       "name": "Napolitan Soslu Spagetti"
      },
@@ -1610,6 +1611,7 @@
       "name": "Zyt Kereviz"
      },
      {
+      "img": "dishes/d93774ad02.jpg",
       "key": "d93774ad02",
       "name": "Napolitan Soslu Spagetti"
      },
@@ -1627,5 +1629,5 @@
   }
  },
  "university": "ikcu",
- "updated": "2026-11-29T01:10:13+03:00"
+ "updated": "2026-11-29T14:58:34+03:00"
 }

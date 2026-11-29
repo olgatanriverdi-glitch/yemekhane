@@ -1,112 +1,5 @@
 {
  "days": {
-  "2026-11-26": {
-   "breakfast": {
-    "items": [
-     {
-      "img": "dishes/22605468a2.jpg",
-      "key": "22605468a2",
-      "name": "Çay"
-     },
-     {
-      "key": "f7b84ad85a",
-      "name": "Meyve Suyu"
-     },
-     {
-      "img": "dishes/bff26db9ff.jpg",
-      "key": "bff26db9ff",
-      "name": "Süt"
-     },
-     {
-      "img": "dishes/f2752c06ec.jpg",
-      "key": "f2752c06ec",
-      "name": "Tahin Helvası"
-     },
-     {
-      "key": "5e5b38bbfe",
-      "name": "Örgü Peynir"
-     },
-     {
-      "img": "dishes/58cbab5fdc.jpg",
-      "key": "58cbab5fdc",
-      "name": "Açma"
-     },
-     {
-      "key": "d57fd2c8c7",
-      "name": "Patatesli Yumurta"
-     }
-    ]
-   },
-   "dinner": {
-    "items": [
-     {
-      "key": "0afb69c78d",
-      "name": "Kaşarlı Domates Çorbası"
-     },
-     {
-      "img": "dishes/e9977e6607.jpg",
-      "key": "e9977e6607",
-      "name": "Ekşili Köfte"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/c47036e360.jpg",
-      "key": "c47036e360",
-      "name": "Elma"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "key": "0afb69c78d",
-      "name": "Kaşarlı Domates Çorbası"
-     },
-     {
-      "img": "dishes/e9977e6607.jpg",
-      "key": "e9977e6607",
-      "name": "Ekşili Köfte"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/c47036e360.jpg",
-      "key": "c47036e360",
-      "name": "Elma"
-     }
-    ]
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/e47540f7f5.jpg",
-      "key": "e47540f7f5",
-      "name": "Domates Çorbası"
-     },
-     {
-      "key": "ecc20399ad",
-      "name": "Etsiz Karnabahar"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/9814c6dc58.jpg",
-      "key": "9814c6dc58",
-      "name": "Mandalina"
-     }
-    ]
-   }
-  },
   "2026-11-27": {
    "breakfast": {
     "items": [
@@ -2797,5 +2690,5 @@
   }
  },
  "university": "iu",
- "updated": "2026-11-29T01:10:13+03:00"
+ "updated": "2026-11-29T14:58:34+03:00"
 }
