@@ -69,6 +69,11 @@
       "name": "Ekşili Köfte"
      },
      {
+      "kcal": 133,
+      "key": "d7e44e90df",
+      "name": "Kabak Tava (Etsiz)"
+     },
+     {
       "img": "dishes/18ccb4d264.jpg",
       "kcal": 305,
       "key": "18ccb4d264",
@@ -87,7 +92,7 @@
       "name": "Meyve (Mandalina)"
      }
     ],
-    "kcal": 842
+    "kcal": 975
    }
   },
   "2026-12-01": {
@@ -715,5 +720,5 @@
   }
  },
  "university": "cukurova",
- "updated": "2026-11-29T14:58:34+03:00"
+ "updated": "2026-11-30T01:11:07+03:00"
 }

@@ -593,39 +593,8 @@
     ],
     "kcal": 945
    }
-  },
-  "2026-11-30": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/0955218757.jpg",
-      "kcal": 180,
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "img": "dishes/9e035ac37c.jpg",
-      "kcal": 420,
-      "key": "9e035ac37c",
-      "name": "Çıtır Tavuk + Patates"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 300,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/ec0228f614.jpg",
-      "kcal": 25,
-      "key": "ec0228f614",
-      "name": "Turşu"
-     }
-    ],
-    "kcal": 925
-   }
   }
  },
  "university": "mku",
- "updated": "2026-11-29T14:58:34+03:00"
+ "updated": "2026-11-30T01:11:07+03:00"
 }

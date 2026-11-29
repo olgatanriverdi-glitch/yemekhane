@@ -1,30 +1,5 @@
 {
  "days": {
-  "2026-10-15": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/5faf1b0081.jpg",
-      "key": "5faf1b0081",
-      "name": "Kırmızı Mercimek Çorba"
-     },
-     {
-      "img": "dishes/8ab26ad603.jpg",
-      "key": "8ab26ad603",
-      "name": "Etli Ev Mantısı"
-     },
-     {
-      "key": "92d8a6cea4",
-      "name": "Marul Salata"
-     },
-     {
-      "img": "dishes/92485508df.jpg",
-      "key": "92485508df",
-      "name": "Tatlı"
-     }
-    ]
-   }
-  },
   "2026-10-16": {
    "lunch": {
     "items": [
@@ -800,8 +775,33 @@
      }
     ]
    }
+  },
+  "2026-12-01": {
+   "lunch": {
+    "items": [
+     {
+      "key": "b019e0dced",
+      "name": "Kır. Mercimek Çorba"
+     },
+     {
+      "img": "dishes/2f7edb1f03.jpg",
+      "key": "2f7edb1f03",
+      "name": "Terbiyeli Köfte"
+     },
+     {
+      "img": "dishes/c1cd803af6.jpg",
+      "key": "c1cd803af6",
+      "name": "Acılı Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/b7a7d996b1.jpg",
+      "key": "b7a7d996b1",
+      "name": "Meyve (Portakal)"
+     }
+    ]
+   }
   }
  },
  "university": "atauni",
- "updated": "2026-11-29T14:58:34+03:00"
+ "updated": "2026-11-30T01:11:07+03:00"
 }

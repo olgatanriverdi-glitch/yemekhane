@@ -1,63 +1,5 @@
 {
  "days": {
-  "2026-10-15": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/11d5798385.jpg",
-      "kcal": 154,
-      "key": "11d5798385",
-      "name": "Brokoli Çorba"
-     },
-     {
-      "kcal": 470,
-      "key": "6449bfd3e0",
-      "name": "Tavuklu Zade Kebabı"
-     },
-     {
-      "img": "dishes/abad8aab8e.jpg",
-      "kcal": 326,
-      "key": "abad8aab8e",
-      "name": "Napoliten Soslu Makarna"
-     },
-     {
-      "img": "dishes/36715dbae7.jpg",
-      "kcal": 124,
-      "key": "36715dbae7",
-      "name": "Kase Yoğurt"
-     }
-    ],
-    "kcal": 1074
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/11d5798385.jpg",
-      "kcal": 154,
-      "key": "11d5798385",
-      "name": "Brokoli Çorba"
-     },
-     {
-      "kcal": 470,
-      "key": "6449bfd3e0",
-      "name": "Tavuklu Zade Kebabı"
-     },
-     {
-      "img": "dishes/abad8aab8e.jpg",
-      "kcal": 326,
-      "key": "abad8aab8e",
-      "name": "Napoliten Soslu Makarna"
-     },
-     {
-      "img": "dishes/36715dbae7.jpg",
-      "kcal": 124,
-      "key": "36715dbae7",
-      "name": "Kase Yoğurt"
-     }
-    ],
-    "kcal": 1074
-   }
-  },
   "2026-10-16": {
    "dinner": {
     "items": [
@@ -2663,5 +2605,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-11-29T14:58:34+03:00"
+ "updated": "2026-11-30T01:11:07+03:00"
 }

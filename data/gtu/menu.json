@@ -1,56 +1,5 @@
 {
  "days": {
-  "2026-10-15": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 189,
-      "key": "646360f3fe",
-      "name": "Tavuk Suyu Çorbası"
-     },
-     {
-      "img": "dishes/890b8e3990.jpg",
-      "kcal": 386,
-      "key": "890b8e3990",
-      "name": "Etli Nohut"
-     },
-     {
-      "kcal": 417,
-      "key": "fc234c58bc",
-      "name": "Tel Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/73d1d2f278.jpg",
-      "kcal": 329,
-      "key": "73d1d2f278",
-      "name": "Kuskus"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     },
-     {
-      "img": "dishes/9cc15e97bd.jpg",
-      "kcal": 114,
-      "key": "9cc15e97bd",
-      "name": "Patates Salatası"
-     },
-     {
-      "img": "dishes/963385cde3.jpg",
-      "kcal": 43,
-      "key": "963385cde3",
-      "name": "Acılı Ezme"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 93,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     }
-    ]
-   }
-  },
   "2026-10-16": {
    "lunch": {
     "items": [
@@ -1044,5 +993,5 @@
   }
  },
  "university": "gtu",
- "updated": "2026-11-29T14:58:34+03:00"
+ "updated": "2026-11-30T01:11:07+03:00"
 }

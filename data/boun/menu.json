@@ -2041,6 +2041,7 @@
       "name": "Mısır Çorba"
      },
      {
+      "img": "dishes/007b19b638.jpg",
       "key": "007b19b638",
       "name": "Kıymalı Yeşil Mercimek"
      },
@@ -3011,6 +3012,7 @@
       "name": "Köylü Çorba"
      },
      {
+      "img": "dishes/007b19b638.jpg",
       "key": "007b19b638",
       "name": "Kıymalı Yeşil Mercimek"
      },
@@ -4016,6 +4018,7 @@
       "name": "Vitamin Çorba"
      },
      {
+      "img": "dishes/007b19b638.jpg",
       "key": "007b19b638",
       "name": "Kıymalı Yeşil Mercimek"
      },
@@ -4424,5 +4427,5 @@
   }
  },
  "university": "boun",
- "updated": "2026-11-29T14:58:34+03:00"
+ "updated": "2026-11-30T01:11:07+03:00"
 }

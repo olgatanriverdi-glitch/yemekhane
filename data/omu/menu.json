@@ -1,30 +1,5 @@
 {
  "days": {
-  "2026-10-15": {
-   "lunch": {
-    "items": [
-     {
-      "key": "45d738bb6c",
-      "name": "Mahluta Çorba"
-     },
-     {
-      "img": "dishes/11e519bd24.jpg",
-      "key": "11e519bd24",
-      "name": "Et Yahni"
-     },
-     {
-      "img": "dishes/2356abfde0.jpg",
-      "key": "2356abfde0",
-      "name": "Sebzeli Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     }
-    ]
-   }
-  },
   "2026-10-16": {
    "lunch": {
     "items": [
@@ -624,5 +599,5 @@
   }
  },
  "university": "omu",
- "updated": "2026-11-29T14:58:34+03:00"
+ "updated": "2026-11-30T01:11:07+03:00"
 }

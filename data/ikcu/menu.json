@@ -1,36 +1,5 @@
 {
  "days": {
-  "2026-10-15": {
-   "lunch": {
-    "items": [
-     {
-      "key": "1babb072dc",
-      "name": "Köylü Çorba Tavuk Döner Şehriyeli Pirinç Pilavı Ayran"
-     }
-    ]
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "key": "7e85f5098f",
-      "name": "Köylü Çorba"
-     },
-     {
-      "key": "8f58a53982",
-      "name": "Sebze Graten"
-     },
-     {
-      "key": "3bc51e2793",
-      "name": "Şehriyeli Pirinç Pilavı Ayran"
-     },
-     {
-      "img": "dishes/c3352ed568.jpg",
-      "key": "c3352ed568",
-      "name": "Kısır"
-     }
-    ]
-   }
-  },
   "2026-10-16": {
    "lunch": {
     "items": [
@@ -1629,5 +1598,5 @@
   }
  },
  "university": "ikcu",
- "updated": "2026-11-29T14:58:34+03:00"
+ "updated": "2026-11-30T01:11:07+03:00"
 }
