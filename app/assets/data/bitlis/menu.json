@@ -285,6 +285,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/e47540f7f5.jpg",
       "key": "e47540f7f5",
       "name": "Domates Çorbası"
      },
@@ -421,8 +422,125 @@
      }
     ]
    }
+  },
+  "2026-11-30": {
+   "lunch": {
+    "items": [
+     {
+      "key": "c1abdace6a",
+      "name": "Kremalı Mercimek Çorbası"
+     },
+     {
+      "key": "c3b59c3428",
+      "name": "Patlıcan Kebabı/Tavuk Kanat/Terbiyeli Köfte"
+     },
+     {
+      "key": "2c26af8c49",
+      "name": "Pirinç Pilavı/Makarna"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     }
+    ]
+   }
+  },
+  "2026-12-01": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/a78f83ec68.jpg",
+      "key": "a78f83ec68",
+      "name": "Mısır Çorba"
+     },
+     {
+      "key": "ede090c6c0",
+      "name": "Fırın Kanat/Mantı/Patates Oturtma"
+     },
+     {
+      "key": "e445fa8a59",
+      "name": "Pirinç(Garnitürlü)/Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/c96fd73d5f.jpg",
+      "key": "c96fd73d5f",
+      "name": "Salata"
+     }
+    ]
+   }
+  },
+  "2026-12-02": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "key": "64df436f5b",
+      "name": "Tavuk Döner/Karnıyarık/Kuru Fasulye"
+     },
+     {
+      "key": "b478d065fb",
+      "name": "Şehriyeli Pirinç Pilavı/Salçalı Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/ec0228f614.jpg",
+      "key": "ec0228f614",
+      "name": "Turşu"
+     }
+    ]
+   }
+  },
+  "2026-12-03": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/64ee8e0b3b.jpg",
+      "key": "64ee8e0b3b",
+      "name": "Düğün Çorbası"
+     },
+     {
+      "key": "68080972d4",
+      "name": "Tavuk Sote/Yoğurtlu Ve Kıymalı Ispanak/Güveç"
+     },
+     {
+      "key": "254127316f",
+      "name": "Nohutlu Pilav/Makarna"
+     },
+     {
+      "key": "508976ab70",
+      "name": "Ayran Aşı"
+     }
+    ]
+   }
+  },
+  "2026-12-04": {
+   "lunch": {
+    "items": [
+     {
+      "key": "8903c3124b",
+      "name": "Şehriyeli Çorba"
+     },
+     {
+      "key": "760108beb0",
+      "name": "Tavuk Roti/Biber Dolma/Ekşili Köfte"
+     },
+     {
+      "key": "c0f70b9b0a",
+      "name": "Şehriyeli Pirinç Pilavı/ Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/ba50d196d7.jpg",
+      "key": "ba50d196d7",
+      "name": "Kemalpaşa Tatlısı"
+     }
+    ]
+   }
   }
  },
  "university": "bitlis",
- "updated": "2026-11-27T15:23:48+03:00"
+ "updated": "2026-11-30T16:43:21+03:00"
 }

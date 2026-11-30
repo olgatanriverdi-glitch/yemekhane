@@ -1,114 +1,5 @@
 {
  "days": {
-  "2026-11-27": {
-   "breakfast": {
-    "items": [
-     {
-      "img": "dishes/22605468a2.jpg",
-      "key": "22605468a2",
-      "name": "Çay"
-     },
-     {
-      "key": "f7b84ad85a",
-      "name": "Meyve Suyu"
-     },
-     {
-      "img": "dishes/bff26db9ff.jpg",
-      "key": "bff26db9ff",
-      "name": "Süt"
-     },
-     {
-      "key": "fdec71eec9",
-      "name": "Çilek Reçeli-Tereyağı"
-     },
-     {
-      "key": "d55ffa8efc",
-      "name": "Labne Peynir"
-     },
-     {
-      "img": "dishes/ebfeabaf2c.jpg",
-      "key": "ebfeabaf2c",
-      "name": "Poğaça"
-     },
-     {
-      "img": "dishes/61eeda5228.jpg",
-      "key": "61eeda5228",
-      "name": "Domates-Salatalık"
-     }
-    ]
-   },
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/0955218757.jpg",
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "img": "dishes/9c915f5e57.jpg",
-      "key": "9c915f5e57",
-      "name": "Palamut Tava"
-     },
-     {
-      "img": "dishes/321b4fe3c9.jpg",
-      "key": "321b4fe3c9",
-      "name": "Mevsim Salatası"
-     },
-     {
-      "img": "dishes/9295c4e37f.jpg",
-      "key": "9295c4e37f",
-      "name": "Helva"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/0955218757.jpg",
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "img": "dishes/9c915f5e57.jpg",
-      "key": "9c915f5e57",
-      "name": "Palamut Tava"
-     },
-     {
-      "img": "dishes/321b4fe3c9.jpg",
-      "key": "321b4fe3c9",
-      "name": "Mevsim Salatası"
-     },
-     {
-      "img": "dishes/9295c4e37f.jpg",
-      "key": "9295c4e37f",
-      "name": "Helva"
-     }
-    ]
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "img": "dishes/1d16892cbf.jpg",
-      "key": "1d16892cbf",
-      "name": "Etsiz Taze Fasulye"
-     },
-     {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/997b4ad147.jpg",
-      "key": "997b4ad147",
-      "name": "Muz"
-     }
-    ]
-   }
-  },
   "2026-11-30": {
    "breakfast": {
     "items": [
@@ -1990,6 +1881,7 @@
       "name": "Tarhana Çorbası"
      },
      {
+      "img": "dishes/007b19b638.jpg",
       "key": "007b19b638",
       "name": "Kıymalı Yeşil Mercimek"
      },
@@ -2012,6 +1904,7 @@
       "name": "Tarhana Çorbası"
      },
      {
+      "img": "dishes/007b19b638.jpg",
       "key": "007b19b638",
       "name": "Kıymalı Yeşil Mercimek"
      },
@@ -2690,5 +2583,5 @@
   }
  },
  "university": "iu",
- "updated": "2026-11-30T01:11:07+03:00"
+ "updated": "2026-11-30T16:43:21+03:00"
 }

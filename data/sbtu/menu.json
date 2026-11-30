@@ -741,9 +741,10 @@
       "name": "Zeytinyağlı Havuç-Karnabahar-Brokoli"
      },
      {
+      "img": "dishes/c8c7c31154.jpg",
       "kcal": 120,
-      "key": "55d80382fa",
-      "name": "Üzüm Hoşafı"
+      "key": "c8c7c31154",
+      "name": "Kayısı Hoşafı"
      },
      {
       "kcal": 128,
@@ -756,5 +757,5 @@
   }
  },
  "university": "sbtu",
- "updated": "2026-11-30T01:11:07+03:00"
+ "updated": "2026-11-30T16:43:21+03:00"
 }

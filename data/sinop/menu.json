@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-11-02": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/1e0a78e916.jpg",
-      "key": "1e0a78e916",
-      "name": "Orman Kebabı"
-     },
-     {
-      "key": "57d2d2d906",
-      "name": "Mısırlı Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 820
-   }
-  },
   "2026-11-03": {
    "lunch": {
     "items": [
@@ -591,5 +565,5 @@
   }
  },
  "university": "sinop",
- "updated": "2026-11-30T01:11:07+03:00"
+ "updated": "2026-11-30T16:43:21+03:00"
 }

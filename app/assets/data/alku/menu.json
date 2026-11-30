@@ -1,95 +1,5 @@
 {
  "days": {
-  "2026-10-13": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 191,
-      "key": "e47540f7f5",
-      "name": "Domates Çorbası"
-     },
-     {
-      "img": "dishes/694df91308.jpg",
-      "kcal": 260,
-      "key": "694df91308",
-      "name": "İzmir Köfte"
-     },
-     {
-      "kcal": 127,
-      "key": "0fe284c548",
-      "name": "Peynirli Erişte"
-     },
-     {
-      "img": "dishes/6c3bcaeded.jpg",
-      "kcal": 329,
-      "key": "6c3bcaeded",
-      "name": "Halka Tatlı"
-     }
-    ],
-    "kcal": 907
-   }
-  },
-  "2026-10-14": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/495fb304f2.jpg",
-      "kcal": 227,
-      "key": "495fb304f2",
-      "name": "Şehriye Çorbası"
-     },
-     {
-      "img": "dishes/1e0a78e916.jpg",
-      "kcal": 256,
-      "key": "1e0a78e916",
-      "name": "Orman Kebabı"
-     },
-     {
-      "img": "dishes/afebc72602.jpg",
-      "kcal": 225,
-      "key": "afebc72602",
-      "name": "Çiğ Köfte"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 98,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     }
-    ],
-    "kcal": 806
-   }
-  },
-  "2026-10-15": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/0955218757.jpg",
-      "kcal": 166,
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "kcal": 355,
-      "key": "c3746e64a3",
-      "name": "Fırın Tavuk Patates Kızartm"
-     },
-     {
-      "img": "dishes/221278edb6.jpg",
-      "kcal": 265,
-      "key": "221278edb6",
-      "name": "Spagetti Napoliten"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 75,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 861
-   }
-  },
   "2026-10-16": {
    "lunch": {
     "items": [
@@ -299,6 +209,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/e47540f7f5.jpg",
       "kcal": 191,
       "key": "e47540f7f5",
       "name": "Domates Çorbası"
@@ -329,6 +240,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/e47540f7f5.jpg",
       "kcal": 191,
       "key": "e47540f7f5",
       "name": "Domates Çorbası"
@@ -886,6 +798,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/e47540f7f5.jpg",
       "kcal": 191,
       "key": "e47540f7f5",
       "name": "Domates Çorbası"
@@ -911,8 +824,38 @@
     ],
     "kcal": 718
    }
+  },
+  "2026-11-30": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/0955218757.jpg",
+      "kcal": 166,
+      "key": "0955218757",
+      "name": "Mercimek Çorbası"
+     },
+     {
+      "img": "dishes/17d2e9100f.jpg",
+      "kcal": 230,
+      "key": "17d2e9100f",
+      "name": "Tavuk Döner"
+     },
+     {
+      "kcal": 274,
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "kcal": 74,
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ],
+    "kcal": 744
+   }
   }
  },
  "university": "alku",
- "updated": "2026-11-27T15:23:48+03:00"
+ "updated": "2026-11-30T16:43:21+03:00"
 }

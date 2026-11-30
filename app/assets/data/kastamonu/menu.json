@@ -28,8 +28,126 @@
     ],
     "kcal": 775
    }
+  },
+  "2026-12-01": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "kcal": 185,
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "img": "dishes/d151de6ce3.jpg",
+      "kcal": 332,
+      "key": "d151de6ce3",
+      "name": "Çoban Kavurma"
+     },
+     {
+      "img": "dishes/2356abfde0.jpg",
+      "kcal": 143,
+      "key": "2356abfde0",
+      "name": "Sebzeli Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/faae73b9a3.jpg",
+      "kcal": 194,
+      "key": "faae73b9a3",
+      "name": "Cevizli Kabak Tatlısı"
+     }
+    ],
+    "kcal": 854
+   }
+  },
+  "2026-12-02": {
+   "lunch": {
+    "items": [
+     {
+      "kcal": 120,
+      "key": "bfca163e7f",
+      "name": "Şefin Çorba"
+     },
+     {
+      "img": "dishes/f09c7e0f16.jpg",
+      "key": "f09c7e0f16",
+      "name": "Patlıcan Musakka/ Tavuk Lokma(Patates)"
+     },
+     {
+      "kcal": 232,
+      "key": "57d2d2d906",
+      "name": "Mısırlı Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/ca846fdc8d.jpg",
+      "kcal": 30,
+      "key": "ca846fdc8d",
+      "name": "Karışık Salata"
+     }
+    ]
+   }
+  },
+  "2026-12-03": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/f98b465287.jpg",
+      "kcal": 147,
+      "key": "f98b465287",
+      "name": "Yayla Çorba"
+     },
+     {
+      "img": "dishes/2655c4af26.jpg",
+      "kcal": 370,
+      "key": "2655c4af26",
+      "name": "Izgara Köfte(Bulgur Pilavı Garni.)"
+     },
+     {
+      "kcal": 120,
+      "key": "cfc7d639e3",
+      "name": "Z. Pırasa"
+     },
+     {
+      "kcal": 236,
+      "key": "c836feafa3",
+      "name": "Çilekli Puding"
+     }
+    ],
+    "kcal": 873
+   }
+  },
+  "2026-12-04": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/22dd093862.jpg",
+      "kcal": 120,
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "img": "dishes/9aac46a78c.jpg",
+      "kcal": 302,
+      "key": "9aac46a78c",
+      "name": "Soslu Fırın Tavuk(Patates)"
+     },
+     {
+      "img": "dishes/5b853e51e0.jpg",
+      "kcal": 219,
+      "key": "5b853e51e0",
+      "name": "Şehriye Pilavı"
+     },
+     {
+      "img": "dishes/9c8d655ef5.jpg",
+      "kcal": 59,
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
+     }
+    ],
+    "kcal": 700
+   }
   }
  },
  "university": "kastamonu",
- "updated": "2026-11-30T01:11:07+03:00"
+ "updated": "2026-11-30T16:43:21+03:00"
 }

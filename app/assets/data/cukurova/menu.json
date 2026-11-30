@@ -1,64 +1,5 @@
 {
  "days": {
-  "2026-11-26": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/5dcd1aedbd.jpg",
-      "kcal": 535,
-      "key": "5dcd1aedbd",
-      "name": "Soslu Fırın Tavuk"
-     },
-     {
-      "kcal": 377,
-      "key": "fef6adada3",
-      "name": "Nohutlu Pirinç Pilavı"
-     },
-     {
-      "kcal": 165,
-      "key": "f872ca0b07",
-      "name": "Beşamel Soslu Havuç Çorbası"
-     },
-     {
-      "img": "dishes/f3f84c9554.jpg",
-      "kcal": 474,
-      "key": "f3f84c9554",
-      "name": "Browni"
-     }
-    ],
-    "kcal": 1551
-   }
-  },
-  "2026-11-27": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/fbb76e65c4.jpg",
-      "kcal": 340,
-      "key": "fbb76e65c4",
-      "name": "Etli Kuru Fasulye"
-     },
-     {
-      "img": "dishes/22402adbde.jpg",
-      "kcal": 352,
-      "key": "22402adbde",
-      "name": "Tel Şehriyeli Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 118,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     },
-     {
-      "kcal": 7,
-      "key": "d7528dbe47",
-      "name": "Salatalık Turşusu"
-     }
-    ],
-    "kcal": 817
-   }
-  },
   "2026-11-30": {
    "lunch": {
     "items": [
@@ -448,6 +389,66 @@
     "kcal": 1527
    }
   },
+  "2026-12-17": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/890b8e3990.jpg",
+      "kcal": 373,
+      "key": "890b8e3990",
+      "name": "Etli Nohut"
+     },
+     {
+      "img": "dishes/246525a1c0.jpg",
+      "kcal": 352,
+      "key": "246525a1c0",
+      "name": "Şehriyeli Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/9c8d655ef5.jpg",
+      "kcal": 118,
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
+     },
+     {
+      "kcal": 7,
+      "key": "d7528dbe47",
+      "name": "Salatalık Turşusu"
+     }
+    ],
+    "kcal": 850
+   }
+  },
+  "2026-12-18": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/e9977e6607.jpg",
+      "kcal": 294,
+      "key": "e9977e6607",
+      "name": "Ekşili Köfte"
+     },
+     {
+      "img": "dishes/18ccb4d264.jpg",
+      "kcal": 305,
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
+     },
+     {
+      "kcal": 105,
+      "key": "1268937c0d",
+      "name": "Havuç Salata"
+     },
+     {
+      "img": "dishes/f3f84c9554.jpg",
+      "kcal": 474,
+      "key": "f3f84c9554",
+      "name": "Browni"
+     }
+    ],
+    "kcal": 1178
+   }
+  },
   "2026-12-21": {
    "lunch": {
     "items": [
@@ -645,10 +646,9 @@
       "name": "Şehriye Çorba"
      },
      {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 168,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
+      "kcal": 105,
+      "key": "1268937c0d",
+      "name": "Havuç Salata"
      },
      {
       "img": "dishes/16b5c22561.jpg",
@@ -657,7 +657,7 @@
       "name": "Ayran"
      }
     ],
-    "kcal": 654
+    "kcal": 591
    }
   },
   "2026-12-30": {
@@ -720,5 +720,5 @@
   }
  },
  "university": "cukurova",
- "updated": "2026-11-30T01:11:07+03:00"
+ "updated": "2026-11-30T16:43:21+03:00"
 }

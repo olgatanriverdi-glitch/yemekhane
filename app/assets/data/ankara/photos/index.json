@@ -28,7 +28,8 @@
   "2026-11-24": "4b85bf1554c0",
   "2026-11-25": "cc3fe2b10c31",
   "2026-11-26": "ae8faa9af025",
-  "2026-11-27": "7feee140a9d3"
+  "2026-11-27": "7feee140a9d3",
+  "2026-11-30": "a09ddda23d99"
  },
  "main": {
   "025eacfe0c": "8f579a24b2f7",
@@ -57,7 +58,7 @@
   "de62be9b48": "164fe8b5ccd4",
   "ebc25b3f12": "1bef3c58250a",
   "f029cd24e9": "f6784bbc19c2",
-  "fbb76e65c4": "7b746a136ea2",
+  "fbb76e65c4": "a09ddda23d99",
   "fc648efe4b": "1b48a108505e",
   "ff8bf920a9": "5b1b2aea2001"
  },
@@ -310,6 +311,16 @@
     "İsveç Köfte/Sebze Garnitür",
     "Cevizli Erişte",
     "Meyve"
+   ]
+  },
+  "a09ddda23d99": {
+   "added": "2026-11-30",
+   "hash": "e23e9480c7d9fb1be8a336923d4cca2762e884e4",
+   "items": [
+    "Mısır Çorba",
+    "Etli Kuru Fasulye",
+    "Şehriyeli Pirinç Pilavı/Turşu",
+    "Love Bombing"
    ]
   },
   "a746873f05e3": {

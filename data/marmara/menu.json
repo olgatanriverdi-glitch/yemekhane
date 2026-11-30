@@ -271,6 +271,7 @@
       "name": "Mantı"
      },
      {
+      "img": "dishes/09afdea462.jpg",
       "kcal": 275,
       "key": "09afdea462",
       "name": "Etli Biber Dolma Ve Yoğurt (Alternatif)"
@@ -304,6 +305,7 @@
       "name": "Biber Dolma/Yoğurt"
      },
      {
+      "img": "dishes/98defc98ec.jpg",
       "kcal": 200,
       "key": "98defc98ec",
       "name": "Garnitür"
@@ -320,5 +322,5 @@
   }
  },
  "university": "marmara",
- "updated": "2026-11-30T01:11:07+03:00"
+ "updated": "2026-11-30T16:43:21+03:00"
 }

@@ -281,16 +281,16 @@
       "name": "Mercimek Çorba"
      },
      {
-      "img": "dishes/0428d021a9.jpg",
-      "kcal": 685,
-      "key": "0428d021a9",
-      "name": "Hamburger"
-     },
-     {
       "img": "dishes/add3592632.jpg",
       "kcal": 376,
       "key": "add3592632",
       "name": "Karışık Kızartma"
+     },
+     {
+      "img": "dishes/0428d021a9.jpg",
+      "kcal": 685,
+      "key": "0428d021a9",
+      "name": "Hamburger"
      },
      {
       "img": "dishes/16b5c22561.jpg",
@@ -633,5 +633,5 @@
   }
  },
  "university": "gaziantep",
- "updated": "2026-11-30T01:11:07+03:00"
+ "updated": "2026-11-30T16:43:21+03:00"
 }

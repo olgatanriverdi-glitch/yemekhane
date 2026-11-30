@@ -240,6 +240,35 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/bf8474c8b9.jpg",
+      "kcal": 180,
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "kcal": 240,
+      "key": "a67824c6a6",
+      "name": "Karnabahar Kızartma"
+     },
+     {
+      "img": "dishes/e87759d517.jpg",
+      "kcal": 250,
+      "key": "e87759d517",
+      "name": "Kıymalı Tepsi Börek"
+     },
+     {
+      "kcal": 100,
+      "key": "f7b84ad85a",
+      "name": "Meyve Suyu"
+     }
+    ],
+    "kcal": 770
+   }
+  },
+  "2026-12-18": {
+   "lunch": {
+    "items": [
+     {
       "img": "dishes/f98b465287.jpg",
       "kcal": 180,
       "key": "f98b465287",
@@ -265,37 +294,8 @@
     ],
     "kcal": 1075
    }
-  },
-  "2026-12-18": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 180,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "kcal": 240,
-      "key": "a67824c6a6",
-      "name": "Karnabahar Kızartma"
-     },
-     {
-      "img": "dishes/e87759d517.jpg",
-      "kcal": 250,
-      "key": "e87759d517",
-      "name": "Kıymalı Tepsi Börek"
-     },
-     {
-      "kcal": 100,
-      "key": "f7b84ad85a",
-      "name": "Meyve Suyu"
-     }
-    ],
-    "kcal": 770
-   }
   }
  },
  "university": "aku",
- "updated": "2026-11-30T01:11:07+03:00"
+ "updated": "2026-11-30T16:43:21+03:00"
 }

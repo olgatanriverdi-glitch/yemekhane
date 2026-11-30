@@ -597,10 +597,9 @@
       "name": "Mercimek Çorba"
      },
      {
-      "img": "dishes/d77570ae35.jpg",
-      "kcal": 211,
-      "key": "d77570ae35",
-      "name": "Fırında Tavuk Baget"
+      "kcal": 307,
+      "key": "ff961abc5d",
+      "name": "Tavuk But"
      },
      {
       "img": "dishes/25b07cf14e.jpg",
@@ -615,10 +614,10 @@
       "name": "Cacık"
      }
     ],
-    "kcal": 797
+    "kcal": 893
    }
   }
  },
  "university": "hakkari",
- "updated": "2026-11-30T01:11:07+03:00"
+ "updated": "2026-11-30T16:43:21+03:00"
 }

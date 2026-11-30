@@ -572,13 +572,13 @@
       "name": "Süzme Çorba"
      },
      {
-      "img": "dishes/244e9e2e55.jpg",
-      "kcal": 225,
-      "key": "244e9e2e55",
-      "name": "Tahin Helva"
+      "img": "dishes/997b4ad147.jpg",
+      "kcal": 80,
+      "key": "997b4ad147",
+      "name": "Muz"
      }
     ],
-    "kcal": 1020
+    "kcal": 875
    }
   },
   "2026-12-01": {
@@ -699,5 +699,5 @@
   }
  },
  "university": "inonu",
- "updated": "2026-11-30T01:11:07+03:00"
+ "updated": "2026-11-30T16:43:21+03:00"
 }
