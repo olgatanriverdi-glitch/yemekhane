@@ -1,136 +1,6 @@
 {
  "days": {
-  "2026-11-02": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/c632c923d8.jpg",
-      "key": "c632c923d8",
-      "name": "Kağıt Kebabı"
-     },
-     {
-      "key": "838abe5d11",
-      "name": "Tavuk Yahni"
-     },
-     {
-      "key": "8f58a53982",
-      "name": "Sebze Graten"
-     },
-     {
-      "key": "febb4145a3",
-      "name": "Şehriyeli Pirinç Pilavı/Fırın Makarna"
-     },
-     {
-      "img": "dishes/dba0e4f5c0.jpg",
-      "key": "dba0e4f5c0",
-      "name": "Yoğurt/Yeşil Salata/Dondurma"
-     }
-    ]
-   }
-  },
-  "2026-11-03": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/5dfc480937.jpg",
-      "key": "5dfc480937",
-      "name": "Patlıcan Musakka"
-     },
-     {
-      "key": "ae4e1762bb",
-      "name": "Meksika Tava"
-     },
-     {
-      "img": "dishes/6481a77c76.jpg",
-      "key": "6481a77c76",
-      "name": "Barbunya Pilaki"
-     },
-     {
-      "key": "78d271d06c",
-      "name": "Sade Pirinç Pilavı/Meyhane Pilavı"
-     },
-     {
-      "img": "dishes/56ccfaa877.jpg",
-      "key": "56ccfaa877",
-      "name": "Cacık/Mevsim Salata/Pembe Sultan"
-     }
-    ]
-   }
-  },
-  "2026-11-04": {
-   "lunch": {
-    "items": [
-     {
-      "key": "f9e3094533",
-      "name": "Toyga Çorba"
-     },
-     {
-      "key": "4cf3506696",
-      "name": "Hamburger Köri Soslu Kremalı Menü (Fırın Elma Dilim Patates)"
-     },
-     {
-      "key": "7bae814a67",
-      "name": "Tavuk Sote"
-     },
-     {
-      "key": "8ac31fd6b6",
-      "name": "Zeytinyağlı Türlü"
-     },
-     {
-      "key": "9268bd03fd",
-      "name": "Şehriyeli Pirinç Pilavı/Patatesli Avcı Böreği"
-     },
-     {
-      "img": "dishes/b36c4e2c71.jpg",
-      "key": "b36c4e2c71",
-      "name": "Ayran/Köz Biberli Yeşil Salata/Fırın Sütlaç"
-     }
-    ]
-   }
-  },
-  "2026-11-05": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4cc0a0aa0c.jpg",
-      "key": "4cc0a0aa0c",
-      "name": "Tavuklu Arpa Şehriye Çorba"
-     },
-     {
-      "key": "925fc10a06",
-      "name": "Etli Nohut Tavuk Tandır"
-     },
-     {
-      "key": "57d451ede7",
-      "name": "(Elma Dilim Patates)"
-     },
-     {
-      "key": "f21fb1d9f3",
-      "name": "Kaşarlı Mantar Sote"
-     },
-     {
-      "key": "c9ff792169",
-      "name": "Şehriyeli Pirinç Pilavı/Tel Şehriye Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/1b8e07459d.jpg",
-      "key": "1b8e07459d",
-      "name": "Ayran/Çoban Salata/Havuç Tarator"
-     }
-    ]
-   }
-  },
-  "2026-11-06": {
+  "2026-12-01": {
    "lunch": {
     "items": [
      {
@@ -139,66 +9,25 @@
       "name": "Arpa Şehriye Çorba"
      },
      {
-      "key": "dd97dda631",
-      "name": "Püreli Tas Tuzotlu Tavuk Kebabı"
+      "key": "b56d110229",
+      "name": "Elbasan Lavaş Tavuk Tantuni Tava"
      },
      {
-      "img": "dishes/9ab6923546.jpg",
-      "key": "9ab6923546",
-      "name": "Kavurma"
+      "key": "1701cd6f65",
+      "name": "Kaşarlı Mantar Sote Pilavı"
      },
      {
-      "img": "dishes/fed037687f.jpg",
-      "key": "fed037687f",
-      "name": "Zeytinyağlı Taze Fasülye"
+      "key": "563779ef9d",
+      "name": "Şehriyeli Pirinç Fırın Makarna"
      },
      {
-      "key": "da623ec026",
-      "name": "Şehriyeli Pirinç Pilavı/Şakşuka (Yoğurt)"
-     },
-     {
-      "img": "dishes/d6ce540e99.jpg",
-      "key": "d6ce540e99",
-      "name": "Ayran/Mevsim Salata/Etimek Tatlısı"
+      "key": "0cc7e7c01d",
+      "name": "Yoğurt/Yeşil Salata/Mercimek Köftesi"
      }
     ]
    }
   },
-  "2026-11-09": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/a4afe0f46b.jpg",
-      "key": "a4afe0f46b",
-      "name": "Sebzeli Kebap"
-     },
-     {
-      "key": "ae4e1762bb",
-      "name": "Meksika Tava"
-     },
-     {
-      "img": "dishes/ff8487e71e.jpg",
-      "key": "ff8487e71e",
-      "name": "Kabak Mücver (Yoğurt)"
-     },
-     {
-      "key": "4453a084c1",
-      "name": "Şehriyeli Pirinç Pilavı/Meyhane Pilavı"
-     },
-     {
-      "img": "dishes/053bbfd299.jpg",
-      "key": "053bbfd299",
-      "name": "Yoğurt/Yeşil Salata/Browni Kek"
-     }
-    ]
-   }
-  },
-  "2026-11-10": {
+  "2026-12-02": {
    "lunch": {
     "items": [
      {
@@ -207,32 +36,31 @@
       "name": "Ezogelin Çorba"
      },
      {
-      "key": "a36403c83a",
-      "name": "Kadınbudu Tavuklu Sultan Köfte (Püre)"
+      "key": "46930d33db",
+      "name": "Etli Tavuk Roti (Elma Kurufasülye"
      },
      {
-      "img": "dishes/3943ec5118.jpg",
-      "key": "3943ec5118",
-      "name": "Kebabı"
+      "key": "88610cc098",
+      "name": "Dilim Patates)"
      },
      {
-      "img": "dishes/d36530a847.jpg",
-      "key": "d36530a847",
-      "name": "Lahana Sarma (Yoğurt)"
+      "img": "dishes/ff8487e71e.jpg",
+      "key": "ff8487e71e",
+      "name": "Kabak Mücver (Yoğurt)"
      },
      {
-      "key": "9bfe25e095",
-      "name": "Şehriyeli Pirinç Pilavı/Ispanaklı Peynirli Tepsi Böreği"
+      "key": "78d271d06c",
+      "name": "Sade Pirinç Pilavı/Meyhane Pilavı"
      },
      {
-      "img": "dishes/46e0f37418.jpg",
-      "key": "46e0f37418",
-      "name": "Ayran/Mevsim Salata/Mercimek Köftesi"
+      "img": "dishes/4995cc7bae.jpg",
+      "key": "4995cc7bae",
+      "name": "Cacık/Mevsim Salata/Fırın Sütlaç"
      }
     ]
    }
   },
-  "2026-11-11": {
+  "2026-12-03": {
    "lunch": {
     "items": [
      {
@@ -240,12 +68,133 @@
       "name": "Köylü Çorba"
      },
      {
-      "key": "96fdc0a21a",
-      "name": "Etli Sebzeli Tavuk Sote Bezelye"
+      "key": "337dc0f578",
+      "name": "Hamburger Tavuk Şiş (Püre) Menü (Fırın Elma Dilim Patates)"
      },
      {
-      "key": "79f7ab8303",
-      "name": "Karışık Dolma (Yoğurt)"
+      "img": "dishes/b933cbd8aa.jpg",
+      "key": "b933cbd8aa",
+      "name": "Zeytinyağlı Bezelye"
+     },
+     {
+      "key": "b02d70595b",
+      "name": "Şehriyeli Pirinç Pilavı/Patatesli Sigara Böreği"
+     },
+     {
+      "key": "ff9cc2a2a1",
+      "name": "Ayran/Köz Biberli Yeşil Salata/Pembe Sultan"
+     }
+    ]
+   }
+  },
+  "2026-12-04": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/4cc0a0aa0c.jpg",
+      "key": "4cc0a0aa0c",
+      "name": "Tavuklu Arpa Şehriye Çorba"
+     },
+     {
+      "key": "881caa5c84",
+      "name": "Güveçte Etli Lavaş Tavuk Döner Türlü (Elma Dilim Patates"
+     },
+     {
+      "img": "dishes/0938f4c8ed.jpg",
+      "key": "0938f4c8ed",
+      "name": "Söğüş)"
+     },
+     {
+      "img": "dishes/fed037687f.jpg",
+      "key": "fed037687f",
+      "name": "Zeytinyağlı Taze Fasülye"
+     },
+     {
+      "key": "6c75c2f363",
+      "name": "Tel Şehriye Pirinç Pilavı/Tel Şehriye Bulgur Pilavı"
+     },
+     {
+      "key": "9ac57943ad",
+      "name": "Ayran/Çoban Salata/Kalburabastı"
+     }
+    ]
+   }
+  },
+  "2026-12-07": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/22dd093862.jpg",
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "img": "dishes/0e0e520868.jpg",
+      "key": "0e0e520868",
+      "name": "Hünkar Beğendi"
+     },
+     {
+      "key": "ae4e1762bb",
+      "name": "Meksika Tava"
+     },
+     {
+      "img": "dishes/d36530a847.jpg",
+      "key": "d36530a847",
+      "name": "Lahana Sarma (Yoğurt)"
+     },
+     {
+      "key": "c59f2622c0",
+      "name": "Şeh . Pirinç Pilavı/Soslu Penne Makarna"
+     },
+     {
+      "key": "82643623c1",
+      "name": "Yoğurt/Yeşil Salata/Browni K Urabiye"
+     }
+    ]
+   }
+  },
+  "2026-12-08": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "key": "b915e9c6f9",
+      "name": "Kadınbudu Lavaş Tavuk Tantuni Köfte (Püre)"
+     },
+     {
+      "key": "003099ee9f",
+      "name": "Ispanak Graten"
+     },
+     {
+      "key": "4453a084c1",
+      "name": "Şehriyeli Pirinç Pilavı/Meyhane Pilavı"
+     },
+     {
+      "key": "0542272148",
+      "name": "Cacık/Mevsim Salata/Mercimek Köftesi"
+     }
+    ]
+   }
+  },
+  "2026-12-09": {
+   "lunch": {
+    "items": [
+     {
+      "key": "7e85f5098f",
+      "name": "Köylü Çorba"
+     },
+     {
+      "key": "eef4a0d5bd",
+      "name": "Etli Nohut Sebzeli Tavuk Sote"
+     },
+     {
+      "img": "dishes/0e1fb63251.jpg",
+      "key": "0e1fb63251",
+      "name": "Biber Dolma (Yoğurt)"
      },
      {
       "key": "febb4145a3",
@@ -259,60 +208,52 @@
     ]
    }
   },
-  "2026-11-12": {
+  "2026-12-10": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/22dd093862.jpg",
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
+      "img": "dishes/79c6c69fa3.jpg",
+      "key": "79c6c69fa3",
+      "name": "Arpa Şehriye Çorba"
      },
      {
-      "key": "c5af6f84cd",
-      "name": "Etli Tavuk Tandır Kurufasülye Dilim Patates)"
+      "key": "740f3d5c16",
+      "name": "Patlıcan Tavuk Tandır (Elma Musakka Dilim Patates)"
      },
      {
-      "img": "dishes/c47036e360.jpg",
-      "key": "c47036e360",
-      "name": "(Elma"
+      "key": "f21fb1d9f3",
+      "name": "Kaşarlı Mantar Sote"
      },
      {
-      "key": "8f58a53982",
-      "name": "Sebze Graten"
+      "key": "f237c906d5",
+      "name": "Tel Şehriye Pirinç Pilavı/Meyhane Pilavı"
      },
      {
-      "key": "4453a084c1",
-      "name": "Şehriyeli Pirinç Pilavı/Meyhane Pilavı"
-     },
-     {
-      "img": "dishes/9882afc291.jpg",
-      "key": "9882afc291",
-      "name": "Ayran/Mevsim Salata/Acılı Ezme"
+      "key": "5420e9f709",
+      "name": "Cacık/Mevsim Salata/Acılı Ezme"
      }
     ]
    }
   },
-  "2026-11-13": {
+  "2026-12-11": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/a2baa5c5aa.jpg",
-      "key": "a2baa5c5aa",
-      "name": "Kremalı Tavuk Suyu Çorba"
+      "key": "f9e3094533",
+      "name": "Toyga Çorba"
      },
      {
-      "key": "0c6ebd34c5",
-      "name": "Ankara Tuzotlu Tavuk Tava"
+      "img": "dishes/a60ac0d42a.jpg",
+      "key": "a60ac0d42a",
+      "name": "Ankara Tava"
      },
      {
-      "img": "dishes/9ab6923546.jpg",
-      "key": "9ab6923546",
-      "name": "Kavurma"
+      "key": "aa45a091f3",
+      "name": "Tuzotlu Tavuk Kavurma"
      },
      {
-      "img": "dishes/6481a77c76.jpg",
-      "key": "6481a77c76",
-      "name": "Barbunya Pilaki"
+      "key": "8f58a53982",
+      "name": "Sebze Graten"
      },
      {
       "key": "da623ec026",
@@ -326,7 +267,7 @@
     ]
    }
   },
-  "2026-11-16": {
+  "2026-12-14": {
    "lunch": {
     "items": [
      {
@@ -335,45 +276,8 @@
       "name": "Mercimek Çorba"
      },
      {
-      "key": "4c6ea1f78c",
-      "name": "Fırın Misket Köfte"
-     },
-     {
-      "key": "838abe5d11",
-      "name": "Tavuk Yahni"
-     },
-     {
-      "key": "003099ee9f",
-      "name": "Ispanak Graten"
-     },
-     {
-      "key": "5831d14192",
-      "name": "Şehriyeli Pirinç Pilavı/Soslu Spagetti"
-     },
-     {
-      "img": "dishes/3938067a97.jpg",
-      "key": "3938067a97",
-      "name": "Yoğurt/Kısır/Krem Şantili Revani"
-     }
-    ]
-   }
-  },
-  "2026-11-17": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/712effcf50.jpg",
-      "key": "712effcf50",
-      "name": "Patlıcan Kebabı"
-     },
-     {
-      "key": "90b7612026",
-      "name": "Lavaş Tavuk Tantuni"
+      "key": "7a459c2ae1",
+      "name": "Etli Tavuk Pirzola (Fırın Kurufasülye Elma Dilim Patates)"
      },
      {
       "img": "dishes/ff8487e71e.jpg",
@@ -385,19 +289,51 @@
       "name": "Şehriyeli Pirinç Pilavı/Meyhane Pilavı"
      },
      {
-      "key": "f4fb66060f",
-      "name": "Havuç Tarator/Ayran/Yeşil Salata"
+      "key": "438642baa1",
+      "name": "Yoğurt/Kısır/Sütlaç"
      }
     ]
    }
   },
-  "2026-11-18": {
+  "2026-12-15": {
    "lunch": {
     "items": [
      {
       "img": "dishes/bf8474c8b9.jpg",
       "key": "bf8474c8b9",
       "name": "Ezogelin Çorba"
+     },
+     {
+      "img": "dishes/a4afe0f46b.jpg",
+      "key": "a4afe0f46b",
+      "name": "Sebzeli Kebap"
+     },
+     {
+      "key": "f182118ffa",
+      "name": "Sebzeli Tavuk Kavurma"
+     },
+     {
+      "img": "dishes/d36530a847.jpg",
+      "key": "d36530a847",
+      "name": "Lahana Sarma (Yoğurt)"
+     },
+     {
+      "key": "b02d70595b",
+      "name": "Şehriyeli Pirinç Pilavı/Patatesli Sigara Böreği"
+     },
+     {
+      "key": "f4fb66060f",
+      "name": "Havuç Tarator/Ayran/Yeşil Salata"
+     }
+    ]
+   }
+  },
+  "2026-12-16": {
+   "lunch": {
+    "items": [
+     {
+      "key": "7e85f5098f",
+      "name": "Köylü Çorba"
      },
      {
       "img": "dishes/0eb1d8922c.jpg",
@@ -413,8 +349,8 @@
       "name": "Kaşarlı Mantar Sote"
      },
      {
-      "key": "b02d70595b",
-      "name": "Şehriyeli Pirinç Pilavı/Patatesli Sigara Böreği"
+      "key": "1d3b92cd36",
+      "name": "Şehriyeli Pirinç Pilavı/Fesleğen Soslu Penne Makarna"
      },
      {
       "img": "dishes/fc15c09f3b.jpg",
@@ -424,7 +360,7 @@
     ]
    }
   },
-  "2026-11-19": {
+  "2026-12-17": {
    "lunch": {
     "items": [
      {
@@ -433,20 +369,21 @@
       "name": "Kremalı Mantar Çorbası"
      },
      {
-      "key": "a479fae946",
-      "name": "Hünkar Tavuk Roti (Elma Beğendi"
+      "key": "47afa21dc6",
+      "name": "Hünkar Fırında Garnitürlü Piliç Beğendi Baget (Elma Dilim"
      },
      {
-      "key": "88610cc098",
-      "name": "Dilim Patates)"
+      "key": "e189a73e74",
+      "name": "Patates)"
      },
      {
-      "key": "79f7ab8303",
-      "name": "Karışık Dolma (Yoğurt)"
+      "img": "dishes/b933cbd8aa.jpg",
+      "key": "b933cbd8aa",
+      "name": "Zeytinyağlı Bezelye"
      },
      {
-      "key": "febb4145a3",
-      "name": "Şehriyeli Pirinç Pilavı/Fırın Makarna"
+      "key": "c9ff792169",
+      "name": "Şehriyeli Pirinç Pilavı/Tel Şehriye Bulgur Pilavı"
      },
      {
       "img": "dishes/25ec873d66.jpg",
@@ -456,40 +393,38 @@
     ]
    }
   },
-  "2026-11-20": {
+  "2026-12-18": {
    "lunch": {
     "items": [
      {
-      "key": "1ed74902cd",
-      "name": "Kremalı Tavuk Çorbası"
+      "img": "dishes/79c6c69fa3.jpg",
+      "key": "79c6c69fa3",
+      "name": "Arpa Şehriye Çorba"
      },
      {
-      "key": "1acefc1933",
-      "name": "İslim Köfte (Püre)"
+      "key": "55359de63e",
+      "name": "Püreli Rosto Tavuk Köfte"
      },
      {
-      "img": "dishes/9bd36390ba.jpg",
-      "key": "9bd36390ba",
-      "name": "Tavuk Fajita"
+      "key": "9ed0560410",
+      "name": "Kanat (Elma Dilim Patates)"
      },
      {
-      "img": "dishes/6481a77c76.jpg",
-      "key": "6481a77c76",
-      "name": "Barbunya Pilaki"
+      "key": "8f58a53982",
+      "name": "Sebze Graten"
      },
      {
       "key": "13da4ffd60",
       "name": "Şehriyeli Pirinç Pilavı/Garnitürlü Bulgur Pilavı"
      },
      {
-      "img": "dishes/1c0f985853.jpg",
-      "key": "1c0f985853",
-      "name": "Yoğurt/Yeşil Salata/Sütlaç"
+      "key": "903f2b40d2",
+      "name": "Yoğurt/Yeşil Salata/Çikolata Soslu Muhallebi"
      }
     ]
    }
   },
-  "2026-11-23": {
+  "2026-12-21": {
    "lunch": {
     "items": [
      {
@@ -498,12 +433,12 @@
       "name": "Mercimek Çorba"
      },
      {
-      "key": "adc64be235",
-      "name": "Etli Nohut Tuzotlu"
+      "key": "dca5700aad",
+      "name": "Soslu Misket Köfte"
      },
      {
-      "key": "f44c8a2284",
-      "name": "Tavuk Kavurma"
+      "key": "db3b7f6b17",
+      "name": "Tuzotlu Tavuk Kavurma5"
      },
      {
       "key": "8ac31fd6b6",
@@ -521,21 +456,16 @@
     ]
    }
   },
-  "2026-11-24": {
+  "2026-12-22": {
    "lunch": {
     "items": [
      {
-      "key": "f9e3094533",
-      "name": "Toyga Çorba"
+      "key": "7e85f5098f",
+      "name": "Köylü Çorba"
      },
      {
-      "img": "dishes/1e3a037b1a.jpg",
-      "key": "1e3a037b1a",
-      "name": "Etli Güveç Lavaş Tavuk Döner (Fırın Elma Dilim Domates,Biber)"
-     },
-     {
-      "key": "e189a73e74",
-      "name": "Patates"
+      "key": "708b09a5f5",
+      "name": "Etli Nohut Tavuk Pane (Püre)"
      },
      {
       "img": "dishes/ff8487e71e.jpg",
@@ -543,8 +473,8 @@
       "name": "Kabak Mücver (Yoğurt)"
      },
      {
-      "key": "4453a084c1",
-      "name": "Şehriyeli Pirinç Pilavı/Meyhane Pilavı"
+      "key": "09f2356fb9",
+      "name": "Şehriyeli Pirinç Pilavı/Ispanaklı Peynirli Gül Böreği"
      },
      {
       "img": "dishes/03b569d597.jpg",
@@ -554,7 +484,7 @@
     ]
    }
   },
-  "2026-11-25": {
+  "2026-12-23": {
    "lunch": {
     "items": [
      {
@@ -563,17 +493,20 @@
       "name": "Ezogelin Çorba"
      },
      {
-      "key": "f801b9ab2b",
-      "name": "Elbasan Sebzeli Tavuk Sote Tava"
+      "key": "fd1a7475ad",
+      "name": "Et Haşlama"
      },
      {
-      "img": "dishes/fed037687f.jpg",
-      "key": "fed037687f",
-      "name": "Zeytinyağlı Taze Fasülye"
+      "key": "ae4e1762bb",
+      "name": "Meksika Tava"
      },
      {
-      "key": "09f2356fb9",
-      "name": "Şehriyeli Pirinç Pilavı/Ispanaklı Peynirli Gül Böreği"
+      "key": "890fc04600",
+      "name": "Kaşarlı Mantar Şehriyeli Pirinç Pilavı/Sote"
+     },
+     {
+      "key": "1aeafb6a33",
+      "name": "Tel Şehriye Bulgur Pilavı"
      },
      {
       "img": "dishes/245298e81f.jpg",
@@ -583,62 +516,57 @@
     ]
    }
   },
-  "2026-11-26": {
+  "2026-12-24": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/79c6c69fa3.jpg",
-      "key": "79c6c69fa3",
-      "name": "Arpa Şehriye Çorba"
+      "img": "dishes/95c276698d.jpg",
+      "key": "95c276698d",
+      "name": "Kremalı Sebze Çorbası"
      },
      {
-      "key": "1b0905e4be",
-      "name": "Patlıcan Lavaş Musakka"
+      "img": "dishes/1d49307d95.jpg",
+      "key": "1d49307d95",
+      "name": "Patates Oturtma"
      },
      {
-      "key": "5c2847c7c1",
-      "name": "Tavuk T Antuni"
+      "img": "dishes/7e2a438be8.jpg",
+      "key": "7e2a438be8",
+      "name": "Tavuk Haşlama"
      },
      {
-      "key": "f21fb1d9f3",
-      "name": "Kaşarlı Mantar Sote"
+      "key": "8f58a53982",
+      "name": "Sebze Graten"
      },
      {
-      "key": "134534f2d4",
-      "name": "Garnitürlü Pirinç Pilavı/Domatesli Bulgur Pilavı"
+      "key": "f237c906d5",
+      "name": "Tel Şehriye Pirinç Pilavı/Meyhane Pilavı"
      },
      {
-      "img": "dishes/eed1e3b741.jpg",
-      "key": "eed1e3b741",
-      "name": "Yoğurt/Köz Kapya Biberli Salata/Meyve"
+      "key": "80c6b34d83",
+      "name": "Yoğurt/Köz Kapya Biberli Salata/Pembe Sultan"
      }
     ]
    }
   },
-  "2026-11-27": {
+  "2026-12-25": {
    "lunch": {
     "items": [
      {
-      "key": "7e85f5098f",
-      "name": "Köylü Çorba"
+      "key": "f9e3094533",
+      "name": "Toyga Çorba"
      },
      {
-      "img": "dishes/694df91308.jpg",
-      "key": "694df91308",
-      "name": "İzmir Köfte"
+      "key": "6aef38e23f",
+      "name": "İzmir Köfte Tavuk Tandır (Püre)"
      },
      {
-      "key": "75d6adb06b",
-      "name": "Tavuk Tandır (Püre)"
+      "key": "8624c50860",
+      "name": "Lahana Sarma (Yoğurt) Pilavı/Fırın Makarna"
      },
      {
-      "img": "dishes/d36530a847.jpg",
-      "key": "d36530a847",
-      "name": "Lahana Sarma (Yoğurt)"
-     },
-     {
-      "key": "febb4145a3",
-      "name": "Şehriyeli Pirinç Pilavı/Fırın Makarna"
+      "key": "72cc14027a",
+      "name": "Şehriyeli Pirinç"
      },
      {
       "img": "dishes/4995cc7bae.jpg",
@@ -648,7 +576,7 @@
     ]
    }
   },
-  "2026-11-30": {
+  "2026-12-28": {
    "lunch": {
     "items": [
      {
@@ -657,8 +585,100 @@
       "name": "Mercimek Çorba"
      },
      {
-      "key": "dca5700aad",
-      "name": "Soslu Misket Köfte"
+      "img": "dishes/11e519bd24.jpg",
+      "key": "11e519bd24",
+      "name": "Et Yahni"
+     },
+     {
+      "key": "aa45a091f3",
+      "name": "Tuzotlu Tavuk Kavurma"
+     },
+     {
+      "img": "dishes/fed037687f.jpg",
+      "key": "fed037687f",
+      "name": "Zeytinyağlı Taze Fasülye"
+     },
+     {
+      "key": "4453a084c1",
+      "name": "Şehriyeli Pirinç Pilavı/Meyhane Pilavı"
+     },
+     {
+      "key": "97443b886f",
+      "name": "Yoğurt/Mevsim Salata/Şekerpare"
+     }
+    ]
+   }
+  },
+  "2026-12-29": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "key": "e66357e517",
+      "name": "Etli Lavaş Tavuk Tantuni Kurufasülye"
+     },
+     {
+      "key": "259fe1443f",
+      "name": "Garnitürlü Fırın Karnabahar, Brokoli,Havuç"
+     },
+     {
+      "key": "0db37bfe83",
+      "name": "Şehriyeli Pirinç Pilavı/Kıymalı Avcı Böreği"
+     },
+     {
+      "key": "6382ff6af0",
+      "name": "Cacık/Mevsim Salata/Rus Salatası"
+     }
+    ]
+   }
+  },
+  "2026-12-30": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/2c0e163a7d.jpg",
+      "key": "2c0e163a7d",
+      "name": "Tarhana Çorba"
+     },
+     {
+      "key": "addad25add",
+      "name": "Dalyan Lavaş Tavuk Döner Köfte (Püre) (Elma Dilim Patates"
+     },
+     {
+      "img": "dishes/0938f4c8ed.jpg",
+      "key": "0938f4c8ed",
+      "name": "Söğüş)"
+     },
+     {
+      "key": "8dc170c231",
+      "name": "Zeytinyağlı Barbunya Pilavı/Fırın Makarna"
+     },
+     {
+      "key": "72cc14027a",
+      "name": "Şehriyeli Pirinç"
+     },
+     {
+      "key": "78adc45571",
+      "name": "Ayran/Akdeniz Salatası/Browni Kek"
+     }
+    ]
+   }
+  },
+  "2026-12-31": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/79c6c69fa3.jpg",
+      "key": "79c6c69fa3",
+      "name": "Arpa Şehriye Çorba"
+     },
+     {
+      "key": "eb695606e6",
+      "name": "Macar Gulaş"
      },
      {
       "img": "dishes/9bd36390ba.jpg",
@@ -670,8 +690,8 @@
       "name": "Sebze Graten"
      },
      {
-      "key": "4453a084c1",
-      "name": "Şehriyeli Pirinç Pilavı/Meyhane Pilavı"
+      "key": "f237c906d5",
+      "name": "Tel Şehriye Pirinç Pilavı/Meyhane Pilavı"
      },
      {
       "img": "dishes/144c92fdff.jpg",
@@ -683,5 +703,5 @@
   }
  },
  "university": "odu",
- "updated": "2026-11-30T16:43:21+03:00"
+ "updated": "2026-12-01T08:49:11+03:00"
 }

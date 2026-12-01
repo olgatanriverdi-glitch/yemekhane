@@ -253,8 +253,32 @@
      }
     ]
    }
+  },
+  "2026-12-01": {
+   "lunch": {
+    "items": [
+     {
+      "key": "1ac2474354",
+      "name": "Kaşarlı Tavuk Fileto"
+     },
+     {
+      "key": "1f6954870e",
+      "name": "Havuçlu Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     },
+     {
+      "img": "dishes/c96fd73d5f.jpg",
+      "key": "c96fd73d5f",
+      "name": "Salata"
+     }
+    ]
+   }
   }
  },
  "university": "mtu",
- "updated": "2026-11-30T16:43:21+03:00"
+ "updated": "2026-12-01T08:49:11+03:00"
 }

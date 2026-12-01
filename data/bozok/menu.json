@@ -529,8 +529,33 @@
     ],
     "kcal": 1013
    }
+  },
+  "2026-12-01": {
+   "lunch": {
+    "items": [
+     {
+      "key": "7a3b3546ba",
+      "name": "Alaca Çorba"
+     },
+     {
+      "img": "dishes/d77570ae35.jpg",
+      "key": "d77570ae35",
+      "name": "Fırında Tavuk Baget"
+     },
+     {
+      "key": "46416d5193",
+      "name": "Salçalı Çubuk Makarna"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ],
+    "kcal": 810
+   }
   }
  },
  "university": "bozok",
- "updated": "2026-11-30T16:43:21+03:00"
+ "updated": "2026-12-01T08:49:11+03:00"
 }

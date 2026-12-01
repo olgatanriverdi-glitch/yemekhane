@@ -1,36 +1,5 @@
 {
  "days": {
-  "2026-10-16": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 150,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/feff2a6396.jpg",
-      "kcal": 380,
-      "key": "feff2a6396",
-      "name": "Kıymalı Biber Dolma"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 210,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 120,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     }
-    ],
-    "kcal": 860
-   }
-  },
   "2026-10-19": {
    "lunch": {
     "items": [
@@ -903,5 +872,5 @@
   }
  },
  "university": "trabzon",
- "updated": "2026-11-30T16:43:21+03:00"
+ "updated": "2026-12-01T08:49:11+03:00"
 }

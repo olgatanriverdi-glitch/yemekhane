@@ -1,54 +1,5 @@
 {
  "days": {
-  "2026-10-16": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 205,
-      "key": "ec84cc865e",
-      "name": "Acem Çorba"
-     },
-     {
-      "kcal": 401,
-      "key": "ed972b094d",
-      "name": "Sebzeli Fırın Baget"
-     },
-     {
-      "kcal": 437,
-      "key": "57d2d2d906",
-      "name": "Mısırlı Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/abad8aab8e.jpg",
-      "kcal": 346,
-      "key": "abad8aab8e",
-      "name": "Napoliten Soslu Makarna"
-     },
-     {
-      "key": "f8275a5831",
-      "name": "İçecek"
-     },
-     {
-      "img": "dishes/a1c6654e48.jpg",
-      "kcal": 164,
-      "key": "a1c6654e48",
-      "name": "Mercimek Köftesi"
-     },
-     {
-      "img": "dishes/9e0999f0d7.jpg",
-      "kcal": 49,
-      "key": "9e0999f0d7",
-      "name": "Kıvırcık"
-     },
-     {
-      "img": "dishes/e430bca6db.jpg",
-      "kcal": 65,
-      "key": "e430bca6db",
-      "name": "Haydari"
-     }
-    ]
-   }
-  },
   "2026-10-19": {
    "lunch": {
     "items": [
@@ -993,5 +944,5 @@
   }
  },
  "university": "gtu",
- "updated": "2026-11-30T16:43:21+03:00"
+ "updated": "2026-12-01T08:49:11+03:00"
 }

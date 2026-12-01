@@ -1,52 +1,5 @@
 {
  "days": {
-  "2026-10-16": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "key": "8ceb59372b",
-      "name": "Misket Köfte"
-     },
-     {
-      "key": "776c631f9e",
-      "name": "Erişte Petibörlü Pasta"
-     }
-    ]
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/ee8e1db5de.jpg",
-      "key": "ee8e1db5de",
-      "name": "Zeytinyağlı Pırasa"
-     },
-     {
-      "img": "dishes/943fe1113c.jpg",
-      "key": "943fe1113c",
-      "name": "Erişte"
-     },
-     {
-      "key": "42b82f7986",
-      "name": "Petibörlü Pasta"
-     },
-     {
-      "img": "dishes/e430bca6db.jpg",
-      "key": "e430bca6db",
-      "name": "Haydari"
-     }
-    ]
-   }
-  },
   "2026-10-19": {
    "lunch": {
     "items": [
@@ -1595,8 +1548,106 @@
      }
     ]
    }
+  },
+  "2026-12-01": {
+   "lunch": {
+    "items": [
+     {
+      "key": "a4a2a1f3b8",
+      "name": "Tel Şehriyeli Yoğurt Çorba"
+     },
+     {
+      "img": "dishes/fbb76e65c4.jpg",
+      "key": "fbb76e65c4",
+      "name": "Etli Kuru Fasulye"
+     },
+     {
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/8fdca6ba9d.jpg",
+      "key": "8fdca6ba9d",
+      "name": "Mısırlı Mevsim Salata"
+     }
+    ]
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "key": "a4a2a1f3b8",
+      "name": "Tel Şehriyeli Yoğurt Çorba"
+     },
+     {
+      "img": "dishes/f81a728d3a.jpg",
+      "key": "f81a728d3a",
+      "name": "Kuru Fasulye"
+     },
+     {
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/8fdca6ba9d.jpg",
+      "key": "8fdca6ba9d",
+      "name": "Mısırlı Mevsim Salata"
+     },
+     {
+      "img": "dishes/963385cde3.jpg",
+      "key": "963385cde3",
+      "name": "Acılı Ezme"
+     }
+    ]
+   }
+  },
+  "2026-12-02": {
+   "lunch": {
+    "items": [
+     {
+      "key": "e319eebcd3",
+      "name": "Kesme Çorba"
+     },
+     {
+      "img": "dishes/5f6d2c8223.jpg",
+      "key": "5f6d2c8223",
+      "name": "Püreli Hasanpaşa Köfte"
+     },
+     {
+      "key": "e9ed407b51",
+      "name": "Meyane Pilavı"
+     },
+     {
+      "key": "97ca8ba8b2",
+      "name": "Portakallı Keşkül"
+     }
+    ]
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "key": "e319eebcd3",
+      "name": "Kesme Çorba"
+     },
+     {
+      "key": "003099ee9f",
+      "name": "Ispanak Graten"
+     },
+     {
+      "key": "e9ed407b51",
+      "name": "Meyane Pilavı"
+     },
+     {
+      "key": "97ca8ba8b2",
+      "name": "Portakallı Keşkül"
+     },
+     {
+      "key": "dfb380c71f",
+      "name": "Biber Borani"
+     }
+    ]
+   }
   }
  },
  "university": "ikcu",
- "updated": "2026-11-30T16:43:21+03:00"
+ "updated": "2026-12-01T08:49:11+03:00"
 }

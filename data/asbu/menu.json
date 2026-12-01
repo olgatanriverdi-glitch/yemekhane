@@ -1,73 +1,5 @@
 {
  "days": {
-  "2026-10-16": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 195,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "kcal": 387,
-      "key": "8cb878abe5",
-      "name": "Piliç Suzanna"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 337,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "kcal": 55,
-      "key": "3e34d9cfe4",
-      "name": "Yoğurtlu Mantar"
-     },
-     {
-      "img": "dishes/904e9c87e9.jpg",
-      "kcal": 478,
-      "key": "904e9c87e9",
-      "name": "Şekerpare"
-     }
-    ],
-    "kcal": 1452
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 195,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "kcal": 110,
-      "key": "3097d10d18",
-      "name": "Pırasa Yemeği"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 337,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "kcal": 55,
-      "key": "3e34d9cfe4",
-      "name": "Yoğurtlu Mantar"
-     },
-     {
-      "img": "dishes/904e9c87e9.jpg",
-      "kcal": 478,
-      "key": "904e9c87e9",
-      "name": "Şekerpare"
-     }
-    ],
-    "kcal": 1175
-   }
-  },
   "2026-10-19": {
    "lunch": {
     "items": [
@@ -2074,35 +2006,9 @@
       "kcal": 140,
       "key": "f7b84ad85a",
       "name": "Meyve Suyu"
-     },
-     {
-      "img": "dishes/5dfc416ead.jpg",
-      "kcal": 100,
-      "key": "5dfc416ead",
-      "name": "Vf-Sebze Çorba"
-     },
-     {
-      "kcal": 110,
-      "key": "5135c7bd19",
-      "name": "Vf-Sebzeli Graten"
-     },
-     {
-      "kcal": 287,
-      "key": "d9e6ede1ca",
-      "name": "Vf-Cevizli Erişte"
-     },
-     {
-      "kcal": 55,
-      "key": "3f9df2f370",
-      "name": "Vf-Mevsim Salata"
-     },
-     {
-      "kcal": 140,
-      "key": "25e4946e14",
-      "name": "Vf-Meyve Suyu"
      }
     ],
-    "kcal": 1524
+    "kcal": 832
    },
    "vegetarian": {
     "items": [
@@ -2136,8 +2042,93 @@
     ],
     "kcal": 692
    }
+  },
+  "2026-12-01": {
+   "lunch": {
+    "items": [
+     {
+      "kcal": 130,
+      "key": "ac621a8f1e",
+      "name": "Şafak Çorba"
+     },
+     {
+      "img": "dishes/c94ea723fe.jpg",
+      "kcal": 379,
+      "key": "c94ea723fe",
+      "name": "Etli Nohut Yemeği"
+     },
+     {
+      "kcal": 250,
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/99a67d4042.jpg",
+      "kcal": 55,
+      "key": "99a67d4042",
+      "name": "Mevsim Salata"
+     },
+     {
+      "img": "dishes/4b3d132c48.jpg",
+      "kcal": 380,
+      "key": "4b3d132c48",
+      "name": "Kadayıf Tatlısı"
+     },
+     {
+      "kcal": 130,
+      "key": "2e13f31e65",
+      "name": "Vf-Şafak Çorba"
+     },
+     {
+      "kcal": 379,
+      "key": "f7ae70f3a6",
+      "name": "Vf-Etsiz Nohut Yemeği"
+     },
+     {
+      "kcal": 250,
+      "key": "7c22ba6a46",
+      "name": "Vf-Pirinç Pilavı"
+     },
+     {
+      "kcal": 55,
+      "key": "3f9df2f370",
+      "name": "Vf-Mevsim Salata"
+     },
+     {
+      "kcal": 380,
+      "key": "76754c27b7",
+      "name": "Vf-Kadayıf Tatlısı"
+     },
+     {
+      "kcal": 130,
+      "key": "4ad6dc0b3c",
+      "name": "Gf-Şafak Çorba"
+     },
+     {
+      "kcal": 379,
+      "key": "b464bc5c6f",
+      "name": "Gf-Etli Nohut Yemeği"
+     },
+     {
+      "kcal": 250,
+      "key": "1785595fa6",
+      "name": "Gf-Pirinç Pilavı"
+     },
+     {
+      "kcal": 55,
+      "key": "f869e9df2d",
+      "name": "Gf-Mevsim Salata"
+     },
+     {
+      "kcal": 172,
+      "key": "b63d5fad65",
+      "name": "Gf-Çikolata"
+     }
+    ],
+    "kcal": 3374
+   }
   }
  },
  "university": "asbu",
- "updated": "2026-11-30T16:43:21+03:00"
+ "updated": "2026-12-01T08:49:11+03:00"
 }

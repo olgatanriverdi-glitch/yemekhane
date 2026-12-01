@@ -1,31 +1,6 @@
 {
  "days": {
-  "2026-11-02": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "key": "15490eddac",
-      "name": "Fırında Balık+Yeşillik/Tavuk Kavurma"
-     },
-     {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "note": "Ana yemek seçimine göre toplam kalori: 703/793 kcal"
-   }
-  },
-  "2026-11-03": {
+  "2026-12-01": {
    "lunch": {
     "items": [
      {
@@ -34,9 +9,8 @@
       "name": "Mercimek Çorbası"
      },
      {
-      "img": "dishes/dd170ac784.jpg",
-      "key": "dd170ac784",
-      "name": "Çoban Kavurma/Fırında Tavuk"
+      "key": "21fb314552",
+      "name": "Çoban Kavurma/Tavuk Şiş"
      },
      {
       "key": "c9bf7aa111",
@@ -48,15 +22,16 @@
       "name": "Mevsim Salata"
      }
     ],
-    "note": "Ana yemek seçimine göre toplam kalori: 1082/915 kcal"
+    "note": "Ana yemek seçimine göre toplam kalori: 1082/758 kcal"
    }
   },
-  "2026-11-04": {
+  "2026-12-02": {
    "lunch": {
     "items": [
      {
-      "key": "646360f3fe",
-      "name": "Tavuk Suyu Çorbası"
+      "img": "dishes/4fb733faf2.jpg",
+      "key": "4fb733faf2",
+      "name": "Ezogelin Çorbası"
      },
      {
       "img": "dishes/423d9d349e.jpg",
@@ -69,15 +44,14 @@
       "name": "Soslu Makarna"
      },
      {
-      "img": "dishes/ed47fcacda.jpg",
-      "key": "ed47fcacda",
-      "name": "Pembe Sultan"
+      "key": "79ded7ea04",
+      "name": "Havuç Tarator"
      }
     ],
-    "note": "Ana yemek seçimine göre toplam kalori: 979/931 kcal"
+    "note": "Ana yemek seçimine göre toplam kalori: 945/897 kcal"
    }
   },
-  "2026-11-05": {
+  "2026-12-03": {
    "lunch": {
     "items": [
      {
@@ -91,9 +65,9 @@
       "name": "Tavuk Haşlama/Patates Oturtma"
      },
      {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
+      "img": "dishes/714581af8d.jpg",
+      "key": "714581af8d",
+      "name": "Sade Bulgur Pilavı"
      },
      {
       "key": "852471b0b8",
@@ -103,7 +77,7 @@
     "note": "Ana yemek seçimine göre toplam kalori: 1154/1199 kcal"
    }
   },
-  "2026-11-06": {
+  "2026-12-04": {
    "lunch": {
     "items": [
      {
@@ -128,7 +102,7 @@
     "kcal": 891
    }
   },
-  "2026-11-09": {
+  "2026-12-07": {
    "lunch": {
     "items": [
      {
@@ -137,23 +111,23 @@
       "name": "Mercimek Çorbası"
      },
      {
-      "img": "dishes/e0a6e0defd.jpg",
-      "key": "e0a6e0defd",
-      "name": "Etli Kuru Fasulye/Fırında Tavuk"
+      "key": "15490eddac",
+      "name": "Fırında Balık+Yeşillik/Tavuk Kavurma"
      },
      {
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
      {
-      "key": "3ef45fb941",
-      "name": "Karışık Turşu"
+      "img": "dishes/3acf2087fe.jpg",
+      "key": "3acf2087fe",
+      "name": "Kabak Tatlısı"
      }
     ],
-    "note": "Ana yemek seçimine göre toplam kalori: 696/882 kcal"
+    "note": "Ana yemek seçimine göre toplam kalori: 901/991 kcal"
    }
   },
-  "2026-11-10": {
+  "2026-12-08": {
    "lunch": {
     "items": [
      {
@@ -179,7 +153,7 @@
     "note": "Ana yemek seçimine göre toplam kalori: 1002/820 kcal"
    }
   },
-  "2026-11-11": {
+  "2026-12-09": {
    "lunch": {
     "items": [
      {
@@ -204,7 +178,7 @@
     "note": "Ana yemek seçimine göre toplam kalori: 980/1209 kcal"
    }
   },
-  "2026-11-12": {
+  "2026-12-10": {
    "lunch": {
     "items": [
      {
@@ -222,15 +196,15 @@
       "name": "Sade Bulgur Pilavı"
      },
      {
-      "img": "dishes/3acf2087fe.jpg",
-      "key": "3acf2087fe",
-      "name": "Kabak Tatlısı"
+      "img": "dishes/f79a4f7b9e.jpg",
+      "key": "f79a4f7b9e",
+      "name": "Süt Helvası"
      }
     ],
-    "note": "Ana yemek seçimine göre toplam kalori: 1031/1169 kcal"
+    "note": "Ana yemek seçimine göre toplam kalori: 1019/1157 kcal"
    }
   },
-  "2026-11-13": {
+  "2026-12-11": {
    "lunch": {
     "items": [
      {
@@ -256,7 +230,7 @@
     "kcal": 972
    }
   },
-  "2026-11-16": {
+  "2026-12-14": {
    "lunch": {
     "items": [
      {
@@ -282,7 +256,7 @@
     "note": "Ana yemek seçimine göre toplam kalori: 892/917 kcal"
    }
   },
-  "2026-11-17": {
+  "2026-12-15": {
    "lunch": {
     "items": [
      {
@@ -307,7 +281,7 @@
     "note": "Ana yemek seçimine göre toplam kalori: 1097/947 kcal"
    }
   },
-  "2026-11-18": {
+  "2026-12-16": {
    "lunch": {
     "items": [
      {
@@ -334,7 +308,7 @@
     "note": "Ana yemek seçimine göre toplam kalori: 1040/898 kcal"
    }
   },
-  "2026-11-19": {
+  "2026-12-17": {
    "lunch": {
     "items": [
      {
@@ -361,7 +335,7 @@
     "note": "Ana yemek seçimine göre toplam kalori: 975/815 kcal"
    }
   },
-  "2026-11-20": {
+  "2026-12-18": {
    "lunch": {
     "items": [
      {
@@ -387,7 +361,7 @@
     "note": "Ana yemek seçimine göre toplam kalori: 779/853 kcal"
    }
   },
-  "2026-11-23": {
+  "2026-12-21": {
    "lunch": {
     "items": [
      {
@@ -404,15 +378,15 @@
       "name": "Mısırlı Pirinç Pilavı"
      },
      {
-      "img": "dishes/7bb0a212fe.jpg",
-      "key": "7bb0a212fe",
-      "name": "Tahin Soslu İrmik Tatlısı"
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
      }
     ],
-    "note": "Ana yemek seçimine göre toplam kalori: 861/965 kcal"
+    "note": "Ana yemek seçimine göre toplam kalori: 702/806 kcal"
    }
   },
-  "2026-11-24": {
+  "2026-12-22": {
    "lunch": {
     "items": [
      {
@@ -439,13 +413,13 @@
     "note": "Ana yemek seçimine göre toplam kalori: 1165/936 kcal"
    }
   },
-  "2026-11-25": {
+  "2026-12-23": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/0955218757.jpg",
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
+      "img": "dishes/8a1d66ed2e.jpg",
+      "key": "8a1d66ed2e",
+      "name": "Süzme Mercimek Çorbası"
      },
      {
       "img": "dishes/49427334fe.jpg",
@@ -464,7 +438,7 @@
     "note": "Ana yemek seçimine göre toplam kalori: 733/880 kcal"
    }
   },
-  "2026-11-26": {
+  "2026-12-24": {
    "lunch": {
     "items": [
      {
@@ -482,21 +456,21 @@
       "name": "Mevsim Salata"
      },
      {
-      "img": "dishes/f79a4f7b9e.jpg",
-      "key": "f79a4f7b9e",
-      "name": "Süt Helvası"
+      "img": "dishes/aa2426d85c.jpg",
+      "key": "aa2426d85c",
+      "name": "Mozaik Pasta"
      }
     ],
-    "kcal": 1005
+    "kcal": 1003
    }
   },
-  "2026-11-27": {
+  "2026-12-25": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/8a1d66ed2e.jpg",
-      "key": "8a1d66ed2e",
-      "name": "Süzme Mercimek Çorbası"
+      "img": "dishes/4fb733faf2.jpg",
+      "key": "4fb733faf2",
+      "name": "Ezogelin Çorbası"
      },
      {
       "img": "dishes/6b106383ab.jpg",
@@ -514,10 +488,10 @@
       "name": "Yoğurt"
      }
     ],
-    "kcal": 654
+    "kcal": 668
    }
   },
-  "2026-11-30": {
+  "2026-12-28": {
    "lunch": {
     "items": [
      {
@@ -542,8 +516,85 @@
     ],
     "note": "Ana yemek seçimine göre toplam kalori: 899/768 kcal"
    }
+  },
+  "2026-12-29": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/5d3038c41b.jpg",
+      "key": "5d3038c41b",
+      "name": "Yayla Çorbası"
+     },
+     {
+      "key": "c29547afb1",
+      "name": "Piliç Pirzola/Et Haşlama"
+     },
+     {
+      "img": "dishes/2356abfde0.jpg",
+      "key": "2356abfde0",
+      "name": "Sebzeli Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/99a67d4042.jpg",
+      "key": "99a67d4042",
+      "name": "Mevsim Salata"
+     }
+    ],
+    "note": "Ana yemek seçimine göre toplam kalori: 1008/1076 kcal"
+   }
+  },
+  "2026-12-30": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/4fb733faf2.jpg",
+      "key": "4fb733faf2",
+      "name": "Ezogelin Çorbası"
+     },
+     {
+      "key": "3364ae083c",
+      "name": "Köri Soslu Tavuk/Et Sote"
+     },
+     {
+      "img": "dishes/18ccb4d264.jpg",
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
+     },
+     {
+      "img": "dishes/3b140d6d1c.jpg",
+      "key": "3b140d6d1c",
+      "name": "Tulumba Tatlısı"
+     }
+    ],
+    "note": "Ana yemek seçimine göre toplam kalori: 1258/1029 kcal"
+   }
+  },
+  "2026-12-31": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/8a1d66ed2e.jpg",
+      "key": "8a1d66ed2e",
+      "name": "Süzme Mercimek Çorbası"
+     },
+     {
+      "img": "dishes/e0a6e0defd.jpg",
+      "key": "e0a6e0defd",
+      "name": "Etli Kuru Fasulye/Fırında Tavuk"
+     },
+     {
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "key": "3ef45fb941",
+      "name": "Karışık Turşu"
+     }
+    ],
+    "note": "Ana yemek seçimine göre toplam kalori: 696/882 kcal"
+   }
   }
  },
  "university": "sirnak",
- "updated": "2026-11-30T16:43:21+03:00"
+ "updated": "2026-12-01T08:49:11+03:00"
 }

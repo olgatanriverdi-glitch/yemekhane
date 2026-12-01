@@ -1,45 +1,5 @@
 {
  "days": {
-  "2026-10-16": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 154,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/2bc841e8ce.jpg",
-      "kcal": 353,
-      "key": "2bc841e8ce",
-      "name": "Püreli Çoban Kavurma"
-     },
-     {
-      "kcal": 366,
-      "key": "8ceb59372b",
-      "name": "Misket Köfte"
-     },
-     {
-      "img": "dishes/c0403431e1.jpg",
-      "kcal": 335,
-      "key": "c0403431e1",
-      "name": "Arpa Şehriye Pilavı"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 73,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ]
-   }
-  },
   "2026-10-19": {
    "lunch": {
     "items": [
@@ -1386,5 +1346,5 @@
   }
  },
  "university": "ktu",
- "updated": "2026-11-30T16:43:21+03:00"
+ "updated": "2026-12-01T08:49:11+03:00"
 }

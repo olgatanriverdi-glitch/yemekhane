@@ -1,61 +1,5 @@
 {
  "days": {
-  "2026-10-16": {
-   "dinner": {
-    "items": [
-     {
-      "kcal": 194,
-      "key": "22e6ede5a4",
-      "name": "Melek Çorba"
-     },
-     {
-      "img": "dishes/1e0a78e916.jpg",
-      "kcal": 431,
-      "key": "1e0a78e916",
-      "name": "Orman Kebabı"
-     },
-     {
-      "kcal": 211,
-      "key": "1f66b2d245",
-      "name": "Yoğurtlu Yeşil Mercimek Erişte Salatası"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 116,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 952
-   },
-   "lunch": {
-    "items": [
-     {
-      "kcal": 194,
-      "key": "22e6ede5a4",
-      "name": "Melek Çorba"
-     },
-     {
-      "img": "dishes/db1c09888e.jpg",
-      "kcal": 422,
-      "key": "db1c09888e",
-      "name": "Saray Köfte"
-     },
-     {
-      "img": "dishes/831b0f20cf.jpg",
-      "kcal": 318,
-      "key": "831b0f20cf",
-      "name": "Su Böreği"
-     },
-     {
-      "kcal": 96,
-      "key": "f7b84ad85a",
-      "name": "Meyve Suyu"
-     }
-    ],
-    "kcal": 1030
-   }
-  },
   "2026-10-17": {
    "dinner": {
     "items": [
@@ -2605,5 +2549,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-11-30T16:43:21+03:00"
+ "updated": "2026-12-01T08:49:11+03:00"
 }
