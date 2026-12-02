@@ -590,10 +590,9 @@
       "name": "Adana Köfte + Elma Dilim Patates"
      },
      {
-      "img": "dishes/fe20d20e61.jpg",
-      "kcal": 290,
-      "key": "fe20d20e61",
-      "name": "Bulgur Pilavı (Sebzeli)"
+      "kcal": 195,
+      "key": "0ce424ed1f",
+      "name": "Garnitürlü Pilav"
      },
      {
       "img": "dishes/9c8d655ef5.jpg",
@@ -608,7 +607,7 @@
       "name": "Mandalina"
      }
     ],
-    "kcal": 1056
+    "kcal": 961
    }
   },
   "2026-12-02": {
@@ -621,9 +620,10 @@
       "name": "Kuru Fasulye (Etli)"
      },
      {
-      "kcal": 325,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
+      "img": "dishes/8fbf02cc35.jpg",
+      "kcal": 290,
+      "key": "8fbf02cc35",
+      "name": "Bulgur Pilavı (Şehriyeli)"
      },
      {
       "key": "3ef45fb941",
@@ -699,5 +699,5 @@
   }
  },
  "university": "inonu",
- "updated": "2026-12-01T08:49:11+03:00"
+ "updated": "2026-12-02T09:59:37+03:00"
 }

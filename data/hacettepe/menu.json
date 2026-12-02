@@ -1,138 +1,5 @@
 {
  "days": {
-  "2026-11-29": {
-   "breakfast": {
-    "items": [
-     {
-      "img": "dishes/22605468a2.jpg",
-      "key": "22605468a2",
-      "name": "Çay"
-     },
-     {
-      "img": "dishes/ebfeabaf2c.jpg",
-      "key": "ebfeabaf2c",
-      "name": "Poğaça"
-     },
-     {
-      "img": "dishes/a76e528356.jpg",
-      "key": "a76e528356",
-      "name": "Haşlanmış Yumurta"
-     },
-     {
-      "img": "dishes/b20332bcf6.jpg",
-      "key": "b20332bcf6",
-      "name": "Kaşar Peynir"
-     },
-     {
-      "img": "dishes/4e61a66308.jpg",
-      "key": "4e61a66308",
-      "name": "Domates"
-     },
-     {
-      "key": "f6e1b2f63d",
-      "name": "Salatalık"
-     },
-     {
-      "key": "9e8512d0f7",
-      "name": "Siyah Zeytin"
-     },
-     {
-      "img": "dishes/dbab93961a.jpg",
-      "key": "dbab93961a",
-      "name": "Tahin Pekmez"
-     },
-     {
-      "img": "dishes/a0edd2dd45.jpg",
-      "key": "a0edd2dd45",
-      "name": "Ekmek"
-     }
-    ]
-   },
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/e47540f7f5.jpg",
-      "kcal": 245,
-      "key": "e47540f7f5",
-      "name": "Domates Çorbası"
-     },
-     {
-      "img": "dishes/bd01ecb31b.jpg",
-      "kcal": 292,
-      "key": "bd01ecb31b",
-      "name": "Kıymalı Kapuska"
-     },
-     {
-      "kcal": 452,
-      "key": "99f4bc2075",
-      "name": "Cevizli Erişte"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 75,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 1064
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/e47540f7f5.jpg",
-      "kcal": 245,
-      "key": "e47540f7f5",
-      "name": "Domates Çorbası"
-     },
-     {
-      "img": "dishes/bd01ecb31b.jpg",
-      "kcal": 292,
-      "key": "bd01ecb31b",
-      "name": "Kıymalı Kapuska"
-     },
-     {
-      "kcal": 452,
-      "key": "99f4bc2075",
-      "name": "Cevizli Erişte"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 75,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 1064
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/d35dd703ba.jpg",
-      "kcal": 165,
-      "key": "d35dd703ba",
-      "name": "Etsiz Kapuska"
-     },
-     {
-      "kcal": 452,
-      "key": "99f4bc2075",
-      "name": "Cevizli Erişte"
-     },
-     {
-      "img": "dishes/f2752c06ec.jpg",
-      "kcal": 425,
-      "key": "f2752c06ec",
-      "name": "Tahin Helvası"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 130,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1172
-   }
-  },
   "2026-11-30": {
    "breakfast": {
     "items": [
@@ -459,10 +326,9 @@
       "name": "Hamburger Köfte"
      },
      {
-      "img": "dishes/97a7f04327.jpg",
       "kcal": 341,
-      "key": "97a7f04327",
-      "name": "Piyaz"
+      "key": "0f55a21e9b",
+      "name": "Kuru Fasulye Piyaz"
      },
      {
       "img": "dishes/ed17271d58.jpg",
@@ -487,10 +353,9 @@
       "name": "Hamburger Köfte"
      },
      {
-      "img": "dishes/97a7f04327.jpg",
       "kcal": 341,
-      "key": "97a7f04327",
-      "name": "Piyaz"
+      "key": "0f55a21e9b",
+      "name": "Kuru Fasulye Piyaz"
      },
      {
       "img": "dishes/ed17271d58.jpg",
@@ -3826,5 +3691,5 @@
   }
  },
  "university": "hacettepe",
- "updated": "2026-12-01T08:49:11+03:00"
+ "updated": "2026-12-02T09:59:37+03:00"
 }

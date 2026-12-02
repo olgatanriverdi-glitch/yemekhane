@@ -1903,10 +1903,6 @@
       "name": "Zeytinyağlı Barbunya"
      },
      {
-      "key": "20247f6aa5",
-      "name": "Pazı Kavurması"
-     },
-     {
       "kcal": 188,
       "key": "1a817ec3d4",
       "name": "Mantar Sote"
@@ -1950,8 +1946,14 @@
       "kcal": 82,
       "key": "2f58be7b7a",
       "name": "Cacık"
+     },
+     {
+      "kcal": 125,
+      "key": "543929f646",
+      "name": "Zeytinyağlı Ispanak"
      }
-    ]
+    ],
+    "kcal": 2065
    }
   },
   "2026-12-02": {
@@ -2246,5 +2248,5 @@
   }
  },
  "university": "pamukkale",
- "updated": "2026-12-01T08:49:11+03:00"
+ "updated": "2026-12-02T09:59:37+03:00"
 }

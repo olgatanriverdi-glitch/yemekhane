@@ -203,9 +203,10 @@
       "name": "Yoğurtlu Makarna"
      },
      {
+      "img": "dishes/2e9a9837b2.jpg",
       "kcal": 120,
-      "key": "3a4e68496c",
-      "name": "Cevizli Makarna"
+      "key": "2e9a9837b2",
+      "name": "Cevizli Baklava"
      },
      {
       "kcal": 128,
@@ -819,5 +820,5 @@
   }
  },
  "university": "sbtu",
- "updated": "2026-12-01T08:49:11+03:00"
+ "updated": "2026-12-02T09:59:37+03:00"
 }

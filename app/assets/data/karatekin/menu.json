@@ -1,33 +1,33 @@
 {
  "days": {
-  "2026-12-02": {
+  "2026-12-01": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/a78f83ec68.jpg",
-      "kcal": 117,
-      "key": "a78f83ec68",
-      "name": "Mısır Çorba"
+      "img": "dishes/4782e4b30f.jpg",
+      "kcal": 165,
+      "key": "4782e4b30f",
+      "name": "Şehriye Çorba"
      },
      {
-      "kcal": 380,
-      "key": "a17c828005",
-      "name": "Behçıvan Kebabı"
+      "img": "dishes/4008da5374.jpg",
+      "kcal": 409,
+      "key": "4008da5374",
+      "name": "Pideli Köfte"
      },
      {
-      "img": "dishes/c0403431e1.jpg",
-      "kcal": 350,
-      "key": "c0403431e1",
-      "name": "Arpa Şehriye Pilavı"
+      "kcal": 303,
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
      },
      {
-      "img": "dishes/afebc72602.jpg",
-      "kcal": 163,
-      "key": "afebc72602",
-      "name": "Çiğ Köfte"
+      "img": "dishes/904e9c87e9.jpg",
+      "kcal": 200,
+      "key": "904e9c87e9",
+      "name": "Şekerpare"
      }
     ],
-    "kcal": 1010
+    "kcal": 1077
    }
   },
   "2026-12-03": {
@@ -659,5 +659,5 @@
   }
  },
  "university": "karatekin",
- "updated": "2026-12-01T08:49:11+03:00"
+ "updated": "2026-12-02T09:59:37+03:00"
 }

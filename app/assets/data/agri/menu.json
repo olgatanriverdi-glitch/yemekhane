@@ -484,8 +484,35 @@
     ],
     "kcal": 1059
    }
+  },
+  "2026-12-02": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/5faf1b0081.jpg",
+      "key": "5faf1b0081",
+      "name": "Kırmızı Mercimek Çorba"
+     },
+     {
+      "img": "dishes/05403cc507.jpg",
+      "key": "05403cc507",
+      "name": "Etli Güveç"
+     },
+     {
+      "img": "dishes/c1cd803af6.jpg",
+      "key": "c1cd803af6",
+      "name": "Acılı Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/5f12fd8381.jpg",
+      "key": "5f12fd8381",
+      "name": "Kemal Paşa"
+     }
+    ],
+    "kcal": 1061
+   }
   }
  },
  "university": "agri",
- "updated": "2026-11-30T16:43:21+03:00"
+ "updated": "2026-12-02T09:59:37+03:00"
 }

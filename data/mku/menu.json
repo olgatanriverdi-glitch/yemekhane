@@ -1,18 +1,17 @@
 {
  "days": {
-  "2026-12-02": {
+  "2026-12-01": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/0955218757.jpg",
       "kcal": 180,
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
+      "key": "5adfeb5006",
+      "name": "Dövme Çorbası"
      },
      {
-      "kcal": 310,
-      "key": "d6c03e9c98",
-      "name": "Fırın Baget"
+      "kcal": 350,
+      "key": "c82c273a18",
+      "name": "Tepsi Kebabı"
      },
      {
       "kcal": 280,
@@ -20,13 +19,13 @@
       "name": "Şehriyeli Pirinç Pilavı"
      },
      {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 80,
-      "key": "16b5c22561",
-      "name": "Ayran"
+      "img": "dishes/99a67d4042.jpg",
+      "kcal": 70,
+      "key": "99a67d4042",
+      "name": "Mevsim Salata"
      }
     ],
-    "kcal": 850
+    "kcal": 880
    }
   },
   "2026-12-03": {
@@ -121,5 +120,5 @@
   }
  },
  "university": "mku",
- "updated": "2026-12-01T08:49:11+03:00"
+ "updated": "2026-12-02T09:59:37+03:00"
 }

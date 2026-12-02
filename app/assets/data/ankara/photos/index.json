@@ -28,7 +28,8 @@
   "2026-11-25": "cc3fe2b10c31",
   "2026-11-26": "ae8faa9af025",
   "2026-11-27": "7feee140a9d3",
-  "2026-11-30": "a09ddda23d99"
+  "2026-11-30": "a09ddda23d99",
+  "2026-12-02": "24ad6379bac7"
  },
  "main": {
   "025eacfe0c": "8f579a24b2f7",
@@ -53,7 +54,7 @@
   "9f0828ef41": "2d412b1b6c47",
   "b7f7a0ca2b": "cc3fe2b10c31",
   "bc0e4bf707": "4b85bf1554c0",
-  "c85992c287": "4efd187fede8",
+  "c85992c287": "24ad6379bac7",
   "de62be9b48": "164fe8b5ccd4",
   "ebc25b3f12": "1bef3c58250a",
   "f029cd24e9": "f6784bbc19c2",
@@ -120,6 +121,16 @@
     "Izgara Tavuk Kanat/Patates Garnitür",
     "Soslu Makarna",
     "Ayran"
+   ]
+  },
+  "24ad6379bac7": {
+   "added": "2026-12-02",
+   "hash": "8a304e298fc2f7c08f062a82c6a069f9b8bd763b",
+   "items": [
+    "Beypazarı Tarhana Çorba",
+    "Ispanak Yatağında Tavuk",
+    "Nohutlu Pirinç Pilavı",
+    "Red Velvet"
    ]
   },
   "2d412b1b6c47": {

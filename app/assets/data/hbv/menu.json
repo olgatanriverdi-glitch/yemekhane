@@ -120,8 +120,68 @@
     ],
     "kcal": 913
    }
+  },
+  "2026-12-07": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/5abbdce7b9.jpg",
+      "kcal": 120,
+      "key": "5abbdce7b9",
+      "name": "Sebze Çorba"
+     },
+     {
+      "img": "dishes/a5299a000b.jpg",
+      "kcal": 153,
+      "key": "a5299a000b",
+      "name": "Taze Fasulye/Hamburger"
+     },
+     {
+      "kcal": 263,
+      "key": "453c112ae9",
+      "name": "Arpa şehriyeli Pirinç Pilavı/Parmak Patates"
+     },
+     {
+      "img": "dishes/91ce67f2fb.jpg",
+      "kcal": 110,
+      "key": "91ce67f2fb",
+      "name": "Paket Yoğurt/Gazlı İçecek"
+     }
+    ],
+    "kcal": 646
+   }
+  },
+  "2026-12-08": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/7599097195.jpg",
+      "kcal": 125,
+      "key": "7599097195",
+      "name": "Domates Çorba"
+     },
+     {
+      "kcal": 310,
+      "key": "f44c8a2284",
+      "name": "Tavuk Kavurma"
+     },
+     {
+      "img": "dishes/7996503754.jpg",
+      "kcal": 275,
+      "key": "7996503754",
+      "name": "Peynirli Makarna"
+     },
+     {
+      "img": "dishes/5b7bbc3ecc.jpg",
+      "kcal": 52,
+      "key": "5b7bbc3ecc",
+      "name": "Portakal"
+     }
+    ],
+    "kcal": 762
+   }
   }
  },
  "university": "hbv",
- "updated": "2026-12-01T08:49:11+03:00"
+ "updated": "2026-12-02T09:59:37+03:00"
 }

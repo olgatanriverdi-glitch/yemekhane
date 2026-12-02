@@ -2127,8 +2127,94 @@
     ],
     "kcal": 3374
    }
+  },
+  "2026-12-02": {
+   "lunch": {
+    "items": [
+     {
+      "kcal": 238,
+      "key": "7a3b3546ba",
+      "name": "Alaca Çorba"
+     },
+     {
+      "img": "dishes/3543c91e67.jpg",
+      "kcal": 340,
+      "key": "3543c91e67",
+      "name": "Hasanpaşa Köfte"
+     },
+     {
+      "img": "dishes/c0403431e1.jpg",
+      "kcal": 220,
+      "key": "c0403431e1",
+      "name": "Arpa Şehriye Pilavı"
+     },
+     {
+      "kcal": 130,
+      "key": "d51a5b85e4",
+      "name": "Susuz Cacık"
+     },
+     {
+      "kcal": 105,
+      "key": "e7fd113962",
+      "name": "Çikolatalı Puding"
+     },
+     {
+      "kcal": 238,
+      "key": "404c95e43f",
+      "name": "Vf-Alaca Çorba"
+     },
+     {
+      "kcal": 110,
+      "key": "c08ae3d1c0",
+      "name": "Vf-Mantar Sote"
+     },
+     {
+      "img": "dishes/e0b4d2c4de.jpg",
+      "kcal": 220,
+      "key": "e0b4d2c4de",
+      "name": "Vf-Arpa Şehriye Pilavı"
+     },
+     {
+      "kcal": 130,
+      "key": "b750a6ca57",
+      "name": "Vf-Susuz Cacık"
+     },
+     {
+      "kcal": 105,
+      "key": "5d6c0890bb",
+      "name": "Vf-Çikolatalı Puding"
+     },
+     {
+      "kcal": 120,
+      "key": "66f8ee6b86",
+      "name": "Gf-Domates Çorba"
+     },
+     {
+      "kcal": 340,
+      "key": "c24dcadb50",
+      "name": "Gf-Hasanpaşa Köfte"
+     },
+     {
+      "img": "dishes/e0366b0978.jpg",
+      "kcal": 220,
+      "key": "e0366b0978",
+      "name": "Gf-Arpa Şehriye Pilavı"
+     },
+     {
+      "kcal": 130,
+      "key": "7bc8ea5cd6",
+      "name": "Gf-Susuz Cacık"
+     },
+     {
+      "kcal": 105,
+      "key": "62f958a261",
+      "name": "Gf-Çikolatalı Puding"
+     }
+    ],
+    "kcal": 2751
+   }
   }
  },
  "university": "asbu",
- "updated": "2026-12-01T08:49:11+03:00"
+ "updated": "2026-12-02T09:59:37+03:00"
 }

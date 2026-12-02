@@ -1,61 +1,5 @@
 {
  "days": {
-  "2026-10-17": {
-   "dinner": {
-    "items": [
-     {
-      "kcal": 156,
-      "key": "3a540c79db",
-      "name": "Vitamin Çorba"
-     },
-     {
-      "img": "dishes/4c8bc7fad7.jpg",
-      "kcal": 354,
-      "key": "4c8bc7fad7",
-      "name": "Etli Nohut Yahni"
-     },
-     {
-      "kcal": 466,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 117,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ],
-    "kcal": 1093
-   },
-   "lunch": {
-    "items": [
-     {
-      "kcal": 156,
-      "key": "3a540c79db",
-      "name": "Vitamin Çorba"
-     },
-     {
-      "img": "dishes/4c8bc7fad7.jpg",
-      "kcal": 354,
-      "key": "4c8bc7fad7",
-      "name": "Etli Nohut Yahni"
-     },
-     {
-      "kcal": 466,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 117,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ],
-    "kcal": 1093
-   }
-  },
   "2026-10-18": {
    "dinner": {
     "items": [
@@ -2549,5 +2493,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-01T08:49:11+03:00"
+ "updated": "2026-12-02T09:59:37+03:00"
 }

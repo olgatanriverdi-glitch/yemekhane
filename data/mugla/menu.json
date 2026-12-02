@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-12-01": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/0955218757.jpg",
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "key": "11f91988ce",
-      "name": "Dalyan Köf./Püre"
-     },
-     {
-      "img": "dishes/bebb3f5417.jpg",
-      "key": "bebb3f5417",
-      "name": "Spagetti"
-     },
-     {
-      "key": "b3743cd135",
-      "name": "Kakaolu Puding"
-     }
-    ]
-   }
-  },
   "2026-12-02": {
    "lunch": {
     "items": [
@@ -218,5 +194,5 @@
   }
  },
  "university": "mugla",
- "updated": "2026-12-01T08:49:11+03:00"
+ "updated": "2026-12-02T09:59:37+03:00"
 }

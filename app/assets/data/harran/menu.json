@@ -71,16 +71,16 @@
       "name": "Tavuk Sote"
      },
      {
-      "img": "dishes/05403cc507.jpg",
+      "img": "dishes/fbb76e65c4.jpg",
       "kcal": 320,
-      "key": "05403cc507",
-      "name": "Etli Güveç"
+      "key": "fbb76e65c4",
+      "name": "Etli Kuru Fasulye"
      },
      {
-      "img": "dishes/18ccb4d264.jpg",
+      "img": "dishes/25b07cf14e.jpg",
       "kcal": 290,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
      },
      {
       "img": "dishes/22dd093862.jpg",
@@ -773,5 +773,5 @@
   }
  },
  "university": "harran",
- "updated": "2026-12-01T08:49:11+03:00"
+ "updated": "2026-12-02T09:59:37+03:00"
 }

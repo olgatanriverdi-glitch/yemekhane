@@ -8,8 +8,9 @@
       "name": "Sebze Çorbası(Kış)"
      },
      {
-      "key": "80a10553b3",
-      "name": "Rtli Sebzeli Güveç"
+      "img": "dishes/64f0fed3ee.jpg",
+      "key": "64f0fed3ee",
+      "name": "Etli Sebzeli Güveç"
      },
      {
       "img": "dishes/25b07cf14e.jpg",
@@ -564,5 +565,5 @@
   }
  },
  "university": "gumushane",
- "updated": "2026-12-01T08:49:11+03:00"
+ "updated": "2026-12-02T09:59:37+03:00"
 }

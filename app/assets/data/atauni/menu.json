@@ -795,13 +795,36 @@
       "name": "Alfredo Soslu Fettucini (Mantarlı)"
      },
      {
-      "key": "673c912c27",
-      "name": "Tatlı (Kabak Tatlısı)"
+      "img": "dishes/92485508df.jpg",
+      "key": "92485508df",
+      "name": "Tatlı"
+     }
+    ]
+   }
+  },
+  "2026-12-03": {
+   "lunch": {
+    "items": [
+     {
+      "key": "9161e29eb6",
+      "name": "Erzurum Kesme Çorba"
+     },
+     {
+      "key": "1df8bd6dcc",
+      "name": "Bayburt Tava"
+     },
+     {
+      "key": "fa4decda6a",
+      "name": "Şehriyeli Pirinç Pilavı"
+     },
+     {
+      "key": "07adede7f7",
+      "name": "Kapya Tarator"
      }
     ]
    }
   }
  },
  "university": "atauni",
- "updated": "2026-12-01T08:49:11+03:00"
+ "updated": "2026-12-02T09:59:37+03:00"
 }

@@ -783,10 +783,10 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/495fb304f2.jpg",
-      "kcal": 160,
-      "key": "495fb304f2",
-      "name": "Şehriye Çorbası"
+      "img": "dishes/6eb67ae880.jpg",
+      "kcal": 195,
+      "key": "6eb67ae880",
+      "name": "Tavuk Suyu Çorba"
      },
      {
       "img": "dishes/1e0a78e916.jpg",
@@ -807,7 +807,7 @@
       "name": "Yoğurt"
      }
     ],
-    "kcal": 961
+    "kcal": 996
    }
   },
   "2026-12-03": {
@@ -871,5 +871,5 @@
   }
  },
  "university": "ahievran",
- "updated": "2026-12-01T08:49:11+03:00"
+ "updated": "2026-12-02T09:59:37+03:00"
 }
