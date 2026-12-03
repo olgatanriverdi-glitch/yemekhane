@@ -595,8 +595,32 @@
      }
     ]
    }
+  },
+  "2026-12-03": {
+   "lunch": {
+    "items": [
+     {
+      "key": "45d738bb6c",
+      "name": "Mahluta Çorba"
+     },
+     {
+      "img": "dishes/890b8e3990.jpg",
+      "key": "890b8e3990",
+      "name": "Etli Nohut"
+     },
+     {
+      "key": "fa4decda6a",
+      "name": "Şehriyeli Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/403a584ec3.jpg",
+      "key": "403a584ec3",
+      "name": "Turşu Kavurma"
+     }
+    ]
+   }
   }
  },
  "university": "omu",
- "updated": "2026-12-01T08:49:11+03:00"
+ "updated": "2026-12-03T14:38:49+03:00"
 }

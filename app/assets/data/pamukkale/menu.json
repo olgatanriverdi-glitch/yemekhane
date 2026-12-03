@@ -2037,11 +2037,6 @@
       "name": "Yoğurt"
      },
      {
-      "img": "dishes/e516c4a18a.jpg",
-      "key": "e516c4a18a",
-      "name": "Tiramisu"
-     },
-     {
       "kcal": 68,
       "key": "b947faf326",
       "name": "Yeşil Salata"
@@ -2051,6 +2046,10 @@
       "kcal": 82,
       "key": "2f58be7b7a",
       "name": "Cacık"
+     },
+     {
+      "key": "407cbca316",
+      "name": "Bitter Profiterollü Pasta"
      }
     ]
    }
@@ -2133,12 +2132,6 @@
       "name": "Yoğurt"
      },
      {
-      "img": "dishes/3acf2087fe.jpg",
-      "kcal": 340,
-      "key": "3acf2087fe",
-      "name": "Kabak Tatlısı"
-     },
-     {
       "kcal": 68,
       "key": "b947faf326",
       "name": "Yeşil Salata"
@@ -2148,6 +2141,12 @@
       "kcal": 82,
       "key": "2f58be7b7a",
       "name": "Cacık"
+     },
+     {
+      "img": "dishes/1f6a358896.jpg",
+      "kcal": 440,
+      "key": "1f6a358896",
+      "name": "Kadayıf"
      }
     ]
    }
@@ -2248,5 +2247,5 @@
   }
  },
  "university": "pamukkale",
- "updated": "2026-12-02T09:59:37+03:00"
+ "updated": "2026-12-03T14:38:49+03:00"
 }

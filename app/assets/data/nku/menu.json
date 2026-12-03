@@ -937,6 +937,29 @@
       "name": "Mevsim Salata Ayran"
      }
     ]
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/d61d397136.jpg",
+      "key": "d61d397136",
+      "name": "Süzme Mercimek Çorba"
+     },
+     {
+      "img": "dishes/2cb78fe7b6.jpg",
+      "key": "2cb78fe7b6",
+      "name": "Patates Yemeği"
+     },
+     {
+      "img": "dishes/25b07cf14e.jpg",
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "key": "4265561a13",
+      "name": "Mevsim Salata Ayran"
+     }
+    ]
    }
   },
   "2026-12-03": {
@@ -985,9 +1008,30 @@
       "name": "Karışık İçecek"
      }
     ]
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "key": "f9e3094533",
+      "name": "Toyga Çorba"
+     },
+     {
+      "key": "6c2a316e47",
+      "name": "Sebze Haşlama"
+     },
+     {
+      "img": "dishes/28b694241b.jpg",
+      "key": "28b694241b",
+      "name": "Şehriyeli Pilav"
+     },
+     {
+      "key": "034a7d358a",
+      "name": "Karışık İçecek"
+     }
+    ]
    }
   }
  },
  "university": "nku",
- "updated": "2026-12-02T09:59:37+03:00"
+ "updated": "2026-12-03T14:38:49+03:00"
 }

@@ -659,29 +659,28 @@
    "lunch": {
     "items": [
      {
-      "kcal": 180,
-      "key": "9ce3b32f40",
-      "name": "Yoğurtlu Erişte Çorba"
+      "kcal": 110,
+      "key": "aa07a5ea54",
+      "name": "Köy Çorba"
      },
      {
-      "img": "dishes/5f6d2c8223.jpg",
-      "kcal": 270,
-      "key": "5f6d2c8223",
-      "name": "Püreli Hasanpaşa Köfte"
+      "img": "dishes/41be0efb51.jpg",
+      "kcal": 324,
+      "key": "41be0efb51",
+      "name": "Etli Mantı"
      },
      {
-      "kcal": 247,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
+      "kcal": 200,
+      "key": "c9bf7aa111",
+      "name": "Meyhane Pilavı"
      },
      {
-      "img": "dishes/91cfb0a127.jpg",
-      "kcal": 76,
-      "key": "91cfb0a127",
-      "name": "Çoban Salata"
+      "kcal": 400,
+      "key": "17b4ad4a61",
+      "name": "Çikolatalı İrmik Tatlısı"
      }
     ],
-    "kcal": 773
+    "kcal": 1034
    }
   },
   "2026-12-03": {
@@ -836,5 +835,5 @@
   }
  },
  "university": "yyu",
- "updated": "2026-12-02T09:59:37+03:00"
+ "updated": "2026-12-03T14:38:49+03:00"
 }

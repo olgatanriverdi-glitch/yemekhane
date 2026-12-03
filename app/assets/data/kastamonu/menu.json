@@ -1,32 +1,5 @@
 {
  "days": {
-  "2026-12-02": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 120,
-      "key": "bfca163e7f",
-      "name": "Şefin Çorba"
-     },
-     {
-      "img": "dishes/f09c7e0f16.jpg",
-      "key": "f09c7e0f16",
-      "name": "Patlıcan Musakka/ Tavuk Lokma(Patates)"
-     },
-     {
-      "kcal": 232,
-      "key": "57d2d2d906",
-      "name": "Mısırlı Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/ca846fdc8d.jpg",
-      "kcal": 30,
-      "key": "ca846fdc8d",
-      "name": "Karışık Salata"
-     }
-    ]
-   }
-  },
   "2026-12-03": {
    "lunch": {
     "items": [
@@ -49,8 +22,8 @@
      },
      {
       "kcal": 236,
-      "key": "c836feafa3",
-      "name": "Çilekli Puding"
+      "key": "91545ef038",
+      "name": "Muzlu Puding"
      }
     ],
     "kcal": 873
@@ -639,5 +612,5 @@
   }
  },
  "university": "kastamonu",
- "updated": "2026-12-02T09:59:37+03:00"
+ "updated": "2026-12-03T14:38:49+03:00"
 }

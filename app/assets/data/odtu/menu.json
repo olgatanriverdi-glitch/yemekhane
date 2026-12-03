@@ -1,59 +1,5 @@
 {
  "days": {
-  "2026-10-18": {
-   "dinner": {
-    "items": [
-     {
-      "kcal": 164,
-      "key": "790d1e72ea",
-      "name": "Köz Domates Çorba"
-     },
-     {
-      "kcal": 390,
-      "key": "c6a123491c",
-      "name": "Garnitürlü Fırın Baget"
-     },
-     {
-      "kcal": 372,
-      "key": "717cbcb045",
-      "name": "Müceddere"
-     },
-     {
-      "img": "dishes/36715dbae7.jpg",
-      "kcal": 124,
-      "key": "36715dbae7",
-      "name": "Kase Yoğurt"
-     }
-    ],
-    "kcal": 1050
-   },
-   "lunch": {
-    "items": [
-     {
-      "kcal": 164,
-      "key": "790d1e72ea",
-      "name": "Köz Domates Çorba"
-     },
-     {
-      "kcal": 390,
-      "key": "c6a123491c",
-      "name": "Garnitürlü Fırın Baget"
-     },
-     {
-      "kcal": 372,
-      "key": "717cbcb045",
-      "name": "Müceddere"
-     },
-     {
-      "img": "dishes/36715dbae7.jpg",
-      "kcal": 124,
-      "key": "36715dbae7",
-      "name": "Kase Yoğurt"
-     }
-    ],
-    "kcal": 1050
-   }
-  },
   "2026-10-19": {
    "dinner": {
     "items": [
@@ -2493,5 +2439,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-02T09:59:37+03:00"
+ "updated": "2026-12-03T14:38:49+03:00"
 }

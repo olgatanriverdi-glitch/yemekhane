@@ -1194,10 +1194,8 @@
       "name": "Mercimek Çorba"
      },
      {
-      "img": "dishes/90d406983e.jpg",
-      "kcal": 342,
-      "key": "90d406983e",
-      "name": "Fırında Tavuk But"
+      "key": "55500cea8c",
+      "name": "Fırında Tavuk But/ Piliç Cordon Bleu"
      },
      {
       "img": "dishes/18ccb4d264.jpg",
@@ -1211,7 +1209,7 @@
       "name": "Suphangle"
      }
     ],
-    "kcal": 1038
+    "kcal": 696
    },
    "lunch": {
     "items": [
@@ -1298,5 +1296,5 @@
   }
  },
  "university": "erciyes",
- "updated": "2026-12-02T09:59:37+03:00"
+ "updated": "2026-12-03T14:38:49+03:00"
 }

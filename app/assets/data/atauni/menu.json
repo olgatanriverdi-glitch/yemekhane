@@ -823,8 +823,32 @@
      }
     ]
    }
+  },
+  "2026-12-04": {
+   "lunch": {
+    "items": [
+     {
+      "key": "cb86e49aef",
+      "name": "Etli Düğün Çorba"
+     },
+     {
+      "img": "dishes/6bf903ef85.jpg",
+      "key": "6bf903ef85",
+      "name": "Fırında Patates Oturtma"
+     },
+     {
+      "img": "dishes/831b0f20cf.jpg",
+      "key": "831b0f20cf",
+      "name": "Su Böreği"
+     },
+     {
+      "key": "f7b84ad85a",
+      "name": "Meyve Suyu"
+     }
+    ]
+   }
   }
  },
  "university": "atauni",
- "updated": "2026-12-02T09:59:37+03:00"
+ "updated": "2026-12-03T14:38:49+03:00"
 }

@@ -2213,8 +2213,95 @@
     ],
     "kcal": 2751
    }
+  },
+  "2026-12-03": {
+   "lunch": {
+    "items": [
+     {
+      "kcal": 145,
+      "key": "8061d7cb59",
+      "name": "Anadolu Çorba"
+     },
+     {
+      "kcal": 380,
+      "key": "6e84d34418",
+      "name": "Tavuk Tantuni Ve Lavaş"
+     },
+     {
+      "img": "dishes/99a67d4042.jpg",
+      "kcal": 55,
+      "key": "99a67d4042",
+      "name": "Mevsim Salata"
+     },
+     {
+      "img": "dishes/3201b259e1.jpg",
+      "kcal": 110,
+      "key": "3201b259e1",
+      "name": "Gazoz"
+     },
+     {
+      "img": "dishes/0452fb6092.jpg",
+      "kcal": 450,
+      "key": "0452fb6092",
+      "name": "Havuç Dilimi Baklava"
+     },
+     {
+      "kcal": 140,
+      "key": "3a8ba31143",
+      "name": "Vf-Anadolu Çorba"
+     },
+     {
+      "kcal": 200,
+      "key": "df1318cd65",
+      "name": "Vf-Ispanak Yemeği"
+     },
+     {
+      "kcal": 55,
+      "key": "3f9df2f370",
+      "name": "Vf-Mevsim Salata"
+     },
+     {
+      "kcal": 110,
+      "key": "ce56b3b33b",
+      "name": "Vf-Gazoz"
+     },
+     {
+      "img": "dishes/a7871fc1e5.jpg",
+      "kcal": 450,
+      "key": "a7871fc1e5",
+      "name": "Vf-Havuç Dilimi Baklava"
+     },
+     {
+      "img": "dishes/1111aaaae8.jpg",
+      "kcal": 130,
+      "key": "1111aaaae8",
+      "name": "Gf-Kırmızı Mercimek Çorba"
+     },
+     {
+      "kcal": 330,
+      "key": "60157ee89d",
+      "name": "Gf-Baharatlı Tavuk Kavurma"
+     },
+     {
+      "kcal": 250,
+      "key": "1785595fa6",
+      "name": "Gf-Pirinç Pilavı"
+     },
+     {
+      "kcal": 55,
+      "key": "f869e9df2d",
+      "name": "Gf-Mevsim Salata"
+     },
+     {
+      "kcal": 110,
+      "key": "d93e8f72df",
+      "name": "Gf-Gazoz"
+     }
+    ],
+    "kcal": 2970
+   }
   }
  },
  "university": "asbu",
- "updated": "2026-12-02T09:59:37+03:00"
+ "updated": "2026-12-03T14:38:49+03:00"
 }

@@ -709,6 +709,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/3d253903d7.jpg",
       "key": "3d253903d7",
       "name": "Yeşil Mercimek"
      },
@@ -738,6 +739,7 @@
    "vegetarian": {
     "items": [
      {
+      "img": "dishes/3d253903d7.jpg",
       "key": "3d253903d7",
       "name": "Yeşil Mercimek"
      },
@@ -1750,5 +1752,5 @@
   }
  },
  "university": "deu",
- "updated": "2026-12-02T09:59:37+03:00"
+ "updated": "2026-12-03T14:38:49+03:00"
 }

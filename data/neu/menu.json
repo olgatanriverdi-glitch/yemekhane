@@ -93,10 +93,10 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/5d3038c41b.jpg",
-      "kcal": 129,
-      "key": "5d3038c41b",
-      "name": "Yayla Çorbası"
+      "img": "dishes/4fb733faf2.jpg",
+      "kcal": 162,
+      "key": "4fb733faf2",
+      "name": "Ezogelin Çorbası"
      },
      {
       "kcal": 424,
@@ -104,19 +104,15 @@
       "name": "Arap Kebabı"
      },
      {
-      "img": "dishes/2356abfde0.jpg",
-      "kcal": 241,
-      "key": "2356abfde0",
-      "name": "Sebzeli Bulgur Pilavı"
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
      },
      {
-      "img": "dishes/904e9c87e9.jpg",
-      "kcal": 283,
-      "key": "904e9c87e9",
-      "name": "Şekerpare"
+      "kcal": 76,
+      "key": "156094a7eb",
+      "name": "Kış Salata"
      }
-    ],
-    "kcal": 1077
+    ]
    }
   },
   "2026-12-07": {
@@ -693,5 +689,5 @@
   }
  },
  "university": "neu",
- "updated": "2026-12-02T09:59:37+03:00"
+ "updated": "2026-12-03T14:38:49+03:00"
 }

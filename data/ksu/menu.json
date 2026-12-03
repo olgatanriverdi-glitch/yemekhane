@@ -62,9 +62,10 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/bd571c7d2a.jpg",
       "kcal": 443,
-      "key": "ed972b094d",
-      "name": "Sebzeli Fırın Baget"
+      "key": "bd571c7d2a",
+      "name": "Fırın Tavuk"
      },
      {
       "img": "dishes/18ccb4d264.jpg",
@@ -109,13 +110,13 @@
       "name": "Aşçıbaşı Çorbası"
      },
      {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 120,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
+      "img": "dishes/ed17271d58.jpg",
+      "kcal": 70,
+      "key": "ed17271d58",
+      "name": "Meyve"
      }
     ],
-    "kcal": 907
+    "kcal": 857
    }
   },
   "2026-12-07": {
@@ -680,5 +681,5 @@
   }
  },
  "university": "ksu",
- "updated": "2026-12-02T09:59:37+03:00"
+ "updated": "2026-12-03T14:38:49+03:00"
 }

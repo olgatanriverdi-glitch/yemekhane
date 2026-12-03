@@ -30,34 +30,34 @@
     "kcal": 1077
    }
   },
-  "2026-12-03": {
+  "2026-12-02": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 185,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
+      "img": "dishes/a78f83ec68.jpg",
+      "kcal": 117,
+      "key": "a78f83ec68",
+      "name": "Mısır Çorba"
      },
      {
-      "img": "dishes/9efcf143b4.jpg",
-      "kcal": 791,
-      "key": "9efcf143b4",
-      "name": "Kremalı Tavuklu Makarna"
+      "kcal": 380,
+      "key": "a17c828005",
+      "name": "Behçıvan Kebabı"
      },
      {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 59,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
+      "img": "dishes/c0403431e1.jpg",
+      "kcal": 350,
+      "key": "c0403431e1",
+      "name": "Arpa Şehriye Pilavı"
      },
      {
-      "kcal": 93,
-      "key": "f7b84ad85a",
-      "name": "Meyve Suyu"
+      "img": "dishes/afebc72602.jpg",
+      "kcal": 163,
+      "key": "afebc72602",
+      "name": "Çiğ Köfte"
      }
     ],
-    "kcal": 1128
+    "kcal": 1010
    }
   },
   "2026-12-04": {
@@ -659,5 +659,5 @@
   }
  },
  "university": "karatekin",
- "updated": "2026-12-02T09:59:37+03:00"
+ "updated": "2026-12-03T14:38:49+03:00"
 }

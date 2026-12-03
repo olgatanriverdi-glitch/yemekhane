@@ -29,7 +29,8 @@
   "2026-11-26": "ae8faa9af025",
   "2026-11-27": "7feee140a9d3",
   "2026-11-30": "a09ddda23d99",
-  "2026-12-02": "24ad6379bac7"
+  "2026-12-02": "24ad6379bac7",
+  "2026-12-03": "26f88863f8dc"
  },
  "main": {
   "025eacfe0c": "8f579a24b2f7",
@@ -52,6 +53,7 @@
   "91d34270c6": "8a9afd398373",
   "9bd36390ba": "3d079491ea57",
   "9f0828ef41": "2d412b1b6c47",
+  "a60ac0d42a": "26f88863f8dc",
   "b7f7a0ca2b": "cc3fe2b10c31",
   "bc0e4bf707": "4b85bf1554c0",
   "c85992c287": "24ad6379bac7",
@@ -131,6 +133,16 @@
     "Ispanak Yatağında Tavuk",
     "Nohutlu Pirinç Pilavı",
     "Red Velvet"
+   ]
+  },
+  "26f88863f8dc": {
+   "added": "2026-12-03",
+   "hash": "42715cdddacdfc04d5fda1c8d6a51140f41f3eae",
+   "items": [
+    "Kırmızı Mercimek Çorba",
+    "Ankara Tava",
+    "Menekşe Salata",
+    "Ayran"
    ]
   },
   "2d412b1b6c47": {

@@ -177,24 +177,23 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/a60ac0d42a.jpg",
-      "key": "a60ac0d42a",
-      "name": "Ankara Tava"
+      "key": "1e3a81be4a",
+      "name": "Mantarlı Tavuk Sote"
      },
      {
-      "img": "dishes/1d125035d8.jpg",
-      "key": "1d125035d8",
-      "name": "Karışık Tepsi Böreği"
+      "img": "dishes/246525a1c0.jpg",
+      "key": "246525a1c0",
+      "name": "Şehriyeli Bulgur Pilavı"
      },
      {
-      "img": "dishes/f98b465287.jpg",
-      "key": "f98b465287",
-      "name": "Yayla Çorba"
+      "img": "dishes/22dd093862.jpg",
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
      },
      {
-      "img": "dishes/5b7bbc3ecc.jpg",
-      "key": "5b7bbc3ecc",
-      "name": "Portakal"
+      "img": "dishes/a3d80c5897.jpg",
+      "key": "a3d80c5897",
+      "name": "Armut"
      }
     ]
    }
@@ -325,23 +324,24 @@
    "lunch": {
     "items": [
      {
-      "key": "1e3a81be4a",
-      "name": "Mantarlı Tavuk Sote"
+      "img": "dishes/a60ac0d42a.jpg",
+      "key": "a60ac0d42a",
+      "name": "Ankara Tava"
      },
      {
-      "img": "dishes/246525a1c0.jpg",
-      "key": "246525a1c0",
-      "name": "Şehriyeli Bulgur Pilavı"
+      "img": "dishes/1d125035d8.jpg",
+      "key": "1d125035d8",
+      "name": "Karışık Tepsi Böreği"
      },
      {
-      "img": "dishes/22dd093862.jpg",
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
+      "img": "dishes/f98b465287.jpg",
+      "key": "f98b465287",
+      "name": "Yayla Çorba"
      },
      {
-      "img": "dishes/a3d80c5897.jpg",
-      "key": "a3d80c5897",
-      "name": "Armut"
+      "img": "dishes/5b7bbc3ecc.jpg",
+      "key": "5b7bbc3ecc",
+      "name": "Portakal"
      }
     ]
    }
@@ -452,9 +452,9 @@
       "name": "Balık Kızartma"
      },
      {
-      "img": "dishes/246525a1c0.jpg",
-      "key": "246525a1c0",
-      "name": "Şehriyeli Bulgur Pilavı"
+      "img": "dishes/c3352ed568.jpg",
+      "key": "c3352ed568",
+      "name": "Kısır"
      },
      {
       "img": "dishes/d61d397136.jpg",
@@ -570,5 +570,5 @@
   }
  },
  "university": "kilis",
- "updated": "2026-12-02T09:59:37+03:00"
+ "updated": "2026-12-03T14:38:49+03:00"
 }
