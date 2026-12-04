@@ -2143,8 +2143,483 @@
      }
     ]
    }
+  },
+  "2026-12-07": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/0955218757.jpg",
+      "kcal": 186,
+      "key": "0955218757",
+      "name": "Mercimek Çorbası"
+     },
+     {
+      "img": "dishes/77d56586cd.jpg",
+      "key": "77d56586cd",
+      "name": "Sucuklu Kuru Fasülye"
+     },
+     {
+      "kcal": 250,
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "kcal": 96,
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ]
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/7599097195.jpg",
+      "kcal": 139,
+      "key": "7599097195",
+      "name": "Domates Çorba"
+     },
+     {
+      "kcal": 250,
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/ccddc81b59.jpg",
+      "kcal": 267,
+      "key": "ccddc81b59",
+      "name": "Zeytinyağlı Yeşil Mercimek"
+     },
+     {
+      "img": "dishes/595de0fd7f.jpg",
+      "key": "595de0fd7f",
+      "name": "Patlıcan Yemeği"
+     },
+     {
+      "key": "fa7c36b8fe",
+      "name": "Soslu Patates"
+     },
+     {
+      "kcal": 35,
+      "key": "9bea95a6ae",
+      "name": "Karnabahar Salata"
+     },
+     {
+      "img": "dishes/9b9712fb92.jpg",
+      "kcal": 188,
+      "key": "9b9712fb92",
+      "name": "Ekşili Brokoli"
+     },
+     {
+      "img": "dishes/9c8d655ef5.jpg",
+      "kcal": 118,
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
+     },
+     {
+      "img": "dishes/ba50d196d7.jpg",
+      "kcal": 359,
+      "key": "ba50d196d7",
+      "name": "Kemalpaşa Tatlısı"
+     },
+     {
+      "kcal": 68,
+      "key": "b947faf326",
+      "name": "Yeşil Salata"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "kcal": 82,
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     }
+    ]
+   }
+  },
+  "2026-12-08": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/7599097195.jpg",
+      "kcal": 139,
+      "key": "7599097195",
+      "name": "Domates Çorba"
+     },
+     {
+      "img": "dishes/5b3a0cf58e.jpg",
+      "kcal": 356,
+      "key": "5b3a0cf58e",
+      "name": "Tavuk Güveç"
+     },
+     {
+      "img": "dishes/25b07cf14e.jpg",
+      "kcal": 291,
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/9c8d655ef5.jpg",
+      "kcal": 118,
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
+     }
+    ],
+    "kcal": 904
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/5d3038c41b.jpg",
+      "kcal": 158,
+      "key": "5d3038c41b",
+      "name": "Yayla Çorbası"
+     },
+     {
+      "img": "dishes/943fe1113c.jpg",
+      "kcal": 340,
+      "key": "943fe1113c",
+      "name": "Erişte"
+     },
+     {
+      "img": "dishes/727ce256ef.jpg",
+      "kcal": 316,
+      "key": "727ce256ef",
+      "name": "Zeytinyağlı Kuru Fasulye"
+     },
+     {
+      "img": "dishes/ee8e1db5de.jpg",
+      "kcal": 238,
+      "key": "ee8e1db5de",
+      "name": "Zeytinyağlı Pırasa"
+     },
+     {
+      "kcal": 188,
+      "key": "1a817ec3d4",
+      "name": "Mantar Sote"
+     },
+     {
+      "key": "f448627deb",
+      "name": "Pancar Kavurması"
+     },
+     {
+      "kcal": 74,
+      "key": "74b8be1351",
+      "name": "Yeşil Mercimek Salatası"
+     },
+     {
+      "img": "dishes/79a315de5a.jpg",
+      "key": "79a315de5a",
+      "name": "Patlıcan Salata"
+     },
+     {
+      "img": "dishes/9c8d655ef5.jpg",
+      "kcal": 118,
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
+     },
+     {
+      "img": "dishes/3a38c0aebb.jpg",
+      "kcal": 266,
+      "key": "3a38c0aebb",
+      "name": "Sütlaç"
+     },
+     {
+      "kcal": 68,
+      "key": "b947faf326",
+      "name": "Yeşil Salata"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "kcal": 82,
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     }
+    ]
+   }
+  },
+  "2026-12-09": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/78d4dad707.jpg",
+      "kcal": 150,
+      "key": "78d4dad707",
+      "name": "Tarhana Çorbası"
+     },
+     {
+      "img": "dishes/5dfc480937.jpg",
+      "kcal": 364,
+      "key": "5dfc480937",
+      "name": "Patlıcan Musakka"
+     },
+     {
+      "kcal": 250,
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "kcal": 150,
+      "key": "79ded7ea04",
+      "name": "Havuç Tarator"
+     }
+    ],
+    "kcal": 914
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "kcal": 210,
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "img": "dishes/bac7d91091.jpg",
+      "kcal": 270,
+      "key": "bac7d91091",
+      "name": "Makarna"
+     },
+     {
+      "img": "dishes/2f47d03cf0.jpg",
+      "kcal": 205,
+      "key": "2f47d03cf0",
+      "name": "Zeytinyağlı Taze Fasulye"
+     },
+     {
+      "img": "dishes/e444e7a4b1.jpg",
+      "key": "e444e7a4b1",
+      "name": "Sandal Sefası"
+     },
+     {
+      "kcal": 120,
+      "key": "1a1cb6d53f",
+      "name": "Kabak Yoğurtlu"
+     },
+     {
+      "key": "d5e1e09da3",
+      "name": "Biber Tatar"
+     },
+     {
+      "kcal": 115,
+      "key": "ab71f67fd4",
+      "name": "Ekşili Mantar"
+     },
+     {
+      "img": "dishes/9c8d655ef5.jpg",
+      "kcal": 118,
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "kcal": 82,
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     },
+     {
+      "img": "dishes/1087b76fa2.jpg",
+      "kcal": 434,
+      "key": "1087b76fa2",
+      "name": "Revani"
+     },
+     {
+      "kcal": 68,
+      "key": "b947faf326",
+      "name": "Yeşil Salata"
+     }
+    ]
+   }
+  },
+  "2026-12-10": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/79c6c69fa3.jpg",
+      "kcal": 144,
+      "key": "79c6c69fa3",
+      "name": "Arpa Şehriye Çorba"
+     },
+     {
+      "img": "dishes/7637343502.jpg",
+      "kcal": 239,
+      "key": "7637343502",
+      "name": "Zeytinyağlı Kereviz"
+     },
+     {
+      "img": "dishes/a60ac0d42a.jpg",
+      "kcal": 380,
+      "key": "a60ac0d42a",
+      "name": "Ankara Tava"
+     },
+     {
+      "img": "dishes/92485508df.jpg",
+      "kcal": 350,
+      "key": "92485508df",
+      "name": "Tatlı"
+     }
+    ],
+    "kcal": 1113
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/11d5798385.jpg",
+      "kcal": 127,
+      "key": "11d5798385",
+      "name": "Brokoli Çorba"
+     },
+     {
+      "img": "dishes/25b07cf14e.jpg",
+      "kcal": 291,
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/feba5fe940.jpg",
+      "kcal": 195,
+      "key": "feba5fe940",
+      "name": "Zeytinyağlı Barbunya"
+     },
+     {
+      "img": "dishes/e284be2c52.jpg",
+      "key": "e284be2c52",
+      "name": "Ispanak"
+     },
+     {
+      "img": "dishes/cd4fbb0aa2.jpg",
+      "kcal": 180,
+      "key": "cd4fbb0aa2",
+      "name": "Menemen"
+     },
+     {
+      "key": "f59a2555cf",
+      "name": "Patlıcan Panço"
+     },
+     {
+      "img": "dishes/98c92cbbd4.jpg",
+      "key": "98c92cbbd4",
+      "name": "Makarna Salata"
+     },
+     {
+      "img": "dishes/2db5c03914.jpg",
+      "key": "2db5c03914",
+      "name": "Yoğurtlu Semizotu Salata"
+     },
+     {
+      "img": "dishes/9c8d655ef5.jpg",
+      "kcal": 118,
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "kcal": 82,
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     },
+     {
+      "key": "a6cac80e8e",
+      "name": "Frambuazlı Cheesecake"
+     },
+     {
+      "kcal": 68,
+      "key": "b947faf326",
+      "name": "Yeşil Salata"
+     }
+    ]
+   }
+  },
+  "2026-12-11": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "kcal": 210,
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "kcal": 390,
+      "key": "abe5297f6d",
+      "name": "Alabalık+Salata"
+     },
+     {
+      "img": "dishes/2932ff5041.jpg",
+      "key": "2932ff5041",
+      "name": "Napoliten Soslu Spagetti"
+     },
+     {
+      "img": "dishes/92485508df.jpg",
+      "kcal": 350,
+      "key": "92485508df",
+      "name": "Tatlı"
+     }
+    ]
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "kcal": 205,
+      "key": "7e85f5098f",
+      "name": "Köylü Çorba"
+     },
+     {
+      "kcal": 250,
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/e2134501b4.jpg",
+      "key": "e2134501b4",
+      "name": "Nohut"
+     },
+     {
+      "key": "f85ce14c0a",
+      "name": "Lahana Sarma"
+     },
+     {
+      "img": "dishes/add3592632.jpg",
+      "kcal": 254,
+      "key": "add3592632",
+      "name": "Karışık Kızartma"
+     },
+     {
+      "kcal": 200,
+      "key": "20d3652469",
+      "name": "Pembe Sultann"
+     },
+     {
+      "img": "dishes/c3352ed568.jpg",
+      "kcal": 255,
+      "key": "c3352ed568",
+      "name": "Kısır"
+     },
+     {
+      "img": "dishes/9c8d655ef5.jpg",
+      "kcal": 118,
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "kcal": 82,
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     },
+     {
+      "img": "dishes/9d318fdbe4.jpg",
+      "key": "9d318fdbe4",
+      "name": "Lotus Pasta"
+     },
+     {
+      "kcal": 68,
+      "key": "b947faf326",
+      "name": "Yeşil Salata"
+     }
+    ]
+   }
   }
  },
  "university": "pamukkale",
- "updated": "2026-12-04T11:45:24+03:00"
+ "updated": "2026-12-04T20:59:58+03:00"
 }

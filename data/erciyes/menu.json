@@ -1293,8 +1293,302 @@
     ],
     "kcal": 864
    }
+  },
+  "2026-12-07": {
+   "dinner": {
+    "items": [
+     {
+      "img": "dishes/f98b465287.jpg",
+      "kcal": 148,
+      "key": "f98b465287",
+      "name": "Yayla Çorba"
+     },
+     {
+      "img": "dishes/246525a1c0.jpg",
+      "kcal": 360,
+      "key": "246525a1c0",
+      "name": "Şehriyeli Bulgur Pilavı"
+     },
+     {
+      "kcal": 395,
+      "key": "f06d29bab1",
+      "name": "Piliç Cordon Bleu+Garnt"
+     },
+     {
+      "img": "dishes/8bb2930cea.jpg",
+      "kcal": 397,
+      "key": "8bb2930cea",
+      "name": "Cevizli Burma Kadayıf"
+     }
+    ],
+    "kcal": 1300
+   },
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/f98b465287.jpg",
+      "kcal": 148,
+      "key": "f98b465287",
+      "name": "Yayla Çorba"
+     },
+     {
+      "img": "dishes/246525a1c0.jpg",
+      "kcal": 360,
+      "key": "246525a1c0",
+      "name": "Şehriyeli Bulgur Pilavı"
+     },
+     {
+      "kcal": 395,
+      "key": "f06d29bab1",
+      "name": "Piliç Cordon Bleu+Garnt"
+     },
+     {
+      "img": "dishes/8bb2930cea.jpg",
+      "kcal": 397,
+      "key": "8bb2930cea",
+      "name": "Cevizli Burma Kadayıf"
+     }
+    ],
+    "kcal": 1300
+   }
+  },
+  "2026-12-08": {
+   "dinner": {
+    "items": [
+     {
+      "kcal": 119,
+      "key": "e319eebcd3",
+      "name": "Kesme Çorba"
+     },
+     {
+      "kcal": 407,
+      "key": "6a9e842c55",
+      "name": "Kremalı Tavuk Sote"
+     },
+     {
+      "kcal": 360,
+      "key": "8383bb3fac",
+      "name": "Özbek Pilavı"
+     },
+     {
+      "img": "dishes/99a67d4042.jpg",
+      "kcal": 105,
+      "key": "99a67d4042",
+      "name": "Mevsim Salata"
+     }
+    ],
+    "kcal": 991
+   },
+   "lunch": {
+    "items": [
+     {
+      "kcal": 119,
+      "key": "e319eebcd3",
+      "name": "Kesme Çorba"
+     },
+     {
+      "kcal": 407,
+      "key": "6a9e842c55",
+      "name": "Kremalı Tavuk Sote"
+     },
+     {
+      "kcal": 360,
+      "key": "8383bb3fac",
+      "name": "Özbek Pilavı"
+     },
+     {
+      "img": "dishes/99a67d4042.jpg",
+      "kcal": 105,
+      "key": "99a67d4042",
+      "name": "Mevsim Salata"
+     }
+    ],
+    "kcal": 991
+   }
+  },
+  "2026-12-09": {
+   "dinner": {
+    "items": [
+     {
+      "img": "dishes/af4ebca652.jpg",
+      "kcal": 487,
+      "key": "af4ebca652",
+      "name": "Sebzeli Köfte"
+     },
+     {
+      "kcal": 426,
+      "key": "4e8edd8dc2",
+      "name": "Milföy Börek"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "kcal": 115,
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     },
+     {
+      "img": "dishes/de8670087d.jpg",
+      "kcal": 480,
+      "key": "de8670087d",
+      "name": "Baklava"
+     }
+    ],
+    "kcal": 1508
+   },
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/af4ebca652.jpg",
+      "kcal": 487,
+      "key": "af4ebca652",
+      "name": "Sebzeli Köfte"
+     },
+     {
+      "kcal": 426,
+      "key": "4e8edd8dc2",
+      "name": "Milföy Börek"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "kcal": 115,
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     },
+     {
+      "img": "dishes/de8670087d.jpg",
+      "kcal": 480,
+      "key": "de8670087d",
+      "name": "Baklava"
+     }
+    ],
+    "kcal": 1508
+   }
+  },
+  "2026-12-10": {
+   "dinner": {
+    "items": [
+     {
+      "img": "dishes/495fb304f2.jpg",
+      "kcal": 247,
+      "key": "495fb304f2",
+      "name": "Şehriye Çorbası"
+     },
+     {
+      "kcal": 229,
+      "key": "e85b9a750b",
+      "name": "Piliç Pirzola"
+     },
+     {
+      "kcal": 55,
+      "key": "3fbb473f5e",
+      "name": "Domates-Biber Sote"
+     },
+     {
+      "img": "dishes/18ccb4d264.jpg",
+      "kcal": 338,
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
+     },
+     {
+      "kcal": 28,
+      "key": "3ef45fb941",
+      "name": "Karışık Turşu"
+     }
+    ],
+    "kcal": 897
+   },
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/495fb304f2.jpg",
+      "kcal": 247,
+      "key": "495fb304f2",
+      "name": "Şehriye Çorbası"
+     },
+     {
+      "kcal": 229,
+      "key": "e85b9a750b",
+      "name": "Piliç Pirzola"
+     },
+     {
+      "kcal": 55,
+      "key": "3fbb473f5e",
+      "name": "Domates-Biber Sote"
+     },
+     {
+      "img": "dishes/18ccb4d264.jpg",
+      "kcal": 338,
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
+     },
+     {
+      "kcal": 28,
+      "key": "3ef45fb941",
+      "name": "Karışık Turşu"
+     }
+    ],
+    "kcal": 897
+   }
+  },
+  "2026-12-11": {
+   "dinner": {
+    "items": [
+     {
+      "kcal": 254,
+      "key": "f9e3094533",
+      "name": "Toyga Çorba"
+     },
+     {
+      "img": "dishes/a577bbfc25.jpg",
+      "kcal": 546,
+      "key": "a577bbfc25",
+      "name": "Tas Kebap"
+     },
+     {
+      "img": "dishes/2356abfde0.jpg",
+      "kcal": 307,
+      "key": "2356abfde0",
+      "name": "Sebzeli Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/91cfb0a127.jpg",
+      "kcal": 80,
+      "key": "91cfb0a127",
+      "name": "Çoban Salata"
+     }
+    ],
+    "kcal": 1187
+   },
+   "lunch": {
+    "items": [
+     {
+      "kcal": 254,
+      "key": "f9e3094533",
+      "name": "Toyga Çorba"
+     },
+     {
+      "img": "dishes/a577bbfc25.jpg",
+      "kcal": 546,
+      "key": "a577bbfc25",
+      "name": "Tas Kebap"
+     },
+     {
+      "img": "dishes/2356abfde0.jpg",
+      "kcal": 307,
+      "key": "2356abfde0",
+      "name": "Sebzeli Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/91cfb0a127.jpg",
+      "kcal": 80,
+      "key": "91cfb0a127",
+      "name": "Çoban Salata"
+     }
+    ],
+    "kcal": 1187
+   }
   }
  },
  "university": "erciyes",
- "updated": "2026-12-04T11:45:24+03:00"
+ "updated": "2026-12-04T20:59:58+03:00"
 }

@@ -780,6 +780,42 @@
       "name": "Ayran"
      }
     ]
+   },
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/7599097195.jpg",
+      "key": "7599097195",
+      "name": "Domates Çorba"
+     },
+     {
+      "img": "dishes/4008da5374.jpg",
+      "key": "4008da5374",
+      "name": "Pideli Köfte"
+     },
+     {
+      "img": "dishes/abad8aab8e.jpg",
+      "key": "abad8aab8e",
+      "name": "Napoliten Soslu Makarna"
+     },
+     {
+      "key": "b6a8224fc4",
+      "name": "Sade Pirinç Pilavı"
+     },
+     {
+      "key": "5f54f3a06f",
+      "name": "Çikolatalı Meyve Salatası"
+     },
+     {
+      "key": "c4be51e56b",
+      "name": "Mısırlı Salata"
+     },
+     {
+      "img": "dishes/2e70342554.jpg",
+      "key": "2e70342554",
+      "name": "Ice Tea"
+     }
+    ]
    }
   },
   "2026-12-12": {
@@ -2205,5 +2241,5 @@
   }
  },
  "university": "boun",
- "updated": "2026-12-04T11:45:24+03:00"
+ "updated": "2026-12-04T20:59:58+03:00"
 }
