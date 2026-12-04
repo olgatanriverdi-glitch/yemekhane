@@ -1,57 +1,5 @@
 {
  "days": {
-  "2026-10-19": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "kcal": 204,
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "kcal": 537,
-      "key": "3c2759e9e2",
-      "name": "Tavuk Tantuni - Lavaş"
-     },
-     {
-      "kcal": 416,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/abad8aab8e.jpg",
-      "kcal": 346,
-      "key": "abad8aab8e",
-      "name": "Napoliten Soslu Makarna"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 62,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 45,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "kcal": 24,
-      "key": "e8f80bf580",
-      "name": "Biber Turşu"
-     },
-     {
-      "img": "dishes/ed47fcacda.jpg",
-      "kcal": 67,
-      "key": "ed47fcacda",
-      "name": "Pembe Sultan"
-     }
-    ],
-    "kcal": 1701
-   }
-  },
   "2026-10-20": {
    "lunch": {
     "items": [
@@ -944,5 +892,5 @@
   }
  },
  "university": "gtu",
- "updated": "2026-12-03T14:38:49+03:00"
+ "updated": "2026-12-04T11:45:24+03:00"
 }

@@ -1,73 +1,5 @@
 {
  "days": {
-  "2026-10-19": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 160,
-      "key": "73dd9b0857",
-      "name": "Arabaşı Çorba"
-     },
-     {
-      "img": "dishes/fbb76e65c4.jpg",
-      "kcal": 345,
-      "key": "fbb76e65c4",
-      "name": "Etli Kuru Fasulye"
-     },
-     {
-      "kcal": 276,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 152,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     },
-     {
-      "img": "dishes/b6bfa358ce.jpg",
-      "kcal": 450,
-      "key": "b6bfa358ce",
-      "name": "Trileçe"
-     }
-    ],
-    "kcal": 1383
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "kcal": 160,
-      "key": "73dd9b0857",
-      "name": "Arabaşı Çorba"
-     },
-     {
-      "img": "dishes/ed6c324db6.jpg",
-      "kcal": 210,
-      "key": "ed6c324db6",
-      "name": "Etsiz Kuru Fasulye Yemeği"
-     },
-     {
-      "kcal": 276,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 152,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     },
-     {
-      "img": "dishes/b6bfa358ce.jpg",
-      "kcal": 450,
-      "key": "b6bfa358ce",
-      "name": "Trileçe"
-     }
-    ],
-    "kcal": 1248
-   }
-  },
   "2026-10-20": {
    "lunch": {
     "items": [
@@ -2300,8 +2232,95 @@
     ],
     "kcal": 2970
    }
+  },
+  "2026-12-04": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "kcal": 150,
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "kcal": 230,
+      "key": "153994bca2",
+      "name": "Et Sote"
+     },
+     {
+      "kcal": 260,
+      "key": "fef6adada3",
+      "name": "Nohutlu Pirinç Pilavı"
+     },
+     {
+      "kcal": 55,
+      "key": "07d67ed7f0",
+      "name": "Kış Salatası"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "kcal": 80,
+      "key": "16b5c22561",
+      "name": "Ayran"
+     },
+     {
+      "img": "dishes/ab0717ecb6.jpg",
+      "kcal": 150,
+      "key": "ab0717ecb6",
+      "name": "Vf-Ezogelin Çorba"
+     },
+     {
+      "img": "dishes/5f3fa4b746.jpg",
+      "kcal": 120,
+      "key": "5f3fa4b746",
+      "name": "Vf-Zeytinyağlı Taze Fasulye"
+     },
+     {
+      "kcal": 260,
+      "key": "3453b7c2ab",
+      "name": "Vf-Nohutlu Pirinç Pilavı"
+     },
+     {
+      "kcal": 55,
+      "key": "bc37f74e12",
+      "name": "Vf-Kış Salatası"
+     },
+     {
+      "kcal": 80,
+      "key": "31485c8db7",
+      "name": "Vf-Ayran"
+     },
+     {
+      "img": "dishes/10a533643e.jpg",
+      "kcal": 160,
+      "key": "10a533643e",
+      "name": "Gf-Yeşil Mercimek Çorba"
+     },
+     {
+      "kcal": 230,
+      "key": "6fe9b8d45b",
+      "name": "Gf-Et Sote"
+     },
+     {
+      "kcal": 260,
+      "key": "802cfb98cc",
+      "name": "Gf-Nohutlu Pirinç Pilavı"
+     },
+     {
+      "kcal": 55,
+      "key": "83b7fa24a2",
+      "name": "Gf-Kış Salatası"
+     },
+     {
+      "kcal": 120,
+      "key": "61c2ab7935",
+      "name": "Gf-Ayran"
+     }
+    ],
+    "kcal": 2265
+   }
   }
  },
  "university": "asbu",
- "updated": "2026-12-03T14:38:49+03:00"
+ "updated": "2026-12-04T11:45:24+03:00"
 }

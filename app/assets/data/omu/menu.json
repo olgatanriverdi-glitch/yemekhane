@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-10-19": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/f98b465287.jpg",
-      "key": "f98b465287",
-      "name": "Yayla Çorba"
-     },
-     {
-      "img": "dishes/a577bbfc25.jpg",
-      "key": "a577bbfc25",
-      "name": "Tas Kebap"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ]
-   }
-  },
   "2026-10-20": {
    "lunch": {
     "items": [
@@ -619,8 +593,32 @@
      }
     ]
    }
+  },
+  "2026-12-04": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/a78f83ec68.jpg",
+      "key": "a78f83ec68",
+      "name": "Mısır Çorba"
+     },
+     {
+      "key": "fd44657e50",
+      "name": "Tavuk Pane"
+     },
+     {
+      "key": "003099ee9f",
+      "name": "Ispanak Graten"
+     },
+     {
+      "img": "dishes/a765c7c985.jpg",
+      "key": "a765c7c985",
+      "name": "Komposto"
+     }
+    ]
+   }
   }
  },
  "university": "omu",
- "updated": "2026-12-03T14:38:49+03:00"
+ "updated": "2026-12-04T11:45:24+03:00"
 }

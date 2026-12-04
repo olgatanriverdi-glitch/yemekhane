@@ -96,11 +96,12 @@
       "name": "Toyga Çorbası"
      },
      {
-      "key": "b3743cd135",
-      "name": "Kakaolu Puding"
+      "img": "dishes/997b4ad147.jpg",
+      "key": "997b4ad147",
+      "name": "Muz"
      }
     ],
-    "kcal": 993
+    "kcal": 1021
    }
   },
   "2026-12-07": {
@@ -601,5 +602,5 @@
   }
  },
  "university": "osmaniye",
- "updated": "2026-12-03T14:38:49+03:00"
+ "updated": "2026-12-04T11:45:24+03:00"
 }

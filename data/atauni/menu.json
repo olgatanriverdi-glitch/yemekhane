@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-10-19": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/5abbdce7b9.jpg",
-      "key": "5abbdce7b9",
-      "name": "Sebze Çorba"
-     },
-     {
-      "img": "dishes/17d2e9100f.jpg",
-      "key": "17d2e9100f",
-      "name": "Tavuk Döner"
-     },
-     {
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
-      "img": "dishes/5faf1b0081.jpg",
-      "key": "5faf1b0081",
-      "name": "Kırmızı Mercimek Çorba"
-     }
-    ]
-   }
-  },
   "2026-10-20": {
    "lunch": {
     "items": [
@@ -791,6 +761,7 @@
       "name": "Fırında Tavuk"
      },
      {
+      "img": "dishes/a019822c89.jpg",
       "key": "a019822c89",
       "name": "Alfredo Soslu Fettucini (Mantarlı)"
      },
@@ -850,5 +821,5 @@
   }
  },
  "university": "atauni",
- "updated": "2026-12-03T14:38:49+03:00"
+ "updated": "2026-12-04T11:45:24+03:00"
 }

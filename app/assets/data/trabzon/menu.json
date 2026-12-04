@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-10-19": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/f98b465287.jpg",
-      "kcal": 140,
-      "key": "f98b465287",
-      "name": "Yayla Çorba"
-     },
-     {
-      "img": "dishes/85b7944a41.jpg",
-      "kcal": 480,
-      "key": "85b7944a41",
-      "name": "Tas Kebabı"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 297,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "kcal": 450,
-      "key": "449b6eaa26",
-      "name": "Fındıklı Baklava"
-     }
-    ],
-    "kcal": 1367
-   }
-  },
   "2026-10-20": {
    "lunch": {
     "items": [
@@ -872,5 +842,5 @@
   }
  },
  "university": "trabzon",
- "updated": "2026-12-03T14:38:49+03:00"
+ "updated": "2026-12-04T11:45:24+03:00"
 }

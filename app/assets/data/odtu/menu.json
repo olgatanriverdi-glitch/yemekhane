@@ -1,63 +1,5 @@
 {
  "days": {
-  "2026-10-19": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/cc7782af18.jpg",
-      "kcal": 155,
-      "key": "cc7782af18",
-      "name": "Yarma Çorba"
-     },
-     {
-      "kcal": 243,
-      "key": "8f58a53982",
-      "name": "Sebze Graten"
-     },
-     {
-      "img": "dishes/f110121a07.jpg",
-      "kcal": 383,
-      "key": "f110121a07",
-      "name": "Bolonez Soslu Makarna"
-     },
-     {
-      "img": "dishes/ab0edb6146.jpg",
-      "kcal": 466,
-      "key": "ab0edb6146",
-      "name": "Brownie"
-     }
-    ],
-    "kcal": 1247
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/cc7782af18.jpg",
-      "kcal": 155,
-      "key": "cc7782af18",
-      "name": "Yarma Çorba"
-     },
-     {
-      "img": "dishes/fb7c3d4c2a.jpg",
-      "kcal": 446,
-      "key": "fb7c3d4c2a",
-      "name": "Etli Belen Tava"
-     },
-     {
-      "kcal": 486,
-      "key": "3bb9e7c5a4",
-      "name": "Mengen Pilavı"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 116,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1203
-   }
-  },
   "2026-10-20": {
    "dinner": {
     "items": [
@@ -2439,5 +2381,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-03T14:38:49+03:00"
+ "updated": "2026-12-04T11:45:24+03:00"
 }

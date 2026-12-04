@@ -57,34 +57,35 @@
     "kcal": 850
    }
   },
-  "2026-12-04": {
+  "2026-12-03": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/e95bafe813.jpg",
-      "kcal": 90,
-      "key": "e95bafe813",
-      "name": "Kıymalı Tarhana Çorbası"
+      "img": "dishes/5d3038c41b.jpg",
+      "kcal": 150,
+      "key": "5d3038c41b",
+      "name": "Yayla Çorbası"
      },
      {
-      "img": "dishes/fed037687f.jpg",
-      "kcal": 230,
-      "key": "fed037687f",
-      "name": "Zeytinyağlı Taze Fasülye"
+      "img": "dishes/694df91308.jpg",
+      "kcal": 400,
+      "key": "694df91308",
+      "name": "İzmir Köfte"
      },
      {
-      "kcal": 220,
-      "key": "dc17559ef7",
-      "name": "Patatesli Börek"
+      "img": "dishes/246525a1c0.jpg",
+      "kcal": 280,
+      "key": "246525a1c0",
+      "name": "Şehriyeli Bulgur Pilavı"
      },
      {
-      "img": "dishes/5a41fac25a.jpg",
-      "kcal": 300,
-      "key": "5a41fac25a",
-      "name": "Sütlü İrmik Tatlısı"
+      "img": "dishes/ed17271d58.jpg",
+      "kcal": 80,
+      "key": "ed17271d58",
+      "name": "Meyve"
      }
     ],
-    "kcal": 840
+    "kcal": 910
    }
   },
   "2026-12-07": {
@@ -355,5 +356,5 @@
   }
  },
  "university": "mku",
- "updated": "2026-12-03T14:38:49+03:00"
+ "updated": "2026-12-04T11:45:24+03:00"
 }

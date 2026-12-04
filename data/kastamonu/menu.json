@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-12-03": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/f98b465287.jpg",
-      "kcal": 147,
-      "key": "f98b465287",
-      "name": "Yayla Çorba"
-     },
-     {
-      "img": "dishes/2655c4af26.jpg",
-      "kcal": 370,
-      "key": "2655c4af26",
-      "name": "Izgara Köfte(Bulgur Pilavı Garni.)"
-     },
-     {
-      "kcal": 120,
-      "key": "cfc7d639e3",
-      "name": "Z. Pırasa"
-     },
-     {
-      "kcal": 236,
-      "key": "91545ef038",
-      "name": "Muzlu Puding"
-     }
-    ],
-    "kcal": 873
-   }
-  },
   "2026-12-04": {
    "lunch": {
     "items": [
@@ -612,5 +583,5 @@
   }
  },
  "university": "kastamonu",
- "updated": "2026-12-03T14:38:49+03:00"
+ "updated": "2026-12-04T11:45:24+03:00"
 }

@@ -161,25 +161,24 @@
       "name": "Tel Şehriye Çorba"
      },
      {
-      "img": "dishes/1e0a78e916.jpg",
-      "kcal": 256,
-      "key": "1e0a78e916",
-      "name": "Orman Kebabı"
+      "img": "dishes/04ef6c6bc0.jpg",
+      "kcal": 287,
+      "key": "04ef6c6bc0",
+      "name": "Garnitürlü Tavuk Baget"
      },
      {
-      "img": "dishes/86493234ae.jpg",
-      "kcal": 291,
-      "key": "86493234ae",
-      "name": "Mercimekli Bulgur Pilavı"
+      "img": "dishes/c0403431e1.jpg",
+      "kcal": 332,
+      "key": "c0403431e1",
+      "name": "Arpa Şehriye Pilavı"
      },
      {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 52,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
+      "kcal": 287,
+      "key": "ff5cd4239b",
+      "name": "Havuç Tatlısı"
      }
     ],
-    "kcal": 783
+    "kcal": 1090
    }
   },
   "2026-12-09": {
@@ -251,24 +250,25 @@
       "name": "Lebeni Çorba"
      },
      {
-      "img": "dishes/04ef6c6bc0.jpg",
-      "kcal": 287,
-      "key": "04ef6c6bc0",
-      "name": "Garnitürlü Tavuk Baget"
+      "img": "dishes/1e0a78e916.jpg",
+      "kcal": 256,
+      "key": "1e0a78e916",
+      "name": "Orman Kebabı"
      },
      {
-      "img": "dishes/c0403431e1.jpg",
-      "kcal": 332,
-      "key": "c0403431e1",
-      "name": "Arpa Şehriye Pilavı"
+      "img": "dishes/86493234ae.jpg",
+      "kcal": 291,
+      "key": "86493234ae",
+      "name": "Mercimekli Bulgur Pilavı"
      },
      {
-      "kcal": 287,
-      "key": "ff5cd4239b",
-      "name": "Havuç Tatlısı"
+      "img": "dishes/99a67d4042.jpg",
+      "kcal": 52,
+      "key": "99a67d4042",
+      "name": "Mevsim Salata"
      }
     ],
-    "kcal": 1021
+    "kcal": 714
    }
   },
   "2026-12-14": {
@@ -692,5 +692,5 @@
   }
  },
  "university": "aksaray",
- "updated": "2026-12-03T14:38:49+03:00"
+ "updated": "2026-12-04T11:45:24+03:00"
 }

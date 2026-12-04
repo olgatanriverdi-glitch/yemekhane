@@ -1,112 +1,5 @@
 {
  "days": {
-  "2026-12-01": {
-   "breakfast": {
-    "items": [
-     {
-      "img": "dishes/22605468a2.jpg",
-      "key": "22605468a2",
-      "name": "Çay"
-     },
-     {
-      "key": "f7b84ad85a",
-      "name": "Meyve Suyu"
-     },
-     {
-      "img": "dishes/bff26db9ff.jpg",
-      "key": "bff26db9ff",
-      "name": "Süt"
-     },
-     {
-      "key": "b13c329917",
-      "name": "Vişne Reçeli-Tereyağı"
-     },
-     {
-      "key": "76c48c2a89",
-      "name": "Çeçil Peynir"
-     },
-     {
-      "img": "dishes/1f6ccd2be7.jpg",
-      "key": "1f6ccd2be7",
-      "name": "Pizza"
-     },
-     {
-      "key": "9e8512d0f7",
-      "name": "Siyah Zeytin"
-     }
-    ]
-   },
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/78d4dad707.jpg",
-      "key": "78d4dad707",
-      "name": "Tarhana Çorbası"
-     },
-     {
-      "img": "dishes/d5534e8b3c.jpg",
-      "key": "d5534e8b3c",
-      "name": "Kuru Köfte (Patates Garnili)"
-     },
-     {
-      "img": "dishes/321b4fe3c9.jpg",
-      "key": "321b4fe3c9",
-      "name": "Mevsim Salatası"
-     },
-     {
-      "img": "dishes/a3d80c5897.jpg",
-      "key": "a3d80c5897",
-      "name": "Armut"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/78d4dad707.jpg",
-      "key": "78d4dad707",
-      "name": "Tarhana Çorbası"
-     },
-     {
-      "img": "dishes/d5534e8b3c.jpg",
-      "key": "d5534e8b3c",
-      "name": "Kuru Köfte (Patates Garnili)"
-     },
-     {
-      "img": "dishes/321b4fe3c9.jpg",
-      "key": "321b4fe3c9",
-      "name": "Mevsim Salatası"
-     },
-     {
-      "img": "dishes/a3d80c5897.jpg",
-      "key": "a3d80c5897",
-      "name": "Armut"
-     }
-    ]
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "key": "e9bd0907a9",
-      "name": "Salçalı Pirinç Çorbası"
-     },
-     {
-      "key": "1a817ec3d4",
-      "name": "Mantar Sote"
-     },
-     {
-      "img": "dishes/063b562724.jpg",
-      "key": "063b562724",
-      "name": "Zeytinyağlı Enginar"
-     },
-     {
-      "img": "dishes/3acf2087fe.jpg",
-      "key": "3acf2087fe",
-      "name": "Kabak Tatlısı"
-     }
-    ]
-   }
-  },
   "2026-12-02": {
    "breakfast": {
     "items": [
@@ -2469,5 +2362,5 @@
   }
  },
  "university": "iu",
- "updated": "2026-12-03T14:38:49+03:00"
+ "updated": "2026-12-04T11:45:24+03:00"
 }

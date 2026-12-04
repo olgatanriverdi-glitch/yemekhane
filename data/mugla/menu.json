@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-12-03": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "key": "fe626bb9b7",
-      "name": "Fırında Etli Türlü"
-     },
-     {
-      "key": "5c2301df43",
-      "name": "Pey.Tepsi Böreği"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ]
-   }
-  },
   "2026-12-04": {
    "lunch": {
     "items": [
@@ -171,5 +147,5 @@
   }
  },
  "university": "mugla",
- "updated": "2026-12-03T14:38:49+03:00"
+ "updated": "2026-12-04T11:45:24+03:00"
 }

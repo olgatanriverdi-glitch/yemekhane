@@ -1,64 +1,5 @@
 {
  "days": {
-  "2026-12-02": {
-   "dinner": {
-    "items": [
-     {
-      "key": "fab279355e",
-      "name": "Kremalı Domates Çorbası"
-     },
-     {
-      "img": "dishes/1d61a72d2c.jpg",
-      "key": "1d61a72d2c",
-      "name": "Kadınbudu Köfte"
-     },
-     {
-      "key": "fac2949f35",
-      "name": "Yoğurtlu Ispanak"
-     },
-     {
-      "img": "dishes/c3352ed568.jpg",
-      "key": "c3352ed568",
-      "name": "Kısır"
-     },
-     {
-      "key": "7c14face05",
-      "name": "Fasulye Piyazı"
-     },
-     {
-      "img": "dishes/65dfdea3d4.jpg",
-      "key": "65dfdea3d4",
-      "name": "Garnitür Patates Püresi"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "img": "dishes/5dfc480937.jpg",
-      "key": "5dfc480937",
-      "name": "Patlıcan Musakka"
-     },
-     {
-      "key": "fef6adada3",
-      "name": "Nohutlu Pirinç Pilavı"
-     },
-     {
-      "key": "8c848d47af",
-      "name": "Mısırlı Yoğurt"
-     },
-     {
-      "key": "f3474ec030",
-      "name": "Fındıklı Krem Şokola"
-     }
-    ]
-   }
-  },
   "2026-12-03": {
    "dinner": {
     "items": [
@@ -1941,5 +1882,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-12-03T14:38:49+03:00"
+ "updated": "2026-12-04T11:45:24+03:00"
 }

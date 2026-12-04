@@ -192,6 +192,7 @@
       "name": "Sebze Çorbası"
      },
      {
+      "img": "dishes/87939b1ac5.jpg",
       "kcal": 337,
       "key": "87939b1ac5",
       "name": "Fırında Köfte Patates"
@@ -589,6 +590,7 @@
       "name": "Etli Yoğurtlu Mantı"
      },
      {
+      "img": "dishes/2ffe11fed1.jpg",
       "kcal": 78,
       "key": "2ffe11fed1",
       "name": "Zeytinyağlı Havuç Brokoli Karnabahar"
@@ -646,6 +648,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/78eb68d39e.jpg",
       "kcal": 132,
       "key": "78eb68d39e",
       "name": "Mantar Çorbacı"
@@ -820,5 +823,5 @@
   }
  },
  "university": "sbtu",
- "updated": "2026-12-03T14:38:49+03:00"
+ "updated": "2026-12-04T11:45:24+03:00"
 }

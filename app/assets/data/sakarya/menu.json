@@ -158,19 +158,18 @@
       "name": "Mahluta Çorba"
      },
      {
-      "kcal": 280,
-      "key": "4c88973fec",
-      "name": "Garnitürlü Mevsim Balık"
-     },
-     {
-      "kcal": 378,
-      "key": "7896f84c22",
-      "name": "Mantarlı Piliç Roti"
-     },
-     {
       "img": "dishes/975c0e3251.jpg",
       "key": "975c0e3251",
       "name": "Soslu Karışık Kızartma(Merkez Yemekhanede)"
+     },
+     {
+      "key": "a0e174ea97",
+      "name": "Zerdeçallı Hindi Kavurma (Püreli)"
+     },
+     {
+      "kcal": 350,
+      "key": "b87b68cc72",
+      "name": "Somon Fırında"
      },
      {
       "img": "dishes/37b8df7523.jpg",
@@ -179,10 +178,10 @@
       "name": "Patates Salata"
      },
      {
-      "img": "dishes/244e9e2e55.jpg",
-      "kcal": 361,
-      "key": "244e9e2e55",
-      "name": "Tahin Helva"
+      "img": "dishes/44abc36c0c.jpg",
+      "kcal": 415,
+      "key": "44abc36c0c",
+      "name": "İrmik Helvası"
      }
     ]
    }
@@ -291,8 +290,9 @@
       "name": "Hasan Paşa Köfte"
      },
      {
-      "key": "a0e174ea97",
-      "name": "Zerdeçallı Hindi Kavurma (Püreli)"
+      "kcal": 378,
+      "key": "7896f84c22",
+      "name": "Mantarlı Piliç Roti"
      },
      {
       "img": "dishes/3a38c0aebb.jpg",
@@ -355,15 +355,14 @@
       "name": "Sebzeli Bahçıvan Kebap"
      },
      {
-      "kcal": 435,
-      "key": "8fe205601d",
-      "name": "Piliç Roti Mantarlı"
-     },
-     {
       "img": "dishes/847340026b.jpg",
       "kcal": 200,
       "key": "847340026b",
       "name": "Etsiz Bamya Yemeği (Merkez Yemekhane)"
+     },
+     {
+      "key": "19c4dc070a",
+      "name": "Tavuk Külbastı"
      },
      {
       "kcal": 320,
@@ -522,10 +521,10 @@
       "name": "Fasülye Piyazı"
      },
      {
-      "img": "dishes/44abc36c0c.jpg",
-      "kcal": 415,
-      "key": "44abc36c0c",
-      "name": "İrmik Helvası"
+      "img": "dishes/244e9e2e55.jpg",
+      "kcal": 361,
+      "key": "244e9e2e55",
+      "name": "Tahin Helva"
      }
     ]
    }
@@ -907,5 +906,5 @@
   }
  },
  "university": "sakarya",
- "updated": "2026-12-03T14:38:49+03:00"
+ "updated": "2026-12-04T11:45:24+03:00"
 }

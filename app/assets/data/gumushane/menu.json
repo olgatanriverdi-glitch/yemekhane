@@ -105,9 +105,9 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/495fb304f2.jpg",
-      "key": "495fb304f2",
-      "name": "Şehriye Çorbası"
+      "img": "dishes/0955218757.jpg",
+      "key": "0955218757",
+      "name": "Mercimek Çorbası"
      },
      {
       "key": "7bae814a67",
@@ -129,24 +129,21 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/64ee8e0b3b.jpg",
-      "key": "64ee8e0b3b",
-      "name": "Düğün Çorbası"
+      "img": "dishes/e47540f7f5.jpg",
+      "key": "e47540f7f5",
+      "name": "Domates Çorbası"
      },
      {
-      "img": "dishes/f71bbead41.jpg",
-      "key": "f71bbead41",
-      "name": "Etli Kuru Fasülye"
+      "key": "153994bca2",
+      "name": "Et Sote"
      },
      {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
+      "key": "dc17559ef7",
+      "name": "Patatesli Börek"
      },
      {
-      "img": "dishes/ec0228f614.jpg",
-      "key": "ec0228f614",
-      "name": "Turşu"
+      "key": "7615e715b7",
+      "name": "Elma Hoşafı"
      }
     ]
    }
@@ -180,21 +177,24 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/e47540f7f5.jpg",
-      "key": "e47540f7f5",
-      "name": "Domates Çorbası"
+      "img": "dishes/64ee8e0b3b.jpg",
+      "key": "64ee8e0b3b",
+      "name": "Düğün Çorbası"
      },
      {
-      "key": "153994bca2",
-      "name": "Et Sote"
+      "img": "dishes/f71bbead41.jpg",
+      "key": "f71bbead41",
+      "name": "Etli Kuru Fasülye"
      },
      {
-      "key": "dc17559ef7",
-      "name": "Patatesli Börek"
+      "img": "dishes/25b07cf14e.jpg",
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
      },
      {
-      "key": "7615e715b7",
-      "name": "Elma Hoşafı"
+      "img": "dishes/ec0228f614.jpg",
+      "key": "ec0228f614",
+      "name": "Turşu"
      }
     ]
    }
@@ -565,5 +565,5 @@
   }
  },
  "university": "gumushane",
- "updated": "2026-12-03T14:38:49+03:00"
+ "updated": "2026-12-04T11:45:24+03:00"
 }
