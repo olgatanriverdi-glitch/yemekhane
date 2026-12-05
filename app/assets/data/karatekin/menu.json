@@ -90,6 +90,35 @@
     "kcal": 1128
    }
   },
+  "2026-12-04": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/d61d397136.jpg",
+      "kcal": 92,
+      "key": "d61d397136",
+      "name": "Süzme Mercimek Çorba"
+     },
+     {
+      "kcal": 220,
+      "key": "f36c7de058",
+      "name": "Musakka"
+     },
+     {
+      "kcal": 303,
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "kcal": 60,
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     }
+    ],
+    "kcal": 675
+   }
+  },
   "2026-12-07": {
    "lunch": {
     "items": [
@@ -660,5 +689,5 @@
   }
  },
  "university": "karatekin",
- "updated": "2026-12-04T20:59:58+03:00"
+ "updated": "2026-12-05T14:59:42+03:00"
 }

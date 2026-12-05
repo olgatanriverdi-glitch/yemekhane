@@ -1,60 +1,5 @@
 {
  "days": {
-  "2026-10-20": {
-   "dinner": {
-    "items": [
-     {
-      "kcal": 131,
-      "key": "4b52606601",
-      "name": "Bulgur Çorba"
-     },
-     {
-      "kcal": 538,
-      "key": "6b40979a2b",
-      "name": "Hindi Şehriyeli Güveç"
-     },
-     {
-      "img": "dishes/2f47d03cf0.jpg",
-      "kcal": 173,
-      "key": "2f47d03cf0",
-      "name": "Zeytinyağlı Taze Fasulye"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 116,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 958
-   },
-   "lunch": {
-    "items": [
-     {
-      "kcal": 131,
-      "key": "4b52606601",
-      "name": "Bulgur Çorba"
-     },
-     {
-      "kcal": 359,
-      "key": "65cf22ffed",
-      "name": "Köfteli Söğürme Kebabı"
-     },
-     {
-      "kcal": 317,
-      "key": "79066e436c",
-      "name": "Meksika F. Kuskus Salatası"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 65,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 872
-   }
-  },
   "2026-10-21": {
    "dinner": {
     "items": [
@@ -2381,5 +2326,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-04T20:59:58+03:00"
+ "updated": "2026-12-05T14:59:42+03:00"
 }

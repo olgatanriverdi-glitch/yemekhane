@@ -1,36 +1,5 @@
 {
  "days": {
-  "2026-12-04": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 120,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/9aac46a78c.jpg",
-      "kcal": 302,
-      "key": "9aac46a78c",
-      "name": "Soslu Fırın Tavuk(Patates)"
-     },
-     {
-      "img": "dishes/5b853e51e0.jpg",
-      "kcal": 219,
-      "key": "5b853e51e0",
-      "name": "Şehriye Pilavı"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 59,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     }
-    ],
-    "kcal": 700
-   }
-  },
   "2026-12-07": {
    "lunch": {
     "items": [
@@ -583,5 +552,5 @@
   }
  },
  "university": "kastamonu",
- "updated": "2026-12-04T20:59:58+03:00"
+ "updated": "2026-12-05T14:59:42+03:00"
 }

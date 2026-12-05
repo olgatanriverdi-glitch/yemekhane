@@ -585,6 +585,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/79d82796be.jpg",
       "key": "79d82796be",
       "name": "Kuru Köfte / Piyaz"
      },
@@ -860,6 +861,7 @@
       "name": "Zeytinyağlı Taze Fasülye"
      },
      {
+      "img": "dishes/2ca0df6b73.jpg",
       "key": "2ca0df6b73",
       "name": "Yoğurtlu Makarna Salatası"
      },
@@ -940,6 +942,7 @@
       "name": "Sebzeli Pirinç Pilavı"
      },
      {
+      "img": "dishes/9fea152e34.jpg",
       "key": "9fea152e34",
       "name": "Köpoğlu"
      },
@@ -1354,6 +1357,7 @@
    "dinner": {
     "items": [
      {
+      "img": "dishes/79d82796be.jpg",
       "key": "79d82796be",
       "name": "Kuru Köfte / Piyaz"
      },
@@ -1826,5 +1830,5 @@
   }
  },
  "university": "uludag",
- "updated": "2026-12-04T20:59:58+03:00"
+ "updated": "2026-12-05T14:59:42+03:00"
 }

@@ -78,6 +78,32 @@
     "kcal": 918
    }
   },
+  "2026-12-04": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/4782e4b30f.jpg",
+      "key": "4782e4b30f",
+      "name": "Şehriye Çorba"
+     },
+     {
+      "img": "dishes/c632c923d8.jpg",
+      "key": "c632c923d8",
+      "name": "Kağıt Kebabı"
+     },
+     {
+      "key": "6af5aa73e1",
+      "name": "Peynirli Kuskus"
+     },
+     {
+      "img": "dishes/4b472db172.jpg",
+      "key": "4b472db172",
+      "name": "Hayrabolu Tatlısı"
+     }
+    ],
+    "kcal": 1006
+   }
+  },
   "2026-12-07": {
    "lunch": {
     "items": [
@@ -572,5 +598,5 @@
   }
  },
  "university": "trakya",
- "updated": "2026-12-04T20:59:58+03:00"
+ "updated": "2026-12-05T14:59:42+03:00"
 }

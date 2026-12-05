@@ -1,30 +1,5 @@
 {
  "days": {
-  "2026-12-04": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/e2fac9b8dd.jpg",
-      "key": "e2fac9b8dd",
-      "name": "Tel.Şehriye Çorbası"
-     },
-     {
-      "key": "eb695606e6",
-      "name": "Macar Gulaş"
-     },
-     {
-      "img": "dishes/2356abfde0.jpg",
-      "key": "2356abfde0",
-      "name": "Sebzeli Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/1087b76fa2.jpg",
-      "key": "1087b76fa2",
-      "name": "Revani"
-     }
-    ]
-   }
-  },
   "2026-12-07": {
    "lunch": {
     "items": [
@@ -147,5 +122,5 @@
   }
  },
  "university": "mugla",
- "updated": "2026-12-04T20:59:58+03:00"
+ "updated": "2026-12-05T14:59:42+03:00"
 }

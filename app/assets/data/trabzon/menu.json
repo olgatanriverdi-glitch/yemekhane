@@ -1,36 +1,5 @@
 {
  "days": {
-  "2026-10-20": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 160,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/d0ee7d01d0.jpg",
-      "kcal": 420,
-      "key": "d0ee7d01d0",
-      "name": "Sebzeli Fırın Tavuk"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 210,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 90,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 880
-   }
-  },
   "2026-10-21": {
    "lunch": {
     "items": [
@@ -842,5 +811,5 @@
   }
  },
  "university": "trabzon",
- "updated": "2026-12-04T20:59:58+03:00"
+ "updated": "2026-12-05T14:59:42+03:00"
 }

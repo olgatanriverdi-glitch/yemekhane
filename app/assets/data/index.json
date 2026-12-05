@@ -81,7 +81,7 @@
   },
   {
    "city": "Ankara",
-   "firstDay": "2026-12-02",
+   "firstDay": "2026-12-03",
    "hours": {
     "breakfast": {
      "approx": false,
@@ -144,15 +144,15 @@
   },
   {
    "city": "Ankara",
-   "firstDay": "2026-10-20",
+   "firstDay": "2026-10-21",
    "hours": {
     "dinner": {
-     "approx": true,
-     "t": "17:00–19:00"
+     "approx": false,
+     "t": "17:00–18:30"
     },
     "lunch": {
-     "approx": true,
-     "t": "11:00–14:00"
+     "approx": false,
+     "t": "11:30–14:00"
     }
    },
    "id": "odtu",
@@ -162,7 +162,16 @@
     "lunch"
    ],
    "name": "Orta Doğu Teknik Üniversitesi",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Öğrenci (Öğle Yemeği)",
+     "tl": 50
+    },
+    {
+     "label": "Öğrenci (Akşam Yemeği)",
+     "tl": 50
+    }
+   ],
    "short": "ODTÜ",
    "source": "https://kafeterya.metu.edu.tr/"
   },
@@ -192,7 +201,7 @@
   },
   {
    "city": "Ankara",
-   "firstDay": "2026-10-20",
+   "firstDay": "2026-10-21",
    "hours": {
     "lunch": {
      "approx": false,
@@ -290,7 +299,7 @@
   },
   {
    "city": "İstanbul",
-   "firstDay": "2026-12-02",
+   "firstDay": "2026-12-03",
    "hours": {
     "breakfast": {
      "approx": false,
@@ -465,7 +474,7 @@
   },
   {
    "city": "İzmir",
-   "firstDay": "2026-10-20",
+   "firstDay": "2026-10-21",
    "hours": {
     "lunch": {
      "approx": true,
@@ -505,7 +514,7 @@
   },
   {
    "city": "Antalya",
-   "firstDay": "2026-10-20",
+   "firstDay": "2026-10-21",
    "hours": {
     "lunch": {
      "approx": true,
@@ -601,7 +610,7 @@
   },
   {
    "city": "Trabzon",
-   "firstDay": "2026-10-20",
+   "firstDay": "2026-10-21",
    "hours": {
     "lunch": {
      "approx": true,
@@ -620,7 +629,7 @@
   },
   {
    "city": "Trabzon",
-   "firstDay": "2026-10-20",
+   "firstDay": "2026-10-21",
    "hours": {
     "lunch": {
      "approx": true,
@@ -639,7 +648,7 @@
   },
   {
    "city": "Samsun",
-   "firstDay": "2026-10-20",
+   "firstDay": "2026-10-21",
    "hours": {
     "lunch": {
      "approx": true,
@@ -677,7 +686,7 @@
   },
   {
    "city": "Kocaeli",
-   "firstDay": "2026-10-20",
+   "firstDay": "2026-10-21",
    "hours": {
     "lunch": {
      "approx": true,
@@ -759,7 +768,7 @@
   },
   {
    "city": "Denizli",
-   "firstDay": "2026-10-20",
+   "firstDay": "2026-10-21",
    "hours": {
     "lunch": {
      "approx": true,
@@ -879,7 +888,7 @@
   },
   {
    "city": "Muğla",
-   "firstDay": "2026-12-04",
+   "firstDay": "2026-12-07",
    "hours": {
     "lunch": {
      "approx": true,
@@ -1199,7 +1208,7 @@
   },
   {
    "city": "Kastamonu",
-   "firstDay": "2026-12-04",
+   "firstDay": "2026-12-07",
    "hours": {
     "lunch": {
      "approx": false,
@@ -1337,7 +1346,7 @@
   },
   {
    "city": "Kars",
-   "firstDay": "2026-10-20",
+   "firstDay": "2026-10-21",
    "hours": {
     "lunch": {
      "approx": true,
@@ -2151,6 +2160,6 @@
    "source": "https://www.istiklal.edu.tr/sksdb/beslenme-ve-kafeterya"
   }
  ],
- "updated": "2026-12-04T20:59:58+03:00",
+ "updated": "2026-12-05T14:59:42+03:00",
  "version": 1
 }

@@ -88,6 +88,36 @@
     "kcal": 910
    }
   },
+  "2026-12-04": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/e95bafe813.jpg",
+      "kcal": 90,
+      "key": "e95bafe813",
+      "name": "Kıymalı Tarhana Çorbası"
+     },
+     {
+      "img": "dishes/fed037687f.jpg",
+      "kcal": 230,
+      "key": "fed037687f",
+      "name": "Zeytinyağlı Taze Fasülye"
+     },
+     {
+      "kcal": 220,
+      "key": "dc17559ef7",
+      "name": "Patatesli Börek"
+     },
+     {
+      "img": "dishes/5a41fac25a.jpg",
+      "kcal": 300,
+      "key": "5a41fac25a",
+      "name": "Sütlü İrmik Tatlısı"
+     }
+    ],
+    "kcal": 840
+   }
+  },
   "2026-12-07": {
    "lunch": {
     "items": [
@@ -356,5 +386,5 @@
   }
  },
  "university": "mku",
- "updated": "2026-12-04T20:59:58+03:00"
+ "updated": "2026-12-05T14:59:42+03:00"
 }

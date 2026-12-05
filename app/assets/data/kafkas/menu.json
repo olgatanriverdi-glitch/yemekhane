@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-10-20": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/5d3038c41b.jpg",
-      "kcal": 98,
-      "key": "5d3038c41b",
-      "name": "Yayla Çorbası"
-     },
-     {
-      "kcal": 247,
-      "key": "d6c03e9c98",
-      "name": "Fırın Baget"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 149,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/3a38c0aebb.jpg",
-      "kcal": 263,
-      "key": "3a38c0aebb",
-      "name": "Sütlaç"
-     }
-    ],
-    "kcal": 757
-   }
-  },
   "2026-10-21": {
    "lunch": {
     "items": [
@@ -1118,5 +1088,5 @@
   }
  },
  "university": "kafkas",
- "updated": "2026-12-04T20:59:58+03:00"
+ "updated": "2026-12-05T14:59:42+03:00"
 }

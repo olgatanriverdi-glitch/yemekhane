@@ -1,59 +1,5 @@
 {
  "days": {
-  "2026-10-20": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 190,
-      "key": "ac104044fd",
-      "name": "Krotonlu Domates Çorba"
-     },
-     {
-      "img": "dishes/fbb76e65c4.jpg",
-      "kcal": 391,
-      "key": "fbb76e65c4",
-      "name": "Etli Kuru Fasulye"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 349,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/9940970a61.jpg",
-      "kcal": 322,
-      "key": "9940970a61",
-      "name": "Tepsi Böreği"
-     },
-     {
-      "img": "dishes/910cd3327e.jpg",
-      "kcal": 233,
-      "key": "910cd3327e",
-      "name": "Magnolia"
-     },
-     {
-      "img": "dishes/a1c6654e48.jpg",
-      "kcal": 164,
-      "key": "a1c6654e48",
-      "name": "Mercimek Köftesi"
-     },
-     {
-      "img": "dishes/9e0999f0d7.jpg",
-      "kcal": 49,
-      "key": "9e0999f0d7",
-      "name": "Kıvırcık"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 93,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     }
-    ],
-    "kcal": 1791
-   }
-  },
   "2026-10-21": {
    "lunch": {
     "items": [
@@ -892,5 +838,5 @@
   }
  },
  "university": "gtu",
- "updated": "2026-12-04T20:59:58+03:00"
+ "updated": "2026-12-05T14:59:42+03:00"
 }

@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-10-20": {
-   "lunch": {
-    "items": [
-     {
-      "key": "0c1e4878c6",
-      "name": "Prenses Çorba"
-     },
-     {
-      "img": "dishes/025eacfe0c.jpg",
-      "key": "025eacfe0c",
-      "name": "Etli Taze Fasulye"
-     },
-     {
-      "key": "c511f64618",
-      "name": "Milföy Böreği"
-     },
-     {
-      "img": "dishes/058b95728b.jpg",
-      "key": "058b95728b",
-      "name": "Sütlü Muhallebi"
-     }
-    ]
-   }
-  },
   "2026-10-21": {
    "lunch": {
     "items": [
@@ -620,5 +596,5 @@
   }
  },
  "university": "omu",
- "updated": "2026-12-04T20:59:58+03:00"
+ "updated": "2026-12-05T14:59:42+03:00"
 }
