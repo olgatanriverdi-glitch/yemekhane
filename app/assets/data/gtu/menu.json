@@ -1,56 +1,5 @@
 {
  "days": {
-  "2026-10-21": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 209,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "kcal": 437,
-      "key": "d64600977b",
-      "name": "Kremalı Kekikli Tavuk"
-     },
-     {
-      "kcal": 417,
-      "key": "fc234c58bc",
-      "name": "Tel Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "kcal": 331,
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 62,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
-      "kcal": 49,
-      "key": "25989b6867",
-      "name": "Marul"
-     },
-     {
-      "kcal": 41,
-      "key": "6c6d84f0bc",
-      "name": "Havuç"
-     },
-     {
-      "img": "dishes/e430bca6db.jpg",
-      "kcal": 65,
-      "key": "e430bca6db",
-      "name": "Haydari"
-     }
-    ],
-    "kcal": 1611
-   }
-  },
   "2026-10-22": {
    "lunch": {
     "items": [
@@ -838,5 +787,5 @@
   }
  },
  "university": "gtu",
- "updated": "2026-12-05T14:59:42+03:00"
+ "updated": "2026-12-06T01:20:03+03:00"
 }

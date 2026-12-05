@@ -1,55 +1,5 @@
 {
  "days": {
-  "2026-10-20": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/8ab26ad603.jpg",
-      "key": "8ab26ad603",
-      "name": "Etli Ev Mantısı"
-     },
-     {
-      "key": "92d8a6cea4",
-      "name": "Marul Salata"
-     },
-     {
-      "img": "dishes/92485508df.jpg",
-      "key": "92485508df",
-      "name": "Tatlı"
-     },
-     {
-      "img": "dishes/5faf1b0081.jpg",
-      "key": "5faf1b0081",
-      "name": "Kırmızı Mercimek Çorba"
-     }
-    ]
-   }
-  },
-  "2026-10-21": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "key": "8f5cab321c",
-      "name": "Çiftlik Kebap"
-     },
-     {
-      "img": "dishes/5b853e51e0.jpg",
-      "key": "5b853e51e0",
-      "name": "Şehriye Pilavı"
-     },
-     {
-      "img": "dishes/92485508df.jpg",
-      "key": "92485508df",
-      "name": "Tatlı"
-     }
-    ]
-   }
-  },
   "2026-10-22": {
    "lunch": {
     "items": [
@@ -818,8 +768,31 @@
      }
     ]
    }
+  },
+  "2026-12-07": {
+   "lunch": {
+    "items": [
+     {
+      "key": "b8acd80288",
+      "name": "Tavuklu Düğün Çorba"
+     },
+     {
+      "img": "dishes/890b8e3990.jpg",
+      "key": "890b8e3990",
+      "name": "Etli Nohut"
+     },
+     {
+      "key": "fa4decda6a",
+      "name": "Şehriyeli Pirinç Pilavı"
+     },
+     {
+      "key": "3ef45fb941",
+      "name": "Karışık Turşu"
+     }
+    ]
+   }
   }
  },
  "university": "atauni",
- "updated": "2026-12-04T20:59:58+03:00"
+ "updated": "2026-12-06T01:20:03+03:00"
 }

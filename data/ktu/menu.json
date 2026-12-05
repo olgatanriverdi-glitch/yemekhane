@@ -1,44 +1,5 @@
 {
  "days": {
-  "2026-10-21": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/cf51175f35.jpg",
-      "key": "cf51175f35",
-      "name": "Tutmaç Çorba"
-     },
-     {
-      "kcal": 364,
-      "key": "107a2243b3",
-      "name": "Püreli Tavuk Kavurma"
-     },
-     {
-      "kcal": 309,
-      "key": "3edc3d70e5",
-      "name": "Püreli Rosto Köfte"
-     },
-     {
-      "img": "dishes/3ba3b6140f.jpg",
-      "kcal": 310,
-      "key": "3ba3b6140f",
-      "name": "Domates Soslu Fesleğenli Makarna"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 73,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 74,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ]
-   }
-  },
   "2026-10-22": {
    "lunch": {
     "items": [
@@ -1658,5 +1619,5 @@
   }
  },
  "university": "ktu",
- "updated": "2026-12-05T14:59:42+03:00"
+ "updated": "2026-12-06T01:20:03+03:00"
 }

@@ -1,75 +1,5 @@
 {
  "days": {
-  "2026-10-21": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/aa33e149cf.jpg",
-      "kcal": 160,
-      "key": "aa33e149cf",
-      "name": "Yoğurt Çorba"
-     },
-     {
-      "img": "dishes/0c8fb793a8.jpg",
-      "kcal": 282,
-      "key": "0c8fb793a8",
-      "name": "Tavuk Kanat"
-     },
-     {
-      "img": "dishes/087dc75384.jpg",
-      "kcal": 242,
-      "key": "087dc75384",
-      "name": "Domatesli Bulgur Pilavı"
-     },
-     {
-      "kcal": 55,
-      "key": "0b8510d8e8",
-      "name": "Menekşe Salata"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 60,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 799
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/aa33e149cf.jpg",
-      "kcal": 160,
-      "key": "aa33e149cf",
-      "name": "Yoğurt Çorba"
-     },
-     {
-      "img": "dishes/2c4b997c75.jpg",
-      "kcal": 73,
-      "key": "2c4b997c75",
-      "name": "Taze Fasulye"
-     },
-     {
-      "img": "dishes/087dc75384.jpg",
-      "kcal": 242,
-      "key": "087dc75384",
-      "name": "Domatesli Bulgur Pilavı"
-     },
-     {
-      "kcal": 55,
-      "key": "0b8510d8e8",
-      "name": "Menekşe Salata"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 60,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 590
-   }
-  },
   "2026-10-22": {
    "lunch": {
     "items": [
@@ -2252,5 +2182,5 @@
   }
  },
  "university": "asbu",
- "updated": "2026-12-05T14:59:42+03:00"
+ "updated": "2026-12-06T01:20:03+03:00"
 }

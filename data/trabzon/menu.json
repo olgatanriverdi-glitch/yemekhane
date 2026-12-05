@@ -1,36 +1,5 @@
 {
  "days": {
-  "2026-10-21": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 150,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/694df91308.jpg",
-      "kcal": 400,
-      "key": "694df91308",
-      "name": "İzmir Köfte"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 297,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/a765c7c985.jpg",
-      "kcal": 220,
-      "key": "a765c7c985",
-      "name": "Komposto"
-     }
-    ],
-    "kcal": 1067
-   }
-  },
   "2026-10-22": {
    "lunch": {
     "items": [
@@ -811,5 +780,5 @@
   }
  },
  "university": "trabzon",
- "updated": "2026-12-05T14:59:42+03:00"
+ "updated": "2026-12-06T01:20:03+03:00"
 }

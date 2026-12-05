@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-10-21": {
-   "lunch": {
-    "items": [
-     {
-      "key": "c3014dc010",
-      "name": "Mengen Çorba"
-     },
-     {
-      "img": "dishes/7e2a438be8.jpg",
-      "key": "7e2a438be8",
-      "name": "Tavuk Haşlama"
-     },
-     {
-      "key": "fef6adada3",
-      "name": "Nohutlu Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ]
-   }
-  },
   "2026-10-22": {
    "lunch": {
     "items": [
@@ -596,5 +572,5 @@
   }
  },
  "university": "omu",
- "updated": "2026-12-05T14:59:42+03:00"
+ "updated": "2026-12-06T01:20:03+03:00"
 }

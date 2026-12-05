@@ -183,16 +183,16 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/8a1d66ed2e.jpg",
-      "kcal": 266,
-      "key": "8a1d66ed2e",
-      "name": "Süzme Mercimek Çorbası"
-     },
-     {
       "img": "dishes/22dd093862.jpg",
       "kcal": 166,
       "key": "22dd093862",
       "name": "Mercimek Çorba"
+     },
+     {
+      "img": "dishes/8a1d66ed2e.jpg",
+      "kcal": 266,
+      "key": "8a1d66ed2e",
+      "name": "Süzme Mercimek Çorbası"
      },
      {
       "kcal": 396,
@@ -683,5 +683,5 @@
   }
  },
  "university": "gaziantep",
- "updated": "2026-12-05T14:59:42+03:00"
+ "updated": "2026-12-06T01:20:03+03:00"
 }

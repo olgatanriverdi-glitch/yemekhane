@@ -1,36 +1,5 @@
 {
  "days": {
-  "2026-10-21": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/0955218757.jpg",
-      "kcal": 137,
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "img": "dishes/a4afe0f46b.jpg",
-      "kcal": 286,
-      "key": "a4afe0f46b",
-      "name": "Sebzeli Kebap"
-     },
-     {
-      "img": "dishes/bebb3f5417.jpg",
-      "kcal": 330,
-      "key": "bebb3f5417",
-      "name": "Spagetti"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 112,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     }
-    ],
-    "kcal": 865
-   }
-  },
   "2026-10-22": {
    "lunch": {
     "items": [
@@ -1088,5 +1057,5 @@
   }
  },
  "university": "kafkas",
- "updated": "2026-12-05T14:59:42+03:00"
+ "updated": "2026-12-06T01:20:03+03:00"
 }

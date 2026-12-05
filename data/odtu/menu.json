@@ -1,62 +1,5 @@
 {
  "days": {
-  "2026-10-21": {
-   "dinner": {
-    "items": [
-     {
-      "kcal": 152,
-      "key": "990377f8ad",
-      "name": "Saray Çorba"
-     },
-     {
-      "img": "dishes/3ed346919a.jpg",
-      "kcal": 427,
-      "key": "3ed346919a",
-      "name": "Dana Haşlama"
-     },
-     {
-      "img": "dishes/3ac4f2289e.jpg",
-      "kcal": 342,
-      "key": "3ac4f2289e",
-      "name": "Patlıcanlı Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 65,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 986
-   },
-   "lunch": {
-    "items": [
-     {
-      "kcal": 152,
-      "key": "990377f8ad",
-      "name": "Saray Çorba"
-     },
-     {
-      "img": "dishes/60d79896ec.jpg",
-      "kcal": 329,
-      "key": "60d79896ec",
-      "name": "Gemici Usulü Kuru Fasulye"
-     },
-     {
-      "kcal": 485,
-      "key": "af431ae101",
-      "name": "Çerkez Pilavı"
-     },
-     {
-      "img": "dishes/ec0228f614.jpg",
-      "kcal": 13,
-      "key": "ec0228f614",
-      "name": "Turşu"
-     }
-    ],
-    "kcal": 979
-   }
-  },
   "2026-10-22": {
    "dinner": {
     "items": [
@@ -2326,5 +2269,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-05T14:59:42+03:00"
+ "updated": "2026-12-06T01:20:03+03:00"
 }
