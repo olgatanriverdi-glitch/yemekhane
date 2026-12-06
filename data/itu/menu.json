@@ -1,125 +1,5 @@
 {
  "days": {
-  "2026-12-03": {
-   "dinner": {
-    "items": [
-     {
-      "key": "a4976547e4",
-      "name": "Erzincan Çorbası"
-     },
-     {
-      "img": "dishes/fbb76e65c4.jpg",
-      "key": "fbb76e65c4",
-      "name": "Etli Kuru Fasulye"
-     },
-     {
-      "key": "f03644afc2",
-      "name": "Melek Pilavı"
-     },
-     {
-      "img": "dishes/e430bca6db.jpg",
-      "key": "e430bca6db",
-      "name": "Haydari"
-     },
-     {
-      "img": "dishes/2e9a9837b2.jpg",
-      "key": "2e9a9837b2",
-      "name": "Cevizli Baklava"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "key": "574f0487e7",
-      "name": "Tel Şehriyeli Havuç Çorbası"
-     },
-     {
-      "key": "8f76214279",
-      "name": "Tavuk Tantuni"
-     },
-     {
-      "img": "dishes/321b4fe3c9.jpg",
-      "key": "321b4fe3c9",
-      "name": "Mevsim Salatası"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
-      "key": "74b8be1351",
-      "name": "Yeşil Mercimek Salatası"
-     },
-     {
-      "key": "124297d670",
-      "name": "Garnitür Patates Kızartması"
-     }
-    ]
-   }
-  },
-  "2026-12-04": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/c79dd3c35d.jpg",
-      "key": "c79dd3c35d",
-      "name": "Kremalı Brokoli Çorbası"
-     },
-     {
-      "key": "9f1df48fec",
-      "name": "Salçalı Hindi Biftek"
-     },
-     {
-      "key": "0b23d10ca9",
-      "name": "Sebzeli Kuskus"
-     },
-     {
-      "key": "3ddbc111d2",
-      "name": "Limonata"
-     },
-     {
-      "img": "dishes/321b4fe3c9.jpg",
-      "key": "321b4fe3c9",
-      "name": "Mevsim Salatası"
-     },
-     {
-      "img": "dishes/81112d3d45.jpg",
-      "key": "81112d3d45",
-      "name": "Garnitür Patates Salatası"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/0955218757.jpg",
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "key": "d01d045022",
-      "name": "Fırın Balık (Uskumru)"
-     },
-     {
-      "img": "dishes/f7b4cf4bd7.jpg",
-      "key": "f7b4cf4bd7",
-      "name": "Arrabiata Soslu Makarna"
-     },
-     {
-      "img": "dishes/c0436bb50b.jpg",
-      "key": "c0436bb50b",
-      "name": "Tahinli Cevizli Kabak Tatlısı"
-     },
-     {
-      "img": "dishes/3d7b828baf.jpg",
-      "key": "3d7b828baf",
-      "name": "Şalgam Suyu"
-     }
-    ]
-   }
-  },
   "2026-12-05": {
    "dinner": {
     "items": [
@@ -335,14 +215,9 @@
       "name": "Mercimek Çorbası"
      },
      {
-      "img": "dishes/4008da5374.jpg",
-      "key": "4008da5374",
-      "name": "Pideli Köfte"
-     },
-     {
-      "img": "dishes/cb4993d46f.jpg",
-      "key": "cb4993d46f",
-      "name": "Zeytinyağlı Brokoli"
+      "img": "dishes/9d174a5157.jpg",
+      "key": "9d174a5157",
+      "name": "Sulu Köfte"
      },
      {
       "img": "dishes/3d7b828baf.jpg",
@@ -1882,5 +1757,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-12-04T20:59:58+03:00"
+ "updated": "2026-12-06T14:56:43+03:00"
 }

@@ -635,6 +635,7 @@
       "name": "Mercimek Çorba"
      },
      {
+      "img": "dishes/3be84e794a.jpg",
       "kcal": 270,
       "key": "3be84e794a",
       "name": "Tavuk Köfte/Patates"
@@ -675,6 +676,7 @@
       "name": "Meyhane Pilavı"
      },
      {
+      "img": "dishes/17b4ad4a61.jpg",
       "kcal": 400,
       "key": "17b4ad4a61",
       "name": "Çikolatalı İrmik Tatlısı"
@@ -693,6 +695,7 @@
       "name": "Mercimek Çorba"
      },
      {
+      "img": "dishes/52e90d2edd.jpg",
       "kcal": 240,
       "key": "52e90d2edd",
       "name": "Tavuk Şiş /Fırın Söğüç"
@@ -902,6 +905,7 @@
       "name": "Mercimek Çorba"
      },
      {
+      "img": "dishes/17a7c67591.jpg",
       "kcal": 370,
       "key": "17a7c67591",
       "name": "Hamburger/Patates"
@@ -954,5 +958,5 @@
   }
  },
  "university": "yyu",
- "updated": "2026-12-06T01:20:03+03:00"
+ "updated": "2026-12-06T14:56:43+03:00"
 }

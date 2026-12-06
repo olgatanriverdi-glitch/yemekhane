@@ -303,6 +303,7 @@
       "name": "Yeşil Mercimek Çorba"
      },
      {
+      "img": "dishes/c82c273a18.jpg",
       "key": "c82c273a18",
       "name": "Tepsi Kebabı"
      },
@@ -342,6 +343,7 @@
       "name": "Zeytinyağlı Brokoli"
      },
      {
+      "img": "dishes/76fb94b433.jpg",
       "key": "76fb94b433",
       "name": "Makarna Arabiata Soslu"
      },
@@ -459,6 +461,7 @@
       "name": "Tavuk Döner"
      },
      {
+      "img": "dishes/2ab61c43d5.jpg",
       "key": "2ab61c43d5",
       "name": "Zeytinyağlı Lahana Sarma"
      },
@@ -599,6 +602,7 @@
       "name": "Ezogelin Çorba"
      },
      {
+      "img": "dishes/9dc3febf57.jpg",
       "key": "9dc3febf57",
       "name": "I Biber Dolma"
      },
@@ -633,6 +637,7 @@
       "name": "Tavuk Döner"
      },
      {
+      "img": "dishes/2ab61c43d5.jpg",
       "key": "2ab61c43d5",
       "name": "Zeytinyağlı Lahana Sarma"
      },
@@ -677,5 +682,5 @@
   }
  },
  "university": "duzce",
- "updated": "2026-12-06T01:20:03+03:00"
+ "updated": "2026-12-06T14:56:43+03:00"
 }

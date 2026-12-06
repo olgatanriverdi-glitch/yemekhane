@@ -81,7 +81,7 @@
   },
   {
    "city": "Ankara",
-   "firstDay": "2026-12-03",
+   "firstDay": "2026-12-04",
    "hours": {
     "breakfast": {
      "approx": false,
@@ -147,12 +147,12 @@
    "firstDay": "2026-10-22",
    "hours": {
     "dinner": {
-     "approx": true,
-     "t": "17:00–19:00"
+     "approx": false,
+     "t": "17:00–18:30"
     },
     "lunch": {
-     "approx": true,
-     "t": "11:00–14:00"
+     "approx": false,
+     "t": "11:30–14:00"
     }
    },
    "id": "odtu",
@@ -162,7 +162,16 @@
     "lunch"
    ],
    "name": "Orta Doğu Teknik Üniversitesi",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Öğrenci (Öğle Yemeği)",
+     "tl": 50
+    },
+    {
+     "label": "Öğrenci (Akşam Yemeği)",
+     "tl": 50
+    }
+   ],
    "short": "ODTÜ",
    "source": "https://kafeterya.metu.edu.tr/"
   },
@@ -290,7 +299,7 @@
   },
   {
    "city": "İstanbul",
-   "firstDay": "2026-12-03",
+   "firstDay": "2026-12-04",
    "hours": {
     "breakfast": {
      "approx": false,
@@ -320,7 +329,7 @@
   },
   {
    "city": "İstanbul",
-   "firstDay": "2026-12-03",
+   "firstDay": "2026-12-05",
    "hours": {
     "dinner": {
      "approx": false,
@@ -2151,6 +2160,6 @@
    "source": "https://www.istiklal.edu.tr/sksdb/beslenme-ve-kafeterya"
   }
  ],
- "updated": "2026-12-06T01:20:03+03:00",
+ "updated": "2026-12-06T14:56:43+03:00",
  "version": 1
 }

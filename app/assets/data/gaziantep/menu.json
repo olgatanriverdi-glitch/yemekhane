@@ -183,16 +183,16 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 166,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
       "img": "dishes/8a1d66ed2e.jpg",
       "kcal": 266,
       "key": "8a1d66ed2e",
       "name": "Süzme Mercimek Çorbası"
+     },
+     {
+      "img": "dishes/22dd093862.jpg",
+      "kcal": 166,
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
      },
      {
       "kcal": 396,
@@ -567,6 +567,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/07773389f0.jpg",
       "kcal": 293,
       "key": "07773389f0",
       "name": "Yoğurtlu Arpa Şehriye Çorba"
@@ -614,6 +615,7 @@
       "name": "Patatesli Kol Böreği"
      },
      {
+      "img": "dishes/3a9becbc5a.jpg",
       "kcal": 447,
       "key": "3a9becbc5a",
       "name": "Kakaolu Islak Kek"
@@ -683,5 +685,5 @@
   }
  },
  "university": "gaziantep",
- "updated": "2026-12-06T01:20:03+03:00"
+ "updated": "2026-12-06T14:56:43+03:00"
 }
