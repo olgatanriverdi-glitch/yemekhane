@@ -1,59 +1,5 @@
 {
  "days": {
-  "2026-10-22": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "key": "2a4d4dde00",
-      "name": "Tavuk Baget +Garnitür"
-     },
-     {
-      "img": "dishes/5b853e51e0.jpg",
-      "key": "5b853e51e0",
-      "name": "Şehriye Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ]
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/8c4e1b80b1.jpg",
-      "key": "8c4e1b80b1",
-      "name": "Kabak Kalye"
-     },
-     {
-      "img": "dishes/5b853e51e0.jpg",
-      "key": "5b853e51e0",
-      "name": "Şehriye Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
-      "img": "dishes/963385cde3.jpg",
-      "key": "963385cde3",
-      "name": "Acılı Ezme"
-     }
-    ]
-   }
-  },
   "2026-10-23": {
    "lunch": {
     "items": [
@@ -1655,8 +1601,58 @@
      }
     ]
    }
+  },
+  "2026-12-08": {
+   "lunch": {
+    "items": [
+     {
+      "key": "45d738bb6c",
+      "name": "Mahluta Çorba"
+     },
+     {
+      "img": "dishes/5b3a0cf58e.jpg",
+      "key": "5b3a0cf58e",
+      "name": "Tavuk Güveç"
+     },
+     {
+      "img": "dishes/25b07cf14e.jpg",
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "key": "0fbdba785a",
+      "name": "Kereviz Tarator"
+     }
+    ]
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "key": "45d738bb6c",
+      "name": "Mahluta Çorba"
+     },
+     {
+      "key": "99d49ce9f5",
+      "name": "Z.Y Barbunya"
+     },
+     {
+      "img": "dishes/25b07cf14e.jpg",
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "key": "e7c687025c",
+      "name": "Menekşe Salatası"
+     },
+     {
+      "img": "dishes/a9037c1cff.jpg",
+      "key": "a9037c1cff",
+      "name": "Antep Ezme"
+     }
+    ]
+   }
   }
  },
  "university": "ikcu",
- "updated": "2026-12-06T14:56:43+03:00"
+ "updated": "2026-12-07T01:23:31+03:00"
 }

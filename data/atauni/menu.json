@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-10-22": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/41393d3b18.jpg",
-      "key": "41393d3b18",
-      "name": "Kremalı Mantar Çorba"
-     },
-     {
-      "img": "dishes/6bf903ef85.jpg",
-      "key": "6bf903ef85",
-      "name": "Fırında Patates Oturtma"
-     },
-     {
-      "img": "dishes/c1cd803af6.jpg",
-      "key": "c1cd803af6",
-      "name": "Acılı Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ]
-   }
-  },
   "2026-10-23": {
    "lunch": {
     "items": [
@@ -791,8 +765,33 @@
      }
     ]
    }
+  },
+  "2026-12-08": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "img": "dishes/8ab26ad603.jpg",
+      "key": "8ab26ad603",
+      "name": "Etli Ev Mantısı"
+     },
+     {
+      "key": "f22675b051",
+      "name": "Patates Graten"
+     },
+     {
+      "img": "dishes/92485508df.jpg",
+      "key": "92485508df",
+      "name": "Tatlı"
+     }
+    ]
+   }
   }
  },
  "university": "atauni",
- "updated": "2026-12-06T14:56:43+03:00"
+ "updated": "2026-12-07T01:23:31+03:00"
 }

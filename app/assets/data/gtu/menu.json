@@ -1,53 +1,5 @@
 {
  "days": {
-  "2026-10-22": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/5d3038c41b.jpg",
-      "kcal": 192,
-      "key": "5d3038c41b",
-      "name": "Yayla Çorbası"
-     },
-     {
-      "kcal": 398,
-      "key": "022d458336",
-      "name": "Mevsim Türlü"
-     },
-     {
-      "kcal": 388,
-      "key": "c9bf7aa111",
-      "name": "Meyhane Pilavı"
-     },
-     {
-      "kcal": 398,
-      "key": "99f4bc2075",
-      "name": "Cevizli Erişte"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 45,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "kcal": 5,
-      "key": "3ef45fb941",
-      "name": "Karışık Turşu"
-     },
-     {
-      "kcal": 148,
-      "key": "dfb380c71f",
-      "name": "Biber Borani"
-     }
-    ]
-   }
-  },
   "2026-10-23": {
    "lunch": {
     "items": [
@@ -787,5 +739,5 @@
   }
  },
  "university": "gtu",
- "updated": "2026-12-06T14:56:43+03:00"
+ "updated": "2026-12-07T01:23:31+03:00"
 }

@@ -1,55 +1,5 @@
 {
  "days": {
-  "2026-10-22": {
-   "lunch": {
-    "items": [
-     {
-      "key": "b32afab8a3",
-      "name": "Körili Piliç Sote"
-     },
-     {
-      "img": "dishes/943fe1113c.jpg",
-      "key": "943fe1113c",
-      "name": "Erişte"
-     },
-     {
-      "img": "dishes/c96fd73d5f.jpg",
-      "key": "c96fd73d5f",
-      "name": "Salata"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 773
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "key": "1a817ec3d4",
-      "name": "Mantar Sote"
-     },
-     {
-      "img": "dishes/943fe1113c.jpg",
-      "key": "943fe1113c",
-      "name": "Erişte"
-     },
-     {
-      "img": "dishes/c96fd73d5f.jpg",
-      "key": "c96fd73d5f",
-      "name": "Salata"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 773
-   }
-  },
   "2026-10-23": {
    "lunch": {
     "items": [
@@ -1590,5 +1540,5 @@
   }
  },
  "university": "deu",
- "updated": "2026-12-06T14:56:43+03:00"
+ "updated": "2026-12-07T01:23:31+03:00"
 }

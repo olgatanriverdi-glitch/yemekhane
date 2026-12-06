@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-10-22": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/495fb304f2.jpg",
-      "kcal": 272,
-      "key": "495fb304f2",
-      "name": "Şehriye Çorbası"
-     },
-     {
-      "kcal": 285,
-      "key": "f123b95158",
-      "name": "Tavuk Şinitzel"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 149,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 74,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 780
-   }
-  },
   "2026-10-23": {
    "lunch": {
     "items": [
@@ -1057,5 +1027,5 @@
   }
  },
  "university": "kafkas",
- "updated": "2026-12-06T14:56:43+03:00"
+ "updated": "2026-12-07T01:23:31+03:00"
 }

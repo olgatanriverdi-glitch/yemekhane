@@ -119,37 +119,6 @@
     "kcal": 675
    }
   },
-  "2026-12-07": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "kcal": 180,
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "img": "dishes/26886ee087.jpg",
-      "kcal": 544,
-      "key": "26886ee087",
-      "name": "Pilavüstü Tavuk Döner"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 59,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 60,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 843
-   }
-  },
   "2026-12-08": {
    "lunch": {
     "items": [
@@ -689,5 +658,5 @@
   }
  },
  "university": "karatekin",
- "updated": "2026-12-06T14:56:43+03:00"
+ "updated": "2026-12-07T01:23:31+03:00"
 }

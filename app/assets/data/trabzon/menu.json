@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-10-22": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 160,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/88a7fe4a74.jpg",
-      "kcal": 400,
-      "key": "88a7fe4a74",
-      "name": "Kıymalı Mantı"
-     },
-     {
-      "img": "dishes/add3592632.jpg",
-      "kcal": 375,
-      "key": "add3592632",
-      "name": "Karışık Kızartma"
-     },
-     {
-      "kcal": 380,
-      "key": "e5d80eb08a",
-      "name": "Islak Kurabiye"
-     }
-    ],
-    "kcal": 1315
-   }
-  },
   "2026-10-23": {
    "lunch": {
     "items": [
@@ -780,5 +750,5 @@
   }
  },
  "university": "trabzon",
- "updated": "2026-12-06T14:56:43+03:00"
+ "updated": "2026-12-07T01:23:31+03:00"
 }

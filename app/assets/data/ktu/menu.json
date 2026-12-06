@@ -1,43 +1,5 @@
 {
  "days": {
-  "2026-10-22": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/97a7f04327.jpg",
-      "kcal": 171,
-      "key": "97a7f04327",
-      "name": "Piyaz"
-     },
-     {
-      "img": "dishes/694df91308.jpg",
-      "kcal": 347,
-      "key": "694df91308",
-      "name": "İzmir Köfte"
-     },
-     {
-      "kcal": 290,
-      "key": "fd1a7475ad",
-      "name": "Et Haşlama"
-     },
-     {
-      "kcal": 329,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/904e9c87e9.jpg",
-      "key": "904e9c87e9",
-      "name": "Şekerpare"
-     },
-     {
-      "kcal": 186,
-      "key": "dfb380c71f",
-      "name": "Biber Borani"
-     }
-    ]
-   }
-  },
   "2026-10-23": {
    "lunch": {
     "items": [
@@ -1619,5 +1581,5 @@
   }
  },
  "university": "ktu",
- "updated": "2026-12-06T14:56:43+03:00"
+ "updated": "2026-12-07T01:23:31+03:00"
 }

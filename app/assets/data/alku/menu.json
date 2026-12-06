@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-10-22": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 269,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "img": "dishes/0428d021a9.jpg",
-      "kcal": 313,
-      "key": "0428d021a9",
-      "name": "Hamburger"
-     },
-     {
-      "kcal": 200,
-      "key": "2912b07189",
-      "name": "Fırında Patates"
-     },
-     {
-      "kcal": 42,
-      "key": "f8275a5831",
-      "name": "İçecek"
-     }
-    ],
-    "kcal": 824
-   }
-  },
   "2026-10-23": {
    "lunch": {
     "items": [
@@ -857,5 +828,5 @@
   }
  },
  "university": "alku",
- "updated": "2026-12-06T14:56:43+03:00"
+ "updated": "2026-12-07T01:23:31+03:00"
 }

@@ -1,60 +1,5 @@
 {
  "days": {
-  "2026-10-22": {
-   "dinner": {
-    "items": [
-     {
-      "kcal": 176,
-      "key": "80a72ecbad",
-      "name": "Çeşmi Nigar Çorba"
-     },
-     {
-      "img": "dishes/047e4117d8.jpg",
-      "kcal": 357,
-      "key": "047e4117d8",
-      "name": "Kuru Köfte"
-     },
-     {
-      "kcal": 406,
-      "key": "8383bb3fac",
-      "name": "Özbek Pilavı"
-     },
-     {
-      "kcal": 93,
-      "key": "1268937c0d",
-      "name": "Havuç Salata"
-     }
-    ],
-    "kcal": 1032
-   },
-   "lunch": {
-    "items": [
-     {
-      "kcal": 176,
-      "key": "80a72ecbad",
-      "name": "Çeşmi Nigar Çorba"
-     },
-     {
-      "img": "dishes/c785270abd.jpg",
-      "kcal": 403,
-      "key": "c785270abd",
-      "name": "Bodrum Makarna"
-     },
-     {
-      "kcal": 189,
-      "key": "36a84f5e2d",
-      "name": "Zeytinyağlı Tepsi Kabak"
-     },
-     {
-      "img": "dishes/b6bfa358ce.jpg",
-      "kcal": 324,
-      "key": "b6bfa358ce",
-      "name": "Trileçe"
-     }
-    ],
-    "kcal": 1092
-   }
-  },
   "2026-10-23": {
    "dinner": {
     "items": [
@@ -2269,5 +2214,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-06T14:56:43+03:00"
+ "updated": "2026-12-07T01:23:31+03:00"
 }

@@ -1,15 +1,5 @@
 {
  "days": {
-  "2026-10-22": {
-   "lunch": {
-    "items": [],
-    "note": "29 Ekim Cumhuriyet Bayramı"
-   },
-   "vegetarian": {
-    "items": [],
-    "note": "29 Ekim Cumhuriyet Bayramı"
-   }
-  },
   "2026-10-23": {
    "lunch": {
     "items": [
@@ -2514,5 +2504,5 @@
   }
  },
  "university": "pamukkale",
- "updated": "2026-12-06T14:56:43+03:00"
+ "updated": "2026-12-07T01:23:31+03:00"
 }

@@ -1,74 +1,5 @@
 {
  "days": {
-  "2026-10-22": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 195,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "kcal": 345,
-      "key": "d621426267",
-      "name": "Et Kavurma"
-     },
-     {
-      "kcal": 276,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/963385cde3.jpg",
-      "kcal": 65,
-      "key": "963385cde3",
-      "name": "Acılı Ezme"
-     },
-     {
-      "img": "dishes/1087b76fa2.jpg",
-      "kcal": 348,
-      "key": "1087b76fa2",
-      "name": "Revani"
-     }
-    ],
-    "kcal": 1229
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 195,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/6bdddb27f8.jpg",
-      "kcal": 108,
-      "key": "6bdddb27f8",
-      "name": "Etsiz Türlü"
-     },
-     {
-      "kcal": 276,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/963385cde3.jpg",
-      "kcal": 65,
-      "key": "963385cde3",
-      "name": "Acılı Ezme"
-     },
-     {
-      "img": "dishes/1087b76fa2.jpg",
-      "kcal": 348,
-      "key": "1087b76fa2",
-      "name": "Revani"
-     }
-    ],
-    "kcal": 992
-   }
-  },
   "2026-10-23": {
    "lunch": {
     "items": [
@@ -2179,8 +2110,90 @@
     ],
     "kcal": 2265
    }
+  },
+  "2026-12-07": {
+   "lunch": {
+    "items": [
+     {
+      "kcal": 160,
+      "key": "f9e3094533",
+      "name": "Toyga Çorba"
+     },
+     {
+      "kcal": 190,
+      "key": "7bae814a67",
+      "name": "Tavuk Sote"
+     },
+     {
+      "kcal": 270,
+      "key": "fa4decda6a",
+      "name": "Şehriyeli Pirinç Pilavı"
+     },
+     {
+      "kcal": 55,
+      "key": "07d67ed7f0",
+      "name": "Kış Salatası"
+     },
+     {
+      "kcal": 150,
+      "key": "caf400a1e3",
+      "name": "Soğuk Bakalava"
+     },
+     {
+      "kcal": 160,
+      "key": "66d1ecfd48",
+      "name": "Vf-Toyga Çorba"
+     },
+     {
+      "kcal": 160,
+      "key": "231fb64d84",
+      "name": "Vf-Bezelye Yemeği"
+     },
+     {
+      "kcal": 270,
+      "key": "279fd620cb",
+      "name": "Vf-Şehriyeli Pirinç Pilavı"
+     },
+     {
+      "kcal": 55,
+      "key": "bc37f74e12",
+      "name": "Vf-Kış Salatası"
+     },
+     {
+      "kcal": 150,
+      "key": "23d4f3ede8",
+      "name": "Vf-Soğuk Bakalava"
+     },
+     {
+      "kcal": 175,
+      "key": "e0707a2eff",
+      "name": "Gf-Yayla Çorba"
+     },
+     {
+      "kcal": 190,
+      "key": "7672793d9c",
+      "name": "Gf-Tavuk Sote"
+     },
+     {
+      "kcal": 270,
+      "key": "7f6c97a75d",
+      "name": "Gf-Şehriyeli Pirinç Pilavı (Glutensiz)"
+     },
+     {
+      "kcal": 55,
+      "key": "83b7fa24a2",
+      "name": "Gf-Kış Salatası"
+     },
+     {
+      "kcal": 50,
+      "key": "60c8962023",
+      "name": "Gf-Meyve/Mandalina"
+     }
+    ],
+    "kcal": 2360
+   }
   }
  },
  "university": "asbu",
- "updated": "2026-12-06T14:56:43+03:00"
+ "updated": "2026-12-07T01:23:31+03:00"
 }
