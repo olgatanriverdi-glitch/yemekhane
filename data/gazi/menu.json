@@ -247,9 +247,9 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/5d3038c41b.jpg",
-      "key": "5d3038c41b",
-      "name": "Yayla Çorbası"
+      "img": "dishes/81f65ffcd7.jpg",
+      "key": "81f65ffcd7",
+      "name": "Yarma Çorbası"
      },
      {
       "img": "dishes/f71bbead41.jpg",
@@ -271,9 +271,9 @@
    "vegetarian": {
     "items": [
      {
-      "img": "dishes/5d3038c41b.jpg",
-      "key": "5d3038c41b",
-      "name": "Yayla Çorbası"
+      "img": "dishes/81f65ffcd7.jpg",
+      "key": "81f65ffcd7",
+      "name": "Yarma Çorbası"
      },
      {
       "img": "dishes/f59840854b.jpg",
@@ -405,8 +405,8 @@
       "name": "Mevsim Türlü"
      },
      {
-      "key": "fc234c58bc",
-      "name": "Tel Şehriyeli Pirinç Pilavı"
+      "key": "f03644afc2",
+      "name": "Melek Pilavı"
      },
      {
       "key": "42cee4181a",
@@ -427,8 +427,8 @@
       "name": "Etsiz Türlü"
      },
      {
-      "key": "fc234c58bc",
-      "name": "Tel Şehriyeli Pirinç Pilavı"
+      "key": "f03644afc2",
+      "name": "Melek Pilavı"
      },
      {
       "key": "42cee4181a",
@@ -1173,5 +1173,5 @@
   }
  },
  "university": "gazi",
- "updated": "2026-12-07T01:23:31+03:00"
+ "updated": "2026-12-07T16:29:41+03:00"
 }

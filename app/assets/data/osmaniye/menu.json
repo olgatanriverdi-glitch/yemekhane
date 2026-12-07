@@ -143,9 +143,9 @@
       "name": "Bulgur Pilavı"
      },
      {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
+      "img": "dishes/22dd093862.jpg",
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
      },
      {
       "img": "dishes/16b5c22561.jpg",
@@ -160,26 +160,26 @@
    "lunch": {
     "items": [
      {
-      "key": "7beef3c4ec",
-      "name": "Kayseri Köfte"
+      "key": "9be8fa6a5c",
+      "name": "Kış Türlüsü"
      },
      {
-      "img": "dishes/bac7d91091.jpg",
-      "key": "bac7d91091",
-      "name": "Makarna"
+      "img": "dishes/25b07cf14e.jpg",
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
      },
      {
-      "img": "dishes/5d3038c41b.jpg",
-      "key": "5d3038c41b",
-      "name": "Yayla Çorbası"
+      "img": "dishes/4fb733faf2.jpg",
+      "key": "4fb733faf2",
+      "name": "Ezogelin Çorbası"
      },
      {
-      "img": "dishes/c96fd73d5f.jpg",
-      "key": "c96fd73d5f",
-      "name": "Salata"
+      "img": "dishes/3a38c0aebb.jpg",
+      "key": "3a38c0aebb",
+      "name": "Sütlaç"
      }
     ],
-    "kcal": 1030
+    "kcal": 1183
    }
   },
   "2026-12-10": {
@@ -212,26 +212,26 @@
    "lunch": {
     "items": [
      {
-      "key": "9be8fa6a5c",
-      "name": "Kış Türlüsü"
+      "key": "7beef3c4ec",
+      "name": "Kayseri Köfte"
      },
      {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
+      "img": "dishes/bac7d91091.jpg",
+      "key": "bac7d91091",
+      "name": "Makarna"
      },
      {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
+      "img": "dishes/5d3038c41b.jpg",
+      "key": "5d3038c41b",
+      "name": "Yayla Çorbası"
      },
      {
-      "img": "dishes/3a38c0aebb.jpg",
-      "key": "3a38c0aebb",
-      "name": "Sütlaç"
+      "img": "dishes/c96fd73d5f.jpg",
+      "key": "c96fd73d5f",
+      "name": "Salata"
      }
     ],
-    "kcal": 1183
+    "kcal": 1030
    }
   },
   "2026-12-14": {
@@ -602,5 +602,5 @@
   }
  },
  "university": "osmaniye",
- "updated": "2026-12-07T01:23:31+03:00"
+ "updated": "2026-12-07T16:29:41+03:00"
 }

@@ -189,15 +189,14 @@
       "name": "Süzme Mercimek Çorbası"
      },
      {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 166,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
       "kcal": 396,
       "key": "f9c1c8425f",
       "name": "Saçma Tava"
+     },
+     {
+      "kcal": 400,
+      "key": "fa4decda6a",
+      "name": "Şehriyeli Pirinç Pilavı"
      },
      {
       "img": "dishes/a24579c282.jpg",
@@ -206,7 +205,7 @@
       "name": "Meyve (Mandalina)"
      }
     ],
-    "kcal": 920
+    "kcal": 1154
    }
   },
   "2026-12-10": {
@@ -685,5 +684,5 @@
   }
  },
  "university": "gaziantep",
- "updated": "2026-12-07T01:23:31+03:00"
+ "updated": "2026-12-07T16:29:41+03:00"
 }

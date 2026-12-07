@@ -248,10 +248,9 @@
       "name": "Domates Çorba"
      },
      {
-      "img": "dishes/0e0e520868.jpg",
       "kcal": 200,
-      "key": "0e0e520868",
-      "name": "Hünkar Beğendi"
+      "key": "153994bca2",
+      "name": "Et Sote"
      },
      {
       "img": "dishes/25b07cf14e.jpg",
@@ -771,5 +770,5 @@
   }
  },
  "university": "bilecik",
- "updated": "2026-12-07T01:23:31+03:00"
+ "updated": "2026-12-07T16:29:41+03:00"
 }

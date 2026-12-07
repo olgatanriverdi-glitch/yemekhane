@@ -137,13 +137,12 @@
       "name": "Cacık"
      },
      {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 100,
-      "key": "ed17271d58",
-      "name": "Meyve"
+      "kcal": 76,
+      "key": "156094a7eb",
+      "name": "Kış Salata"
      }
     ],
-    "kcal": 789
+    "kcal": 765
    }
   },
   "2026-12-08": {
@@ -186,9 +185,8 @@
       "name": "Ezogelin Çorbası"
      },
      {
-      "kcal": 367,
-      "key": "0ee2a0b8b7",
-      "name": "Salçalı Köfte"
+      "key": "aea7ea71cd",
+      "name": "Rosto Köfte"
      },
      {
       "img": "dishes/18ccb4d264.jpg",
@@ -197,13 +195,11 @@
       "name": "Soslu Makarna"
      },
      {
-      "img": "dishes/cfca59afeb.jpg",
-      "kcal": 190,
-      "key": "cfca59afeb",
-      "name": "Puding"
+      "kcal": 76,
+      "key": "156094a7eb",
+      "name": "Kış Salata"
      }
-    ],
-    "kcal": 1039
+    ]
    }
   },
   "2026-12-10": {
@@ -689,5 +685,5 @@
   }
  },
  "university": "neu",
- "updated": "2026-12-07T01:23:31+03:00"
+ "updated": "2026-12-07T16:29:41+03:00"
 }

@@ -935,6 +935,7 @@
       "name": "Bulgur Pilavı"
      },
      {
+      "img": "dishes/4265561a13.jpg",
       "key": "4265561a13",
       "name": "Mevsim Salata Ayran"
      }
@@ -958,6 +959,7 @@
       "name": "Bulgur Pilavı"
      },
      {
+      "img": "dishes/4265561a13.jpg",
       "key": "4265561a13",
       "name": "Mevsim Salata Ayran"
      }
@@ -1032,8 +1034,104 @@
      }
     ]
    }
+  },
+  "2026-12-07": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/cf51175f35.jpg",
+      "key": "cf51175f35",
+      "name": "Tutmaç Çorba"
+     },
+     {
+      "key": "2a740eccb4",
+      "name": "Usta Usulü Tavuk Döner"
+     },
+     {
+      "img": "dishes/0c702e3ee6.jpg",
+      "key": "0c702e3ee6",
+      "name": "Nohutlu Pilav"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ]
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/cf51175f35.jpg",
+      "key": "cf51175f35",
+      "name": "Tutmaç Çorba"
+     },
+     {
+      "img": "dishes/b933cbd8aa.jpg",
+      "key": "b933cbd8aa",
+      "name": "Zeytinyağlı Bezelye"
+     },
+     {
+      "img": "dishes/0c702e3ee6.jpg",
+      "key": "0c702e3ee6",
+      "name": "Nohutlu Pilav"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ]
+   }
+  },
+  "2026-12-08": {
+   "lunch": {
+    "items": [
+     {
+      "key": "ec9cd882ff",
+      "name": "Süleymaniye Çorba"
+     },
+     {
+      "key": "4640562a6a",
+      "name": "Fırında Kıymalı Patates"
+     },
+     {
+      "img": "dishes/bac7d91091.jpg",
+      "key": "bac7d91091",
+      "name": "Makarna"
+     },
+     {
+      "img": "dishes/3b140d6d1c.jpg",
+      "key": "3b140d6d1c",
+      "name": "Tulumba Tatlısı"
+     }
+    ]
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "key": "ec9cd882ff",
+      "name": "Süleymaniye Çorba"
+     },
+     {
+      "img": "dishes/2cb78fe7b6.jpg",
+      "key": "2cb78fe7b6",
+      "name": "Patates Yemeği"
+     },
+     {
+      "img": "dishes/bac7d91091.jpg",
+      "key": "bac7d91091",
+      "name": "Makarna"
+     },
+     {
+      "img": "dishes/3b140d6d1c.jpg",
+      "key": "3b140d6d1c",
+      "name": "Tulumba Tatlısı"
+     }
+    ]
+   }
   }
  },
  "university": "nku",
- "updated": "2026-12-05T14:59:42+03:00"
+ "updated": "2026-12-07T16:29:41+03:00"
 }

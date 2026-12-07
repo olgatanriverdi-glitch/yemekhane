@@ -167,10 +167,9 @@
       "name": "Garnitürlü Tavuk Baget"
      },
      {
-      "img": "dishes/c0403431e1.jpg",
       "kcal": 332,
-      "key": "c0403431e1",
-      "name": "Arpa Şehriye Pilavı"
+      "key": "ab367d3fd1",
+      "name": "Tereyağlı Erişte"
      },
      {
       "kcal": 287,
@@ -692,5 +691,5 @@
   }
  },
  "university": "aksaray",
- "updated": "2026-12-07T01:23:31+03:00"
+ "updated": "2026-12-07T16:29:41+03:00"
 }

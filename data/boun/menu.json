@@ -587,8 +587,9 @@
       "name": "Limonata"
      },
      {
-      "key": "585449291c",
-      "name": "Şefin Pasta"
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
      }
     ]
    }
@@ -662,9 +663,8 @@
       "name": "Mısırlı Yeşil Salata"
      },
      {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
+      "key": "585449291c",
+      "name": "Şefin Pasta"
      }
     ]
    }
@@ -2241,5 +2241,5 @@
   }
  },
  "university": "boun",
- "updated": "2026-12-07T01:23:31+03:00"
+ "updated": "2026-12-07T16:29:41+03:00"
 }

@@ -1298,6 +1298,7 @@
       "name": "Yoğurt"
      },
      {
+      "kcal": 85,
       "key": "c328a5fb68",
       "name": "Kırmızı Pancar Salata"
      }
@@ -1519,10 +1520,10 @@
       "name": "İzmir Köfte"
      },
      {
-      "img": "dishes/a7d41763e4.jpg",
+      "img": "dishes/bac7d91091.jpg",
       "kcal": 300,
-      "key": "a7d41763e4",
-      "name": "Zerdeçallı Makarna"
+      "key": "bac7d91091",
+      "name": "Makarna"
      },
      {
       "img": "dishes/99a67d4042.jpg",
@@ -1581,5 +1582,5 @@
   }
  },
  "university": "ktu",
- "updated": "2026-12-07T01:23:31+03:00"
+ "updated": "2026-12-07T16:29:41+03:00"
 }

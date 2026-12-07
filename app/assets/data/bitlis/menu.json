@@ -539,8 +539,125 @@
      }
     ]
    }
+  },
+  "2026-12-07": {
+   "lunch": {
+    "items": [
+     {
+      "key": "684652805c",
+      "name": "Ispanak Çorbası"
+     },
+     {
+      "key": "362f634a6d",
+      "name": "Tavuk Pirzola/Kuru Fasulye/Fırın Köfte"
+     },
+     {
+      "key": "7e5c297aa9",
+      "name": "Şehriyeli Pirinç/Salçalı Makarna"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     }
+    ]
+   }
+  },
+  "2026-12-08": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/ba380b9a95.jpg",
+      "key": "ba380b9a95",
+      "name": "Sebze Çorbası"
+     },
+     {
+      "key": "adcd2a20e8",
+      "name": "Kremalı Tavuk /Güveç/Patates Oturtma"
+     },
+     {
+      "key": "14e7332567",
+      "name": "Salçalı Bulgur Pilavı/Nohutlu Pilav"
+     },
+     {
+      "key": "508976ab70",
+      "name": "Ayran Aşı"
+     }
+    ]
+   }
+  },
+  "2026-12-09": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "key": "001f2b0e73",
+      "name": "Tavuk Döner/Rosto Köfte/Tas Kebap"
+     },
+     {
+      "key": "1dcacbe2a0",
+      "name": "Sade Bulgur/Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/99a67d4042.jpg",
+      "key": "99a67d4042",
+      "name": "Mevsim Salata"
+     }
+    ]
+   }
+  },
+  "2026-12-10": {
+   "lunch": {
+    "items": [
+     {
+      "key": "646360f3fe",
+      "name": "Tavuk Suyu Çorbası"
+     },
+     {
+      "key": "c4f3f4155b",
+      "name": "Fırın Tavuk/Orman Kebap/Biber Dolması"
+     },
+     {
+      "key": "9d14de5ee7",
+      "name": "Makarna/Garnitürlü Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ]
+   }
+  },
+  "2026-12-11": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/8a1d66ed2e.jpg",
+      "key": "8a1d66ed2e",
+      "name": "Süzme Mercimek Çorbası"
+     },
+     {
+      "key": "71586ace8f",
+      "name": "Fırın Kanat/İzmir Köfte/Mantı"
+     },
+     {
+      "key": "f193762c16",
+      "name": "Şehriyeli Pirinç/Salçalı Bulgur"
+     },
+     {
+      "img": "dishes/1f6a358896.jpg",
+      "key": "1f6a358896",
+      "name": "Kadayıf"
+     }
+    ]
+   }
   }
  },
  "university": "bitlis",
- "updated": "2026-12-04T20:59:58+03:00"
+ "updated": "2026-12-07T16:29:41+03:00"
 }

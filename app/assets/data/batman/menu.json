@@ -773,6 +773,35 @@
    "lunch": {
     "items": [
      {
+      "kcal": 340,
+      "key": "53d4c88ef2",
+      "name": "Buhara Tavuk/Balık"
+     },
+     {
+      "kcal": 360,
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/e47540f7f5.jpg",
+      "kcal": 160,
+      "key": "e47540f7f5",
+      "name": "Domates Çorbası"
+     },
+     {
+      "img": "dishes/44abc36c0c.jpg",
+      "kcal": 240,
+      "key": "44abc36c0c",
+      "name": "İrmik Helvası"
+     }
+    ],
+    "kcal": 1100
+   }
+  },
+  "2026-12-09": {
+   "lunch": {
+    "items": [
+     {
       "kcal": 390,
       "key": "a3fe107a73",
       "name": "Et Tandır"
@@ -797,35 +826,6 @@
      }
     ],
     "kcal": 900
-   }
-  },
-  "2026-12-09": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 340,
-      "key": "53d4c88ef2",
-      "name": "Buhara Tavuk/Balık"
-     },
-     {
-      "kcal": 360,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/e47540f7f5.jpg",
-      "kcal": 160,
-      "key": "e47540f7f5",
-      "name": "Domates Çorbası"
-     },
-     {
-      "img": "dishes/44abc36c0c.jpg",
-      "kcal": 240,
-      "key": "44abc36c0c",
-      "name": "İrmik Helvası"
-     }
-    ],
-    "kcal": 1100
    }
   },
   "2026-12-10": {
@@ -891,5 +891,5 @@
   }
  },
  "university": "batman",
- "updated": "2026-12-07T01:23:31+03:00"
+ "updated": "2026-12-07T16:29:41+03:00"
 }

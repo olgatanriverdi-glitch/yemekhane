@@ -1,114 +1,5 @@
 {
  "days": {
-  "2026-12-04": {
-   "breakfast": {
-    "items": [
-     {
-      "img": "dishes/22605468a2.jpg",
-      "key": "22605468a2",
-      "name": "Çay"
-     },
-     {
-      "key": "f7b84ad85a",
-      "name": "Meyve Suyu"
-     },
-     {
-      "img": "dishes/bff26db9ff.jpg",
-      "key": "bff26db9ff",
-      "name": "Süt"
-     },
-     {
-      "img": "dishes/f2752c06ec.jpg",
-      "key": "f2752c06ec",
-      "name": "Tahin Helvası"
-     },
-     {
-      "img": "dishes/e1d2dc967c.jpg",
-      "key": "e1d2dc967c",
-      "name": "Dil Peyniri"
-     },
-     {
-      "img": "dishes/58cbab5fdc.jpg",
-      "key": "58cbab5fdc",
-      "name": "Açma"
-     },
-     {
-      "img": "dishes/18ae4dd1e3.jpg",
-      "key": "18ae4dd1e3",
-      "name": "Salam"
-     }
-    ]
-   },
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/64ee8e0b3b.jpg",
-      "key": "64ee8e0b3b",
-      "name": "Düğün Çorbası"
-     },
-     {
-      "img": "dishes/b6cacec026.jpg",
-      "key": "b6cacec026",
-      "name": "Etsiz Nohut"
-     },
-     {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/64ee8e0b3b.jpg",
-      "key": "64ee8e0b3b",
-      "name": "Düğün Çorbası"
-     },
-     {
-      "img": "dishes/b6cacec026.jpg",
-      "key": "b6cacec026",
-      "name": "Etsiz Nohut"
-     },
-     {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     }
-    ]
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/01a20b5370.jpg",
-      "key": "01a20b5370",
-      "name": "Patates Ezme Çorba"
-     },
-     {
-      "img": "dishes/b6cacec026.jpg",
-      "key": "b6cacec026",
-      "name": "Etsiz Nohut"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "key": "3ddbc111d2",
-      "name": "Limonata"
-     }
-    ]
-   }
-  },
   "2026-12-07": {
    "breakfast": {
     "items": [
@@ -136,6 +27,7 @@
       "name": "Beyaz Peynir"
      },
      {
+      "img": "dishes/71fd7ec1f8.jpg",
       "key": "71fd7ec1f8",
       "name": "Pastırmalı Paçanga Böreği"
      },
@@ -2145,5 +2037,5 @@
   }
  },
  "university": "iu",
- "updated": "2026-12-07T01:23:31+03:00"
+ "updated": "2026-12-07T16:29:41+03:00"
 }

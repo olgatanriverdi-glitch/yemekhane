@@ -728,10 +728,9 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/d0ee7d01d0.jpg",
-      "kcal": 310,
-      "key": "d0ee7d01d0",
-      "name": "Sebzeli Fırın Tavuk"
+      "kcal": 270,
+      "key": "743f549655",
+      "name": "Tavuk Izgara"
      },
      {
       "img": "dishes/0b9e39c61a.jpg",
@@ -752,7 +751,7 @@
       "name": "Revani"
      }
     ],
-    "kcal": 1315
+    "kcal": 1275
    }
   },
   "2026-12-09": {
@@ -845,5 +844,5 @@
   }
  },
  "university": "inonu",
- "updated": "2026-12-07T01:23:31+03:00"
+ "updated": "2026-12-07T16:29:41+03:00"
 }
