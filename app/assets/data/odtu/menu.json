@@ -1,59 +1,5 @@
 {
  "days": {
-  "2026-10-23": {
-   "dinner": {
-    "items": [
-     {
-      "kcal": 157,
-      "key": "40040c9ddf",
-      "name": "Albiber Çorba"
-     },
-     {
-      "kcal": 570,
-      "key": "37f6f092c0",
-      "name": "Talaş Kebabı"
-     },
-     {
-      "kcal": 115,
-      "key": "770b6aada5",
-      "name": "Yoğurtlu Sebze Salatası"
-     },
-     {
-      "kcal": 242,
-      "key": "c836feafa3",
-      "name": "Çilekli Puding"
-     }
-    ],
-    "kcal": 1084
-   },
-   "lunch": {
-    "items": [
-     {
-      "kcal": 157,
-      "key": "40040c9ddf",
-      "name": "Albiber Çorba"
-     },
-     {
-      "kcal": 426,
-      "key": "6d45191ead",
-      "name": "Akdeniz Usulü Fırın Piliç"
-     },
-     {
-      "img": "dishes/246525a1c0.jpg",
-      "kcal": 367,
-      "key": "246525a1c0",
-      "name": "Şehriyeli Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 116,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1066
-   }
-  },
   "2026-10-24": {
    "dinner": {
     "items": [
@@ -2214,5 +2160,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-07T16:29:41+03:00"
+ "updated": "2026-12-08T07:25:31+03:00"
 }

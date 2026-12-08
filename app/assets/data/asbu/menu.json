@@ -1,77 +1,5 @@
 {
  "days": {
-  "2026-10-23": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/03b9040496.jpg",
-      "kcal": 139,
-      "key": "03b9040496",
-      "name": "Mantar Çorba"
-     },
-     {
-      "img": "dishes/694df91308.jpg",
-      "kcal": 302,
-      "key": "694df91308",
-      "name": "İzmir Köfte"
-     },
-     {
-      "img": "dishes/b81f8dd2b7.jpg",
-      "kcal": 242,
-      "key": "b81f8dd2b7",
-      "name": "Nohutlu Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 55,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/7b93d969b6.jpg",
-      "kcal": 152,
-      "key": "7b93d969b6",
-      "name": "Tarator"
-     }
-    ],
-    "kcal": 890
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/03b9040496.jpg",
-      "kcal": 139,
-      "key": "03b9040496",
-      "name": "Mantar Çorba"
-     },
-     {
-      "img": "dishes/2cb78fe7b6.jpg",
-      "kcal": 110,
-      "key": "2cb78fe7b6",
-      "name": "Patates Yemeği"
-     },
-     {
-      "img": "dishes/b81f8dd2b7.jpg",
-      "kcal": 242,
-      "key": "b81f8dd2b7",
-      "name": "Nohutlu Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 55,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/7b93d969b6.jpg",
-      "kcal": 152,
-      "key": "7b93d969b6",
-      "name": "Tarator"
-     }
-    ],
-    "kcal": 698
-   }
-  },
   "2026-10-26": {
    "lunch": {
     "items": [
@@ -2192,8 +2120,96 @@
     ],
     "kcal": 2360
    }
+  },
+  "2026-12-08": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/5faf1b0081.jpg",
+      "kcal": 130,
+      "key": "5faf1b0081",
+      "name": "Kırmızı Mercimek Çorba"
+     },
+     {
+      "img": "dishes/93d1fee771.jpg",
+      "kcal": 230,
+      "key": "93d1fee771",
+      "name": "Somon"
+     },
+     {
+      "kcal": 85,
+      "key": "dc17559ef7",
+      "name": "Patatesli Börek"
+     },
+     {
+      "img": "dishes/99a67d4042.jpg",
+      "kcal": 55,
+      "key": "99a67d4042",
+      "name": "Mevsim Salata"
+     },
+     {
+      "img": "dishes/244e9e2e55.jpg",
+      "kcal": 424,
+      "key": "244e9e2e55",
+      "name": "Tahin Helva"
+     },
+     {
+      "img": "dishes/e1a18313f7.jpg",
+      "kcal": 130,
+      "key": "e1a18313f7",
+      "name": "Vf-Kırmızı Mercimek Çorba"
+     },
+     {
+      "kcal": 150,
+      "key": "ec830df1ac",
+      "name": "Vf-Barbunya Yemeği"
+     },
+     {
+      "kcal": 85,
+      "key": "b93eafdf12",
+      "name": "Vf-Patatesli Börek"
+     },
+     {
+      "kcal": 55,
+      "key": "3f9df2f370",
+      "name": "Vf-Mevsim Salata"
+     },
+     {
+      "kcal": 424,
+      "key": "e3f23ed092",
+      "name": "Vf-Tahin Helva"
+     },
+     {
+      "img": "dishes/1111aaaae8.jpg",
+      "kcal": 130,
+      "key": "1111aaaae8",
+      "name": "Gf-Kırmızı Mercimek Çorba"
+     },
+     {
+      "kcal": 100,
+      "key": "ebc788632f",
+      "name": "Gf-Somon"
+     },
+     {
+      "kcal": 150,
+      "key": "09fb36f821",
+      "name": "Gf-Barbunya Yemeği"
+     },
+     {
+      "kcal": 55,
+      "key": "f869e9df2d",
+      "name": "Gf-Mevsim Salata"
+     },
+     {
+      "kcal": 424,
+      "key": "e43f658eed",
+      "name": "Gf-Tahin Helva"
+     }
+    ],
+    "kcal": 2627
+   }
   }
  },
  "university": "asbu",
- "updated": "2026-12-07T16:29:41+03:00"
+ "updated": "2026-12-08T07:25:31+03:00"
 }

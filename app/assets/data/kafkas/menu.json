@@ -1,33 +1,5 @@
 {
  "days": {
-  "2026-10-23": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 145,
-      "key": "c76c2455e6",
-      "name": "Köy Çorbası"
-     },
-     {
-      "kcal": 339,
-      "key": "d9e4affd21",
-      "name": "Püreli Dana Rosto"
-     },
-     {
-      "kcal": 280,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/ba50d196d7.jpg",
-      "kcal": 252,
-      "key": "ba50d196d7",
-      "name": "Kemalpaşa Tatlısı"
-     }
-    ],
-    "kcal": 1016
-   }
-  },
   "2026-10-26": {
    "lunch": {
     "items": [
@@ -1027,5 +999,5 @@
   }
  },
  "university": "kafkas",
- "updated": "2026-12-07T16:29:41+03:00"
+ "updated": "2026-12-08T07:25:31+03:00"
 }

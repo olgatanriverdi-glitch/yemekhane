@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-10-23": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/e3fefbc26e.jpg",
-      "key": "e3fefbc26e",
-      "name": "Tavuksuyu Çorba"
-     },
-     {
-      "key": "1dadf28462",
-      "name": "İslim Köfte"
-     },
-     {
-      "key": "95c20a9481",
-      "name": "Cevizli Erişte Pilavı"
-     },
-     {
-      "img": "dishes/ed47fcacda.jpg",
-      "key": "ed47fcacda",
-      "name": "Pembe Sultan"
-     }
-    ]
-   }
-  },
   "2026-10-26": {
    "lunch": {
     "items": [
@@ -571,5 +547,5 @@
   }
  },
  "university": "omu",
- "updated": "2026-12-07T16:29:41+03:00"
+ "updated": "2026-12-08T07:25:31+03:00"
 }

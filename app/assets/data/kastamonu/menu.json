@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-12-07": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 185,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/890b8e3990.jpg",
-      "kcal": 246,
-      "key": "890b8e3990",
-      "name": "Etli Nohut"
-     },
-     {
-      "kcal": 263,
-      "key": "f8f083a95b",
-      "name": "Şehriyeli Pirinç P"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 55,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ],
-    "kcal": 749
-   }
-  },
   "2026-12-08": {
    "lunch": {
     "items": [
@@ -552,5 +522,5 @@
   }
  },
  "university": "kastamonu",
- "updated": "2026-12-07T16:29:41+03:00"
+ "updated": "2026-12-08T07:25:31+03:00"
 }

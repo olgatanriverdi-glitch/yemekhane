@@ -189,8 +189,133 @@
     ],
     "kcal": 955
    }
+  },
+  "2026-12-10": {
+   "lunch": {
+    "items": [
+     {
+      "kcal": 110,
+      "key": "684652805c",
+      "name": "Ispanak Çorbası"
+     },
+     {
+      "img": "dishes/85b7944a41.jpg",
+      "kcal": 295,
+      "key": "85b7944a41",
+      "name": "Tas Kebabı"
+     },
+     {
+      "img": "dishes/ddb22547b2.jpg",
+      "kcal": 340,
+      "key": "ddb22547b2",
+      "name": "İzmir Köfte (Alternatif)"
+     },
+     {
+      "img": "dishes/ac109bce12.jpg",
+      "kcal": 270,
+      "key": "ac109bce12",
+      "name": "Erişte Makarna"
+     },
+     {
+      "img": "dishes/5b7bbc3ecc.jpg",
+      "kcal": 96,
+      "key": "5b7bbc3ecc",
+      "name": "Portakal"
+     }
+    ],
+    "kcal": 771
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "kcal": 100,
+      "key": "684652805c",
+      "name": "Ispanak Çorbası"
+     },
+     {
+      "kcal": 190,
+      "key": "1a817ec3d4",
+      "name": "Mantar Sote"
+     },
+     {
+      "img": "dishes/ac109bce12.jpg",
+      "kcal": 270,
+      "key": "ac109bce12",
+      "name": "Erişte Makarna"
+     },
+     {
+      "img": "dishes/5b7bbc3ecc.jpg",
+      "kcal": 96,
+      "key": "5b7bbc3ecc",
+      "name": "Portakal"
+     }
+    ],
+    "kcal": 656
+   }
+  },
+  "2026-12-11": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/e47540f7f5.jpg",
+      "kcal": 100,
+      "key": "e47540f7f5",
+      "name": "Domates Çorbası"
+     },
+     {
+      "kcal": 345,
+      "key": "09c7f151b5",
+      "name": "Kıymalı Patates Musakka"
+     },
+     {
+      "kcal": 230,
+      "key": "3a870062b2",
+      "name": "Tavuklu Sebze Yemeği (Alternatif)"
+     },
+     {
+      "kcal": 287,
+      "key": "fef6adada3",
+      "name": "Nohutlu Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/faa2e9e4f2.jpg",
+      "kcal": 230,
+      "key": "faa2e9e4f2",
+      "name": "Supangle"
+     }
+    ],
+    "kcal": 962
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/e47540f7f5.jpg",
+      "kcal": 100,
+      "key": "e47540f7f5",
+      "name": "Domates Çorbası"
+     },
+     {
+      "img": "dishes/32b33057f9.jpg",
+      "kcal": 325,
+      "key": "32b33057f9",
+      "name": "Patates Musakka"
+     },
+     {
+      "kcal": 287,
+      "key": "fef6adada3",
+      "name": "Nohutlu Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/faa2e9e4f2.jpg",
+      "kcal": 230,
+      "key": "faa2e9e4f2",
+      "name": "Supangle"
+     }
+    ],
+    "kcal": 942
+   }
   }
  },
  "university": "marmara",
- "updated": "2026-12-07T16:29:41+03:00"
+ "updated": "2026-12-08T07:25:31+03:00"
 }

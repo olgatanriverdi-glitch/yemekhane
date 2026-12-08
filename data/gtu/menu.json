@@ -1,50 +1,5 @@
 {
  "days": {
-  "2026-10-23": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 311,
-      "key": "ab4e88d156",
-      "name": "Çeneçarpan Çorbası"
-     },
-     {
-      "img": "dishes/bfbaa36483.jpg",
-      "kcal": 351,
-      "key": "bfbaa36483",
-      "name": "Dana Tandır"
-     },
-     {
-      "img": "dishes/6f6a72d790.jpg",
-      "kcal": 380,
-      "key": "6f6a72d790",
-      "name": "Keşkek"
-     },
-     {
-      "kcal": 404,
-      "key": "3384e3f5c5",
-      "name": "Haşhaşlı Revani"
-     },
-     {
-      "img": "dishes/063b562724.jpg",
-      "kcal": 206,
-      "key": "063b562724",
-      "name": "Zeytinyağlı Enginar"
-     },
-     {
-      "kcal": 160,
-      "key": "5ddb2217b3",
-      "name": "Galli Patlıcan"
-     },
-     {
-      "kcal": 11,
-      "key": "8b63ed2f01",
-      "name": "Börülce Tarator"
-     }
-    ],
-    "kcal": 1823
-   }
-  },
   "2026-10-26": {
    "lunch": {
     "items": [
@@ -739,5 +694,5 @@
   }
  },
  "university": "gtu",
- "updated": "2026-12-07T16:29:41+03:00"
+ "updated": "2026-12-08T07:25:31+03:00"
 }

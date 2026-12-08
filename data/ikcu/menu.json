@@ -1,58 +1,5 @@
 {
  "days": {
-  "2026-10-23": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/aa33e149cf.jpg",
-      "key": "aa33e149cf",
-      "name": "Yoğurt Çorba"
-     },
-     {
-      "key": "2a387a1d28",
-      "name": "Bahçevan Kebabı"
-     },
-     {
-      "img": "dishes/943fe1113c.jpg",
-      "key": "943fe1113c",
-      "name": "Erişte"
-     },
-     {
-      "img": "dishes/ba50d196d7.jpg",
-      "key": "ba50d196d7",
-      "name": "Kemalpaşa Tatlısı"
-     }
-    ]
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/aa33e149cf.jpg",
-      "key": "aa33e149cf",
-      "name": "Yoğurt Çorba"
-     },
-     {
-      "key": "543929f646",
-      "name": "Zeytinyağlı Ispanak"
-     },
-     {
-      "img": "dishes/943fe1113c.jpg",
-      "key": "943fe1113c",
-      "name": "Erişte"
-     },
-     {
-      "img": "dishes/ba50d196d7.jpg",
-      "key": "ba50d196d7",
-      "name": "Kemalpaşa Tatlısı"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     }
-    ]
-   }
-  },
   "2026-10-26": {
    "lunch": {
     "items": [
@@ -575,6 +522,7 @@
       "name": "Bal Kabağı Çorba"
      },
      {
+      "img": "dishes/d1006aaca3.jpg",
       "key": "d1006aaca3",
       "name": "Tavuk Baget + Patates"
      },
@@ -1651,8 +1599,60 @@
      }
     ]
    }
+  },
+  "2026-12-09": {
+   "lunch": {
+    "items": [
+     {
+      "key": "ac621a8f1e",
+      "name": "Şafak Çorba"
+     },
+     {
+      "key": "bf78266850",
+      "name": "Köfte Ekmek (Marul"
+     },
+     {
+      "key": "50bef3cc71",
+      "name": "Domates İçinde)"
+     },
+     {
+      "img": "dishes/97a7f04327.jpg",
+      "key": "97a7f04327",
+      "name": "Piyaz"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ]
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "key": "ac621a8f1e",
+      "name": "Şafak Çorba"
+     },
+     {
+      "key": "18a194675e",
+      "name": "Z.Y Kereviz"
+     },
+     {
+      "key": "f0e3197b69",
+      "name": "Patates Topları"
+     },
+     {
+      "key": "cb61d53a4b",
+      "name": "Pancarlı Kısır"
+     },
+     {
+      "key": "1e7291143d",
+      "name": "Beyaz Lahana Salatası"
+     }
+    ]
+   }
   }
  },
  "university": "ikcu",
- "updated": "2026-12-07T16:29:41+03:00"
+ "updated": "2026-12-08T07:25:31+03:00"
 }

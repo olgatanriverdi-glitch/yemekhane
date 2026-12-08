@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-10-23": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 188,
-      "key": "ee75ab01ff",
-      "name": "Köylü Çorbası"
-     },
-     {
-      "kcal": 326,
-      "key": "b52e6853c1",
-      "name": "Kremalı Sebzeli Tavuk"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 265,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 75,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 854
-   }
-  },
   "2026-10-26": {
    "lunch": {
     "items": [
@@ -974,5 +945,5 @@
   }
  },
  "university": "alku",
- "updated": "2026-12-07T16:29:41+03:00"
+ "updated": "2026-12-08T07:25:31+03:00"
 }

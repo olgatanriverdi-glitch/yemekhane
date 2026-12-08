@@ -119,33 +119,33 @@
     "kcal": 840
    }
   },
-  "2026-12-08": {
+  "2026-12-07": {
    "lunch": {
     "items": [
      {
+      "img": "dishes/0db619554a.jpg",
       "kcal": 90,
-      "key": "dde31e726d",
-      "name": "Şefin Çorbası (Etli)"
+      "key": "0db619554a",
+      "name": "Brokoli Çorbası"
      },
      {
-      "kcal": 150,
-      "key": "74f4a718db",
-      "name": "Zeytinyağlı Güveç"
+      "kcal": 300,
+      "key": "f44647b98b",
+      "name": "Tavuk Tandır"
      },
      {
-      "img": "dishes/86493234ae.jpg",
-      "kcal": 244,
-      "key": "86493234ae",
-      "name": "Mercimekli Bulgur Pilavı"
+      "kcal": 360,
+      "key": "fef6adada3",
+      "name": "Nohutlu Pirinç Pilavı"
      },
      {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 100,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
+      "img": "dishes/16f3b1855e.jpg",
+      "kcal": 280,
+      "key": "16f3b1855e",
+      "name": "Lokma Tatlısı"
      }
     ],
-    "kcal": 584
+    "kcal": 1030
    }
   },
   "2026-12-09": {
@@ -358,5 +358,5 @@
   }
  },
  "university": "mku",
- "updated": "2026-12-07T16:29:41+03:00"
+ "updated": "2026-12-08T07:25:31+03:00"
 }

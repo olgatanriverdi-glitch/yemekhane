@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-10-23": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 145,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "kcal": 510,
-      "key": "7bae814a67",
-      "name": "Tavuk Sote"
-     },
-     {
-      "kcal": 230,
-      "key": "229ee8d776",
-      "name": "Ahi Pilavı"
-     },
-     {
-      "img": "dishes/3a38c0aebb.jpg",
-      "kcal": 225,
-      "key": "3a38c0aebb",
-      "name": "Sütlaç"
-     }
-    ],
-    "kcal": 1110
-   }
-  },
   "2026-10-26": {
    "lunch": {
     "items": [
@@ -1019,5 +990,5 @@
   }
  },
  "university": "ahievran",
- "updated": "2026-12-07T16:29:41+03:00"
+ "updated": "2026-12-08T07:25:31+03:00"
 }
