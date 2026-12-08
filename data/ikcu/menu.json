@@ -1651,8 +1651,69 @@
      }
     ]
    }
+  },
+  "2026-12-10": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/22dd093862.jpg",
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "img": "dishes/90051bb3f2.jpg",
+      "key": "90051bb3f2",
+      "name": "Fırın Tavuk Pirzola"
+     },
+     {
+      "key": "e67fe14bc5",
+      "name": "Ayva Dilim Patates"
+     },
+     {
+      "img": "dishes/2911af800f.jpg",
+      "key": "2911af800f",
+      "name": "Kremalı Makarna"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ]
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/22dd093862.jpg",
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "img": "dishes/17e63aefd6.jpg",
+      "key": "17e63aefd6",
+      "name": "Sebzeli Güveç"
+     },
+     {
+      "img": "dishes/2911af800f.jpg",
+      "key": "2911af800f",
+      "name": "Kremalı Makarna"
+     },
+     {
+      "key": "d130afe806",
+      "name": "Mevsim Meyvesi"
+     },
+     {
+      "key": "6c6d84f0bc",
+      "name": "Havuç"
+     },
+     {
+      "key": "92d8a6cea4",
+      "name": "Marul Salata"
+     }
+    ]
+   }
   }
  },
  "university": "ikcu",
- "updated": "2026-12-08T07:25:31+03:00"
+ "updated": "2026-12-09T00:24:38+03:00"
 }

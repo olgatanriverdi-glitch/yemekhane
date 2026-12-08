@@ -1428,12 +1428,12 @@
      },
      {
       "img": "dishes/de8670087d.jpg",
-      "kcal": 480,
+      "kcal": 380,
       "key": "de8670087d",
       "name": "Baklava"
      }
     ],
-    "kcal": 1508
+    "kcal": 1408
    },
    "lunch": {
     "items": [
@@ -1456,12 +1456,12 @@
      },
      {
       "img": "dishes/de8670087d.jpg",
-      "kcal": 480,
+      "kcal": 380,
       "key": "de8670087d",
       "name": "Baklava"
      }
     ],
-    "kcal": 1508
+    "kcal": 1408
    }
   },
   "2026-12-10": {
@@ -1469,12 +1469,12 @@
     "items": [
      {
       "img": "dishes/495fb304f2.jpg",
-      "kcal": 247,
+      "kcal": 147,
       "key": "495fb304f2",
       "name": "Şehriye Çorbası"
      },
      {
-      "kcal": 229,
+      "kcal": 408,
       "key": "e85b9a750b",
       "name": "Piliç Pirzola"
      },
@@ -1495,18 +1495,18 @@
       "name": "Karışık Turşu"
      }
     ],
-    "kcal": 897
+    "kcal": 976
    },
    "lunch": {
     "items": [
      {
       "img": "dishes/495fb304f2.jpg",
-      "kcal": 247,
+      "kcal": 147,
       "key": "495fb304f2",
       "name": "Şehriye Çorbası"
      },
      {
-      "kcal": 229,
+      "kcal": 408,
       "key": "e85b9a750b",
       "name": "Piliç Pirzola"
      },
@@ -1527,14 +1527,14 @@
       "name": "Karışık Turşu"
      }
     ],
-    "kcal": 897
+    "kcal": 976
    }
   },
   "2026-12-11": {
    "dinner": {
     "items": [
      {
-      "kcal": 254,
+      "kcal": 145,
       "key": "f9e3094533",
       "name": "Toyga Çorba"
      },
@@ -1557,12 +1557,12 @@
       "name": "Çoban Salata"
      }
     ],
-    "kcal": 1187
+    "kcal": 1078
    },
    "lunch": {
     "items": [
      {
-      "kcal": 254,
+      "kcal": 145,
       "key": "f9e3094533",
       "name": "Toyga Çorba"
      },
@@ -1585,10 +1585,10 @@
       "name": "Çoban Salata"
      }
     ],
-    "kcal": 1187
+    "kcal": 1078
    }
   }
  },
  "university": "erciyes",
- "updated": "2026-12-08T07:25:31+03:00"
+ "updated": "2026-12-09T00:24:38+03:00"
 }

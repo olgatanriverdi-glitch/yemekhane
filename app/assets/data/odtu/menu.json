@@ -1,59 +1,5 @@
 {
  "days": {
-  "2026-10-24": {
-   "dinner": {
-    "items": [
-     {
-      "kcal": 156,
-      "key": "7a3b3546ba",
-      "name": "Alaca Çorba"
-     },
-     {
-      "kcal": 410,
-      "key": "8f5cab321c",
-      "name": "Çiftlik Kebap"
-     },
-     {
-      "img": "dishes/e5c8d49cb8.jpg",
-      "kcal": 318,
-      "key": "e5c8d49cb8",
-      "name": "Börek"
-     },
-     {
-      "kcal": 96,
-      "key": "f7b84ad85a",
-      "name": "Meyve Suyu"
-     }
-    ],
-    "kcal": 980
-   },
-   "lunch": {
-    "items": [
-     {
-      "kcal": 156,
-      "key": "7a3b3546ba",
-      "name": "Alaca Çorba"
-     },
-     {
-      "kcal": 410,
-      "key": "8f5cab321c",
-      "name": "Çiftlik Kebap"
-     },
-     {
-      "img": "dishes/e5c8d49cb8.jpg",
-      "kcal": 318,
-      "key": "e5c8d49cb8",
-      "name": "Börek"
-     },
-     {
-      "kcal": 96,
-      "key": "f7b84ad85a",
-      "name": "Meyve Suyu"
-     }
-    ],
-    "kcal": 980
-   }
-  },
   "2026-10-25": {
    "dinner": {
     "items": [
@@ -2160,5 +2106,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-08T07:25:31+03:00"
+ "updated": "2026-12-09T00:24:38+03:00"
 }

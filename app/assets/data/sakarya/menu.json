@@ -257,10 +257,10 @@
       "name": "Nohutlu P. Pilav"
      },
      {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 100,
-      "key": "16b5c22561",
-      "name": "Ayran"
+      "img": "dishes/2f58be7b7a.jpg",
+      "kcal": 110,
+      "key": "2f58be7b7a",
+      "name": "Cacık"
      }
     ]
    }
@@ -295,10 +295,9 @@
       "name": "Mantarlı Piliç Roti"
      },
      {
-      "img": "dishes/3a38c0aebb.jpg",
-      "kcal": 318,
-      "key": "3a38c0aebb",
-      "name": "Sütlaç"
+      "img": "dishes/51933c11e2.jpg",
+      "key": "51933c11e2",
+      "name": "Sütlaç (Dış Birimlerde Kemal Paşa)"
      }
     ]
    }
@@ -906,5 +905,5 @@
   }
  },
  "university": "sakarya",
- "updated": "2026-12-08T07:25:31+03:00"
+ "updated": "2026-12-09T00:24:38+03:00"
 }

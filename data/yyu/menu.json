@@ -956,8 +956,95 @@
     ],
     "kcal": 869
    }
+  },
+  "2026-12-16": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/154f53ef81.jpg",
+      "kcal": 170,
+      "key": "154f53ef81",
+      "name": "Düğün Çorba"
+     },
+     {
+      "kcal": 270,
+      "key": "29ad52230b",
+      "name": "Acem Köfte"
+     },
+     {
+      "kcal": 247,
+      "key": "fa4decda6a",
+      "name": "Şehriyeli Pirinç Pilavı"
+     },
+     {
+      "kcal": 290,
+      "key": "0f04f5ab6f",
+      "name": "Etimek Tatlısı"
+     }
+    ],
+    "kcal": 977
+   }
+  },
+  "2026-12-17": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/f98b465287.jpg",
+      "kcal": 100,
+      "key": "f98b465287",
+      "name": "Yayla Çorba"
+     },
+     {
+      "img": "dishes/0e0e520868.jpg",
+      "kcal": 410,
+      "key": "0e0e520868",
+      "name": "Hünkar Beğendi"
+     },
+     {
+      "kcal": 200,
+      "key": "c9bf7aa111",
+      "name": "Meyhane Pilavı"
+     },
+     {
+      "kcal": 76,
+      "key": "bdd38fc456",
+      "name": "Marul Salatası"
+     }
+    ],
+    "kcal": 786
+   }
+  },
+  "2026-12-18": {
+   "lunch": {
+    "items": [
+     {
+      "kcal": 238,
+      "key": "7a3b3546ba",
+      "name": "Alaca Çorba"
+     },
+     {
+      "img": "dishes/c59b9eaa6e.jpg",
+      "kcal": 200,
+      "key": "c59b9eaa6e",
+      "name": "Etli Bezelye"
+     },
+     {
+      "img": "dishes/25b07cf14e.jpg",
+      "kcal": 228,
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "kcal": 82,
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     }
+    ],
+    "kcal": 748
+   }
   }
  },
  "university": "yyu",
- "updated": "2026-12-08T07:25:31+03:00"
+ "updated": "2026-12-09T00:24:38+03:00"
 }

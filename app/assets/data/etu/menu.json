@@ -713,24 +713,24 @@
       "name": "Kremalı Sebze Çorbası"
      },
      {
-      "kcal": 375,
-      "key": "aa6f4370a2",
-      "name": "Tavuk Şnitzel"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 310,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
       "img": "dishes/ea90a960e8.jpg",
       "kcal": 240,
       "key": "ea90a960e8",
       "name": "Islak Kek"
+     },
+     {
+      "img": "dishes/27f8bf5206.jpg",
+      "kcal": 550,
+      "key": "27f8bf5206",
+      "name": "Elbasan Tava"
+     },
+     {
+      "kcal": 310,
+      "key": "b6a8224fc4",
+      "name": "Sade Pirinç Pilavı"
      }
     ],
-    "kcal": 1085
+    "kcal": 1260
    }
   },
   "2026-12-09": {
@@ -743,24 +743,24 @@
       "name": "Tavuksuyu Çorba"
      },
      {
-      "img": "dishes/27f8bf5206.jpg",
-      "kcal": 550,
-      "key": "27f8bf5206",
-      "name": "Elbasan Tava"
-     },
-     {
-      "kcal": 310,
-      "key": "b6a8224fc4",
-      "name": "Sade Pirinç Pilavı"
-     },
-     {
       "img": "dishes/c47036e360.jpg",
       "kcal": 100,
       "key": "c47036e360",
       "name": "Elma"
+     },
+     {
+      "kcal": 375,
+      "key": "aa6f4370a2",
+      "name": "Tavuk Şnitzel"
+     },
+     {
+      "img": "dishes/18ccb4d264.jpg",
+      "kcal": 310,
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
      }
     ],
-    "kcal": 1135
+    "kcal": 960
    }
   },
   "2026-12-10": {
@@ -822,5 +822,5 @@
   }
  },
  "university": "etu",
- "updated": "2026-12-08T07:25:31+03:00"
+ "updated": "2026-12-09T00:24:38+03:00"
 }

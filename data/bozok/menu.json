@@ -669,9 +669,8 @@
       "name": "Özbek Kebap"
      },
      {
-      "img": "dishes/e516c4a18a.jpg",
-      "key": "e516c4a18a",
-      "name": "Tiramisu"
+      "key": "27e8e8b620",
+      "name": "Kremalı Kadayıflı Kek"
      },
      {
       "img": "dishes/16b5c22561.jpg",
@@ -679,7 +678,7 @@
       "name": "Ayran"
      }
     ],
-    "kcal": 902
+    "kcal": 903
    }
   },
   "2026-12-09": {
@@ -1108,5 +1107,5 @@
   }
  },
  "university": "bozok",
- "updated": "2026-12-08T07:25:31+03:00"
+ "updated": "2026-12-09T00:24:38+03:00"
 }

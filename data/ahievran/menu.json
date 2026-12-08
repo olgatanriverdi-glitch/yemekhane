@@ -904,10 +904,8 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/0955218757.jpg",
-      "kcal": 195,
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
+      "key": "646360f3fe",
+      "name": "Tavuk Suyu Çorbası"
      },
      {
       "img": "dishes/85b7944a41.jpg",
@@ -925,18 +923,17 @@
       "key": "8376d9fec1",
       "name": "Semizotu Cacığı"
      }
-    ],
-    "kcal": 918
+    ]
    }
   },
   "2026-12-10": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/ba724a9a6d.jpg",
-      "kcal": 170,
-      "key": "ba724a9a6d",
-      "name": "Yoğurt Çorbası"
+      "img": "dishes/0955218757.jpg",
+      "kcal": 195,
+      "key": "0955218757",
+      "name": "Mercimek Çorbası"
      },
      {
       "img": "dishes/1b9c27cdb2.jpg",
@@ -957,7 +954,7 @@
       "name": "Puding"
      }
     ],
-    "kcal": 935
+    "kcal": 960
    }
   },
   "2026-12-11": {
@@ -990,5 +987,5 @@
   }
  },
  "university": "ahievran",
- "updated": "2026-12-08T07:25:31+03:00"
+ "updated": "2026-12-09T00:24:38+03:00"
 }

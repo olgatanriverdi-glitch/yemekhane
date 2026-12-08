@@ -870,8 +870,136 @@
     ],
     "kcal": 1057
    }
+  },
+  "2026-12-14": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/0955218757.jpg",
+      "key": "0955218757",
+      "name": "Mercimek Çorbası"
+     },
+     {
+      "img": "dishes/025eacfe0c.jpg",
+      "key": "025eacfe0c",
+      "name": "Etli Taze Fasulye"
+     },
+     {
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/9c8d655ef5.jpg",
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
+     }
+    ],
+    "kcal": 885
+   }
+  },
+  "2026-12-15": {
+   "lunch": {
+    "items": [
+     {
+      "key": "eb942d3c5d",
+      "name": "Köylüm Çorbası"
+     },
+     {
+      "key": "1cf1aa949e",
+      "name": "Tavuk Rosto Köfte"
+     },
+     {
+      "img": "dishes/10302d7f73.jpg",
+      "key": "10302d7f73",
+      "name": "Patates Püresi"
+     },
+     {
+      "img": "dishes/c96fd73d5f.jpg",
+      "key": "c96fd73d5f",
+      "name": "Salata"
+     }
+    ],
+    "kcal": 928
+   }
+  },
+  "2026-12-16": {
+   "lunch": {
+    "items": [
+     {
+      "key": "92d35b2787",
+      "name": "Yörük Çorbası"
+     },
+     {
+      "img": "dishes/8bae368139.jpg",
+      "key": "8bae368139",
+      "name": "Ali Nazik"
+     },
+     {
+      "img": "dishes/bac7d91091.jpg",
+      "key": "bac7d91091",
+      "name": "Makarna"
+     },
+     {
+      "img": "dishes/92485508df.jpg",
+      "key": "92485508df",
+      "name": "Tatlı"
+     }
+    ],
+    "kcal": 1094
+   }
+  },
+  "2026-12-17": {
+   "lunch": {
+    "items": [
+     {
+      "key": "0f459ccea9",
+      "name": "Düğürcük Çorbası"
+     },
+     {
+      "img": "dishes/bd571c7d2a.jpg",
+      "key": "bd571c7d2a",
+      "name": "Fırın Tavuk"
+     },
+     {
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ],
+    "kcal": 981
+   }
+  },
+  "2026-12-18": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/e73b79f7e6.jpg",
+      "key": "e73b79f7e6",
+      "name": "Tutmaç Çorbası"
+     },
+     {
+      "key": "2022863e61",
+      "name": "Çiftlik Kebabı"
+     },
+     {
+      "img": "dishes/25b07cf14e.jpg",
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 1143
+   }
   }
  },
  "university": "nevsehir",
- "updated": "2026-12-08T07:25:31+03:00"
+ "updated": "2026-12-09T00:24:38+03:00"
 }

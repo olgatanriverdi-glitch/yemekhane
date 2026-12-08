@@ -106,26 +106,26 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/0955218757.jpg",
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
+      "img": "dishes/78d4dad707.jpg",
+      "key": "78d4dad707",
+      "name": "Tarhana Çorbası"
      },
      {
-      "key": "b0487be404",
-      "name": "Mantı Yoğurtlu"
+      "key": "4f97f0b9c6",
+      "name": "Rosto Köfte-Patates Püresi"
      },
      {
-      "img": "dishes/feba5fe940.jpg",
-      "key": "feba5fe940",
-      "name": "Zeytinyağlı Barbunya"
+      "img": "dishes/18ccb4d264.jpg",
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
      },
      {
-      "img": "dishes/3b140d6d1c.jpg",
-      "key": "3b140d6d1c",
-      "name": "Tulumba Tatlısı"
+      "img": "dishes/c47036e360.jpg",
+      "key": "c47036e360",
+      "name": "Elma"
      }
     ],
-    "kcal": 1200
+    "kcal": 1050
    }
   },
   "2026-12-14": {
@@ -259,26 +259,26 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/78d4dad707.jpg",
-      "key": "78d4dad707",
-      "name": "Tarhana Çorbası"
+      "img": "dishes/0955218757.jpg",
+      "key": "0955218757",
+      "name": "Mercimek Çorbası"
      },
      {
-      "key": "4f97f0b9c6",
-      "name": "Rosto Köfte-Patates Püresi"
+      "key": "b0487be404",
+      "name": "Mantı Yoğurtlu"
      },
      {
-      "img": "dishes/18ccb4d264.jpg",
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
+      "img": "dishes/feba5fe940.jpg",
+      "key": "feba5fe940",
+      "name": "Zeytinyağlı Barbunya"
      },
      {
-      "img": "dishes/9c8d655ef5.jpg",
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
+      "img": "dishes/3b140d6d1c.jpg",
+      "key": "3b140d6d1c",
+      "name": "Tulumba Tatlısı"
      }
     ],
-    "kcal": 1100
+    "kcal": 1200
    }
   },
   "2026-12-22": {
@@ -495,5 +495,5 @@
   }
  },
  "university": "isubu",
- "updated": "2026-12-08T07:25:31+03:00"
+ "updated": "2026-12-09T00:24:38+03:00"
 }

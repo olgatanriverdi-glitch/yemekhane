@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-12-08": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/f98b465287.jpg",
-      "kcal": 147,
-      "key": "f98b465287",
-      "name": "Yayla Çorba"
-     },
-     {
-      "kcal": 230,
-      "key": "1e3a81be4a",
-      "name": "Mantarlı Tavuk Sote"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 219,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/904e9c87e9.jpg",
-      "kcal": 272,
-      "key": "904e9c87e9",
-      "name": "Şekerpare"
-     }
-    ],
-    "kcal": 868
-   }
-  },
   "2026-12-09": {
    "lunch": {
     "items": [
@@ -522,5 +492,5 @@
   }
  },
  "university": "kastamonu",
- "updated": "2026-12-08T07:25:31+03:00"
+ "updated": "2026-12-09T00:24:38+03:00"
 }

@@ -232,9 +232,10 @@
       "name": "Şehriyeli Pirinç Pilavı"
      },
      {
+      "img": "dishes/99a67d4042.jpg",
       "kcal": 35,
-      "key": "3ef45fb941",
-      "name": "Karışık Turşu"
+      "key": "99a67d4042",
+      "name": "Mevsim Salata"
      }
     ],
     "kcal": 1085
@@ -689,5 +690,5 @@
   }
  },
  "university": "hbv",
- "updated": "2026-12-08T07:25:31+03:00"
+ "updated": "2026-12-09T00:24:38+03:00"
 }

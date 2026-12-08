@@ -2208,8 +2208,98 @@
     ],
     "kcal": 2627
    }
+  },
+  "2026-12-09": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/03b9040496.jpg",
+      "kcal": 150,
+      "key": "03b9040496",
+      "name": "Mantar Çorba"
+     },
+     {
+      "img": "dishes/694df91308.jpg",
+      "kcal": 320,
+      "key": "694df91308",
+      "name": "İzmir Köfte"
+     },
+     {
+      "kcal": 230,
+      "key": "fb3ce6b538",
+      "name": "Sade Erişte"
+     },
+     {
+      "img": "dishes/9c8d655ef5.jpg",
+      "kcal": 120,
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
+     },
+     {
+      "img": "dishes/b7a7d996b1.jpg",
+      "kcal": 65,
+      "key": "b7a7d996b1",
+      "name": "Meyve/ Portakal"
+     },
+     {
+      "img": "dishes/528cae1459.jpg",
+      "kcal": 150,
+      "key": "528cae1459",
+      "name": "Vf-Mantar Çorba"
+     },
+     {
+      "img": "dishes/7121aa1bdd.jpg",
+      "kcal": 210,
+      "key": "7121aa1bdd",
+      "name": "Vf-Etsiz Kuru Fasulye"
+     },
+     {
+      "kcal": 230,
+      "key": "354711cebf",
+      "name": "Vf-Sade Erişte"
+     },
+     {
+      "kcal": 120,
+      "key": "8128670645",
+      "name": "Vf-Yoğurt"
+     },
+     {
+      "kcal": 65,
+      "key": "e444325f30",
+      "name": "Vf-Meyve/ Portakal"
+     },
+     {
+      "img": "dishes/f86cc0e3b8.jpg",
+      "kcal": 150,
+      "key": "f86cc0e3b8",
+      "name": "Gf-Mantar Çorba"
+     },
+     {
+      "kcal": 320,
+      "key": "e880f025e7",
+      "name": "Gf-İzmir Köfte"
+     },
+     {
+      "img": "dishes/170f805374.jpg",
+      "kcal": 230,
+      "key": "170f805374",
+      "name": "Gf-Sade Makarna"
+     },
+     {
+      "kcal": 120,
+      "key": "d833202e79",
+      "name": "Gf-Yoğurt"
+     },
+     {
+      "kcal": 65,
+      "key": "fe81bfdd2e",
+      "name": "Gf-Meyve/ Portakal"
+     }
+    ],
+    "kcal": 2545
+   }
   }
  },
  "university": "asbu",
- "updated": "2026-12-08T07:25:31+03:00"
+ "updated": "2026-12-09T00:24:38+03:00"
 }
