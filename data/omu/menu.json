@@ -569,8 +569,33 @@
      }
     ]
    }
+  },
+  "2026-12-09": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/e3fefbc26e.jpg",
+      "key": "e3fefbc26e",
+      "name": "Tavuksuyu Çorba"
+     },
+     {
+      "key": "4d0676c683",
+      "name": "Fırın Köfte"
+     },
+     {
+      "img": "dishes/7996503754.jpg",
+      "key": "7996503754",
+      "name": "Peynirli Makarna"
+     },
+     {
+      "img": "dishes/3a38c0aebb.jpg",
+      "key": "3a38c0aebb",
+      "name": "Sütlaç"
+     }
+    ]
+   }
   }
  },
  "university": "omu",
- "updated": "2026-12-09T00:24:38+03:00"
+ "updated": "2026-12-09T19:50:27+03:00"
 }

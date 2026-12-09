@@ -187,9 +187,8 @@
       "name": "Ezogelin Çorbası"
      },
      {
-      "img": "dishes/1e0a78e916.jpg",
-      "key": "1e0a78e916",
-      "name": "Orman Kebabı"
+      "key": "2022863e61",
+      "name": "Çiftlik Kebabı"
      },
      {
       "img": "dishes/714581af8d.jpg",
@@ -290,8 +289,8 @@
       "name": "Toyga Çorbası"
      },
      {
-      "key": "7bae814a67",
-      "name": "Tavuk Sote"
+      "key": "96229504b4",
+      "name": "Körili Tavuk Sote"
      },
      {
       "key": "b9498c0c6f",
@@ -418,9 +417,9 @@
       "name": "Köylü Çorba"
      },
      {
-      "img": "dishes/1d49307d95.jpg",
-      "key": "1d49307d95",
-      "name": "Patates Oturtma"
+      "img": "dishes/025eacfe0c.jpg",
+      "key": "025eacfe0c",
+      "name": "Etli Taze Fasulye"
      },
      {
       "key": "70ddba17c0",
@@ -495,5 +494,5 @@
   }
  },
  "university": "isubu",
- "updated": "2026-12-09T00:24:38+03:00"
+ "updated": "2026-12-09T19:50:27+03:00"
 }

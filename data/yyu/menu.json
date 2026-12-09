@@ -786,10 +786,10 @@
       "name": "Mercimek Çorba"
      },
      {
-      "img": "dishes/9bd36390ba.jpg",
-      "kcal": 240,
-      "key": "9bd36390ba",
-      "name": "Tavuk Fajita"
+      "img": "dishes/f3ea4e5120.jpg",
+      "kcal": 300,
+      "key": "f3ea4e5120",
+      "name": "Fırın Tavuk/ Patates"
      },
      {
       "img": "dishes/18ccb4d264.jpg",
@@ -804,7 +804,7 @@
       "name": "Mozaik Pasta"
      }
     ],
-    "kcal": 909
+    "kcal": 969
    }
   },
   "2026-12-09": {
@@ -845,10 +845,9 @@
       "name": "Ezogelin Çorba"
      },
      {
-      "img": "dishes/df8e1e6b52.jpg",
-      "kcal": 250,
-      "key": "df8e1e6b52",
-      "name": "Karnıyarık"
+      "kcal": 300,
+      "key": "4ec520b02b",
+      "name": "Kıymalı Karışık Musakka"
      },
      {
       "kcal": 247,
@@ -862,7 +861,7 @@
       "name": "Cacık"
      }
     ],
-    "kcal": 674
+    "kcal": 724
    }
   },
   "2026-12-11": {
@@ -1046,5 +1045,5 @@
   }
  },
  "university": "yyu",
- "updated": "2026-12-09T00:24:38+03:00"
+ "updated": "2026-12-09T19:50:27+03:00"
 }

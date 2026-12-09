@@ -2169,11 +2169,6 @@
       "name": "Zeytinyağlı Taze Fasulye"
      },
      {
-      "img": "dishes/e444e7a4b1.jpg",
-      "key": "e444e7a4b1",
-      "name": "Sandal Sefası"
-     },
-     {
       "kcal": 120,
       "key": "1a1cb6d53f",
       "name": "Kabak Yoğurtlu"
@@ -2200,15 +2195,21 @@
       "name": "Cacık"
      },
      {
-      "img": "dishes/1087b76fa2.jpg",
-      "kcal": 434,
-      "key": "1087b76fa2",
-      "name": "Revani"
-     },
-     {
       "kcal": 68,
       "key": "b947faf326",
       "name": "Yeşil Salata"
+     },
+     {
+      "img": "dishes/8c4e1b80b1.jpg",
+      "kcal": 129,
+      "key": "8c4e1b80b1",
+      "name": "Kabak Kalye"
+     },
+     {
+      "img": "dishes/44abc36c0c.jpg",
+      "kcal": 398,
+      "key": "44abc36c0c",
+      "name": "İrmik Helvası"
      }
     ]
    }
@@ -2405,5 +2406,5 @@
   }
  },
  "university": "pamukkale",
- "updated": "2026-12-09T00:24:38+03:00"
+ "updated": "2026-12-09T19:50:27+03:00"
 }

@@ -483,6 +483,33 @@
     "kcal": 1230
    }
   },
+  "2026-11-21": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/0955218757.jpg",
+      "key": "0955218757",
+      "name": "Mercimek Çorbası"
+     },
+     {
+      "img": "dishes/d359bab6ba.jpg",
+      "key": "d359bab6ba",
+      "name": "Kıymalı Ispanak-Yoğurt"
+     },
+     {
+      "img": "dishes/bac7d91091.jpg",
+      "key": "bac7d91091",
+      "name": "Makarna"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 911
+   }
+  },
   "2026-11-23": {
    "lunch": {
     "items": [
@@ -854,9 +881,9 @@
       "name": "Mengen Çorbası"
      },
      {
-      "img": "dishes/712effcf50.jpg",
-      "key": "712effcf50",
-      "name": "Patlıcan Kebabı"
+      "img": "dishes/5dfc480937.jpg",
+      "key": "5dfc480937",
+      "name": "Patlıcan Musakka"
      },
      {
       "key": "8636bfbc0a",
@@ -998,8 +1025,113 @@
     ],
     "kcal": 1143
    }
+  },
+  "2026-12-22": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/5d3038c41b.jpg",
+      "key": "5d3038c41b",
+      "name": "Yayla Çorbası"
+     },
+     {
+      "img": "dishes/878b29f656.jpg",
+      "key": "878b29f656",
+      "name": "Etli Türlü"
+     },
+     {
+      "img": "dishes/25b07cf14e.jpg",
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/92485508df.jpg",
+      "key": "92485508df",
+      "name": "Tatlı"
+     }
+    ],
+    "kcal": 1007
+   }
+  },
+  "2026-12-23": {
+   "lunch": {
+    "items": [
+     {
+      "key": "87d38fda80",
+      "name": "Anadolu Çorbası"
+     },
+     {
+      "key": "f7aba87974",
+      "name": "Izgara Tavuk"
+     },
+     {
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ],
+    "kcal": 1001
+   }
+  },
+  "2026-12-24": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/e47540f7f5.jpg",
+      "key": "e47540f7f5",
+      "name": "Domates Çorbası"
+     },
+     {
+      "img": "dishes/e9977e6607.jpg",
+      "key": "e9977e6607",
+      "name": "Ekşili Köfte"
+     },
+     {
+      "img": "dishes/bac7d91091.jpg",
+      "key": "bac7d91091",
+      "name": "Makarna"
+     },
+     {
+      "img": "dishes/92485508df.jpg",
+      "key": "92485508df",
+      "name": "Tatlı"
+     }
+    ],
+    "kcal": 1092
+   }
+  },
+  "2026-12-25": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/4fb733faf2.jpg",
+      "key": "4fb733faf2",
+      "name": "Ezogelin Çorbası"
+     },
+     {
+      "img": "dishes/6fcab87a08.jpg",
+      "key": "6fcab87a08",
+      "name": "Balık"
+     },
+     {
+      "img": "dishes/9cc15e97bd.jpg",
+      "key": "9cc15e97bd",
+      "name": "Patates Salatası"
+     },
+     {
+      "img": "dishes/244e9e2e55.jpg",
+      "key": "244e9e2e55",
+      "name": "Tahin Helva"
+     }
+    ],
+    "kcal": 906
+   }
   }
  },
  "university": "nevsehir",
- "updated": "2026-12-09T00:24:38+03:00"
+ "updated": "2026-12-09T19:50:27+03:00"
 }

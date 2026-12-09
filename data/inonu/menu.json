@@ -769,10 +769,10 @@
       "name": "Bulgur Pilavı (Sebzeli)"
      },
      {
-      "img": "dishes/0db619554a.jpg",
-      "kcal": 60,
-      "key": "0db619554a",
-      "name": "Brokoli Çorbası"
+      "img": "dishes/16b5c22561.jpg",
+      "kcal": 75,
+      "key": "16b5c22561",
+      "name": "Ayran"
      },
      {
       "img": "dishes/c47036e360.jpg",
@@ -781,7 +781,7 @@
       "name": "Elma"
      }
     ],
-    "kcal": 760
+    "kcal": 775
    }
   },
   "2026-12-10": {
@@ -827,10 +827,10 @@
       "name": "Nohutlu Bulgur Pilavı"
      },
      {
-      "img": "dishes/0955218757.jpg",
-      "kcal": 180,
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
+      "img": "dishes/0db619554a.jpg",
+      "kcal": 60,
+      "key": "0db619554a",
+      "name": "Brokoli Çorbası"
      },
      {
       "img": "dishes/5b7bbc3ecc.jpg",
@@ -839,10 +839,10 @@
       "name": "Portakal"
      }
     ],
-    "kcal": 808
+    "kcal": 688
    }
   }
  },
  "university": "inonu",
- "updated": "2026-12-09T00:24:38+03:00"
+ "updated": "2026-12-09T19:50:27+03:00"
 }

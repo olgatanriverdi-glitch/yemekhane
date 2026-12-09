@@ -81,11 +81,11 @@
   },
   {
    "city": "Ankara",
-   "firstDay": "2026-12-06",
+   "firstDay": "2026-12-07",
    "hours": {
     "breakfast": {
      "approx": false,
-     "t": "09:00–10:00"
+     "t": "08:00–09:15"
     },
     "dinner": {
      "approx": false,
@@ -93,11 +93,11 @@
     },
     "lunch": {
      "approx": false,
-     "t": "12:00–13:30"
+     "t": "11:30–14:00"
     },
     "vegetarian": {
      "approx": false,
-     "t": "12:00–13:30"
+     "t": "11:30–14:00"
     }
    },
    "id": "hacettepe",
@@ -147,12 +147,12 @@
    "firstDay": "2026-10-25",
    "hours": {
     "dinner": {
-     "approx": false,
-     "t": "17:00–18:30"
+     "approx": true,
+     "t": "17:00–19:00"
     },
     "lunch": {
-     "approx": false,
-     "t": "11:30–14:00"
+     "approx": true,
+     "t": "11:00–14:00"
     }
    },
    "id": "odtu",
@@ -162,16 +162,7 @@
     "lunch"
    ],
    "name": "Orta Doğu Teknik Üniversitesi",
-   "prices": [
-    {
-     "label": "Öğrenci (Öğle Yemeği)",
-     "tl": 50
-    },
-    {
-     "label": "Öğrenci (Akşam Yemeği)",
-     "tl": 50
-    }
-   ],
+   "prices": [],
    "short": "ODTÜ",
    "source": "https://kafeterya.metu.edu.tr/"
   },
@@ -656,7 +647,7 @@
     }
    },
    "id": "omu",
-   "lastDay": "2026-12-08",
+   "lastDay": "2026-12-09",
    "meals": [
     "lunch"
    ],
@@ -839,7 +830,7 @@
     }
    },
    "id": "adu",
-   "lastDay": "2026-12-11",
+   "lastDay": "2026-12-18",
    "meals": [
     "lunch"
    ],
@@ -1099,7 +1090,7 @@
     }
    },
    "id": "nevsehir",
-   "lastDay": "2026-12-18",
+   "lastDay": "2026-12-25",
    "meals": [
     "lunch"
    ],
@@ -1898,7 +1889,7 @@
     }
    },
    "id": "rte",
-   "lastDay": "2026-12-08",
+   "lastDay": "2026-12-09",
    "meals": [
     "lunch"
    ],
@@ -2017,7 +2008,7 @@
     }
    },
    "id": "agri",
-   "lastDay": "2026-12-08",
+   "lastDay": "2026-12-09",
    "meals": [
     "lunch"
    ],
@@ -2160,6 +2151,6 @@
    "source": "https://www.istiklal.edu.tr/sksdb/beslenme-ve-kafeterya"
   }
  ],
- "updated": "2026-12-09T00:24:38+03:00",
+ "updated": "2026-12-09T19:50:27+03:00",
  "version": 1
 }

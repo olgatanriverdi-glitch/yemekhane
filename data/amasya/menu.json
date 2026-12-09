@@ -304,12 +304,12 @@
       "name": "Şehriyeli Pirinç Pilavı"
      },
      {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
+      "img": "dishes/e430bca6db.jpg",
+      "key": "e430bca6db",
+      "name": "Haydari"
      }
     ],
-    "kcal": 924
+    "kcal": 984
    }
   },
   "2026-12-17": {
@@ -331,12 +331,12 @@
       "name": "Şehriyeli Bulgur Pilavı"
      },
      {
-      "img": "dishes/e430bca6db.jpg",
-      "key": "e430bca6db",
-      "name": "Haydari"
+      "img": "dishes/aa2426d85c.jpg",
+      "key": "aa2426d85c",
+      "name": "Mozaik Pasta"
      }
     ],
-    "kcal": 969
+    "kcal": 984
    }
   },
   "2026-12-18": {
@@ -593,5 +593,5 @@
   }
  },
  "university": "amasya",
- "updated": "2026-12-09T00:24:38+03:00"
+ "updated": "2026-12-09T19:50:27+03:00"
 }

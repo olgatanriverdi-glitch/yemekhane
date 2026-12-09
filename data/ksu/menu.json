@@ -212,10 +212,10 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/d0ee7d01d0.jpg",
+      "img": "dishes/bd571c7d2a.jpg",
       "kcal": 554,
-      "key": "d0ee7d01d0",
-      "name": "Sebzeli Fırın Tavuk"
+      "key": "bd571c7d2a",
+      "name": "Fırın Tavuk"
      },
      {
       "kcal": 340,
@@ -681,5 +681,5 @@
   }
  },
  "university": "ksu",
- "updated": "2026-12-09T00:24:38+03:00"
+ "updated": "2026-12-09T19:50:27+03:00"
 }

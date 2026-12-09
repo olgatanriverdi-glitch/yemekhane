@@ -737,16 +737,10 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/e3fefbc26e.jpg",
-      "kcal": 175,
-      "key": "e3fefbc26e",
-      "name": "Tavuksuyu Çorba"
-     },
-     {
-      "img": "dishes/c47036e360.jpg",
-      "kcal": 100,
-      "key": "c47036e360",
-      "name": "Elma"
+      "img": "dishes/0955218757.jpg",
+      "kcal": 200,
+      "key": "0955218757",
+      "name": "Mercimek Çorbası"
      },
      {
       "kcal": 375,
@@ -758,19 +752,25 @@
       "kcal": 310,
       "key": "18ccb4d264",
       "name": "Soslu Makarna"
+     },
+     {
+      "img": "dishes/c47036e360.jpg",
+      "kcal": 100,
+      "key": "c47036e360",
+      "name": "Elma"
      }
     ],
-    "kcal": 960
+    "kcal": 985
    }
   },
   "2026-12-10": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/0955218757.jpg",
-      "kcal": 200,
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
+      "img": "dishes/e3fefbc26e.jpg",
+      "kcal": 175,
+      "key": "e3fefbc26e",
+      "name": "Tavuksuyu Çorba"
      },
      {
       "kcal": 325,
@@ -788,7 +788,7 @@
       "name": "Meyve Suyu"
      }
     ],
-    "kcal": 780
+    "kcal": 755
    }
   },
   "2026-12-11": {
@@ -822,5 +822,5 @@
   }
  },
  "university": "etu",
- "updated": "2026-12-09T00:24:38+03:00"
+ "updated": "2026-12-09T19:50:27+03:00"
 }

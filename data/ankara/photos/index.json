@@ -28,7 +28,8 @@
   "2026-12-03": "26f88863f8dc",
   "2026-12-04": "0c392a343d99",
   "2026-12-07": "4b9dc9995fd3",
-  "2026-12-08": "841a2d2af8ed"
+  "2026-12-08": "841a2d2af8ed",
+  "2026-12-09": "21ec6ff38593"
  },
  "main": {
   "025eacfe0c": "8f579a24b2f7",
@@ -47,7 +48,7 @@
   "5de18824bc": "a746873f05e3",
   "613616e611": "cb1148062900",
   "7bae814a67": "841a2d2af8ed",
-  "890b8e3990": "c1397cac871e",
+  "890b8e3990": "21ec6ff38593",
   "91d34270c6": "8a9afd398373",
   "9bd36390ba": "3d079491ea57",
   "9f0828ef41": "4b9dc9995fd3",
@@ -131,6 +132,16 @@
     "Izgara Tavuk Kanat/Patates Garnitür",
     "Soslu Makarna",
     "Ayran"
+   ]
+  },
+  "21ec6ff38593": {
+   "added": "2026-12-09",
+   "hash": "3d3c71b70ca04e6ed1671bc50dff30165ec15a09",
+   "items": [
+    "Mantar Çorba",
+    "Etli Nohut",
+    "Bulgur Pilavı/Turşu",
+    "Beypazarı Baklavası)"
    ]
   },
   "24ad6379bac7": {

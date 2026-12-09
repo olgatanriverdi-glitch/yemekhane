@@ -1,139 +1,5 @@
 {
  "days": {
-  "2026-12-06": {
-   "breakfast": {
-    "items": [
-     {
-      "img": "dishes/22605468a2.jpg",
-      "key": "22605468a2",
-      "name": "Çay"
-     },
-     {
-      "img": "dishes/ebfeabaf2c.jpg",
-      "key": "ebfeabaf2c",
-      "name": "Poğaça"
-     },
-     {
-      "img": "dishes/a76e528356.jpg",
-      "key": "a76e528356",
-      "name": "Haşlanmış Yumurta"
-     },
-     {
-      "img": "dishes/b20332bcf6.jpg",
-      "key": "b20332bcf6",
-      "name": "Kaşar Peynir"
-     },
-     {
-      "img": "dishes/4e61a66308.jpg",
-      "key": "4e61a66308",
-      "name": "Domates"
-     },
-     {
-      "key": "f6e1b2f63d",
-      "name": "Salatalık"
-     },
-     {
-      "key": "9e8512d0f7",
-      "name": "Siyah Zeytin"
-     },
-     {
-      "img": "dishes/dbab93961a.jpg",
-      "key": "dbab93961a",
-      "name": "Tahin Pekmez"
-     },
-     {
-      "img": "dishes/a0edd2dd45.jpg",
-      "key": "a0edd2dd45",
-      "name": "Ekmek"
-     }
-    ]
-   },
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/0db619554a.jpg",
-      "kcal": 128,
-      "key": "0db619554a",
-      "name": "Brokoli Çorbası"
-     },
-     {
-      "kcal": 584,
-      "key": "42bf86b3bf",
-      "name": "Bahçevan Kebap"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 293,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 75,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 1080
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/0db619554a.jpg",
-      "kcal": 128,
-      "key": "0db619554a",
-      "name": "Brokoli Çorbası"
-     },
-     {
-      "kcal": 584,
-      "key": "42bf86b3bf",
-      "name": "Bahçevan Kebap"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 293,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 75,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 1080
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/dbae728869.jpg",
-      "kcal": 474,
-      "key": "dbae728869",
-      "name": "Etsiz Patates Yemeği"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 293,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/ec0228f614.jpg",
-      "kcal": 20,
-      "key": "ec0228f614",
-      "name": "Turşu"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 130,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 917
-   }
-  },
   "2026-12-07": {
    "breakfast": {
     "items": [
@@ -2469,9 +2335,9 @@
       "name": "Tavuk Pirzola"
      },
      {
-      "kcal": 327,
-      "key": "350e0136a1",
-      "name": "Nohut Salata"
+      "kcal": 170,
+      "key": "5462ae398b",
+      "name": "Mor Dünya Salatası"
      },
      {
       "img": "dishes/ab0edb6146.jpg",
@@ -2480,7 +2346,7 @@
       "name": "Brownie"
      }
     ],
-    "kcal": 1111
+    "kcal": 954
    },
    "vegetarian": {
     "items": [
@@ -2490,9 +2356,9 @@
       "name": "Etsiz Bezelye"
      },
      {
-      "kcal": 327,
-      "key": "350e0136a1",
-      "name": "Nohut Salata"
+      "kcal": 184,
+      "key": "ae0254a8ae",
+      "name": "Kırmızı Lahana Salata"
      },
      {
       "img": "dishes/f2752c06ec.jpg",
@@ -2507,7 +2373,7 @@
       "name": "Meyve"
      }
     ],
-    "kcal": 1158
+    "kcal": 1015
    }
   },
   "2026-12-25": {
@@ -2571,9 +2437,9 @@
       "name": "Fırın Patates"
      },
      {
-      "kcal": 170,
-      "key": "5462ae398b",
-      "name": "Mor Dünya Salatası"
+      "kcal": 192,
+      "key": "1268937c0d",
+      "name": "Havuç Salata"
      },
      {
       "img": "dishes/ed17271d58.jpg",
@@ -2582,7 +2448,7 @@
       "name": "Meyve"
      }
     ],
-    "kcal": 1104
+    "kcal": 1126
    },
    "lunch": {
     "items": [
@@ -2598,9 +2464,9 @@
       "name": "Fırın Patates"
      },
      {
-      "kcal": 170,
-      "key": "5462ae398b",
-      "name": "Mor Dünya Salatası"
+      "kcal": 192,
+      "key": "1268937c0d",
+      "name": "Havuç Salata"
      },
      {
       "img": "dishes/ed17271d58.jpg",
@@ -2609,7 +2475,7 @@
       "name": "Meyve"
      }
     ],
-    "kcal": 1104
+    "kcal": 1126
    },
    "vegetarian": {
     "items": [
@@ -2626,9 +2492,9 @@
       "name": "Etsiz Patates Yemeği"
      },
      {
-      "kcal": 184,
-      "key": "ae0254a8ae",
-      "name": "Kırmızı Lahana Salata"
+      "kcal": 192,
+      "key": "1268937c0d",
+      "name": "Havuç Salata"
      },
      {
       "img": "dishes/ed17271d58.jpg",
@@ -2637,7 +2503,7 @@
       "name": "Meyve"
      }
     ],
-    "kcal": 1018
+    "kcal": 1026
    }
   },
   "2026-12-26": {
@@ -2907,5 +2773,5 @@
   }
  },
  "university": "hacettepe",
- "updated": "2026-12-09T00:24:38+03:00"
+ "updated": "2026-12-09T19:50:27+03:00"
 }

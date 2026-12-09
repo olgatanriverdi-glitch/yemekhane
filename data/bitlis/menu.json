@@ -614,8 +614,9 @@
    "lunch": {
     "items": [
      {
-      "key": "646360f3fe",
-      "name": "Tavuk Suyu Çorbası"
+      "img": "dishes/fd6f1df9c8.jpg",
+      "key": "fd6f1df9c8",
+      "name": "Toyga Çorbası"
      },
      {
       "key": "c4f3f4155b",
@@ -642,8 +643,8 @@
       "name": "Süzme Mercimek Çorbası"
      },
      {
-      "key": "71586ace8f",
-      "name": "Fırın Kanat/İzmir Köfte/Mantı"
+      "key": "a54502a223",
+      "name": "Kremalı Tavuk/İzmir Köfte/Mantı"
      },
      {
       "key": "f193762c16",
@@ -659,5 +660,5 @@
   }
  },
  "university": "bitlis",
- "updated": "2026-12-09T00:24:38+03:00"
+ "updated": "2026-12-09T19:50:27+03:00"
 }

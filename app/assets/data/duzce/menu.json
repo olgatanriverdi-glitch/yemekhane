@@ -244,9 +244,8 @@
       "name": "Kremalı Mantar Çorba"
      },
      {
-      "img": "dishes/dcd4b17d0f.jpg",
-      "key": "dcd4b17d0f",
-      "name": "Tavuk Baget"
+      "key": "667b899a30",
+      "name": "Tavuklu Çökerte Kebabı"
      },
      {
       "img": "dishes/38d8401ff1.jpg",
@@ -359,6 +358,36 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/609e4d1fa0.jpg",
+      "key": "609e4d1fa0",
+      "name": "Kremalı Sebze Çorba"
+     },
+     {
+      "key": "eb695606e6",
+      "name": "Macar Gulaş"
+     },
+     {
+      "img": "dishes/af3bfd620b.jpg",
+      "key": "af3bfd620b",
+      "name": "Mücver"
+     },
+     {
+      "img": "dishes/abad8aab8e.jpg",
+      "key": "abad8aab8e",
+      "name": "Napoliten Soslu Makarna"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ]
+   }
+  },
+  "2026-12-18": {
+   "lunch": {
+    "items": [
+     {
       "img": "dishes/22dd093862.jpg",
       "key": "22dd093862",
       "name": "Mercimek Çorba"
@@ -386,43 +415,13 @@
     ]
    }
   },
-  "2026-12-18": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/609e4d1fa0.jpg",
-      "key": "609e4d1fa0",
-      "name": "Kremalı Sebze Çorba"
-     },
-     {
-      "key": "eb695606e6",
-      "name": "Macar Gulaş"
-     },
-     {
-      "img": "dishes/af3bfd620b.jpg",
-      "key": "af3bfd620b",
-      "name": "Mücver"
-     },
-     {
-      "img": "dishes/abad8aab8e.jpg",
-      "key": "abad8aab8e",
-      "name": "Napoliten Soslu Makarna"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ]
-   }
-  },
   "2026-12-21": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/22dd093862.jpg",
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
+      "img": "dishes/4fb733faf2.jpg",
+      "key": "4fb733faf2",
+      "name": "Ezogelin Çorbası"
      },
      {
       "img": "dishes/fbb76e65c4.jpg",
@@ -516,9 +515,9 @@
       "name": "Yayla Çorba"
      },
      {
-      "img": "dishes/ec4e2bf26d.jpg",
-      "key": "ec4e2bf26d",
-      "name": "Çökertme Kebabı Tavuklu"
+      "img": "dishes/dcd4b17d0f.jpg",
+      "key": "dcd4b17d0f",
+      "name": "Tavuk Baget"
      },
      {
       "key": "8ac31fd6b6",
@@ -683,5 +682,5 @@
   }
  },
  "university": "duzce",
- "updated": "2026-12-09T00:24:38+03:00"
+ "updated": "2026-12-09T19:50:27+03:00"
 }

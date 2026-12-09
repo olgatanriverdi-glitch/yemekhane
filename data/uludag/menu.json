@@ -440,9 +440,9 @@
       "name": "Tel Şehriyeli Bulgur Pilavı"
      },
      {
-      "img": "dishes/2f58be7b7a.jpg",
-      "key": "2f58be7b7a",
-      "name": "Cacık"
+      "img": "dishes/3ab5b14f23.jpg",
+      "key": "3ab5b14f23",
+      "name": "Kuru Cacık"
      }
     ]
    },
@@ -473,9 +473,9 @@
       "name": "Çiğ Köfte / Marul"
      },
      {
-      "img": "dishes/2f58be7b7a.jpg",
-      "key": "2f58be7b7a",
-      "name": "Cacık"
+      "img": "dishes/3ab5b14f23.jpg",
+      "key": "3ab5b14f23",
+      "name": "Kuru Cacık"
      }
     ]
    }
@@ -562,6 +562,85 @@
    "dinner": {
     "items": [
      {
+      "key": "7beef3c4ec",
+      "name": "Kayseri Köfte"
+     },
+     {
+      "img": "dishes/a7321050d1.jpg",
+      "key": "a7321050d1",
+      "name": "Domatesli Şehriye Çorba"
+     },
+     {
+      "key": "6af5aa73e1",
+      "name": "Peynirli Kuskus"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ]
+   },
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/890b8e3990.jpg",
+      "key": "890b8e3990",
+      "name": "Etli Nohut"
+     },
+     {
+      "img": "dishes/e3fefbc26e.jpg",
+      "key": "e3fefbc26e",
+      "name": "Tavuksuyu Çorba"
+     },
+     {
+      "key": "70ddba17c0",
+      "name": "Arpa Şehriyeli Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/5ee638df0e.jpg",
+      "key": "5ee638df0e",
+      "name": "Kalburabastı"
+     }
+    ]
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/41393d3b18.jpg",
+      "key": "41393d3b18",
+      "name": "Kremalı Mantar Çorba"
+     },
+     {
+      "img": "dishes/49477eefc2.jpg",
+      "key": "49477eefc2",
+      "name": "Falafel"
+     },
+     {
+      "img": "dishes/b933cbd8aa.jpg",
+      "key": "b933cbd8aa",
+      "name": "Zeytinyağlı Bezelye"
+     },
+     {
+      "key": "70ddba17c0",
+      "name": "Arpa Şehriyeli Pirinç Pilavı"
+     },
+     {
+      "key": "79ded7ea04",
+      "name": "Havuç Tarator"
+     },
+     {
+      "img": "dishes/5ee638df0e.jpg",
+      "key": "5ee638df0e",
+      "name": "Kalburabastı"
+     }
+    ]
+   }
+  },
+  "2026-12-11": {
+   "dinner": {
+    "items": [
+     {
       "img": "dishes/0d8c09beed.jpg",
       "key": "0d8c09beed",
       "name": "Etli Taze Fasülye"
@@ -636,85 +715,6 @@
       "img": "dishes/faa2e9e4f2.jpg",
       "key": "faa2e9e4f2",
       "name": "Supangle"
-     }
-    ]
-   }
-  },
-  "2026-12-11": {
-   "dinner": {
-    "items": [
-     {
-      "key": "7beef3c4ec",
-      "name": "Kayseri Köfte"
-     },
-     {
-      "img": "dishes/a7321050d1.jpg",
-      "key": "a7321050d1",
-      "name": "Domatesli Şehriye Çorba"
-     },
-     {
-      "key": "6af5aa73e1",
-      "name": "Peynirli Kuskus"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/890b8e3990.jpg",
-      "key": "890b8e3990",
-      "name": "Etli Nohut"
-     },
-     {
-      "img": "dishes/e3fefbc26e.jpg",
-      "key": "e3fefbc26e",
-      "name": "Tavuksuyu Çorba"
-     },
-     {
-      "key": "70ddba17c0",
-      "name": "Arpa Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/5ee638df0e.jpg",
-      "key": "5ee638df0e",
-      "name": "Kalburabastı"
-     }
-    ]
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/41393d3b18.jpg",
-      "key": "41393d3b18",
-      "name": "Kremalı Mantar Çorba"
-     },
-     {
-      "img": "dishes/49477eefc2.jpg",
-      "key": "49477eefc2",
-      "name": "Falafel"
-     },
-     {
-      "img": "dishes/b933cbd8aa.jpg",
-      "key": "b933cbd8aa",
-      "name": "Zeytinyağlı Bezelye"
-     },
-     {
-      "key": "70ddba17c0",
-      "name": "Arpa Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "key": "79ded7ea04",
-      "name": "Havuç Tarator"
-     },
-     {
-      "img": "dishes/5ee638df0e.jpg",
-      "key": "5ee638df0e",
-      "name": "Kalburabastı"
      }
     ]
    }
@@ -1830,5 +1830,5 @@
   }
  },
  "university": "uludag",
- "updated": "2026-12-08T07:25:31+03:00"
+ "updated": "2026-12-09T19:50:27+03:00"
 }
