@@ -29,7 +29,8 @@
   "2026-12-04": "0c392a343d99",
   "2026-12-07": "4b9dc9995fd3",
   "2026-12-08": "841a2d2af8ed",
-  "2026-12-09": "21ec6ff38593"
+  "2026-12-09": "21ec6ff38593",
+  "2026-12-10": "8bb27a0bad0c"
  },
  "main": {
   "025eacfe0c": "8f579a24b2f7",
@@ -47,6 +48,7 @@
   "5acb48cd86": "6c2b5a59d5a6",
   "5de18824bc": "a746873f05e3",
   "613616e611": "cb1148062900",
+  "63aa93689c": "8bb27a0bad0c",
   "7bae814a67": "841a2d2af8ed",
   "890b8e3990": "21ec6ff38593",
   "91d34270c6": "8a9afd398373",
@@ -342,6 +344,16 @@
     "İsveç Köfte/Sebze Garnitür",
     "Cevizli Erişte",
     "Tiramisu"
+   ]
+  },
+  "8bb27a0bad0c": {
+   "added": "2026-12-10",
+   "hash": "bf13e803ae670390e13a25b349fc21814fe04e4b",
+   "items": [
+    "Kırmızı Mercimek Çorba",
+    "Tavuklu Çökertme Kebap",
+    "Ispanaklı Gül Böreği",
+    "Meyve"
    ]
   },
   "8f579a24b2f7": {

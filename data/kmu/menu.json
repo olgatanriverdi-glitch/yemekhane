@@ -4,6 +4,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/164627d58e.jpg",
       "key": "164627d58e",
       "name": "Buğday Çorbası"
      },
@@ -215,13 +216,12 @@
       "name": "Kırmızı Mercimek Çorbası"
      },
      {
-      "img": "dishes/6fcab87a08.jpg",
-      "key": "6fcab87a08",
-      "name": "Balık"
+      "key": "4580a76715",
+      "name": "İstavrit Kızartma"
      },
      {
-      "key": "966398214d",
-      "name": "Patates Kızartması"
+      "key": "f22675b051",
+      "name": "Patates Graten"
      },
      {
       "img": "dishes/c96fd73d5f.jpg",
@@ -592,5 +592,5 @@
   }
  },
  "university": "kmu",
- "updated": "2026-12-09T19:50:27+03:00"
+ "updated": "2026-12-10T21:14:22+03:00"
 }

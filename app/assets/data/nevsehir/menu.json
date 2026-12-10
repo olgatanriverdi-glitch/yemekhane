@@ -1026,6 +1026,33 @@
     "kcal": 1143
    }
   },
+  "2026-12-21": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/0955218757.jpg",
+      "key": "0955218757",
+      "name": "Mercimek Çorbası"
+     },
+     {
+      "img": "dishes/d359bab6ba.jpg",
+      "key": "d359bab6ba",
+      "name": "Kıymalı Ispanak-Yoğurt"
+     },
+     {
+      "img": "dishes/bac7d91091.jpg",
+      "key": "bac7d91091",
+      "name": "Makarna"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 911
+   }
+  },
   "2026-12-22": {
    "lunch": {
     "items": [
@@ -1133,5 +1160,5 @@
   }
  },
  "university": "nevsehir",
- "updated": "2026-12-09T19:50:27+03:00"
+ "updated": "2026-12-10T21:14:22+03:00"
 }

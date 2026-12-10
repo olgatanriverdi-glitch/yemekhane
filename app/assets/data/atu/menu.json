@@ -447,28 +447,30 @@
    "lunch": {
     "items": [
      {
-      "key": "a8d9308346",
-      "name": "Adana Kebap"
+      "img": "dishes/64ee8e0b3b.jpg",
+      "kcal": 93,
+      "key": "64ee8e0b3b",
+      "name": "Düğün Çorbası"
      },
      {
-      "img": "dishes/c96fd73d5f.jpg",
-      "kcal": 90,
-      "key": "c96fd73d5f",
-      "name": "Salata"
+      "img": "dishes/feba5fe940.jpg",
+      "kcal": 328,
+      "key": "feba5fe940",
+      "name": "Zeytinyağlı Barbunya"
      },
      {
-      "img": "dishes/fcbd66e138.jpg",
-      "key": "fcbd66e138",
-      "name": "Ayran - Şalgam"
+      "kcal": 326,
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
      },
      {
-      "img": "dishes/ec0228f614.jpg",
-      "kcal": 10,
-      "key": "ec0228f614",
-      "name": "Turşu"
+      "img": "dishes/92485508df.jpg",
+      "kcal": 622,
+      "key": "92485508df",
+      "name": "Tatlı"
      }
     ],
-    "kcal": 100
+    "kcal": 1369
    }
   },
   "2026-12-23": {
@@ -505,30 +507,28 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/64ee8e0b3b.jpg",
-      "kcal": 93,
-      "key": "64ee8e0b3b",
-      "name": "Düğün Çorbası"
+      "key": "a8d9308346",
+      "name": "Adana Kebap"
      },
      {
-      "img": "dishes/feba5fe940.jpg",
-      "kcal": 328,
-      "key": "feba5fe940",
-      "name": "Zeytinyağlı Barbunya"
+      "img": "dishes/c96fd73d5f.jpg",
+      "kcal": 90,
+      "key": "c96fd73d5f",
+      "name": "Salata"
      },
      {
-      "kcal": 326,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
+      "img": "dishes/fcbd66e138.jpg",
+      "key": "fcbd66e138",
+      "name": "Ayran - Şalgam"
      },
      {
-      "img": "dishes/92485508df.jpg",
-      "kcal": 622,
-      "key": "92485508df",
-      "name": "Tatlı"
+      "img": "dishes/ec0228f614.jpg",
+      "kcal": 10,
+      "key": "ec0228f614",
+      "name": "Turşu"
      }
     ],
-    "kcal": 1369
+    "kcal": 100
    }
   },
   "2026-12-25": {
@@ -678,5 +678,5 @@
   }
  },
  "university": "atu",
- "updated": "2026-12-09T19:50:27+03:00"
+ "updated": "2026-12-10T21:14:22+03:00"
 }

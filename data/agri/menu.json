@@ -639,8 +639,57 @@
     ],
     "kcal": 946
    }
+  },
+  "2026-12-10": {
+   "lunch": {
+    "items": [
+     {
+      "key": "f9e3094533",
+      "name": "Toyga Çorba"
+     },
+     {
+      "key": "3a794063f8",
+      "name": "Fırın Kanat"
+     },
+     {
+      "key": "fa4decda6a",
+      "name": "Şehriyeli Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/99a67d4042.jpg",
+      "key": "99a67d4042",
+      "name": "Mevsim Salata"
+     }
+    ],
+    "kcal": 962
+   }
+  },
+  "2026-12-11": {
+   "lunch": {
+    "items": [
+     {
+      "key": "9211a780fd",
+      "name": "Lebeniye Çorba"
+     },
+     {
+      "key": "153994bca2",
+      "name": "Et Sote"
+     },
+     {
+      "img": "dishes/bcafe51e20.jpg",
+      "key": "bcafe51e20",
+      "name": "Peynirli Börek"
+     },
+     {
+      "img": "dishes/9814c6dc58.jpg",
+      "key": "9814c6dc58",
+      "name": "Mandalina"
+     }
+    ],
+    "kcal": 978
+   }
   }
  },
  "university": "agri",
- "updated": "2026-12-09T19:50:27+03:00"
+ "updated": "2026-12-10T21:14:22+03:00"
 }

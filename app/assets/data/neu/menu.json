@@ -243,9 +243,8 @@
       "name": "Şehriye Çorbası"
      },
      {
-      "kcal": 292,
-      "key": "52a9473be7",
-      "name": "Hindi Antrikot-Patates Püresi"
+      "key": "1a83e8b306",
+      "name": "Hindi Antrikot"
      },
      {
       "kcal": 314,
@@ -253,13 +252,11 @@
       "name": "Kuş Üzümlü Nohutlu Pirinç Pilavı"
      },
      {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 58,
-      "key": "16b5c22561",
-      "name": "Ayran"
+      "kcal": 76,
+      "key": "156094a7eb",
+      "name": "Kış Salata"
      }
-    ],
-    "kcal": 818
+    ]
    }
   },
   "2026-12-14": {
@@ -685,5 +682,5 @@
   }
  },
  "university": "neu",
- "updated": "2026-12-09T19:50:27+03:00"
+ "updated": "2026-12-10T21:14:22+03:00"
 }

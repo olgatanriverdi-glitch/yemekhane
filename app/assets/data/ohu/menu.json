@@ -13,6 +13,7 @@
       "name": "Püreli Tavuk"
      },
      {
+      "img": "dishes/1eaacc634e.jpg",
       "key": "1eaacc634e",
       "name": "Makarna Salatası (Yoğurtsuz)"
      },
@@ -58,6 +59,7 @@
       "name": "Ezogelin Çorba"
      },
      {
+      "img": "dishes/b1b4a2bd8d.jpg",
       "key": "b1b4a2bd8d",
       "name": "Garnitür Soslu Tavuk Baget"
      },
@@ -262,6 +264,7 @@
       "name": "Mercimek Çorba"
      },
      {
+      "img": "dishes/266c7b3336.jpg",
       "key": "266c7b3336",
       "name": "Patatesli Tavuk Baget"
      },
@@ -589,5 +592,5 @@
   }
  },
  "university": "ohu",
- "updated": "2026-12-09T19:50:27+03:00"
+ "updated": "2026-12-10T21:14:22+03:00"
 }

@@ -1,63 +1,5 @@
 {
  "days": {
-  "2026-10-25": {
-   "dinner": {
-    "items": [
-     {
-      "kcal": 150,
-      "key": "1745c59a73",
-      "name": "Kremalı Soğan Çorba"
-     },
-     {
-      "img": "dishes/72c54af301.jpg",
-      "kcal": 334,
-      "key": "72c54af301",
-      "name": "Barbunya Yemeği"
-     },
-     {
-      "img": "dishes/a68e36515c.jpg",
-      "kcal": 389,
-      "key": "a68e36515c",
-      "name": "Etli Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/36715dbae7.jpg",
-      "kcal": 124,
-      "key": "36715dbae7",
-      "name": "Kase Yoğurt"
-     }
-    ],
-    "kcal": 997
-   },
-   "lunch": {
-    "items": [
-     {
-      "kcal": 150,
-      "key": "1745c59a73",
-      "name": "Kremalı Soğan Çorba"
-     },
-     {
-      "img": "dishes/72c54af301.jpg",
-      "kcal": 334,
-      "key": "72c54af301",
-      "name": "Barbunya Yemeği"
-     },
-     {
-      "img": "dishes/a68e36515c.jpg",
-      "kcal": 389,
-      "key": "a68e36515c",
-      "name": "Etli Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/36715dbae7.jpg",
-      "kcal": 124,
-      "key": "36715dbae7",
-      "name": "Kase Yoğurt"
-     }
-    ],
-    "kcal": 997
-   }
-  },
   "2026-10-26": {
    "dinner": {
     "items": [
@@ -2106,5 +2048,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-09T19:50:27+03:00"
+ "updated": "2026-12-10T21:14:22+03:00"
 }

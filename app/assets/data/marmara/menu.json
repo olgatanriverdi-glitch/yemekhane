@@ -217,13 +217,13 @@
       "name": "Erişte Makarna"
      },
      {
-      "img": "dishes/5b7bbc3ecc.jpg",
-      "kcal": 96,
-      "key": "5b7bbc3ecc",
-      "name": "Portakal"
+      "img": "dishes/c337fdd659.jpg",
+      "kcal": 101,
+      "key": "c337fdd659",
+      "name": "Meyve/Cacık"
      }
     ],
-    "kcal": 771
+    "kcal": 776
    },
    "vegetarian": {
     "items": [
@@ -244,13 +244,13 @@
       "name": "Erişte Makarna"
      },
      {
-      "img": "dishes/5b7bbc3ecc.jpg",
-      "kcal": 96,
-      "key": "5b7bbc3ecc",
-      "name": "Portakal"
+      "img": "dishes/c337fdd659.jpg",
+      "kcal": 101,
+      "key": "c337fdd659",
+      "name": "Meyve/Cacık"
      }
     ],
-    "kcal": 656
+    "kcal": 661
    }
   },
   "2026-12-11": {
@@ -317,5 +317,5 @@
   }
  },
  "university": "marmara",
- "updated": "2026-12-09T19:50:27+03:00"
+ "updated": "2026-12-10T21:14:22+03:00"
 }

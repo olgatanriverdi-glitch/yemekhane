@@ -1,28 +1,5 @@
 {
  "days": {
-  "2026-12-09": {
-   "lunch": {
-    "items": [
-     {
-      "key": "091dd06601",
-      "name": "Arpa Şehr.Çorbası"
-     },
-     {
-      "key": "e02e9e158b",
-      "name": "Fındık Köfte/Yoğurt"
-     },
-     {
-      "key": "dda3be785e",
-      "name": "Bez.Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/f79a4f7b9e.jpg",
-      "key": "f79a4f7b9e",
-      "name": "Süt Helvası"
-     }
-    ]
-   }
-  },
   "2026-12-10": {
    "lunch": {
     "items": [
@@ -195,5 +172,5 @@
   }
  },
  "university": "mugla",
- "updated": "2026-12-09T19:50:27+03:00"
+ "updated": "2026-12-10T21:14:22+03:00"
 }

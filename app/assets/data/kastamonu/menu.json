@@ -1,48 +1,21 @@
 {
  "days": {
-  "2026-12-09": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 120,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/575b59d6b6.jpg",
-      "kcal": 248,
-      "key": "575b59d6b6",
-      "name": "Şehriyeli Güveç"
-     },
-     {
-      "kcal": 136,
-      "key": "c198bfa24a",
-      "name": "Z. Fasulye"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 64,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 568
-   }
-  },
   "2026-12-10": {
    "lunch": {
     "items": [
      {
+      "img": "dishes/47cea39617.jpg",
       "kcal": 120,
       "key": "47cea39617",
       "name": "Kıy. Tarhana Çorba"
      },
      {
+      "img": "dishes/b142abe01f.jpg",
       "key": "b142abe01f",
       "name": "Kıymalı Kapuska/ Sebzeli Tavuk"
      },
      {
+      "img": "dishes/f0c04ab772.jpg",
       "kcal": 158,
       "key": "f0c04ab772",
       "name": "Ispanaklı Lorlu Gül Böreği"
@@ -233,6 +206,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/47cea39617.jpg",
       "kcal": 120,
       "key": "47cea39617",
       "name": "Kıy. Tarhana Çorba"
@@ -492,5 +466,5 @@
   }
  },
  "university": "kastamonu",
- "updated": "2026-12-09T19:50:27+03:00"
+ "updated": "2026-12-10T21:14:22+03:00"
 }

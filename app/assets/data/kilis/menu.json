@@ -215,8 +215,9 @@
       "name": "Yoğurt"
      },
      {
-      "key": "af8c301231",
-      "name": "Cev. İr. Helvası"
+      "img": "dishes/44abc36c0c.jpg",
+      "key": "44abc36c0c",
+      "name": "İrmik Helvası"
      }
     ]
    }
@@ -238,9 +239,8 @@
       "name": "Süzme Mercimek Çorba"
      },
      {
-      "img": "dishes/2f58be7b7a.jpg",
-      "key": "2f58be7b7a",
-      "name": "Cacık"
+      "key": "b2355392c1",
+      "name": "Tulumba Tatlı"
      }
     ]
    }
@@ -314,8 +314,9 @@
       "name": "Dövme Çorba"
      },
      {
-      "key": "b2355392c1",
-      "name": "Tulumba Tatlı"
+      "img": "dishes/2f58be7b7a.jpg",
+      "key": "2f58be7b7a",
+      "name": "Cacık"
      }
     ]
    }
@@ -570,5 +571,5 @@
   }
  },
  "university": "kilis",
- "updated": "2026-12-09T19:50:27+03:00"
+ "updated": "2026-12-10T21:14:22+03:00"
 }

@@ -1712,8 +1712,55 @@
      }
     ]
    }
+  },
+  "2026-12-11": {
+   "lunch": {
+    "items": [
+     {
+      "key": "373a51e5f2",
+      "name": "Bal Kabağı Çorba"
+     },
+     {
+      "key": "8f5cab321c",
+      "name": "Çiftlik Kebap"
+     },
+     {
+      "key": "b7d78a4bfb",
+      "name": "Müceddere Pilavı"
+     },
+     {
+      "key": "c836feafa3",
+      "name": "Çilekli Puding"
+     }
+    ]
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "key": "373a51e5f2",
+      "name": "Bal Kabağı Çorba"
+     },
+     {
+      "img": "dishes/ca947b0d72.jpg",
+      "key": "ca947b0d72",
+      "name": "Ispanak Yemeği"
+     },
+     {
+      "key": "b7d78a4bfb",
+      "name": "Müceddere Pilavı"
+     },
+     {
+      "key": "c836feafa3",
+      "name": "Çilekli Puding"
+     },
+     {
+      "key": "b81114965e",
+      "name": "Mor Lahana Mezesi"
+     }
+    ]
+   }
   }
  },
  "university": "ikcu",
- "updated": "2026-12-09T19:50:27+03:00"
+ "updated": "2026-12-10T21:14:22+03:00"
 }

@@ -682,9 +682,9 @@
       "name": "Kabak Beğendili Köfte"
      },
      {
-      "img": "dishes/2932ff5041.jpg",
-      "key": "2932ff5041",
-      "name": "Napoliten Soslu Spagetti"
+      "img": "dishes/abad8aab8e.jpg",
+      "key": "abad8aab8e",
+      "name": "Napoliten Soslu Makarna"
      },
      {
       "key": "b6a8224fc4",
@@ -1103,14 +1103,14 @@
       "name": "Rus Salatası"
      },
      {
-      "img": "dishes/e516c4a18a.jpg",
-      "key": "e516c4a18a",
-      "name": "Tiramisu"
-     },
-     {
       "img": "dishes/16b5c22561.jpg",
       "key": "16b5c22561",
       "name": "Ayran"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
      }
     ]
    }
@@ -1295,6 +1295,41 @@
      {
       "key": "3ddbc111d2",
       "name": "Limonata"
+     }
+    ]
+   },
+   "lunch": {
+    "items": [
+     {
+      "key": "ac621a8f1e",
+      "name": "Şafak Çorba"
+     },
+     {
+      "key": "691764876b",
+      "name": "Kibrit Kebabı"
+     },
+     {
+      "img": "dishes/acfd9f660c.jpg",
+      "key": "acfd9f660c",
+      "name": "Köri Soslu Makarna"
+     },
+     {
+      "key": "f03644afc2",
+      "name": "Melek Pilavı"
+     },
+     {
+      "img": "dishes/e516c4a18a.jpg",
+      "key": "e516c4a18a",
+      "name": "Tiramisu"
+     },
+     {
+      "key": "3e6d83f6be",
+      "name": "Mor Salata"
+     },
+     {
+      "img": "dishes/50eab3d432.jpg",
+      "key": "50eab3d432",
+      "name": "Soda"
      }
     ]
    }
@@ -2241,5 +2276,5 @@
   }
  },
  "university": "boun",
- "updated": "2026-12-09T19:50:27+03:00"
+ "updated": "2026-12-10T21:14:22+03:00"
 }
