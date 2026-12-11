@@ -1,46 +1,5 @@
 {
  "days": {
-  "2026-10-26": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 154,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/890b8e3990.jpg",
-      "kcal": 307,
-      "key": "890b8e3990",
-      "name": "Etli Nohut"
-     },
-     {
-      "img": "dishes/878b29f656.jpg",
-      "kcal": 246,
-      "key": "878b29f656",
-      "name": "Etli Türlü"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 301,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "kcal": 15,
-      "key": "3ef45fb941",
-      "name": "Karışık Turşu"
-     },
-     {
-      "img": "dishes/e430bca6db.jpg",
-      "kcal": 126,
-      "key": "e430bca6db",
-      "name": "Haydari"
-     }
-    ]
-   }
-  },
   "2026-10-27": {
    "lunch": {
     "items": [
@@ -1542,5 +1501,5 @@
   }
  },
  "university": "ktu",
- "updated": "2026-12-10T21:14:22+03:00"
+ "updated": "2026-12-11T22:37:03+03:00"
 }

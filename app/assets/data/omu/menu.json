@@ -1,28 +1,5 @@
 {
  "days": {
-  "2026-10-26": {
-   "lunch": {
-    "items": [
-     {
-      "key": "45f0391d45",
-      "name": "Tandır Çorba"
-     },
-     {
-      "key": "f8d13565bd",
-      "name": "Püreli Akdağ Köfte"
-     },
-     {
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/2e9a9837b2.jpg",
-      "key": "2e9a9837b2",
-      "name": "Cevizli Baklava"
-     }
-    ]
-   }
-  },
   "2026-10-27": {
    "lunch": {
     "items": [
@@ -618,8 +595,32 @@
      }
     ]
    }
+  },
+  "2026-12-11": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/4782e4b30f.jpg",
+      "key": "4782e4b30f",
+      "name": "Şehriye Çorba"
+     },
+     {
+      "key": "75aab91079",
+      "name": "Yufkalı Kebap"
+     },
+     {
+      "key": "4fd14467d3",
+      "name": "Zeytinyağlı Yoğurtlu Karnabahar"
+     },
+     {
+      "img": "dishes/9814c6dc58.jpg",
+      "key": "9814c6dc58",
+      "name": "Mandalina"
+     }
+    ]
+   }
   }
  },
  "university": "omu",
- "updated": "2026-12-10T21:14:22+03:00"
+ "updated": "2026-12-11T22:37:03+03:00"
 }

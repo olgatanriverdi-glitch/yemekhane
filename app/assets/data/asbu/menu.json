@@ -1,77 +1,5 @@
 {
  "days": {
-  "2026-10-26": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/5faf1b0081.jpg",
-      "kcal": 185,
-      "key": "5faf1b0081",
-      "name": "Kırmızı Mercimek Çorba"
-     },
-     {
-      "img": "dishes/88a7fe4a74.jpg",
-      "kcal": 323,
-      "key": "88a7fe4a74",
-      "name": "Kıymalı Mantı"
-     },
-     {
-      "img": "dishes/6481a77c76.jpg",
-      "kcal": 250,
-      "key": "6481a77c76",
-      "name": "Barbunya Pilaki"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 55,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/de8670087d.jpg",
-      "kcal": 220,
-      "key": "de8670087d",
-      "name": "Baklava"
-     }
-    ],
-    "kcal": 1033
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/5faf1b0081.jpg",
-      "kcal": 185,
-      "key": "5faf1b0081",
-      "name": "Kırmızı Mercimek Çorba"
-     },
-     {
-      "img": "dishes/a3b92ec497.jpg",
-      "kcal": 337,
-      "key": "a3b92ec497",
-      "name": "Yoğurtlu Makarna"
-     },
-     {
-      "img": "dishes/6481a77c76.jpg",
-      "kcal": 250,
-      "key": "6481a77c76",
-      "name": "Barbunya Pilaki"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 55,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/de8670087d.jpg",
-      "kcal": 220,
-      "key": "de8670087d",
-      "name": "Baklava"
-     }
-    ],
-    "kcal": 1047
-   }
-  },
   "2026-10-27": {
    "lunch": {
     "items": [
@@ -2301,5 +2229,5 @@
   }
  },
  "university": "asbu",
- "updated": "2026-12-10T21:14:22+03:00"
+ "updated": "2026-12-11T22:37:03+03:00"
 }

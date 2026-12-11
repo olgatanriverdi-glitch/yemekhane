@@ -1,33 +1,5 @@
 {
  "days": {
-  "2026-12-10": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/47cea39617.jpg",
-      "kcal": 120,
-      "key": "47cea39617",
-      "name": "Kıy. Tarhana Çorba"
-     },
-     {
-      "img": "dishes/b142abe01f.jpg",
-      "key": "b142abe01f",
-      "name": "Kıymalı Kapuska/ Sebzeli Tavuk"
-     },
-     {
-      "img": "dishes/f0c04ab772.jpg",
-      "kcal": 158,
-      "key": "f0c04ab772",
-      "name": "Ispanaklı Lorlu Gül Böreği"
-     },
-     {
-      "kcal": 184,
-      "key": "55d80382fa",
-      "name": "Üzüm Hoşafı"
-     }
-    ]
-   }
-  },
   "2026-12-11": {
    "lunch": {
     "items": [
@@ -466,5 +438,5 @@
   }
  },
  "university": "kastamonu",
- "updated": "2026-12-10T21:14:22+03:00"
+ "updated": "2026-12-11T22:37:03+03:00"
 }

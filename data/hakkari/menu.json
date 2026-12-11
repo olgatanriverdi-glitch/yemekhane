@@ -260,29 +260,28 @@
    "lunch": {
     "items": [
      {
-      "kcal": 130,
-      "key": "684652805c",
-      "name": "Ispanak Çorbası"
+      "kcal": 138,
+      "key": "2987a8a6ea",
+      "name": "Karnabahar Çorbası"
      },
      {
-      "kcal": 330,
-      "key": "a3141a03e1",
-      "name": "Kuru Köfte/Cips"
+      "kcal": 225,
+      "key": "153994bca2",
+      "name": "Et Sote"
      },
      {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 337,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
+      "kcal": 340,
+      "key": "fef6adada3",
+      "name": "Nohutlu Pirinç Pilavı"
      },
      {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 116,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
+      "img": "dishes/c47036e360.jpg",
+      "kcal": 104,
+      "key": "c47036e360",
+      "name": "Elma"
      }
     ],
-    "kcal": 913
+    "kcal": 807
    }
   },
   "2026-12-14": {
@@ -706,5 +705,5 @@
   }
  },
  "university": "hakkari",
- "updated": "2026-12-10T21:14:22+03:00"
+ "updated": "2026-12-11T22:37:03+03:00"
 }

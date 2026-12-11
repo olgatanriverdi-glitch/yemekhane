@@ -257,10 +257,9 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/e47540f7f5.jpg",
-      "kcal": 100,
-      "key": "e47540f7f5",
-      "name": "Domates Çorbası"
+      "kcal": 125,
+      "key": "c76c2455e6",
+      "name": "Köy Çorbası"
      },
      {
       "kcal": 345,
@@ -268,9 +267,9 @@
       "name": "Kıymalı Patates Musakka"
      },
      {
-      "kcal": 230,
-      "key": "3a870062b2",
-      "name": "Tavuklu Sebze Yemeği (Alternatif)"
+      "kcal": 345,
+      "key": "b17a0b008f",
+      "name": "Tavuklu Sebze Graten (Alternatif)"
      },
      {
       "kcal": 287,
@@ -284,15 +283,14 @@
       "name": "Supangle"
      }
     ],
-    "kcal": 962
+    "kcal": 987
    },
    "vegetarian": {
     "items": [
      {
-      "img": "dishes/e47540f7f5.jpg",
-      "kcal": 100,
-      "key": "e47540f7f5",
-      "name": "Domates Çorbası"
+      "kcal": 125,
+      "key": "c76c2455e6",
+      "name": "Köy Çorbası"
      },
      {
       "img": "dishes/32b33057f9.jpg",
@@ -312,10 +310,10 @@
       "name": "Supangle"
      }
     ],
-    "kcal": 942
+    "kcal": 967
    }
   }
  },
  "university": "marmara",
- "updated": "2026-12-10T21:14:22+03:00"
+ "updated": "2026-12-11T22:37:03+03:00"
 }

@@ -292,8 +292,9 @@
       "name": "Sebze Çorbası"
      },
      {
-      "key": "8bef5e2efa",
-      "name": "Hamburger Köfte"
+      "img": "dishes/694df91308.jpg",
+      "key": "694df91308",
+      "name": "İzmir Köfte"
      },
      {
       "img": "dishes/18ccb4d264.jpg",
@@ -578,8 +579,8 @@
       "name": "Balık"
      },
      {
-      "key": "f22675b051",
-      "name": "Patates Graten"
+      "key": "966398214d",
+      "name": "Patates Kızartması"
      },
      {
       "img": "dishes/c96fd73d5f.jpg",
@@ -592,5 +593,5 @@
   }
  },
  "university": "kmu",
- "updated": "2026-12-10T21:14:22+03:00"
+ "updated": "2026-12-11T22:37:03+03:00"
 }

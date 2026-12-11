@@ -343,8 +343,106 @@
     ],
     "kcal": 1115
    }
+  },
+  "2026-12-21": {
+   "lunch": {
+    "items": [
+     {
+      "key": "0661bd8369",
+      "name": "Çeşmi Nigar Çorbası"
+     },
+     {
+      "key": "49df32b9f7",
+      "name": "Tavuk Tantuni/Söğüş"
+     },
+     {
+      "img": "dishes/69a10d9fbf.jpg",
+      "key": "69a10d9fbf",
+      "name": "Soslu Yoğurtlu Makarna"
+     },
+     {
+      "img": "dishes/5b7bbc3ecc.jpg",
+      "key": "5b7bbc3ecc",
+      "name": "Portakal"
+     }
+    ],
+    "kcal": 900
+   }
+  },
+  "2026-12-22": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/164627d58e.jpg",
+      "key": "164627d58e",
+      "name": "Buğday Çorbası"
+     },
+     {
+      "key": "21f587ae09",
+      "name": "Pilav Üstü Et Kavurma"
+     },
+     {
+      "key": "dcd30fe613",
+      "name": "Kaşarlı Ispanak Graten"
+     },
+     {
+      "img": "dishes/8f135693c1.jpg",
+      "key": "8f135693c1",
+      "name": "Çikolatalı Islak Kek"
+     }
+    ],
+    "kcal": 1310
+   }
+  },
+  "2026-12-23": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/da64dc8fd8.jpg",
+      "key": "da64dc8fd8",
+      "name": "Mantar Çorbası"
+     },
+     {
+      "key": "718f5b40e0",
+      "name": "Fırın Tavuk Şiş/Patates Küp"
+     },
+     {
+      "key": "99f4bc2075",
+      "name": "Cevizli Erişte"
+     },
+     {
+      "key": "770b6aada5",
+      "name": "Yoğurtlu Sebze Salatası"
+     }
+    ],
+    "kcal": 970
+   }
+  },
+  "2026-12-24": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/1af7fb57ae.jpg",
+      "key": "1af7fb57ae",
+      "name": "Arpa Şehriye Çorbası"
+     },
+     {
+      "key": "017d201931",
+      "name": "Fırında Etli Patates Oturtma"
+     },
+     {
+      "key": "57d2d2d906",
+      "name": "Mısırlı Pirinç Pilavı"
+     },
+     {
+      "key": "00b727115e",
+      "name": "Triliçe"
+     }
+    ],
+    "kcal": 1070
+   }
   }
  },
  "university": "ardahan",
- "updated": "2026-12-10T21:14:22+03:00"
+ "updated": "2026-12-11T22:37:03+03:00"
 }

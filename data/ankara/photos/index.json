@@ -1,6 +1,5 @@
 {
  "dates": {
-  "2026-10-26": "776246ad8f8e",
   "2026-10-27": "5bf61878c47f",
   "2026-10-30": "067df1baaa89",
   "2026-11-02": "41ca78a13cd7",
@@ -30,7 +29,8 @@
   "2026-12-07": "4b9dc9995fd3",
   "2026-12-08": "841a2d2af8ed",
   "2026-12-09": "21ec6ff38593",
-  "2026-12-10": "8bb27a0bad0c"
+  "2026-12-10": "8bb27a0bad0c",
+  "2026-12-11": "d586769bf8d6"
  },
  "main": {
   "025eacfe0c": "8f579a24b2f7",
@@ -58,6 +58,7 @@
   "b7f7a0ca2b": "cc3fe2b10c31",
   "bc0e4bf707": "4b85bf1554c0",
   "c85992c287": "24ad6379bac7",
+  "de1a5e8bfd": "d586769bf8d6",
   "de62be9b48": "164fe8b5ccd4",
   "ebc25b3f12": "1bef3c58250a",
   "f029cd24e9": "f6784bbc19c2",
@@ -484,6 +485,16 @@
     "Pilav Üstü Tavuk Döner",
     "Menekşe Salata",
     "Ayran"
+   ]
+  },
+  "d586769bf8d6": {
+   "added": "2026-12-11",
+   "hash": "65003d09a496dd7f590a98afe7d1404020c2a11b",
+   "items": [
+    "Ezogelin Çorba",
+    "Soslu Köfte/Sebze Garnitür",
+    "Soslu Spagetti",
+    "Fındıklı Keşkül"
    ]
   },
   "e12d07f13338": {

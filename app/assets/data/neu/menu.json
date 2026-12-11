@@ -294,15 +294,16 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/da64dc8fd8.jpg",
-      "kcal": 177,
-      "key": "da64dc8fd8",
-      "name": "Mantar Çorbası"
+      "img": "dishes/4fb733faf2.jpg",
+      "kcal": 162,
+      "key": "4fb733faf2",
+      "name": "Ezogelin Çorbası"
      },
      {
-      "kcal": 366,
-      "key": "8bef5e2efa",
-      "name": "Hamburger Köfte"
+      "img": "dishes/4280b45688.jpg",
+      "kcal": 200,
+      "key": "4280b45688",
+      "name": "Tavuk Pirzola"
      },
      {
       "img": "dishes/18ccb4d264.jpg",
@@ -316,28 +317,28 @@
       "name": "Kış Salata"
      }
     ],
-    "kcal": 939
+    "kcal": 758
    }
   },
   "2026-12-16": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/78d4dad707.jpg",
-      "kcal": 87,
-      "key": "78d4dad707",
-      "name": "Tarhana Çorbası"
+      "img": "dishes/495fb304f2.jpg",
+      "kcal": 154,
+      "key": "495fb304f2",
+      "name": "Şehriye Çorbası"
      },
      {
-      "kcal": 424,
-      "key": "73f4dc9c32",
-      "name": "Arap Kebabı"
+      "img": "dishes/a3cc522eef.jpg",
+      "kcal": 470,
+      "key": "a3cc522eef",
+      "name": "Arnavut Ciğeri Soğan Söğüş"
      },
      {
-      "img": "dishes/2356abfde0.jpg",
-      "kcal": 241,
-      "key": "2356abfde0",
-      "name": "Sebzeli Bulgur Pilavı"
+      "kcal": 314,
+      "key": "5ba52e9f13",
+      "name": "Kuş Üzümlü Nohutlu Pirinç Pilavı"
      },
      {
       "img": "dishes/16b5c22561.jpg",
@@ -346,7 +347,7 @@
       "name": "Ayran"
      }
     ],
-    "kcal": 810
+    "kcal": 996
    }
   },
   "2026-12-17": {
@@ -442,30 +443,28 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 162,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
+      "img": "dishes/da64dc8fd8.jpg",
+      "kcal": 177,
+      "key": "da64dc8fd8",
+      "name": "Mantar Çorbası"
      },
      {
-      "kcal": 281,
-      "key": "60ecb844c2",
-      "name": "Adana Köfte+Soğan Söğüş"
+      "key": "aea7ea71cd",
+      "name": "Rosto Köfte"
      },
      {
-      "img": "dishes/2356abfde0.jpg",
-      "kcal": 241,
-      "key": "2356abfde0",
-      "name": "Sebzeli Bulgur Pilavı"
+      "img": "dishes/18ccb4d264.jpg",
+      "kcal": 320,
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
      },
      {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 58,
-      "key": "16b5c22561",
-      "name": "Ayran"
+      "img": "dishes/cfca59afeb.jpg",
+      "kcal": 190,
+      "key": "cfca59afeb",
+      "name": "Puding"
      }
-    ],
-    "kcal": 742
+    ]
    }
   },
   "2026-12-23": {
@@ -509,25 +508,24 @@
       "name": "Tarhana Çorbası"
      },
      {
-      "img": "dishes/1d49307d95.jpg",
-      "kcal": 400,
-      "key": "1d49307d95",
-      "name": "Patates Oturtma"
+      "kcal": 424,
+      "key": "73f4dc9c32",
+      "name": "Arap Kebabı"
      },
      {
-      "img": "dishes/943fe1113c.jpg",
-      "kcal": 300,
-      "key": "943fe1113c",
-      "name": "Erişte"
+      "img": "dishes/2356abfde0.jpg",
+      "kcal": 241,
+      "key": "2356abfde0",
+      "name": "Sebzeli Bulgur Pilavı"
      },
      {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 100,
-      "key": "ed17271d58",
-      "name": "Meyve"
+      "img": "dishes/16b5c22561.jpg",
+      "kcal": 58,
+      "key": "16b5c22561",
+      "name": "Ayran"
      }
     ],
-    "kcal": 887
+    "kcal": 810
    }
   },
   "2026-12-25": {
@@ -594,29 +592,30 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/5d3038c41b.jpg",
-      "kcal": 129,
-      "key": "5d3038c41b",
-      "name": "Yayla Çorbası"
+      "img": "dishes/4fb733faf2.jpg",
+      "kcal": 162,
+      "key": "4fb733faf2",
+      "name": "Ezogelin Çorbası"
      },
      {
-      "kcal": 367,
-      "key": "0ee2a0b8b7",
-      "name": "Salçalı Köfte"
+      "kcal": 281,
+      "key": "60ecb844c2",
+      "name": "Adana Köfte+Soğan Söğüş"
      },
      {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 320,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
+      "img": "dishes/2356abfde0.jpg",
+      "kcal": 241,
+      "key": "2356abfde0",
+      "name": "Sebzeli Bulgur Pilavı"
      },
      {
-      "kcal": 76,
-      "key": "156094a7eb",
-      "name": "Kış Salata"
+      "img": "dishes/16b5c22561.jpg",
+      "kcal": 58,
+      "key": "16b5c22561",
+      "name": "Ayran"
      }
     ],
-    "kcal": 892
+    "kcal": 742
    }
   },
   "2026-12-30": {
@@ -682,5 +681,5 @@
   }
  },
  "university": "neu",
- "updated": "2026-12-10T21:14:22+03:00"
+ "updated": "2026-12-11T22:37:03+03:00"
 }

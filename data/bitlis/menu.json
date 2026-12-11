@@ -657,8 +657,78 @@
      }
     ]
    }
+  },
+  "2026-12-14": {
+   "lunch": {
+    "items": [
+     {
+      "key": "646360f3fe",
+      "name": "Tavuk Suyu Çorbası"
+     },
+     {
+      "key": "6ab8237dad",
+      "name": "Tavuk Kanat/Sebzeli Köfte/Etli Güveç"
+     },
+     {
+      "key": "22e2b5350e",
+      "name": "Şehriyeli Pirinç Pilavı/Spagetti"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     }
+    ]
+   }
+  },
+  "2026-12-15": {
+   "lunch": {
+    "items": [
+     {
+      "key": "c1abdace6a",
+      "name": "Kremalı Mercimek Çorbası"
+     },
+     {
+      "key": "234066d156",
+      "name": "Fırın Tavuk/Yufka Kebap/Kuru Fasulye"
+     },
+     {
+      "key": "88426e3985",
+      "name": "Üzümlü Pirinç Pilavı/Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ]
+   }
+  },
+  "2026-12-16": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "key": "26a25eb962",
+      "name": "Tavuk Döner/Sebze Musakka/Mantı"
+     },
+     {
+      "key": "f9e3d1aae1",
+      "name": "Pirinç Pilavı/Salçalı Bulgur"
+     },
+     {
+      "img": "dishes/c96fd73d5f.jpg",
+      "key": "c96fd73d5f",
+      "name": "Salata"
+     }
+    ]
+   }
   }
  },
  "university": "bitlis",
- "updated": "2026-12-10T21:14:22+03:00"
+ "updated": "2026-12-11T22:37:03+03:00"
 }

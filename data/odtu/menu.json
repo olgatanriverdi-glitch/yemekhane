@@ -1,60 +1,5 @@
 {
  "days": {
-  "2026-10-26": {
-   "dinner": {
-    "items": [
-     {
-      "kcal": 142,
-      "key": "3b0289f7b7",
-      "name": "Ekşili Arnavut Çorba"
-     },
-     {
-      "kcal": 390,
-      "key": "e4875285c9",
-      "name": "Mantar Soslu Kır Köftesi"
-     },
-     {
-      "kcal": 466,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 116,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1114
-   },
-   "lunch": {
-    "items": [
-     {
-      "kcal": 142,
-      "key": "3b0289f7b7",
-      "name": "Ekşili Arnavut Çorba"
-     },
-     {
-      "kcal": 417,
-      "key": "76456e5734",
-      "name": "Beşamel Soslu Patatesli Tavuk"
-     },
-     {
-      "img": "dishes/abad8aab8e.jpg",
-      "kcal": 326,
-      "key": "abad8aab8e",
-      "name": "Napoliten Soslu Makarna"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 116,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1001
-   }
-  },
   "2026-10-27": {
    "dinner": {
     "items": [
@@ -2048,5 +1993,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-10T21:14:22+03:00"
+ "updated": "2026-12-11T22:37:03+03:00"
 }

@@ -1539,10 +1539,8 @@
       "name": "Toyga Çorba"
      },
      {
-      "img": "dishes/a577bbfc25.jpg",
-      "kcal": 546,
-      "key": "a577bbfc25",
-      "name": "Tas Kebap"
+      "key": "665a273931",
+      "name": "Tas Kebap-Piliç Cordon Blue"
      },
      {
       "img": "dishes/2356abfde0.jpg",
@@ -1557,7 +1555,7 @@
       "name": "Çoban Salata"
      }
     ],
-    "kcal": 1078
+    "kcal": 532
    },
    "lunch": {
     "items": [
@@ -1587,8 +1585,304 @@
     ],
     "kcal": 1078
    }
+  },
+  "2026-12-14": {
+   "dinner": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "kcal": 218,
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "img": "dishes/40082e8861.jpg",
+      "kcal": 560,
+      "key": "40082e8861",
+      "name": "Pilav Üstü Tavuk Döner"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "kcal": 96,
+      "key": "ed17271d58",
+      "name": "Meyve"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "kcal": 70,
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ],
+    "kcal": 944
+   },
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "kcal": 218,
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "img": "dishes/40082e8861.jpg",
+      "kcal": 560,
+      "key": "40082e8861",
+      "name": "Pilav Üstü Tavuk Döner"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "kcal": 96,
+      "key": "ed17271d58",
+      "name": "Meyve"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "kcal": 70,
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ],
+    "kcal": 944
+   }
+  },
+  "2026-12-15": {
+   "dinner": {
+    "items": [
+     {
+      "img": "dishes/f98b465287.jpg",
+      "kcal": 148,
+      "key": "f98b465287",
+      "name": "Yayla Çorba"
+     },
+     {
+      "img": "dishes/025eacfe0c.jpg",
+      "kcal": 305,
+      "key": "025eacfe0c",
+      "name": "Etli Taze Fasulye"
+     },
+     {
+      "img": "dishes/18ccb4d264.jpg",
+      "kcal": 338,
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
+     },
+     {
+      "img": "dishes/92485508df.jpg",
+      "kcal": 380,
+      "key": "92485508df",
+      "name": "Tatlı"
+     }
+    ],
+    "kcal": 1171
+   },
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/f98b465287.jpg",
+      "kcal": 148,
+      "key": "f98b465287",
+      "name": "Yayla Çorba"
+     },
+     {
+      "img": "dishes/025eacfe0c.jpg",
+      "kcal": 305,
+      "key": "025eacfe0c",
+      "name": "Etli Taze Fasulye"
+     },
+     {
+      "img": "dishes/18ccb4d264.jpg",
+      "kcal": 338,
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
+     },
+     {
+      "img": "dishes/92485508df.jpg",
+      "kcal": 380,
+      "key": "92485508df",
+      "name": "Tatlı"
+     }
+    ],
+    "kcal": 1171
+   }
+  },
+  "2026-12-16": {
+   "dinner": {
+    "items": [
+     {
+      "kcal": 119,
+      "key": "e319eebcd3",
+      "name": "Kesme Çorba"
+     },
+     {
+      "kcal": 575,
+      "key": "ea21290d8b",
+      "name": "Rosto Köfte+Püre"
+     },
+     {
+      "img": "dishes/831b0f20cf.jpg",
+      "kcal": 308,
+      "key": "831b0f20cf",
+      "name": "Su Böreği"
+     },
+     {
+      "img": "dishes/a765c7c985.jpg",
+      "kcal": 233,
+      "key": "a765c7c985",
+      "name": "Komposto"
+     }
+    ],
+    "kcal": 1235
+   },
+   "lunch": {
+    "items": [
+     {
+      "kcal": 119,
+      "key": "e319eebcd3",
+      "name": "Kesme Çorba"
+     },
+     {
+      "kcal": 575,
+      "key": "ea21290d8b",
+      "name": "Rosto Köfte+Püre"
+     },
+     {
+      "img": "dishes/831b0f20cf.jpg",
+      "kcal": 308,
+      "key": "831b0f20cf",
+      "name": "Su Böreği"
+     },
+     {
+      "img": "dishes/a765c7c985.jpg",
+      "kcal": 233,
+      "key": "a765c7c985",
+      "name": "Komposto"
+     }
+    ],
+    "kcal": 1235
+   }
+  },
+  "2026-12-17": {
+   "dinner": {
+    "items": [
+     {
+      "kcal": 430,
+      "key": "67d4cf6b38",
+      "name": "Sebzeli Tavuk Sote"
+     },
+     {
+      "kcal": 426,
+      "key": "4e8edd8dc2",
+      "name": "Milföy Börek"
+     },
+     {
+      "kcal": 53,
+      "key": "0ae3445283",
+      "name": "Mevsim Salata (Kış)"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "kcal": 70,
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ],
+    "kcal": 979
+   },
+   "lunch": {
+    "items": [
+     {
+      "kcal": 430,
+      "key": "67d4cf6b38",
+      "name": "Sebzeli Tavuk Sote"
+     },
+     {
+      "kcal": 426,
+      "key": "4e8edd8dc2",
+      "name": "Milföy Börek"
+     },
+     {
+      "kcal": 53,
+      "key": "0ae3445283",
+      "name": "Mevsim Salata (Kış)"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "kcal": 70,
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ],
+    "kcal": 979
+   }
+  },
+  "2026-12-18": {
+   "dinner": {
+    "items": [
+     {
+      "img": "dishes/22dd093862.jpg",
+      "kcal": 238,
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "kcal": 211,
+      "key": "9566c57284",
+      "name": "Fırın Uskumru"
+     },
+     {
+      "kcal": 24,
+      "key": "72d987bdb1",
+      "name": "Kornişon Turşu"
+     },
+     {
+      "kcal": 45,
+      "key": "dea73a3f81",
+      "name": "Roka Salatası"
+     },
+     {
+      "img": "dishes/92485508df.jpg",
+      "kcal": 380,
+      "key": "92485508df",
+      "name": "Tatlı"
+     }
+    ],
+    "kcal": 898
+   },
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/22dd093862.jpg",
+      "kcal": 238,
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "kcal": 211,
+      "key": "9566c57284",
+      "name": "Fırın Uskumru"
+     },
+     {
+      "kcal": 24,
+      "key": "72d987bdb1",
+      "name": "Kornişon Turşu"
+     },
+     {
+      "kcal": 45,
+      "key": "dea73a3f81",
+      "name": "Roka Salatası"
+     },
+     {
+      "img": "dishes/92485508df.jpg",
+      "kcal": 380,
+      "key": "92485508df",
+      "name": "Tatlı"
+     }
+    ],
+    "kcal": 898
+   }
   }
  },
  "university": "erciyes",
- "updated": "2026-12-10T21:14:22+03:00"
+ "updated": "2026-12-11T22:37:03+03:00"
 }

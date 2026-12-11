@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-10-26": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 150,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "kcal": 430,
-      "key": "b865c5528c",
-      "name": "Tavuk Döner + Patates Kızartma"
-     },
-     {
-      "kcal": 340,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 90,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 1010
-   }
-  },
   "2026-10-27": {
    "lunch": {
     "items": [
@@ -721,5 +692,5 @@
   }
  },
  "university": "trabzon",
- "updated": "2026-12-10T21:14:22+03:00"
+ "updated": "2026-12-11T22:37:03+03:00"
 }

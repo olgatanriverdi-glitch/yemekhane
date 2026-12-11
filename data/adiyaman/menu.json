@@ -1456,8 +1456,9 @@
    "dinner": {
     "items": [
      {
-      "key": "051c870af6",
-      "name": "Acılı Tava"
+      "img": "dishes/878b29f656.jpg",
+      "key": "878b29f656",
+      "name": "Etli Türlü"
      },
      {
       "img": "dishes/25b07cf14e.jpg",
@@ -2204,5 +2205,5 @@
   }
  },
  "university": "adiyaman",
- "updated": "2026-12-10T21:14:22+03:00"
+ "updated": "2026-12-11T22:37:03+03:00"
 }
