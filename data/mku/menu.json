@@ -237,6 +237,36 @@
     "kcal": 1150
    }
   },
+  "2026-12-11": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/495fb304f2.jpg",
+      "kcal": 140,
+      "key": "495fb304f2",
+      "name": "Şehriye Çorbası"
+     },
+     {
+      "img": "dishes/a8071a33a4.jpg",
+      "kcal": 360,
+      "key": "a8071a33a4",
+      "name": "Tavuk Burger"
+     },
+     {
+      "kcal": 285,
+      "key": "8db13541fa",
+      "name": "Patates Kızartma"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "kcal": 80,
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ],
+    "kcal": 865
+   }
+  },
   "2026-12-14": {
    "lunch": {
     "items": [
@@ -653,5 +683,5 @@
   }
  },
  "university": "mku",
- "updated": "2026-12-11T22:37:03+03:00"
+ "updated": "2026-12-12T21:16:20+03:00"
 }

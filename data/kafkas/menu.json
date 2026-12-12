@@ -1,36 +1,5 @@
 {
  "days": {
-  "2026-10-27": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/64ee8e0b3b.jpg",
-      "kcal": 120,
-      "key": "64ee8e0b3b",
-      "name": "Düğün Çorbası"
-     },
-     {
-      "img": "dishes/bd571c7d2a.jpg",
-      "kcal": 274,
-      "key": "bd571c7d2a",
-      "name": "Fırın Tavuk"
-     },
-     {
-      "img": "dishes/2356abfde0.jpg",
-      "kcal": 169,
-      "key": "2356abfde0",
-      "name": "Sebzeli Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/1087b76fa2.jpg",
-      "kcal": 209,
-      "key": "1087b76fa2",
-      "name": "Revani"
-     }
-    ],
-    "kcal": 772
-   }
-  },
   "2026-10-28": {
    "lunch": {
     "items": [],
@@ -969,5 +938,5 @@
   }
  },
  "university": "kafkas",
- "updated": "2026-12-11T22:37:03+03:00"
+ "updated": "2026-12-12T21:16:20+03:00"
 }

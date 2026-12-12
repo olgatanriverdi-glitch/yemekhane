@@ -157,6 +157,7 @@
       "name": "Pirinç(Garnitürlü)/Şehriyeli Bulgur Pilavı"
      },
      {
+      "img": "dishes/298e68bde8.jpg",
       "key": "298e68bde8",
       "name": "İrmik Tatlısı"
      }
@@ -727,8 +728,30 @@
      }
     ]
    }
+  },
+  "2026-12-17": {
+   "lunch": {
+    "items": [
+     {
+      "key": "8903c3124b",
+      "name": "Şehriyeli Çorba"
+     },
+     {
+      "key": "b0df6ca4f5",
+      "name": "Tavuk Roti/Fırın Köfte/Etli Nohut"
+     },
+     {
+      "key": "adf2bb59fd",
+      "name": "Sade Pirinç Pilavı/Makarna"
+     },
+     {
+      "key": "3b4bc69308",
+      "name": "Çiğköfte"
+     }
+    ]
+   }
   }
  },
  "university": "bitlis",
- "updated": "2026-12-11T22:37:03+03:00"
+ "updated": "2026-12-12T21:16:20+03:00"
 }

@@ -441,8 +441,132 @@
     ],
     "kcal": 1070
    }
+  },
+  "2026-12-25": {
+   "lunch": {
+    "items": [
+     {
+      "key": "92b1b081f5",
+      "name": "Yuvalama Çorbası"
+     },
+     {
+      "img": "dishes/b62e2600fa.jpg",
+      "key": "b62e2600fa",
+      "name": "Sebzeli Fırın Tavuk Baget"
+     },
+     {
+      "img": "dishes/dc4e6bc8cd.jpg",
+      "key": "dc4e6bc8cd",
+      "name": "Tereyağlı Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/e430bca6db.jpg",
+      "key": "e430bca6db",
+      "name": "Haydari"
+     }
+    ],
+    "kcal": 950
+   }
+  },
+  "2026-12-28": {
+   "lunch": {
+    "items": [
+     {
+      "key": "4686bbb603",
+      "name": "Çerkez Çorbası"
+     },
+     {
+      "img": "dishes/72745075ba.jpg",
+      "key": "72745075ba",
+      "name": "Etli Çökertme Kebabı"
+     },
+     {
+      "img": "dishes/c3352ed568.jpg",
+      "key": "c3352ed568",
+      "name": "Kısır"
+     },
+     {
+      "key": "0f369858b2",
+      "name": "Fıstıklı Tahinli İrmik Helvası"
+     }
+    ],
+    "kcal": 1290
+   }
+  },
+  "2026-12-29": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/78d4dad707.jpg",
+      "key": "78d4dad707",
+      "name": "Tarhana Çorbası"
+     },
+     {
+      "key": "1e3a81be4a",
+      "name": "Mantarlı Tavuk Sote"
+     },
+     {
+      "key": "822e9be1ef",
+      "name": "Peynirli Ispanaklı Börek"
+     },
+     {
+      "key": "d74d67c4da",
+      "name": "Kivi-Muhallebili Pasta"
+     }
+    ],
+    "kcal": 1002
+   }
+  },
+  "2026-12-30": {
+   "lunch": {
+    "items": [
+     {
+      "key": "a17f37a4ce",
+      "name": "Tavuklu Tel Şehriye Çorbası"
+     },
+     {
+      "key": "b23ea3dd3c",
+      "name": "Kıymalı Yoğurtlu Mantı"
+     },
+     {
+      "img": "dishes/add3592632.jpg",
+      "key": "add3592632",
+      "name": "Karışık Kızartma"
+     },
+     {
+      "img": "dishes/16f3b1855e.jpg",
+      "key": "16f3b1855e",
+      "name": "Lokma Tatlısı"
+     }
+    ],
+    "kcal": 1315
+   }
+  },
+  "2026-12-31": {
+   "lunch": {
+    "items": [
+     {
+      "key": "02df6e5c0e",
+      "name": "Süzme Kırmızı Mercimek Çorbası"
+     },
+     {
+      "key": "070eae80d2",
+      "name": "Tavuk Döner/Salata"
+     },
+     {
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ],
+    "kcal": 1000
+   }
   }
  },
  "university": "ardahan",
- "updated": "2026-12-11T22:37:03+03:00"
+ "updated": "2026-12-12T21:16:20+03:00"
 }

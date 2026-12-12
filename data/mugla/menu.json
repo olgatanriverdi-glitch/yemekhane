@@ -1,30 +1,5 @@
 {
  "days": {
-  "2026-12-11": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/fd6f1df9c8.jpg",
-      "key": "fd6f1df9c8",
-      "name": "Toyga Çorbası"
-     },
-     {
-      "img": "dishes/1e0a78e916.jpg",
-      "key": "1e0a78e916",
-      "name": "Orman Kebabı"
-     },
-     {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/904e9c87e9.jpg",
-      "key": "904e9c87e9",
-      "name": "Şekerpare"
-     }
-    ]
-   }
-  },
   "2026-12-14": {
    "lunch": {
     "items": [
@@ -149,5 +124,5 @@
   }
  },
  "university": "mugla",
- "updated": "2026-12-11T22:37:03+03:00"
+ "updated": "2026-12-12T21:16:20+03:00"
 }

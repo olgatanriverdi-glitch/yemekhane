@@ -242,6 +242,35 @@
     "kcal": 982
    }
   },
+  "2026-12-11": {
+   "lunch": {
+    "items": [
+     {
+      "kcal": 188,
+      "key": "7e85f5098f",
+      "name": "Köylü Çorba"
+     },
+     {
+      "kcal": 300,
+      "key": "9c7633de95",
+      "name": "Kıymalı Nohut Tava"
+     },
+     {
+      "img": "dishes/25b07cf14e.jpg",
+      "kcal": 251,
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/ea90a960e8.jpg",
+      "kcal": 190,
+      "key": "ea90a960e8",
+      "name": "Islak Kek"
+     }
+    ],
+    "kcal": 929
+   }
+  },
   "2026-12-14": {
    "lunch": {
     "items": [
@@ -662,5 +691,5 @@
   }
  },
  "university": "karatekin",
- "updated": "2026-12-11T22:37:03+03:00"
+ "updated": "2026-12-12T21:16:20+03:00"
 }

@@ -208,6 +208,31 @@
     "kcal": 994
    }
   },
+  "2026-12-11": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "key": "ed89d84390",
+      "name": "Kıymalı Bezelye"
+     },
+     {
+      "img": "dishes/bcafe51e20.jpg",
+      "key": "bcafe51e20",
+      "name": "Peynirli Börek"
+     },
+     {
+      "key": "f6e17c799a",
+      "name": "Kuru Kayısı Hoşaf"
+     }
+    ],
+    "kcal": 890
+   }
+  },
   "2026-12-14": {
    "lunch": {
     "items": [
@@ -573,5 +598,5 @@
   }
  },
  "university": "trakya",
- "updated": "2026-12-11T22:37:03+03:00"
+ "updated": "2026-12-12T21:16:20+03:00"
 }

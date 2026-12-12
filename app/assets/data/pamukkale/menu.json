@@ -1,96 +1,5 @@
 {
  "days": {
-  "2026-10-27": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/ba380b9a95.jpg",
-      "kcal": 120,
-      "key": "ba380b9a95",
-      "name": "Sebze Çorbası"
-     },
-     {
-      "img": "dishes/40082e8861.jpg",
-      "kcal": 500,
-      "key": "40082e8861",
-      "name": "Pilav Üstü Tavuk Döner"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 89,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 76,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 785
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/78d4dad707.jpg",
-      "kcal": 150,
-      "key": "78d4dad707",
-      "name": "Tarhana Çorbası"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 291,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "key": "20247f6aa5",
-      "name": "Pazı Kavurması"
-     },
-     {
-      "img": "dishes/ccddc81b59.jpg",
-      "kcal": 267,
-      "key": "ccddc81b59",
-      "name": "Zeytinyağlı Yeşil Mercimek"
-     },
-     {
-      "kcal": 150,
-      "key": "79ded7ea04",
-      "name": "Havuç Tarator"
-     },
-     {
-      "kcal": 145,
-      "key": "dee414b079",
-      "name": "Ekşili Fasulye"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 118,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 82,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 89,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/1087b76fa2.jpg",
-      "kcal": 434,
-      "key": "1087b76fa2",
-      "name": "Revani"
-     }
-    ]
-   }
-  },
   "2026-10-28": {
    "lunch": {
     "items": [
@@ -2805,5 +2714,5 @@
   }
  },
  "university": "pamukkale",
- "updated": "2026-12-11T22:37:03+03:00"
+ "updated": "2026-12-12T21:16:20+03:00"
 }

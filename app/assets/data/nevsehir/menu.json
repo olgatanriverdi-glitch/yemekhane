@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-10-27": {
-   "lunch": {
-    "items": [
-     {
-      "key": "996f8bc746",
-      "name": "Mengen Çorbası"
-     },
-     {
-      "img": "dishes/694df91308.jpg",
-      "key": "694df91308",
-      "name": "İzmir Köfte"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/92485508df.jpg",
-      "key": "92485508df",
-      "name": "Tatlı"
-     }
-    ],
-    "kcal": 1418
-   }
-  },
   "2026-10-28": {
    "lunch": {
     "items": [],
@@ -1134,5 +1108,5 @@
   }
  },
  "university": "nevsehir",
- "updated": "2026-12-11T22:37:03+03:00"
+ "updated": "2026-12-12T21:16:20+03:00"
 }

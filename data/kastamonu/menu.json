@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-12-11": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/154f53ef81.jpg",
-      "kcal": 117,
-      "key": "154f53ef81",
-      "name": "Düğün Çorba"
-     },
-     {
-      "kcal": 345,
-      "key": "3edc3d70e5",
-      "name": "Püreli Rosto Köfte"
-     },
-     {
-      "kcal": 348,
-      "key": "99f4bc2075",
-      "name": "Cevizli Erişte"
-     },
-     {
-      "img": "dishes/ca846fdc8d.jpg",
-      "kcal": 30,
-      "key": "ca846fdc8d",
-      "name": "Karışık Salata"
-     }
-    ],
-    "kcal": 840
-   }
-  },
   "2026-12-14": {
    "lunch": {
     "items": [
@@ -438,5 +409,5 @@
   }
  },
  "university": "kastamonu",
- "updated": "2026-12-11T22:37:03+03:00"
+ "updated": "2026-12-12T21:16:20+03:00"
 }

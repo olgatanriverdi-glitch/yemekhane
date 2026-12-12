@@ -1,43 +1,5 @@
 {
  "days": {
-  "2026-10-27": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/8b4be5032c.jpg",
-      "kcal": 91,
-      "key": "8b4be5032c",
-      "name": "Kerevizli Sebze Çorba"
-     },
-     {
-      "kcal": 528,
-      "key": "7896f84c22",
-      "name": "Mantarlı Piliç Roti"
-     },
-     {
-      "kcal": 352,
-      "key": "4c0e6d36bb",
-      "name": "Çiftlik Köfte"
-     },
-     {
-      "kcal": 324,
-      "key": "fef6adada3",
-      "name": "Nohutlu Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/9814c6dc58.jpg",
-      "key": "9814c6dc58",
-      "name": "Mandalina"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 74,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ]
-   }
-  },
   "2026-10-28": {
    "lunch": {
     "items": [
@@ -1501,5 +1463,5 @@
   }
  },
  "university": "ktu",
- "updated": "2026-12-11T22:37:03+03:00"
+ "updated": "2026-12-12T21:16:20+03:00"
 }

@@ -1,75 +1,5 @@
 {
  "days": {
-  "2026-10-27": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/c89017d3ae.jpg",
-      "kcal": 184,
-      "key": "c89017d3ae",
-      "name": "Fesleğenli Domates Çorba"
-     },
-     {
-      "img": "dishes/d151de6ce3.jpg",
-      "kcal": 345,
-      "key": "d151de6ce3",
-      "name": "Çoban Kavurma"
-     },
-     {
-      "kcal": 276,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 55,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 152,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     }
-    ],
-    "kcal": 1012
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/c89017d3ae.jpg",
-      "kcal": 184,
-      "key": "c89017d3ae",
-      "name": "Fesleğenli Domates Çorba"
-     },
-     {
-      "img": "dishes/e6a398f38f.jpg",
-      "kcal": 181,
-      "key": "e6a398f38f",
-      "name": "Bezelye Yemeği"
-     },
-     {
-      "kcal": 276,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 55,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 152,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     }
-    ],
-    "kcal": 848
-   }
-  },
   "2026-10-28": {
    "lunch": {
     "items": [],
@@ -2229,5 +2159,5 @@
   }
  },
  "university": "asbu",
- "updated": "2026-12-11T22:37:03+03:00"
+ "updated": "2026-12-12T21:16:20+03:00"
 }

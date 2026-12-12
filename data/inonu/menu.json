@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-10-27": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 250,
-      "key": "a0a40d0f87",
-      "name": "Tavuk İncik"
-     },
-     {
-      "img": "dishes/0b9e39c61a.jpg",
-      "kcal": 335,
-      "key": "0b9e39c61a",
-      "name": "Salçalı Makarna"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 75,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
-      "img": "dishes/904e9c87e9.jpg",
-      "kcal": 540,
-      "key": "904e9c87e9",
-      "name": "Şekerpare"
-     }
-    ],
-    "kcal": 1200
-   }
-  },
   "2026-10-30": {
    "lunch": {
     "items": [
@@ -963,5 +933,5 @@
   }
  },
  "university": "inonu",
- "updated": "2026-12-11T22:37:03+03:00"
+ "updated": "2026-12-12T21:16:20+03:00"
 }
