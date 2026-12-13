@@ -1,45 +1,5 @@
 {
  "days": {
-  "2026-10-28": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 155,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/a60ac0d42a.jpg",
-      "kcal": 449,
-      "key": "a60ac0d42a",
-      "name": "Ankara Tava"
-     },
-     {
-      "kcal": 470,
-      "key": "25bf2912e5",
-      "name": "Tavuklu Şehriye Güveci"
-     },
-     {
-      "img": "dishes/ee8e1db5de.jpg",
-      "kcal": 228,
-      "key": "ee8e1db5de",
-      "name": "Zeytinyağlı Pırasa"
-     },
-     {
-      "img": "dishes/ed47fcacda.jpg",
-      "kcal": 101,
-      "key": "ed47fcacda",
-      "name": "Pembe Sultan"
-     },
-     {
-      "kcal": 178,
-      "key": "77c317eb2a",
-      "name": "Kayısı-Üzüm Hoşafı"
-     }
-    ]
-   }
-  },
   "2026-10-29": {
    "lunch": {
     "items": [],
@@ -1463,5 +1423,5 @@
   }
  },
  "university": "ktu",
- "updated": "2026-12-12T21:16:20+03:00"
+ "updated": "2026-12-13T20:46:37+03:00"
 }

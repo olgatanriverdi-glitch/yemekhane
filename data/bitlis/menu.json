@@ -750,8 +750,32 @@
      }
     ]
    }
+  },
+  "2026-12-18": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/f98b465287.jpg",
+      "key": "f98b465287",
+      "name": "Yayla Çorba"
+     },
+     {
+      "key": "219069dfb6",
+      "name": "Tavuk Çöp Şiş/Patates Oturtma/Dolma"
+     },
+     {
+      "key": "bc99c27524",
+      "name": "Garnitürlü Pirinç Pilavı/Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/ba50d196d7.jpg",
+      "key": "ba50d196d7",
+      "name": "Kemalpaşa Tatlısı"
+     }
+    ]
+   }
   }
  },
  "university": "bitlis",
- "updated": "2026-12-12T21:16:20+03:00"
+ "updated": "2026-12-13T20:46:37+03:00"
 }

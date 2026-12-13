@@ -1,30 +1,5 @@
 {
  "days": {
-  "2026-10-28": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "key": "040ef0a80b",
-      "name": "Kıymalı Sebze Graten"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/ba50d196d7.jpg",
-      "key": "ba50d196d7",
-      "name": "Kemalpaşa Tatlısı"
-     }
-    ]
-   }
-  },
   "2026-10-30": {
    "lunch": {
     "items": [
@@ -1058,5 +1033,5 @@
   }
  },
  "university": "adu",
- "updated": "2026-12-12T21:16:20+03:00"
+ "updated": "2026-12-13T20:46:37+03:00"
 }

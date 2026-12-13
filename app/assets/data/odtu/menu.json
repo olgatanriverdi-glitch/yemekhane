@@ -1,61 +1,5 @@
 {
  "days": {
-  "2026-10-28": {
-   "dinner": {
-    "items": [
-     {
-      "kcal": 189,
-      "key": "8061d7cb59",
-      "name": "Anadolu Çorba"
-     },
-     {
-      "kcal": 346,
-      "key": "f786f91ca7",
-      "name": "Yoğurtlu Kıymalı Mantı"
-     },
-     {
-      "img": "dishes/7637343502.jpg",
-      "kcal": 210,
-      "key": "7637343502",
-      "name": "Zeytinyağlı Kereviz"
-     },
-     {
-      "img": "dishes/cfca59afeb.jpg",
-      "kcal": 246,
-      "key": "cfca59afeb",
-      "name": "Puding"
-     }
-    ],
-    "kcal": 991
-   },
-   "lunch": {
-    "items": [
-     {
-      "kcal": 189,
-      "key": "8061d7cb59",
-      "name": "Anadolu Çorba"
-     },
-     {
-      "kcal": 346,
-      "key": "f786f91ca7",
-      "name": "Yoğurtlu Kıymalı Mantı"
-     },
-     {
-      "img": "dishes/7637343502.jpg",
-      "kcal": 210,
-      "key": "7637343502",
-      "name": "Zeytinyağlı Kereviz"
-     },
-     {
-      "img": "dishes/cfca59afeb.jpg",
-      "kcal": 246,
-      "key": "cfca59afeb",
-      "name": "Puding"
-     }
-    ],
-    "kcal": 991
-   }
-  },
   "2026-10-29": {
    "dinner": {
     "items": [
@@ -1936,5 +1880,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-12T21:16:20+03:00"
+ "updated": "2026-12-13T20:46:37+03:00"
 }
