@@ -303,9 +303,9 @@
       "name": "Tarhana Çorbası"
      },
      {
-      "kcal": 260,
-      "key": "feb7dcefa1",
-      "name": "Fırın Tavuk (Patates Garnili)"
+      "kcal": 398,
+      "key": "dc9aca7cd7",
+      "name": "Piliç Roti (Sebze Garni/Acılı Ezme)"
      },
      {
       "img": "dishes/bac7d91091.jpg",
@@ -314,13 +314,13 @@
       "name": "Makarna"
      },
      {
-      "img": "dishes/ed47fcacda.jpg",
-      "kcal": 115,
-      "key": "ed47fcacda",
-      "name": "Pembe Sultan"
+      "img": "dishes/1bb3a0c91b.jpg",
+      "kcal": 123,
+      "key": "1bb3a0c91b",
+      "name": "Kereviz Salatası"
      }
     ],
-    "kcal": 787
+    "kcal": 933
    }
   },
   "2026-12-16": {
@@ -360,9 +360,9 @@
       "name": "Ezogelin Çorbası"
      },
      {
-      "kcal": 250,
-      "key": "da260d709c",
-      "name": "Tavuk Şiş (Kırmızı Sos İle)"
+      "kcal": 450,
+      "key": "748aed8674",
+      "name": "Çıtır Tavuk (Patates Garnili)"
      },
      {
       "kcal": 287,
@@ -376,7 +376,7 @@
       "name": "Mozaik Pasta"
      }
     ],
-    "kcal": 1090
+    "kcal": 1290
    }
   },
   "2026-12-18": {
@@ -490,9 +490,9 @@
       "name": "Kremalı Sebze Çorbası"
      },
      {
-      "kcal": 208,
-      "key": "5d6edb0261",
-      "name": "Piliç Roti"
+      "kcal": 260,
+      "key": "feb7dcefa1",
+      "name": "Fırın Tavuk(Patates Garnili)"
      },
      {
       "img": "dishes/2356abfde0.jpg",
@@ -507,7 +507,7 @@
       "name": "İrmik Helvası"
      }
     ],
-    "kcal": 1102
+    "kcal": 1154
    }
   },
   "2026-12-24": {
@@ -690,5 +690,5 @@
   }
  },
  "university": "bartin",
- "updated": "2026-12-13T20:46:37+03:00"
+ "updated": "2026-12-14T22:19:03+03:00"
 }

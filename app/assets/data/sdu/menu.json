@@ -508,8 +508,9 @@
       "name": "Alaromen Çorbası"
      },
      {
-      "key": "57382f4271",
-      "name": "Tavuk Roti"
+      "img": "dishes/bd571c7d2a.jpg",
+      "key": "bd571c7d2a",
+      "name": "Fırın Tavuk"
      },
      {
       "key": "fc234c58bc",
@@ -529,8 +530,9 @@
       "name": "Alaromen Çorbası"
      },
      {
-      "key": "57382f4271",
-      "name": "Tavuk Roti"
+      "img": "dishes/bd571c7d2a.jpg",
+      "key": "bd571c7d2a",
+      "name": "Fırın Tavuk"
      },
      {
       "key": "fc234c58bc",
@@ -557,8 +559,9 @@
       "name": "Alabalık Tava & Fırın Patates"
      },
      {
-      "key": "a1bbe7b3d1",
-      "name": "Karışık Yeşil Salata"
+      "img": "dishes/321b4fe3c9.jpg",
+      "key": "321b4fe3c9",
+      "name": "Mevsim Salatası"
      },
      {
       "img": "dishes/f2752c06ec.jpg",
@@ -580,8 +583,9 @@
       "name": "Alabalık Tava & Fırın Patates"
      },
      {
-      "key": "a1bbe7b3d1",
-      "name": "Karışık Yeşil Salata"
+      "img": "dishes/321b4fe3c9.jpg",
+      "key": "321b4fe3c9",
+      "name": "Mevsim Salatası"
      },
      {
       "img": "dishes/f2752c06ec.jpg",
@@ -1134,5 +1138,5 @@
   }
  },
  "university": "sdu",
- "updated": "2026-12-13T20:46:37+03:00"
+ "updated": "2026-12-14T22:19:03+03:00"
 }

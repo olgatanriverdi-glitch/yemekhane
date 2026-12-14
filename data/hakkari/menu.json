@@ -294,15 +294,13 @@
       "name": "Yayla Çorbası"
      },
      {
-      "img": "dishes/890b8e3990.jpg",
-      "kcal": 363,
-      "key": "890b8e3990",
-      "name": "Etli Nohut"
+      "key": "793a06716a",
+      "name": "Etli Nohut / Yumurtalı Ispanak"
      },
      {
-      "kcal": 340,
-      "key": "b9498c0c6f",
-      "name": "Garnitürlü Pirinç Pilavı"
+      "kcal": 335,
+      "key": "57d2d2d906",
+      "name": "Mısırlı Pirinç Pilavı"
      },
      {
       "img": "dishes/ec0228f614.jpg",
@@ -311,27 +309,29 @@
       "name": "Turşu"
      }
     ],
-    "kcal": 933
+    "note": "Etli Nohut / Yumurtalı Ispanak: 363 / 176 kcal; Seçeneklere göre toplam: 928 / 741 kcal"
    }
   },
   "2026-12-15": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 195,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
+      "img": "dishes/d61d397136.jpg",
+      "kcal": 176,
+      "key": "d61d397136",
+      "name": "Süzme Mercimek Çorba"
      },
      {
-      "kcal": 383,
-      "key": "a44acc55cc",
-      "name": "Rosto Köfte Ve Püre"
+      "img": "dishes/d77570ae35.jpg",
+      "kcal": 211,
+      "key": "d77570ae35",
+      "name": "Fırında Tavuk Baget"
      },
      {
-      "kcal": 330,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
+      "img": "dishes/25b07cf14e.jpg",
+      "kcal": 273,
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
      },
      {
       "img": "dishes/2f58be7b7a.jpg",
@@ -346,7 +346,7 @@
       "name": "Mevsim Salatası"
      }
     ],
-    "kcal": 1161
+    "kcal": 913
    }
   },
   "2026-12-16": {
@@ -382,30 +382,34 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/d61d397136.jpg",
-      "kcal": 176,
-      "key": "d61d397136",
-      "name": "Süzme Mercimek Çorba"
+      "img": "dishes/bf8474c8b9.jpg",
+      "kcal": 195,
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
      },
      {
-      "img": "dishes/4280b45688.jpg",
-      "kcal": 307,
-      "key": "4280b45688",
-      "name": "Tavuk Pirzola"
+      "kcal": 383,
+      "key": "a44acc55cc",
+      "name": "Rosto Köfte Ve Püre"
      },
      {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 273,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
+      "kcal": 340,
+      "key": "fef6adada3",
+      "name": "Nohutlu Pirinç Pilavı"
      },
      {
       "kcal": 110,
       "key": "84f5f17d2e",
       "name": "Havuç Salatası"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "kcal": 130,
+      "key": "2f58be7b7a",
+      "name": "Cacık"
      }
     ],
-    "kcal": 866
+    "kcal": 1158
    }
   },
   "2026-12-18": {
@@ -705,5 +709,5 @@
   }
  },
  "university": "hakkari",
- "updated": "2026-12-13T20:46:37+03:00"
+ "updated": "2026-12-14T22:19:03+03:00"
 }

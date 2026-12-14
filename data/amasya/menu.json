@@ -427,8 +427,8 @@
       "name": "Rosto Köftesi/Patates Püresi"
      },
      {
-      "key": "f7d0bcfdbc",
-      "name": "Fırın Sebze"
+      "key": "d3b062880c",
+      "name": "Yoğurtlu Karışık Sebze"
      },
      {
       "img": "dishes/5ee638df0e.jpg",
@@ -436,7 +436,7 @@
       "name": "Kalburabastı"
      }
     ],
-    "kcal": 945
+    "kcal": 995
    }
   },
   "2026-12-24": {
@@ -593,5 +593,5 @@
   }
  },
  "university": "amasya",
- "updated": "2026-12-13T20:46:37+03:00"
+ "updated": "2026-12-14T22:19:03+03:00"
 }

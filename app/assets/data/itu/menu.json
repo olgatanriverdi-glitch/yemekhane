@@ -1,65 +1,5 @@
 {
  "days": {
-  "2026-12-12": {
-   "dinner": {
-    "items": [
-     {
-      "key": "f734542a51",
-      "name": "Saray Çorbası"
-     },
-     {
-      "img": "dishes/1fd1faa9f2.jpg",
-      "key": "1fd1faa9f2",
-      "name": "Kıymalı Kabak Dolması"
-     },
-     {
-      "img": "dishes/f296c2badf.jpg",
-      "key": "f296c2badf",
-      "name": "Patatesli Gül Böreği"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     },
-     {
-      "img": "dishes/ba50d196d7.jpg",
-      "key": "ba50d196d7",
-      "name": "Kemalpaşa Tatlısı"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/c79dd3c35d.jpg",
-      "key": "c79dd3c35d",
-      "name": "Kremalı Brokoli Çorbası"
-     },
-     {
-      "key": "0df0391a03",
-      "name": "Hindi Külbastı"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "key": "f7b84ad85a",
-      "name": "Meyve Suyu"
-     },
-     {
-      "key": "f1db7bea12",
-      "name": "Havuç-Turp Salatası"
-     },
-     {
-      "key": "51a5c146d9",
-      "name": "Sebze Garnitür (Haşlanmış)"
-     }
-    ]
-   }
-  },
   "2026-12-13": {
    "dinner": {
     "items": [
@@ -236,8 +176,8 @@
       "name": "Fındıklı Krem Şokola"
      },
      {
-      "key": "124297d670",
-      "name": "Garnitür Patates Kızartması"
+      "key": "96bf98863d",
+      "name": "Garnitür Pirinç Pilavı"
      }
     ]
    }
@@ -277,6 +217,11 @@
       "name": "Tel Şehriyeli Havuç Çorbası"
      },
      {
+      "img": "dishes/f14f3ecb53.jpg",
+      "key": "f14f3ecb53",
+      "name": "Tavuklu Çökertme Kebabı"
+     },
+     {
       "img": "dishes/0b9e39c61a.jpg",
       "key": "0b9e39c61a",
       "name": "Salçalı Makarna"
@@ -310,12 +255,13 @@
       "name": "Sebzeli Makarna"
      },
      {
-      "key": "dea73a3f81",
-      "name": "Roka Salatası"
-     },
-     {
       "key": "f1c28a04d1",
       "name": "Kakaolu Kek"
+     },
+     {
+      "img": "dishes/c47036e360.jpg",
+      "key": "c47036e360",
+      "name": "Elma"
      },
      {
       "key": "1045cf4872",
@@ -1343,5 +1289,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-12-13T20:46:37+03:00"
+ "updated": "2026-12-14T22:19:03+03:00"
 }

@@ -29,7 +29,8 @@
   "2026-12-08": "841a2d2af8ed",
   "2026-12-09": "21ec6ff38593",
   "2026-12-10": "8bb27a0bad0c",
-  "2026-12-11": "d586769bf8d6"
+  "2026-12-11": "d586769bf8d6",
+  "2026-12-14": "f83a78ec9c06"
  },
  "main": {
   "025eacfe0c": "8f579a24b2f7",
@@ -54,7 +55,7 @@
   "9bd36390ba": "3d079491ea57",
   "9f0828ef41": "4b9dc9995fd3",
   "a60ac0d42a": "26f88863f8dc",
-  "b7f7a0ca2b": "cc3fe2b10c31",
+  "b7f7a0ca2b": "f83a78ec9c06",
   "bc0e4bf707": "4b85bf1554c0",
   "c85992c287": "24ad6379bac7",
   "de1a5e8bfd": "d586769bf8d6",
@@ -534,6 +535,16 @@
     "Etli Kuru Fasulye",
     "Şehriyeli Pirinç Pilavı/Turşu",
     "Love Bombıng"
+   ]
+  },
+  "f83a78ec9c06": {
+   "added": "2026-12-14",
+   "hash": "8509033603d1bebf76e6e7e597f2ff8dfcc63188",
+   "items": [
+    "Domates Çorba",
+    "Tavuk Taleks",
+    "Cevizli Erişte",
+    "Menekşe Salata"
    ]
   },
   "fb6cb3d76923": {

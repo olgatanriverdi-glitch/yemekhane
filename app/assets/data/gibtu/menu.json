@@ -717,8 +717,9 @@
    "lunch": {
     "items": [
      {
-      "key": "ee0924d119",
-      "name": "Tavuklu Buğu Kebabı"
+      "img": "dishes/73140ef6b5.jpg",
+      "key": "73140ef6b5",
+      "name": "Tavuk Sarma"
      },
      {
       "img": "dishes/18ccb4d264.jpg",
@@ -1031,5 +1032,5 @@
   }
  },
  "university": "gibtu",
- "updated": "2026-12-13T20:46:37+03:00"
+ "updated": "2026-12-14T22:19:03+03:00"
 }

@@ -1,63 +1,5 @@
 {
  "days": {
-  "2026-10-29": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "kcal": 175,
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "kcal": 203,
-      "key": "a67824c6a6",
-      "name": "Karnabahar Kızartma"
-     },
-     {
-      "img": "dishes/7e50408774.jpg",
-      "kcal": 346,
-      "key": "7e50408774",
-      "name": "Kıymalı Makarna"
-     },
-     {
-      "img": "dishes/36715dbae7.jpg",
-      "kcal": 124,
-      "key": "36715dbae7",
-      "name": "Kase Yoğurt"
-     }
-    ],
-    "kcal": 848
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "kcal": 175,
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "kcal": 203,
-      "key": "a67824c6a6",
-      "name": "Karnabahar Kızartma"
-     },
-     {
-      "img": "dishes/7e50408774.jpg",
-      "kcal": 346,
-      "key": "7e50408774",
-      "name": "Kıymalı Makarna"
-     },
-     {
-      "img": "dishes/36715dbae7.jpg",
-      "kcal": 124,
-      "key": "36715dbae7",
-      "name": "Kase Yoğurt"
-     }
-    ],
-    "kcal": 848
-   }
-  },
   "2026-10-30": {
    "dinner": {
     "items": [
@@ -1880,5 +1822,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-13T20:46:37+03:00"
+ "updated": "2026-12-14T22:19:03+03:00"
 }

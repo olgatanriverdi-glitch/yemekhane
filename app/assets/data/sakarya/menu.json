@@ -393,14 +393,15 @@
       "name": "Etli Nohut"
      },
      {
-      "kcal": 285,
-      "key": "6594c180ef",
-      "name": "Kıymalı Ispanak Graten"
-     },
-     {
       "img": "dishes/55eb7dc162.jpg",
       "key": "55eb7dc162",
       "name": "Etsiz Nohut (Merkez Yemekhanede)"
+     },
+     {
+      "img": "dishes/bd01ecb31b.jpg",
+      "kcal": 155,
+      "key": "bd01ecb31b",
+      "name": "Kıymalı Kapuska"
      },
      {
       "kcal": 320,
@@ -905,5 +906,5 @@
   }
  },
  "university": "sakarya",
- "updated": "2026-12-13T20:46:37+03:00"
+ "updated": "2026-12-14T22:19:03+03:00"
 }

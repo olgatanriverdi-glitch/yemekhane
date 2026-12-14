@@ -334,33 +334,35 @@
    "lunch": {
     "items": [
      {
-      "kcal": 800,
+      "kcal": 637,
       "key": "a1b7664431",
       "name": "Salı"
      },
      {
-      "img": "dishes/e3fefbc26e.jpg",
-      "kcal": 130,
-      "key": "e3fefbc26e",
-      "name": "Tavuksuyu Çorba"
+      "img": "dishes/bf8474c8b9.jpg",
+      "kcal": 120,
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
      },
      {
-      "img": "dishes/ca947b0d72.jpg",
-      "kcal": 240,
-      "key": "ca947b0d72",
-      "name": "Ispanak Yemeği"
+      "key": "a88243263a",
+      "name": "Tiftiklenmiş Tavuk + Elma Dilim"
      },
      {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 300,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
+      "kcal": 230,
+      "key": "e189a73e74",
+      "name": "Patates"
      },
      {
-      "img": "dishes/a6607cdb9a.jpg",
-      "kcal": 130,
-      "key": "a6607cdb9a",
-      "name": "Keşkül"
+      "img": "dishes/0c702e3ee6.jpg",
+      "kcal": 262,
+      "key": "0c702e3ee6",
+      "name": "Nohutlu Pilav"
+     },
+     {
+      "kcal": 25,
+      "key": "3ef45fb941",
+      "name": "Karışık Turşu"
      }
     ]
    }
@@ -400,7 +402,7 @@
    "lunch": {
     "items": [
      {
-      "kcal": 740,
+      "kcal": 1070,
       "key": "b65f427691",
       "name": "Perşembe"
      },
@@ -421,10 +423,10 @@
       "name": "Pirinç Pilavı"
      },
      {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 80,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
+      "img": "dishes/4b3d132c48.jpg",
+      "kcal": 410,
+      "key": "4b3d132c48",
+      "name": "Kadayıf Tatlısı"
      }
     ]
    }
@@ -433,7 +435,7 @@
    "lunch": {
     "items": [
      {
-      "kcal": 750,
+      "kcal": 730,
       "key": "f0c3175631",
       "name": "Cuma"
      },
@@ -456,9 +458,10 @@
       "name": "Bulgur Pilavı"
      },
      {
-      "kcal": 100,
-      "key": "034a7d358a",
-      "name": "Karışık İçecek"
+      "img": "dishes/99a67d4042.jpg",
+      "kcal": 80,
+      "key": "99a67d4042",
+      "name": "Mevsim Salata"
      }
     ]
    }
@@ -663,8 +666,8 @@
       "name": "Ayran"
      },
      {
-      "key": "029e21a692",
-      "name": "*18-30 Yaş Sağlıklı Bireyin Bir Günlük Enerji İhtiyacı (/Gün) Referans Alınarak Hesaplanmıştır"
+      "key": "0745ae6b58",
+      "name": "*18-30 Yaş Sağlıklı Bireyin Bir Günlük Enerji İhtiyacı ("
      }
     ]
    }
@@ -699,6 +702,10 @@
       "kcal": 230,
       "key": "f2b02cbe7f",
       "name": "Limonlu Kek"
+     },
+     {
+      "key": "f6ce166996",
+      "name": "Gün) Referans Alınarak Hesaplanmıştır"
      }
     ]
    }
@@ -770,5 +777,5 @@
   }
  },
  "university": "bilecik",
- "updated": "2026-12-13T20:46:37+03:00"
+ "updated": "2026-12-14T22:19:03+03:00"
 }

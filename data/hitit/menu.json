@@ -210,6 +210,7 @@
       "name": "Yoğurtlu Mantı"
      },
      {
+      "img": "dishes/298e68bde8.jpg",
       "key": "298e68bde8",
       "name": "İrmik Tatlısı"
      }
@@ -663,8 +664,129 @@
      }
     ]
    }
+  },
+  "2026-12-14": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/154f53ef81.jpg",
+      "key": "154f53ef81",
+      "name": "Düğün Çorba"
+     },
+     {
+      "img": "dishes/90b120232d.jpg",
+      "key": "90b120232d",
+      "name": "Fırın Tavuk Kanat"
+     },
+     {
+      "img": "dishes/2356abfde0.jpg",
+      "key": "2356abfde0",
+      "name": "Sebzeli Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/34b3868507.jpg",
+      "key": "34b3868507",
+      "name": "Patlıcan Salatası"
+     }
+    ]
+   }
+  },
+  "2026-12-15": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/a4b09633dc.jpg",
+      "key": "a4b09633dc",
+      "name": "Sebze Çorba (Kış)"
+     },
+     {
+      "img": "dishes/890b8e3990.jpg",
+      "key": "890b8e3990",
+      "name": "Etli Nohut"
+     },
+     {
+      "key": "109c0feacd",
+      "name": "Pirinç Pilavı (Bezelyeli)"
+     },
+     {
+      "key": "0d2781d9fc",
+      "name": "Yoğurtlu Karnabahar"
+     }
+    ]
+   }
+  },
+  "2026-12-16": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/11d5798385.jpg",
+      "key": "11d5798385",
+      "name": "Brokoli Çorba"
+     },
+     {
+      "key": "4c0e6d36bb",
+      "name": "Çiftlik Köfte"
+     },
+     {
+      "key": "14e866a86c",
+      "name": "Bulgur Pilavı (Nohutlu)"
+     },
+     {
+      "img": "dishes/1f6a358896.jpg",
+      "key": "1f6a358896",
+      "name": "Kadayıf"
+     }
+    ]
+   }
+  },
+  "2026-12-17": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/5faf1b0081.jpg",
+      "key": "5faf1b0081",
+      "name": "Kırmızı Mercimek Çorba"
+     },
+     {
+      "key": "3f21e30c1a",
+      "name": "Akdeniz Usulü Ispanak"
+     },
+     {
+      "key": "892ed05793",
+      "name": "Makarna (Salçalı)"
+     },
+     {
+      "img": "dishes/9c8d655ef5.jpg",
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
+     }
+    ]
+   }
+  },
+  "2026-12-18": {
+   "lunch": {
+    "items": [
+     {
+      "key": "5f0b267259",
+      "name": "Havuç Çorba"
+     },
+     {
+      "key": "fd1a7475ad",
+      "name": "Et Haşlama"
+     },
+     {
+      "key": "109c0feacd",
+      "name": "Pirinç Pilavı (Bezelyeli)"
+     },
+     {
+      "img": "dishes/997b4ad147.jpg",
+      "key": "997b4ad147",
+      "name": "Muz"
+     }
+    ]
+   }
   }
  },
  "university": "hitit",
- "updated": "2026-12-11T22:37:03+03:00"
+ "updated": "2026-12-14T22:19:03+03:00"
 }

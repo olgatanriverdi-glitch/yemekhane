@@ -271,36 +271,6 @@
     "kcal": 929
    }
   },
-  "2026-12-14": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 92,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "kcal": 476,
-      "key": "da7702e5f5",
-      "name": "İskerder Kebab (Yoğurt)"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 251,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/c96fd73d5f.jpg",
-      "kcal": 59,
-      "key": "c96fd73d5f",
-      "name": "Salata"
-     }
-    ],
-    "kcal": 878
-   }
-  },
   "2026-12-15": {
    "lunch": {
     "items": [
@@ -311,16 +281,14 @@
       "name": "Tarhana Çorba"
      },
      {
-      "img": "dishes/19732f01d3.jpg",
       "kcal": 250,
-      "key": "19732f01d3",
-      "name": "Tavuk Şiş"
+      "key": "263d3468ac",
+      "name": "Fırın Tavuk/Adana Kebap"
      },
      {
-      "img": "dishes/bac7d91091.jpg",
-      "kcal": 232,
-      "key": "bac7d91091",
-      "name": "Makarna"
+      "kcal": 287,
+      "key": "99f4bc2075",
+      "name": "Cevizli Erişte"
      },
      {
       "img": "dishes/ed47fcacda.jpg",
@@ -329,7 +297,7 @@
       "name": "Pembe Sultan"
      }
     ],
-    "kcal": 777
+    "kcal": 832
    }
   },
   "2026-12-16": {
@@ -371,15 +339,16 @@
       "name": "Ezogelin Çorba"
      },
      {
-      "img": "dishes/bd571c7d2a.jpg",
+      "img": "dishes/19732f01d3.jpg",
       "kcal": 250,
-      "key": "bd571c7d2a",
-      "name": "Fırın Tavuk"
+      "key": "19732f01d3",
+      "name": "Tavuk Şiş"
      },
      {
-      "kcal": 287,
-      "key": "99f4bc2075",
-      "name": "Cevizli Erişte"
+      "img": "dishes/25b07cf14e.jpg",
+      "kcal": 253,
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
      },
      {
       "img": "dishes/aa2426d85c.jpg",
@@ -388,7 +357,7 @@
       "name": "Mozaik Pasta"
      }
     ],
-    "kcal": 1090
+    "kcal": 1056
    }
   },
   "2026-12-18": {
@@ -407,10 +376,10 @@
       "name": "Taze Fasulye"
      },
      {
-      "img": "dishes/e5c8d49cb8.jpg",
+      "img": "dishes/af6741872c.jpg",
       "kcal": 200,
-      "key": "e5c8d49cb8",
-      "name": "Börek"
+      "key": "af6741872c",
+      "name": "Fırın Makarna"
      },
      {
       "img": "dishes/ed17271d58.jpg",
@@ -691,5 +660,5 @@
   }
  },
  "university": "karatekin",
- "updated": "2026-12-13T20:46:37+03:00"
+ "updated": "2026-12-14T22:19:03+03:00"
 }

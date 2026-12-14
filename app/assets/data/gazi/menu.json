@@ -593,14 +593,14 @@
       "name": "Bahar Köfte"
      },
      {
-      "img": "dishes/18ccb4d264.jpg",
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
+      "img": "dishes/c5f39eda02.jpg",
+      "key": "c5f39eda02",
+      "name": "Ispanaklı Kol Böreği"
      },
      {
-      "img": "dishes/de8670087d.jpg",
-      "key": "de8670087d",
-      "name": "Baklava"
+      "img": "dishes/3844b17b36.jpg",
+      "key": "3844b17b36",
+      "name": "Sup"
      }
     ],
     "kcal": 1200
@@ -618,14 +618,14 @@
       "name": "Etsiz Kuru Fasülye"
      },
      {
-      "img": "dishes/18ccb4d264.jpg",
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
+      "img": "dishes/c5f39eda02.jpg",
+      "key": "c5f39eda02",
+      "name": "Ispanaklı Kol Böreği"
      },
      {
-      "img": "dishes/de8670087d.jpg",
-      "key": "de8670087d",
-      "name": "Baklava"
+      "img": "dishes/3844b17b36.jpg",
+      "key": "3844b17b36",
+      "name": "Sup"
      }
     ]
    }
@@ -1170,5 +1170,5 @@
   }
  },
  "university": "gazi",
- "updated": "2026-12-13T20:46:37+03:00"
+ "updated": "2026-12-14T22:19:03+03:00"
 }

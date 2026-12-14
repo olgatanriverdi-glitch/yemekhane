@@ -1,15 +1,5 @@
 {
  "days": {
-  "2026-10-29": {
-   "lunch": {
-    "items": [],
-    "note": "Cumhuriyet Bayramı (resmi tatil)"
-   },
-   "vegetarian": {
-    "items": [],
-    "note": "Cumhuriyet Bayramı (resmi tatil)"
-   }
-  },
   "2026-10-30": {
    "lunch": {
     "items": [
@@ -1369,5 +1359,5 @@
   }
  },
  "university": "deu",
- "updated": "2026-12-13T20:46:37+03:00"
+ "updated": "2026-12-14T22:19:03+03:00"
 }

@@ -227,17 +227,18 @@
    "lunch": {
     "items": [
      {
-      "key": "b4df129eb6",
-      "name": "Ayran Aşı Çorbası Tas Kebabı"
-     },
-     {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
+      "img": "dishes/987a9aba42.jpg",
+      "key": "987a9aba42",
+      "name": "Ayran Aşı Çorbası"
      },
      {
       "img": "dishes/85b7944a41.jpg",
       "key": "85b7944a41",
       "name": "Tas Kebabı"
+     },
+     {
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
      },
      {
       "img": "dishes/99a67d4042.jpg",
@@ -287,6 +288,11 @@
      {
       "key": "0b627e9315",
       "name": "Bezelyeli Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
      }
     ]
    }
@@ -565,5 +571,5 @@
   }
  },
  "university": "gumushane",
- "updated": "2026-12-13T20:46:37+03:00"
+ "updated": "2026-12-14T22:19:03+03:00"
 }
