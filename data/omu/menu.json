@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-10-30": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/fe966f7485.jpg",
-      "key": "fe966f7485",
-      "name": "Kıymalı Ispanak"
-     },
-     {
-      "img": "dishes/808629f982.jpg",
-      "key": "808629f982",
-      "name": "Mantı"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ]
-   }
-  },
   "2026-11-06": {
    "lunch": {
     "items": [
@@ -620,8 +594,32 @@
      }
     ]
    }
+  },
+  "2026-12-15": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "key": "1dadf28462",
+      "name": "İslim Köfte"
+     },
+     {
+      "key": "95c20a9481",
+      "name": "Cevizli Erişte Pilavı"
+     },
+     {
+      "img": "dishes/7f909f6469.jpg",
+      "key": "7f909f6469",
+      "name": "Borani"
+     }
+    ]
+   }
   }
  },
  "university": "omu",
- "updated": "2026-12-14T22:19:03+03:00"
+ "updated": "2026-12-16T02:09:07+03:00"
 }

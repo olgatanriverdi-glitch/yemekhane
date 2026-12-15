@@ -1,74 +1,5 @@
 {
  "days": {
-  "2026-10-30": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "kcal": 184,
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "kcal": 260,
-      "key": "7bae814a67",
-      "name": "Tavuk Sote"
-     },
-     {
-      "img": "dishes/c0403431e1.jpg",
-      "kcal": 357,
-      "key": "c0403431e1",
-      "name": "Arpa Şehriye Pilavı"
-     },
-     {
-      "kcal": 120,
-      "key": "d51a5b85e4",
-      "name": "Susuz Cacık"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 60,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 981
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "kcal": 184,
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "img": "dishes/6bdddb27f8.jpg",
-      "kcal": 110,
-      "key": "6bdddb27f8",
-      "name": "Etsiz Türlü"
-     },
-     {
-      "img": "dishes/c0403431e1.jpg",
-      "kcal": 357,
-      "key": "c0403431e1",
-      "name": "Arpa Şehriye Pilavı"
-     },
-     {
-      "kcal": 120,
-      "key": "d51a5b85e4",
-      "name": "Susuz Cacık"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 60,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 831
-   }
-  },
   "2026-11-02": {
    "lunch": {
     "items": [
@@ -2147,5 +2078,5 @@
   }
  },
  "university": "asbu",
- "updated": "2026-12-14T22:19:03+03:00"
+ "updated": "2026-12-16T02:09:07+03:00"
 }

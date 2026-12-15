@@ -366,9 +366,10 @@
       "name": "Patlıcan Kebabı"
      },
      {
-      "kcal": 317,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
+      "img": "dishes/dc4e6bc8cd.jpg",
+      "kcal": 243,
+      "key": "dc4e6bc8cd",
+      "name": "Tereyağlı Bulgur Pilavı"
      },
      {
       "img": "dishes/61403ce24f.jpg",
@@ -377,7 +378,7 @@
       "name": "Süzme Yoğurt"
      }
     ],
-    "kcal": 1250
+    "kcal": 1176
    }
   },
   "2026-12-18": {
@@ -471,16 +472,16 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/64ee8e0b3b.jpg",
-      "kcal": 200,
-      "key": "64ee8e0b3b",
-      "name": "Düğün Çorbası"
+      "img": "dishes/0955218757.jpg",
+      "kcal": 159,
+      "key": "0955218757",
+      "name": "Mercimek Çorbası"
      },
      {
-      "img": "dishes/e6a398f38f.jpg",
-      "kcal": 198,
-      "key": "e6a398f38f",
-      "name": "Bezelye Yemeği"
+      "img": "dishes/9f7df34b5a.jpg",
+      "kcal": 617,
+      "key": "9f7df34b5a",
+      "name": "Fırın Tavuk But"
      },
      {
       "img": "dishes/c0403431e1.jpg",
@@ -495,7 +496,7 @@
       "name": "Şekerpare"
      }
     ],
-    "kcal": 956
+    "kcal": 1334
    }
   },
   "2026-12-24": {
@@ -681,5 +682,5 @@
   }
  },
  "university": "neu",
- "updated": "2026-12-14T22:19:03+03:00"
+ "updated": "2026-12-16T02:09:07+03:00"
 }

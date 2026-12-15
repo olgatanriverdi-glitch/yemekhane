@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-10-30": {
-   "lunch": {
-    "items": [
-     {
-      "key": "f9e3094533",
-      "name": "Toyga Çorba"
-     },
-     {
-      "img": "dishes/694df91308.jpg",
-      "key": "694df91308",
-      "name": "İzmir Köfte"
-     },
-     {
-      "key": "ccc329e06a",
-      "name": "Sebzeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/92485508df.jpg",
-      "key": "92485508df",
-      "name": "Tatlı"
-     }
-    ]
-   }
-  },
   "2026-11-02": {
    "lunch": {
     "items": [
@@ -815,8 +791,57 @@
      }
     ]
    }
+  },
+  "2026-12-16": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/b019e0dced.jpg",
+      "key": "b019e0dced",
+      "name": "Kır. Mercimek Çorba"
+     },
+     {
+      "key": "39042d518c",
+      "name": "Fır. Patates Oturtma"
+     },
+     {
+      "img": "dishes/a52d5fed84.jpg",
+      "key": "a52d5fed84",
+      "name": "Sade Makarna"
+     },
+     {
+      "key": "79ded7ea04",
+      "name": "Havuç Tarator"
+     }
+    ]
+   }
+  },
+  "2026-12-17": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "img": "dishes/8ab26ad603.jpg",
+      "key": "8ab26ad603",
+      "name": "Etli Ev Mantısı"
+     },
+     {
+      "key": "36c6e90c57",
+      "name": "Lezzet Salata"
+     },
+     {
+      "img": "dishes/92485508df.jpg",
+      "key": "92485508df",
+      "name": "Tatlı"
+     }
+    ]
+   }
   }
  },
  "university": "atauni",
- "updated": "2026-12-14T22:19:03+03:00"
+ "updated": "2026-12-16T02:09:07+03:00"
 }

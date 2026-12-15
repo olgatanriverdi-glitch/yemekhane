@@ -1,6 +1,5 @@
 {
  "dates": {
-  "2026-10-30": "067df1baaa89",
   "2026-11-02": "41ca78a13cd7",
   "2026-11-03": "001da2fb49d8",
   "2026-11-04": "54ed738c6836",
@@ -30,7 +29,8 @@
   "2026-12-09": "21ec6ff38593",
   "2026-12-10": "8bb27a0bad0c",
   "2026-12-11": "d586769bf8d6",
-  "2026-12-14": "f83a78ec9c06"
+  "2026-12-14": "f83a78ec9c06",
+  "2026-12-15": "9d7300468c3a"
  },
  "main": {
   "025eacfe0c": "8f579a24b2f7",
@@ -56,7 +56,7 @@
   "9f0828ef41": "4b9dc9995fd3",
   "a60ac0d42a": "26f88863f8dc",
   "b7f7a0ca2b": "f83a78ec9c06",
-  "bc0e4bf707": "4b85bf1554c0",
+  "bc0e4bf707": "9d7300468c3a",
   "c85992c287": "24ad6379bac7",
   "de1a5e8bfd": "d586769bf8d6",
   "de62be9b48": "164fe8b5ccd4",
@@ -385,6 +385,16 @@
     "İsveç Köfte/Sebze Garnitür",
     "Cevizli Erişte",
     "Meyve"
+   ]
+  },
+  "9d7300468c3a": {
+   "added": "2026-12-15",
+   "hash": "7e79ec298f34d45ce61967d8a1b1928ca0bf17c2",
+   "items": [
+    "Akyurt Tutmaç Aşı Çorba",
+    "Mitit Köfteli Bezelye",
+    "Şehriyeli Pirinç Pilavı",
+    "Tiramisu"
    ]
   },
   "a09ddda23d99": {

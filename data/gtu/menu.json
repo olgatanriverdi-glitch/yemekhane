@@ -1,58 +1,5 @@
 {
  "days": {
-  "2026-10-30": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/0955218757.jpg",
-      "kcal": 209,
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "kcal": 350,
-      "key": "7bae814a67",
-      "name": "Tavuk Sote"
-     },
-     {
-      "kcal": 417,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/abad8aab8e.jpg",
-      "kcal": 346,
-      "key": "abad8aab8e",
-      "name": "Napoliten Soslu Makarna"
-     },
-     {
-      "img": "dishes/75fbb01a4f.jpg",
-      "kcal": 280,
-      "key": "75fbb01a4f",
-      "name": "Damla Sakızlı Muhallebi"
-     },
-     {
-      "img": "dishes/7637343502.jpg",
-      "kcal": 237,
-      "key": "7637343502",
-      "name": "Zeytinyağlı Kereviz"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 45,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 105,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ],
-    "kcal": 1989
-   }
-  },
   "2026-11-02": {
    "lunch": {
     "items": [
@@ -579,5 +526,5 @@
   }
  },
  "university": "gtu",
- "updated": "2026-12-14T22:19:03+03:00"
+ "updated": "2026-12-16T02:09:07+03:00"
 }

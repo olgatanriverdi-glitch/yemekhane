@@ -152,12 +152,12 @@
       "name": "Peynirli Makarna"
      },
      {
-      "kcal": 15,
-      "key": "3ef45fb941",
-      "name": "Karışık Turşu"
+      "kcal": 65,
+      "key": "01db67752e",
+      "name": "Karışık Turşu/Cacık"
      }
     ],
-    "kcal": 725
+    "kcal": 775
    },
    "vegetarian": {
     "items": [
@@ -180,12 +180,12 @@
       "name": "Peynirli Makarna"
      },
      {
-      "kcal": 15,
-      "key": "3ef45fb941",
-      "name": "Karışık Turşu"
+      "kcal": 65,
+      "key": "01db67752e",
+      "name": "Karışık Turşu/Cacık"
      }
     ],
-    "kcal": 515
+    "kcal": 565
    }
   },
   "2026-12-17": {
@@ -316,5 +316,5 @@
   }
  },
  "university": "marmara",
- "updated": "2026-12-14T22:19:03+03:00"
+ "updated": "2026-12-16T02:09:07+03:00"
 }

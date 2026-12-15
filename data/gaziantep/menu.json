@@ -317,13 +317,13 @@
       "name": "Peynirli Makarna"
      },
      {
-      "img": "dishes/4265561a13.jpg",
-      "kcal": 120,
-      "key": "4265561a13",
-      "name": "Mevsim Salata/Ayran"
+      "img": "dishes/99a67d4042.jpg",
+      "kcal": 38,
+      "key": "99a67d4042",
+      "name": "Mevsim Salata"
      }
     ],
-    "kcal": 1326
+    "kcal": 1244
    }
   },
   "2026-12-16": {
@@ -684,5 +684,5 @@
   }
  },
  "university": "gaziantep",
- "updated": "2026-12-14T22:19:03+03:00"
+ "updated": "2026-12-16T02:09:07+03:00"
 }

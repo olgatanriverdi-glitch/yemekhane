@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-10-30": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 421,
-      "key": "3add566c55",
-      "name": "Domates Soslu Köfte+Elma Dilim Patates"
-     },
-     {
-      "img": "dishes/8fbf02cc35.jpg",
-      "kcal": 290,
-      "key": "8fbf02cc35",
-      "name": "Bulgur Pilavı (Şehriyeli)"
-     },
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 150,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/a3d80c5897.jpg",
-      "kcal": 100,
-      "key": "a3d80c5897",
-      "name": "Armut"
-     }
-    ],
-    "kcal": 961
-   }
-  },
   "2026-11-06": {
    "lunch": {
     "items": [
@@ -933,5 +903,5 @@
   }
  },
  "university": "inonu",
- "updated": "2026-12-14T22:19:03+03:00"
+ "updated": "2026-12-16T02:09:07+03:00"
 }

@@ -322,10 +322,10 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 120,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
+      "img": "dishes/22dd093862.jpg",
+      "kcal": 140,
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
      },
      {
       "kcal": 680,
@@ -333,10 +333,9 @@
       "name": "Kuru Köfte-Elma Dilim Patates"
      },
      {
-      "img": "dishes/943fe1113c.jpg",
-      "kcal": 245,
-      "key": "943fe1113c",
-      "name": "Erişte"
+      "kcal": 320,
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
      },
      {
       "img": "dishes/16b5c22561.jpg",
@@ -351,10 +350,10 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 140,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
+      "img": "dishes/bf8474c8b9.jpg",
+      "kcal": 120,
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
      },
      {
       "kcal": 290,
@@ -362,9 +361,10 @@
       "name": "Kıymalı Ispanak Graten"
      },
      {
-      "kcal": 320,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
+      "img": "dishes/943fe1113c.jpg",
+      "kcal": 245,
+      "key": "943fe1113c",
+      "name": "Erişte"
      },
      {
       "img": "dishes/cfca59afeb.jpg",
@@ -666,5 +666,5 @@
   }
  },
  "university": "klu",
- "updated": "2026-12-13T20:46:37+03:00"
+ "updated": "2026-12-16T02:09:07+03:00"
 }

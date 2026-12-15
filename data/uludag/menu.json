@@ -856,11 +856,6 @@
       "name": "Sebzeli Kuru Börülce"
      },
      {
-      "img": "dishes/fed037687f.jpg",
-      "key": "fed037687f",
-      "name": "Zeytinyağlı Taze Fasülye"
-     },
-     {
       "img": "dishes/2ca0df6b73.jpg",
       "key": "2ca0df6b73",
       "name": "Yoğurtlu Makarna Salatası"
@@ -874,6 +869,10 @@
       "img": "dishes/31c7d1ab49.jpg",
       "key": "31c7d1ab49",
       "name": "Ayva Tatlısı"
+     },
+     {
+      "key": "3b9283eeda",
+      "name": "Zeytinyağlı Şakşuka"
      }
     ]
    }
@@ -904,16 +903,16 @@
    "lunch": {
     "items": [
      {
-      "key": "16b8e49161",
-      "name": "Fırın Köfte / Patates Kızartması"
+      "key": "ed89d84390",
+      "name": "Kıymalı Bezelye"
      },
      {
       "key": "37b33e28c3",
       "name": "Abant Çorba"
      },
      {
-      "key": "ccc329e06a",
-      "name": "Sebzeli Pirinç Pilavı"
+      "key": "70ddba17c0",
+      "name": "Arpa Şehriyeli Pirinç Pilavı"
      },
      {
       "img": "dishes/5b7bbc3ecc.jpg",
@@ -938,10 +937,6 @@
       "name": "Zeytinyağlı Brokoli - Havuç"
      },
      {
-      "key": "ccc329e06a",
-      "name": "Sebzeli Pirinç Pilavı"
-     },
-     {
       "img": "dishes/9fea152e34.jpg",
       "key": "9fea152e34",
       "name": "Köpoğlu"
@@ -950,6 +945,10 @@
       "img": "dishes/ed17271d58.jpg",
       "key": "ed17271d58",
       "name": "Meyve"
+     },
+     {
+      "key": "70ddba17c0",
+      "name": "Arpa Şehriyeli Pirinç Pilavı"
      }
     ]
    }
@@ -1830,5 +1829,5 @@
   }
  },
  "university": "uludag",
- "updated": "2026-12-14T22:19:03+03:00"
+ "updated": "2026-12-16T02:09:07+03:00"
 }

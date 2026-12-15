@@ -326,8 +326,9 @@
       "name": "Ezogelin Çorbası"
      },
      {
-      "key": "b79321e9e3",
-      "name": "Mantar Kavurma"
+      "img": "dishes/848c4f7aba.jpg",
+      "key": "848c4f7aba",
+      "name": "Etsiz Ispanak"
      },
      {
       "img": "dishes/25b07cf14e.jpg",
@@ -471,9 +472,8 @@
       "name": "Yeşil Mercimek Çorbası"
      },
      {
-      "img": "dishes/eb71cd5118.jpg",
-      "key": "eb71cd5118",
-      "name": "Etsiz Kabak Yemeği"
+      "key": "c3679051de",
+      "name": "Etsiz Bezelye"
      },
      {
       "img": "dishes/7996503754.jpg",
@@ -1170,5 +1170,5 @@
   }
  },
  "university": "gazi",
- "updated": "2026-12-14T22:19:03+03:00"
+ "updated": "2026-12-16T02:09:07+03:00"
 }

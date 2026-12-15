@@ -1,67 +1,5 @@
 {
  "days": {
-  "2026-12-13": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/e73b79f7e6.jpg",
-      "key": "e73b79f7e6",
-      "name": "Tutmaç Çorbası"
-     },
-     {
-      "key": "7e6f902ed2",
-      "name": "Piliç Kapama"
-     },
-     {
-      "img": "dishes/233687b1eb.jpg",
-      "key": "233687b1eb",
-      "name": "Mantarlı Makarna"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
-      "img": "dishes/a3d80c5897.jpg",
-      "key": "a3d80c5897",
-      "name": "Armut"
-     },
-     {
-      "key": "c657088ff4",
-      "name": "Garnitür Soya Soslu Sebze"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/64ee8e0b3b.jpg",
-      "key": "64ee8e0b3b",
-      "name": "Düğün Çorbası"
-     },
-     {
-      "img": "dishes/bd01ecb31b.jpg",
-      "key": "bd01ecb31b",
-      "name": "Kıymalı Kapuska"
-     },
-     {
-      "img": "dishes/af6741872c.jpg",
-      "key": "af6741872c",
-      "name": "Fırın Makarna"
-     },
-     {
-      "key": "bce2805a8b",
-      "name": "Nohut Salatası"
-     },
-     {
-      "img": "dishes/2e9a9837b2.jpg",
-      "key": "2e9a9837b2",
-      "name": "Cevizli Baklava"
-     }
-    ]
-   }
-  },
   "2026-12-14": {
    "dinner": {
     "items": [
@@ -1289,5 +1227,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-12-14T22:19:03+03:00"
+ "updated": "2026-12-16T02:09:07+03:00"
 }

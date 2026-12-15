@@ -271,6 +271,36 @@
     "kcal": 929
    }
   },
+  "2026-12-14": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/22dd093862.jpg",
+      "kcal": 92,
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "kcal": 476,
+      "key": "da7702e5f5",
+      "name": "İskerder Kebab (Yoğurt)"
+     },
+     {
+      "img": "dishes/25b07cf14e.jpg",
+      "kcal": 251,
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/c96fd73d5f.jpg",
+      "kcal": 59,
+      "key": "c96fd73d5f",
+      "name": "Salata"
+     }
+    ],
+    "kcal": 878
+   }
+  },
   "2026-12-15": {
    "lunch": {
     "items": [
@@ -298,35 +328,6 @@
      }
     ],
     "kcal": 832
-   }
-  },
-  "2026-12-16": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/7599097195.jpg",
-      "kcal": 195,
-      "key": "7599097195",
-      "name": "Domates Çorba"
-     },
-     {
-      "img": "dishes/0428d021a9.jpg",
-      "kcal": 313,
-      "key": "0428d021a9",
-      "name": "Hamburger"
-     },
-     {
-      "kcal": 107,
-      "key": "57d451ede7",
-      "name": "Elma Dilim Patates"
-     },
-     {
-      "kcal": 93,
-      "key": "f7614f5443",
-      "name": "Meyva Suyu"
-     }
-    ],
-    "kcal": 708
    }
   },
   "2026-12-17": {
@@ -660,5 +661,5 @@
   }
  },
  "university": "karatekin",
- "updated": "2026-12-14T22:19:03+03:00"
+ "updated": "2026-12-16T02:09:07+03:00"
 }

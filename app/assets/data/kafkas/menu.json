@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-10-30": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 136,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "img": "dishes/0757ae33fc.jpg",
-      "kcal": 251,
-      "key": "0757ae33fc",
-      "name": "Püreli Tas Kebap"
-     },
-     {
-      "kcal": 326,
-      "key": "0b627e9315",
-      "name": "Bezelyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 128,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ],
-    "kcal": 841
-   }
-  },
   "2026-11-02": {
    "lunch": {
     "items": [
@@ -1504,5 +1474,5 @@
   }
  },
  "university": "kafkas",
- "updated": "2026-12-14T22:19:03+03:00"
+ "updated": "2026-12-16T02:09:07+03:00"
 }
