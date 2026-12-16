@@ -456,24 +456,8 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/0428d021a9.jpg",
-      "key": "0428d021a9",
-      "name": "Hamburger"
-     },
-     {
-      "img": "dishes/0821c58a44.jpg",
-      "key": "0821c58a44",
-      "name": "Parmak Patates"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
+      "key": "82abbde57f",
+      "name": "Balık Şenliği"
      }
     ],
     "kcal": 975
@@ -483,9 +467,9 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/22dd093862.jpg",
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
      },
      {
       "key": "a047cb2340",
@@ -559,9 +543,8 @@
       "name": "Bulgur Pilavı"
      },
      {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
+      "key": "a3758c8029",
+      "name": "Kutu Yoğurt"
      }
     ],
     "kcal": 840
@@ -576,18 +559,18 @@
       "name": "Ezogelin Çorba"
      },
      {
-      "key": "715c52ea54",
-      "name": "Nugget- Parmak Patates"
+      "img": "dishes/17d2e9100f.jpg",
+      "key": "17d2e9100f",
+      "name": "Tavuk Döner"
      },
      {
-      "img": "dishes/bac7d91091.jpg",
-      "key": "bac7d91091",
-      "name": "Makarna"
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
      },
      {
-      "img": "dishes/ed47fcacda.jpg",
-      "key": "ed47fcacda",
-      "name": "Pembe Sultan"
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
      }
     ],
     "kcal": 1100
@@ -647,5 +630,5 @@
   }
  },
  "university": "sinop",
- "updated": "2026-12-16T02:09:07+03:00"
+ "updated": "2026-12-16T17:25:47+03:00"
 }

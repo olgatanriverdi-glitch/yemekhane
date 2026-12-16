@@ -30,7 +30,8 @@
   "2026-12-10": "8bb27a0bad0c",
   "2026-12-11": "d586769bf8d6",
   "2026-12-14": "f83a78ec9c06",
-  "2026-12-15": "9d7300468c3a"
+  "2026-12-15": "9d7300468c3a",
+  "2026-12-16": "8f7ad5cd6692"
  },
  "main": {
   "025eacfe0c": "8f579a24b2f7",
@@ -39,7 +40,7 @@
   "1da7bd5f6e": "fb6cb3d76923",
   "211964d15e": "41a246d21c3d",
   "2b6a0527dc": "05a967c1c011",
-  "40082e8861": "cf00a176342e",
+  "40082e8861": "8f7ad5cd6692",
   "4008da5374": "afb67ff41e7b",
   "495c83bde2": "60eab455cb15",
   "4b76564c9a": "001da2fb49d8",
@@ -365,6 +366,16 @@
     "Etli Taze Fasulye",
     "Sade Pirinç Pilavı",
     "Yoğurt"
+   ]
+  },
+  "8f7ad5cd6692": {
+   "added": "2026-12-16",
+   "hash": "ef82d8f4d589716cebfabbd08b98c997ca7d0e88",
+   "items": [
+    "Kırmızı Mercimek Çorba",
+    "Pilav Üstü Tavuk Döner",
+    "Menekşe Salata",
+    "Ayran"
    ]
   },
   "8fef1ef330d1": {

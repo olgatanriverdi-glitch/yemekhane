@@ -1,64 +1,5 @@
 {
  "days": {
-  "2026-12-14": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/4e30e73821.jpg",
-      "key": "4e30e73821",
-      "name": "Kremalı Mantar Çorbası"
-     },
-     {
-      "img": "dishes/d109793d5d.jpg",
-      "key": "d109793d5d",
-      "name": "Izgara Köfte"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "key": "79ded7ea04",
-      "name": "Havuç Tarator"
-     },
-     {
-      "key": "f7b84ad85a",
-      "name": "Meyve Suyu"
-     },
-     {
-      "key": "51a5c146d9",
-      "name": "Sebze Garnitür (Haşlanmış)"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "key": "785b2778bf",
-      "name": "Tavuklu Patates"
-     },
-     {
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "key": "49c423de04",
-      "name": "Yoğurtlu Yeşil Mercimek Salatası"
-     },
-     {
-      "img": "dishes/f3f84c9554.jpg",
-      "key": "f3f84c9554",
-      "name": "Browni"
-     }
-    ]
-   }
-  },
   "2026-12-15": {
    "dinner": {
     "items": [
@@ -1227,5 +1168,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-12-16T02:09:07+03:00"
+ "updated": "2026-12-16T17:25:47+03:00"
 }

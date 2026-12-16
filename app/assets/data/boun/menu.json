@@ -1142,14 +1142,14 @@
       "name": "Turşu"
      },
      {
-      "img": "dishes/ea1d0e580f.jpg",
-      "key": "ea1d0e580f",
-      "name": "Kefir"
-     },
-     {
       "img": "dishes/aebf49cce6.jpg",
       "key": "aebf49cce6",
       "name": "Nevzine Tatlısı"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
      }
     ]
    },
@@ -1164,13 +1164,13 @@
       "name": "Mantar Soslu Köfte"
      },
      {
-      "img": "dishes/a7d41763e4.jpg",
-      "key": "a7d41763e4",
-      "name": "Zerdeçallı Makarna"
-     },
-     {
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/f79b284db7.jpg",
+      "key": "f79b284db7",
+      "name": "Sebzeli Makarna"
      },
      {
       "key": "95724a83f6",
@@ -2276,5 +2276,5 @@
   }
  },
  "university": "boun",
- "updated": "2026-12-16T02:09:07+03:00"
+ "updated": "2026-12-16T17:25:47+03:00"
 }

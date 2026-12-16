@@ -1392,6 +1392,7 @@
       "name": "Barbunya Pilaki"
      },
      {
+      "img": "dishes/44f012462c.jpg",
       "kcal": 197,
       "key": "44f012462c",
       "name": "Sebze Türlü"
@@ -1506,6 +1507,7 @@
       "name": "Et Haşlama"
      },
      {
+      "img": "dishes/7fb2aa1f00.jpg",
       "key": "7fb2aa1f00",
       "name": "Adana Kebap (Lavaş)"
      },
@@ -1751,5 +1753,5 @@
   }
  },
  "university": "ktu",
- "updated": "2026-12-16T02:09:07+03:00"
+ "updated": "2026-12-16T17:25:47+03:00"
 }

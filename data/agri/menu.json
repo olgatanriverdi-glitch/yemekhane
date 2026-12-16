@@ -741,8 +741,85 @@
     ],
     "kcal": 988
    }
+  },
+  "2026-12-16": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "key": "7003f8baf8",
+      "name": "Tavuk Bonfile"
+     },
+     {
+      "img": "dishes/18ccb4d264.jpg",
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
+     },
+     {
+      "key": "f7b84ad85a",
+      "name": "Meyve Suyu"
+     }
+    ],
+    "kcal": 968
+   }
+  },
+  "2026-12-17": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/aa33e149cf.jpg",
+      "key": "aa33e149cf",
+      "name": "Yoğurt Çorba"
+     },
+     {
+      "img": "dishes/3ba6a3a823.jpg",
+      "key": "3ba6a3a823",
+      "name": "Püreli Dalyan Köfte"
+     },
+     {
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/5f12fd8381.jpg",
+      "key": "5f12fd8381",
+      "name": "Kemal Paşa"
+     }
+    ],
+    "kcal": 1020
+   }
+  },
+  "2026-12-18": {
+   "lunch": {
+    "items": [
+     {
+      "key": "9161e29eb6",
+      "name": "Erzurum Kesme Çorba"
+     },
+     {
+      "img": "dishes/17d2e9100f.jpg",
+      "key": "17d2e9100f",
+      "name": "Tavuk Döner"
+     },
+     {
+      "img": "dishes/86493234ae.jpg",
+      "key": "86493234ae",
+      "name": "Mercimekli Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ],
+    "kcal": 1059
+   }
   }
  },
  "university": "agri",
- "updated": "2026-12-14T22:19:03+03:00"
+ "updated": "2026-12-16T17:25:47+03:00"
 }

@@ -293,31 +293,6 @@
       "name": "Mantar Çorba"
      },
      {
-      "key": "7bae814a67",
-      "name": "Tavuk Sote"
-     },
-     {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/ea90a960e8.jpg",
-      "key": "ea90a960e8",
-      "name": "Islak Kek"
-     }
-    ],
-    "kcal": 969
-   }
-  },
-  "2026-12-18": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
       "img": "dishes/fe966f7485.jpg",
       "key": "fe966f7485",
       "name": "Kıymalı Ispanak"
@@ -332,7 +307,32 @@
       "name": "Meyve"
      }
     ],
-    "kcal": 882
+    "kcal": 969
+   }
+  },
+  "2026-12-18": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/22dd093862.jpg",
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "key": "7bae814a67",
+      "name": "Tavuk Sote"
+     },
+     {
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/ea90a960e8.jpg",
+      "key": "ea90a960e8",
+      "name": "Islak Kek"
+     }
+    ],
+    "kcal": 982
    }
   },
   "2026-12-21": {
@@ -572,5 +572,5 @@
   }
  },
  "university": "trakya",
- "updated": "2026-12-16T02:09:07+03:00"
+ "updated": "2026-12-16T17:25:47+03:00"
 }

@@ -1605,17 +1605,18 @@
    "dinner": {
     "items": [
      {
-      "key": "76788be639",
-      "name": "Altı Ezmeli Tavuk Biftek"
+      "key": "8f76214279",
+      "name": "Tavuk Tantuni"
      },
      {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
+      "img": "dishes/d61d397136.jpg",
+      "key": "d61d397136",
+      "name": "Süzme Mercimek Çorba"
      },
      {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
+      "img": "dishes/c96fd73d5f.jpg",
+      "key": "c96fd73d5f",
+      "name": "Salata"
      },
      {
       "img": "dishes/16b5c22561.jpg",
@@ -1623,30 +1624,32 @@
       "name": "Ayran"
      }
     ],
-    "kcal": 1117
+    "kcal": 695
    },
    "lunch": {
     "items": [
      {
-      "key": "a595908e72",
-      "name": "Mengen Musakka"
+      "img": "dishes/fc648efe4b.jpg",
+      "key": "fc648efe4b",
+      "name": "Lahmacun"
      },
      {
-      "img": "dishes/b81f8dd2b7.jpg",
-      "key": "b81f8dd2b7",
-      "name": "Nohutlu Bulgur Pilavı"
+      "img": "dishes/d61d397136.jpg",
+      "key": "d61d397136",
+      "name": "Süzme Mercimek Çorba"
      },
      {
-      "key": "8a51c981b0",
-      "name": "Erişte Çorba"
+      "img": "dishes/c96fd73d5f.jpg",
+      "key": "c96fd73d5f",
+      "name": "Salata"
      },
      {
-      "img": "dishes/de8670087d.jpg",
-      "key": "de8670087d",
-      "name": "Baklava"
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
      }
     ],
-    "kcal": 1576
+    "kcal": 887
    }
   },
   "2026-12-17": {
@@ -1676,17 +1679,18 @@
    "lunch": {
     "items": [
      {
-      "key": "c705096c80",
-      "name": "Etli Sultan Kebabı"
+      "img": "dishes/0eeab5ca9e.jpg",
+      "key": "0eeab5ca9e",
+      "name": "Sebzeli Kağıt Kebabı"
      },
      {
-      "img": "dishes/6bfa0ca014.jpg",
-      "key": "6bfa0ca014",
-      "name": "Salçalı Bulgur Pilavı"
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
      },
      {
-      "key": "6b837674e6",
-      "name": "Sıcak Dövme Çorba"
+      "img": "dishes/4782e4b30f.jpg",
+      "key": "4782e4b30f",
+      "name": "Şehriye Çorba"
      },
      {
       "img": "dishes/ed17271d58.jpg",
@@ -2204,5 +2208,5 @@
   }
  },
  "university": "adiyaman",
- "updated": "2026-12-16T02:09:07+03:00"
+ "updated": "2026-12-16T17:25:47+03:00"
 }
