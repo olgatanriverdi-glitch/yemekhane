@@ -284,30 +284,30 @@
     "kcal": 905
    }
   },
-  "2026-12-17": {
+  "2026-12-16": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/03b9040496.jpg",
-      "key": "03b9040496",
-      "name": "Mantar Çorba"
+      "img": "dishes/5abbdce7b9.jpg",
+      "key": "5abbdce7b9",
+      "name": "Sebze Çorba"
      },
      {
-      "img": "dishes/fe966f7485.jpg",
-      "key": "fe966f7485",
-      "name": "Kıymalı Ispanak"
+      "key": "16b8e49161",
+      "name": "Fırın Köfte Patates Kızartması"
      },
      {
-      "key": "99f4bc2075",
-      "name": "Cevizli Erişte"
+      "img": "dishes/18ccb4d264.jpg",
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
      },
      {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
      }
     ],
-    "kcal": 969
+    "kcal": 985
    }
   },
   "2026-12-18": {
@@ -572,5 +572,5 @@
   }
  },
  "university": "trakya",
- "updated": "2026-12-16T17:25:47+03:00"
+ "updated": "2026-12-17T01:39:20+03:00"
 }

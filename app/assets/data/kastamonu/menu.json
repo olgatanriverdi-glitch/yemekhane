@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-12-16": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 114,
-      "key": "8537cbf8e8",
-      "name": "Köylüm Çorba"
-     },
-     {
-      "kcal": 169,
-      "key": "552664a671",
-      "name": "Mantarlı Et Sote"
-     },
-     {
-      "img": "dishes/5b853e51e0.jpg",
-      "kcal": 219,
-      "key": "5b853e51e0",
-      "name": "Şehriye Pilavı"
-     },
-     {
-      "img": "dishes/1d44a2ec2c.jpg",
-      "kcal": 310,
-      "key": "1d44a2ec2c",
-      "name": "Muhallebi"
-     }
-    ],
-    "kcal": 812
-   }
-  },
   "2026-12-17": {
    "lunch": {
     "items": [
@@ -349,5 +320,5 @@
   }
  },
  "university": "kastamonu",
- "updated": "2026-12-16T17:25:47+03:00"
+ "updated": "2026-12-17T01:39:20+03:00"
 }

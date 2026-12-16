@@ -1,65 +1,5 @@
 {
  "days": {
-  "2026-11-01": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/cc7782af18.jpg",
-      "kcal": 155,
-      "key": "cc7782af18",
-      "name": "Yarma Çorba"
-     },
-     {
-      "img": "dishes/7e50b7a449.jpg",
-      "kcal": 390,
-      "key": "7e50b7a449",
-      "name": "Piliç Grill (Yeşil Mercimek Yemeği)"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 325,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 116,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 986
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/cc7782af18.jpg",
-      "kcal": 155,
-      "key": "cc7782af18",
-      "name": "Yarma Çorba"
-     },
-     {
-      "img": "dishes/7e50b7a449.jpg",
-      "kcal": 390,
-      "key": "7e50b7a449",
-      "name": "Piliç Grill (Yeşil Mercimek Yemeği)"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 325,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 116,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 986
-   }
-  },
   "2026-11-02": {
    "dinner": {
     "items": [
@@ -1706,5 +1646,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-16T17:25:47+03:00"
+ "updated": "2026-12-17T01:39:20+03:00"
 }

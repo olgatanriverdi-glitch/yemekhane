@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-12-16": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/da64dc8fd8.jpg",
-      "key": "da64dc8fd8",
-      "name": "Mantar Çorbası"
-     },
-     {
-      "key": "838abe5d11",
-      "name": "Tavuk Yahni"
-     },
-     {
-      "key": "77e3a95456",
-      "name": "Pey.Kol Böreği"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ]
-   }
-  },
   "2026-12-17": {
    "lunch": {
     "items": [
@@ -199,5 +175,5 @@
   }
  },
  "university": "mugla",
- "updated": "2026-12-16T17:25:47+03:00"
+ "updated": "2026-12-17T01:39:20+03:00"
 }
