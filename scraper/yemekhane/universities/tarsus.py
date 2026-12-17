@@ -11,7 +11,9 @@ FIYAT_URL = "https://sks.tarsus.edu.tr/tr/page/yemekhane-ve-kantin/2687"
 def sayfa_menu(sayfa):
     sonuc = {}
     for tablo in re.findall(r"<table\b[^>]*>(.*?)</table>", sayfa, re.S):
-        if "ÖĞLE YEMEK LİSTESİ" not in etiket_temizle(tablo):
+        metin = etiket_temizle(tablo)
+        # Kasım'da tablo başlığı "ÖĞLE YEMEK LİSTESİ" idi; Aralık'ta bunun yerine TARİH/ÇORBA/ANA YEMEK sütun başlığı var.
+        if "ÖĞLE YEMEK LİSTESİ" not in metin and not re.search(r"TARİH\s+ÇORBA\s+ANA YEMEK", metin):
             continue
         satirlar = [re.findall(r"<td\b[^>]*>(.*?)</td>", s, re.S) for s in re.findall(r"<tr\b[^>]*>(.*?)</tr>", tablo, re.S)]
         for n, h in enumerate(satirlar):

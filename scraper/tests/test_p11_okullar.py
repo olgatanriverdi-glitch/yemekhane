@@ -170,5 +170,44 @@ class P11Ayrintilar(unittest.TestCase):
         self.assertEqual(istiklal.json_menu(veri,date(2026,11,4)),{})
 
 
+
+class AralikSozlesmesi(unittest.TestCase):
+    """Aralık 2026 gerçek kaynakları (İSTE ve KSBÜ PDF'leri)."""
+
+    def test_iste_aralik_sutun_kaymasi_ve_kalori_esigi(self):
+        days=iste.pdf_menu((FIX/'iste_aralik.pdf').read_bytes())
+        self.assertEqual(len(days),23)
+        self.assertEqual((min(days),max(days)),('2026-12-01','2026-12-31'))
+        self.assertTrue(all(len(g['lunch']['items'])==4 for g in days.values()))
+        gun=days['2026-12-01']['lunch']
+        self.assertEqual([o['name'] for o in gun['items']],['Şehriye Çorba','Tavuk Tandır','Nohutlu Pirinç Pilavı','Lokma Tatlı'])
+        self.assertEqual([o['kcal'] for o in gun['items']],[165,362,346,291])
+        self.assertEqual(gun['kcal'],1164)
+        # 09.12: 3. sütundaki "Çiftlik Kebabı" 2. sütuna kaymaz.
+        self.assertEqual(days['2026-12-09']['lunch']['items'][1]['name'],'Çiftlik Kebabı')
+        self.assertEqual(days['2026-12-09']['lunch']['items'][2]['name'],'Şehriyeli Pirinç Pilavı')
+
+    def test_ksbu_aralik_cok_akisli_sayfa_ve_basit_yazi_tipi(self):
+        days=ksbu.pdf_menu((FIX/'ksbu_aralik.pdf').read_bytes())
+        self.assertEqual(len(days),22)
+        self.assertEqual((min(days),max(days)),('2026-12-01','2026-12-30'))
+        gun=days['2026-12-01']['lunch']
+        self.assertEqual([o['name'] for o in gun['items']],['Mercimek Çorba','Orman Kebabı','Bulgur Pilavı','Baklava'])
+        self.assertEqual(gun['kcal'],1107)
+
+    def test_ksbu_aralik_bos_enerji_hucresi_kalorisiz_gun(self):
+        days=ksbu.pdf_menu((FIX/'ksbu_aralik.pdf').read_bytes())
+        gun=days['2026-12-17']['lunch']
+        self.assertNotIn('kcal',gun)
+        self.assertEqual(gun['items'][1]['name'],'Kıymalı Ispanak Yemeği/Yoğurt')
+        self.assertEqual(days['2026-12-30']['lunch']['kcal'],875)
+
+    def test_ksbu_aralik_baglantisi_colyak_degil(self):
+        sayfa=('<a href="https://erasmus.ksbu.edu.tr/duyuru_medya/uploads/167/document/doc_6b098d347ef9e.pdf">KSBU ARALIK AYI AYLIK YEMEK MENÜSÜ</a>'
+               '<a href="https://erasmus.ksbu.edu.tr/duyuru_medya/uploads/167/document/doc_6ae4493fc0fe6.pdf">ÇÖLYAK MENÜ 2026 KASIM</a>')
+        self.assertEqual(okul(ksbu.KutahyaSaglikBilimleri).pdf_baglantisi(sayfa),
+                         'https://erasmus.ksbu.edu.tr/duyuru_medya/uploads/167/document/doc_6b098d347ef9e.pdf')
+
+
 if __name__=='__main__':
     unittest.main()

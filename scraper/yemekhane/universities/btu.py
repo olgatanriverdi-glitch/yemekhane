@@ -18,6 +18,12 @@ SAYFA_URL = "https://sks.btu.edu.tr/tr"
 SAAT_URL = "https://sks.btu.edu.tr/tr/sayfa/detay/4398/beslenme"
 # Ekim PDF'inin hücre sınırları; ilk sütun başlığına göre yatay kayma desteklenir.
 SINIRLAR = (170.0, 305.0, 470.0, 615.0, 710.0, 800.0)
+# Aralık PDF'i: başlıklar "1.ÇEŞİT" ..., kalori sayısı satırın ~7 punto üstünde ve
+# ayrı "KKAL" metniyle; bir günün satırları tarih y'sinin [-17, +14.5] aralığındadır.
+ARALIK_SINIRLAR = (170.0, 280.0, 480.0, 605.0, 690.0, 760.0)
+ARALIK_BASLIK_X = 212.5
+ARALIK_UST = 14.5  # bir günün metinleri tarih y'sinin 14.5 üstü ile 17 altı arasındadır
+ARALIK_ALT = 17.0
 
 
 def pdf_baglantisi(sayfa: str):
@@ -32,6 +38,8 @@ def pdf_baglantisi(sayfa: str):
 def yemek_adi(metin):
     metin = re.sub(r"\s+", " ", metin).strip(" .-")
     metin = re.sub(r"\s*([/\-])\s*", r"\1", metin)
+    metin = re.sub(r"/{2,}", "/", metin)
+    metin = re.sub(r"\(\s+", "(", re.sub(r"\s+\)", ")", metin))
     metin = re.sub(r"\bGRN\.", "GARNİTÜR", metin)
     return baslik_yap_serbest(kisaltma_ac(metin))
 
@@ -63,9 +71,16 @@ def pdf_menu(veri: bytes) -> dict:
     for sayfa in pdfmod.sayfa_metinleri(veri):
         satirlar = pdfmod.satirlari_birlestir(sayfa, bosluk=1.2)
         kap = next((s for s in satirlar if s[0].strip() == "1.KAP YEMEK"), None)
+        aralik = False
+        if kap is None:
+            kap = next((s for s in satirlar if re.fullmatch(r"1\s*\.\s*ÇEŞİT", s[0].strip())), None)
+            aralik = True
         if kap is None:
             continue
-        sinirlar = [x + kap[1] - 203.8 for x in SINIRLAR]
+        if aralik:
+            sinirlar = [x + kap[1] - ARALIK_BASLIK_X for x in ARALIK_SINIRLAR]
+        else:
+            sinirlar = [x + kap[1] - 203.8 for x in SINIRLAR]
         tarihler = []
         for metin, x, _, y, _ in satirlar:
             t = re.fullmatch(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", metin.strip())
@@ -77,24 +92,32 @@ def pdf_menu(veri: bytes) -> dict:
                 pass
         tarihler.sort(key=lambda t: -t[1])
         for i, (tarih, y) in enumerate(tarihler):
-            ust = (tarihler[i - 1][1] + y) / 2 if i else y + 15
-            alt = (tarihler[i + 1][1] + y) / 2 if i + 1 < len(tarihler) else y - 15
+            if not aralik:
+                ust = (tarihler[i - 1][1] + y) / 2 if i else y + 15
+                alt = (tarihler[i + 1][1] + y) / 2 if i + 1 < len(tarihler) else y - 15
             hucreler = [[] for _ in range(6)]
             for s in sorted(satirlar, key=lambda s: (-s[3], s[1])):
                 metin, x, _, sy, _ = s
-                if not (alt < sy <= ust) or x < sinirlar[0]:
+                if x < sinirlar[0]:
+                    continue
+                if aralik:
+                    if not (y - ARALIK_ALT < sy <= y + ARALIK_UST):
+                        continue
+                elif not (alt < sy <= ust):
                     continue
                 sutun = sum(x >= b for b in sinirlar) - 1
                 hucreler[sutun].append(metin)
             adlar = [yemek_adi(" ".join(h)) for h in hucreler[:5]]
             adlar = [a for a in adlar if a]
+            if aralik:
+                adlar = list(dict.fromkeys(adlar))  # "SOKAK LEZZETLERİ" gibi tüm sütunlara yayılan başlık
             if not adlar:
                 continue  # boş hafta sonu satırı
             if all("tatil" in a.lower() for a in adlar):
                 ogun = {"items": [], "note": "Resmi tatil"}
             else:
                 ogun = {"items": [{"name": a} for a in adlar]}
-                kcal = re.fullmatch(r"\s*(\d+)\s*[Kk]?[Kk][Aa][Ll]\s*", " ".join(hucreler[5]))
+                kcal = re.fullmatch(r"\s*(\d+)\s*(?:[Kk]?[Kk][Aa][Ll])?\s*", " ".join(hucreler[5]))
                 if kcal and int(kcal.group(1)) > 0:
                     ogun["kcal"] = int(kcal.group(1))
             sonuc[tarih.isoformat()] = {"lunch": ogun}

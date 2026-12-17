@@ -348,5 +348,32 @@ class P4EklentiTesti(unittest.TestCase):
                 self.assertEqual(sinif(indir).fiyatlar(), [])
 
 
+
+class BtuAralikTesti(unittest.TestCase):
+    """Aralık 2026 PDF'i: başlıklar "1.ÇEŞİT", kalori ayrı "KKAL" metni ve satırın üstünde."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.menu = btu.pdf_menu(oku("btu_aralik.pdf"))
+
+    def test_gun_araligi(self):
+        self.assertEqual(len(self.menu), 23)
+        self.assertEqual((min(self.menu), max(self.menu)), ("2026-12-01", "2026-12-31"))
+        self.assertNotIn("2026-12-05", self.menu)  # hafta sonu boş
+
+    def test_ilk_gun_ve_kalorisi(self):
+        gun = self.menu["2026-12-01"]["lunch"]
+        self.assertEqual(adlar(gun), ["Domates Çorba", "Et Tandır/Pırasa", "Bulgur Pilavı", "Ayran", "Akdeniz Salata"])
+        self.assertEqual(gun["kcal"], 1235)
+
+    def test_kalori_sonraki_satira_kaymaz(self):
+        self.assertEqual(self.menu["2026-12-17"]["lunch"]["kcal"], 1165)
+        self.assertEqual(self.menu["2026-12-18"]["lunch"]["kcal"], 1090)
+        self.assertEqual(adlar(self.menu["2026-12-17"]["lunch"])[1:3], ["Adana/Pırasa", "Makarna(Sos)"])
+
+    def test_tum_sutunlara_yayilan_baslik_tek_kalem(self):
+        self.assertEqual(adlar(self.menu["2026-12-15"]["lunch"]), ["Sokak Lezzetleri"])
+
+
 if __name__ == "__main__":
     unittest.main()

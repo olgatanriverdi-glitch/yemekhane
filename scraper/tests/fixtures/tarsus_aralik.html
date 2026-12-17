@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]><html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="tr"><![endif]-->
+<!--[if IE 7]><html class="no-js lt-ie9 lt-ie8" lang="tr"><![endif]-->
+<!--[if IE 8]><html class="no-js lt-ie9" lang="tr"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="tr">
+<!--<![endif]-->
+<head>
+    <title>Yemek Listesi | SAĞLIK KÜLTÜR VE SPOR DAİRE BAŞKANLIĞI</title>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="" />
+    <meta name="keywords" content="">
+    <meta name="author" content="Tarsus Üniversitesi - Bilgi İşlem Daire Başkanlığı" />
+    <link rel="stylesheet" href='/_Resources/css/google.css' type='text/css'>
+    <link type="text/css" rel="stylesheet" href="/_Resources/bootstrap/css/bootstrap.css" />
+    <link href="/_Resources/js/fancybox/jquery.fancybox.css" rel="stylesheet" />
+    <link type="text/css" rel="stylesheet" href="/_Resources/css/font-awesome.css?v=2" />
+    <link type="text/css" rel="stylesheet" href="/_Resources/css/animate.css" />
+    <link type="text/css" rel="stylesheet" href="/_Resources/css/style.css" />
+    <link type="text/css" rel="stylesheet" href="/_Resources/css/superfish.css" />
+    <link type="text/css" rel="stylesheet" href="/_Resources/css/yamm.css" />
+    <link href="/Content/themes/base/css?v=myqT7npwmF2ABsuSaHqt8SCvK8UFWpRv7T4M8r3kiK01" rel="stylesheet"/>
+
+    <style type="text/css">
+        #ui-datepicker-div {
+            font-size: 12px;
+        }
+    </style>
+
+
+    
+
+        <link rel="shortcut icon" href="/Files/Images/favicon-19012019214545-1032019113648.png" />
+
+
+    
+    <script src="/bundles/jquery?v=JzhfglzUfmVF2qo-weTo-kvXJ9AJvIRBLmu11PgpbVY1"></script>
+
+    <script src="/bundles/jqueryui?v=EHft7nwilnDMnejvwTyEKn_C5lwIsN1M3Xyb8c9OmSQ1"></script>
+
+
+    <script src="/_Resources/js/fancybox/jquery.fancybox.js"></script>
+
+    <script type="text/javascript" src="/_Resources/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="/_Resources/js/modernizr.js"></script>
+    <script type="text/javascript" src="/_Resources/js/superfish.js"></script>
+    <script type="text/javascript" src="_Resources/js/lang-dropdown.js"></script>
+    <script type="text/javascript" src="/_Resources/js/widget.js"></script>
+
+    <!--[if lt IE 8]>
+    <div style=' clear: both; text-align:center; position: relative;'>
+        <a href="http://www.microsoft.com/windows/internet-explorer/default.aspx?ocid=ie6_countdown_bannercode">
+            <img src="http://storage.ie6countdown.com/assets/100/images/banners/warning_bar_0000_us.jpg" border="0" alt=""/>
+        </a>
+    </div>
+    <![endif]-->
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-86B8GG6R41"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-86B8GG6R41');
+</script>
+
+</head>
+<body>
+    <script>
+
+        function showLanguages() {
+            $(".dropdown-language").toggleClass("show");
+        }
+
+
+        $(document).ready(function () {
+
+            $('#menu a').each(function () { // menüye ikon ekleme kısmı
+                if ($(this).parent().children().length > 1) {
+                    $(this).html($(this).html() + '<i class="fa fa-angle-down"></i>');
+                }
+            });
+
+            $(".fancyImageGallery").fancybox();
+            $(".fancyimg").fancybox();
+
+            $(".dikeyMenu > li > .has-sub").click(function (e) {
+                e.preventDefault();
+
+                var index = $(this).index(".dikeyMenu > li > .has-sub");
+
+                $(".sub-menu").not(':eq(' + index + ')').slideUp();
+
+
+                $(this).next(".sub-menu").slideToggle();
+            });
+
+            $(".dikeyMenu .sub-menu .has-sub").click(function (e) {
+                e.preventDefault();
+
+                $(this).next(".sub-menu").slideToggle();
+            });
+
+
+
+        });
+
+        function OpenPopUp(url, width, height) {
+
+            $.fancybox({
+                'width': width,
+                'height': height,
+                'autoScale': false,
+                'transitionIn': 'none',
+                'transitionOut': 'none',
+                'type': 'iframe',
+                'href': url,
+                success: function (dd) {
+                    parent.$.fancybox.close();
+
+                }
+            });
+
+        }
+
+    </script>
+
+
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12 col-lg-12" style="background-color: #21416A; padding-bottom:20px ">
+                <div class="ust-bilgi">
+                    <div class="col-md-3 ust-logo">
+                                <a href="http://www.tarsus.edu.tr"><img style="height: 65px;width:180px" alt="Tarsus Üniversitesi" src="https://www.tarsus.edu.tr/Images/Uploads/Logos/logo-small-1.png" /></a>
+                        <!--  <a href="index.html" ><img style="height: 65px;width:180px" src="/_Resources/images/logo-small-1.png" /></a> -->
+                    </div>
+                    <div class="headerDivider headerDiveder-set"></div>
+                    <div class="col-md-3 site-head sitehead-set">
+
+
+                        <a href="/tr" class="bolum">SAĞLIK K&#220;LT&#220;R VE SPOR DAİRE BAŞKANLIĞI</a>
+
+                        <br>
+                    </div>
+                    <div class="language lang-set visible-lang">
+
+                            <p>TR</p>
+                        <div class="dropdown-language">
+
+
+
+
+
+
+
+                                        <a href="https://sks.tarsus.edu.tr/tr/page/yemek-listesi/2581">TR</a>
+                                        <a href="https://sks.tarsus.edu.tr/en/page/yemek-listesi/2581">EN</a>
+
+
+                        </div>
+                        <a onclick="showLanguages()" class="lang-drpdwn-btn"><i class="fa fa-caret-down"></i></a>
+                    </div>
+                    <div class="search-container visible-ara">
+                        <form action="/tr/search" method="get">
+                            <input class="search expandright" id="searchright" type="search" name="s" placeholder="Ara">
+                            <label class="button searchbutton" for="searchright"><span class="mglass">&#9906;</span></label>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <div>
+
+        <div class="container">
+            <div class="row">
+
+                    <div class="col-md-3">
+
+
+<div class="widget-main" style="">
+    <div class="widget-inner" style="padding:0">
+        <ul class="nav nav-list hizli-erisim dikeyMenu">
+            <li><a class="" href="/tr/page/hakkimizda/7813">Hakkımızda </a></li><li><a class="" href="/tr/page/misyon-ve-vizyon/2622">Misyon ve Vizyon </a></li><li><a class="" href="/tr/idaripersonel">Personel  </a></li><li><a class="has-sub" href="/tr/page/mevzuat-ve-yonetmelikler/2623">Mevzuat  </a><ul class="sub-menu"><li><a class="" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2547&MevzuatTur=1&MevzuatTertip=5">2547 Sayılı Yüksek Öğretim Kanunu </a></li><li><a class="" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=10169&MevzuatTur=7&MevzuatTertip=5">Yükseköğretim Kurumları, Mediko-Sosyal ve Sağlık Kültür Spor Dairesi Uygulama Yönetmeliği </a></li><li><a class="" href="https://www.yok.gov.tr/Documents/Kurumsal/strateji_dairesi/mevzuat/Y%C3%9CKSEK%C3%96%C4%9ERET%C4%B0M%20KURUMLARI%20KISM%C4%B0%20ZAMANLI%20%C3%96%C4%9ERENC%C4%B0%20%C3%87ALI%C5%9ETIRMA%20USUL%20VE%20ESASLARI.pdf">Yükseköğretim Kurumları Kısmi Zamanlı Öğrenci Çalıştırma Usulu ve Esasları </a></li><li><a class="" href="/Files/ckFiles/sks-tarsus-edu-tr/TARSUS ÜNİVERSİTESİ ÖĞRENCİ YEMEK BURSU YÖNERGESİ - Copy 1 - Copy 1.pdf">Tarsus Üniversitesi Sağlık Kültür ve Spor Daire Başkanlığı Öğrenci Yemek Bursu Yönergesi </a></li><li><a class="" href="/Files/ckFiles/sks-tarsus-edu-tr/Tarsus Üniversitesi Kantin, Kafeterya, Kırtasiye ve Benzeri İşletmelere Ait Kiralama, İşletim ve Denetim Yönergesi-31.03.2022.pdf">Tarsus Üniversitesi Kantin, Kafeterya, Kırtasiye ve Benzeri İşletmelere Ait Kiralama, İşletim ve Denetim Yönergesi </a></li><li><a class="" href="/Files/ckFiles/sks-tarsus-edu-tr/İktisadi İşletme Yönergesi üst yazısız.pdf">Tarsus Üniversitesi İktisadi İşletme Yönergesi </a></li><li><a class="" href="/Files/ckFiles/sks-tarsus-edu-tr/2024-2025/PDR Yönerge.pdf">Tarsus Üniversitesi Psikoloji Danışmanlık ve Rehberlik Birimi Yönergesi </a></li><li><a class="" href="/Files/ckFiles/sks-tarsus-edu-tr/2024-2025/Konferans ve Toplantı Salonları Sergi ve Etkinlik Alanları Kullanım Yönergesi.pdf">Tarsus Üniversitesi Konferans ve Toplantı Salonları Sergi ve Etkinlik Alanları Kullanım Yönergesi </a></li><li><a class="" href="/Files/ckFiles/sks-tarsus-edu-tr/Öğrenci Toplulukları Yönergesi.pdf">Tarsus Üniversitesi Öğrenci Toplulukları Yönergesi </a></li><li><a class="" href="/Files/ckFiles/sks-tarsus-edu-tr/mevzuat/senatoya yazdığımız yazı eki - yönerge.pdf">Tarsus Üniversitesi Spor Tesisleri Kullanım ve İşletme Yönergesi </a></li><li><a class="" href="/Files/ckFiles/sks-tarsus-edu-tr/2025-2026/Başarı Bursu Yönergesi Siteye yüklenen hali - Copy 1.pdf">Tarsus Üniversitesi Rektörlük Başarı Bursu Yönergesi </a></li></ul></li><li><a class="has-sub" href="">Kalite </a><ul class="sub-menu"><li><a class="" href="/tr/komisyon/birim-kalite-komisyonu/43">Birim Kalite Komisyonu </a></li><li><a class="" href="https://kalite.tarsus.edu.tr/Files/ckFiles/kalite-tarsus-edu-tr/ORGAN%C4%B0ZASYON%20%C5%9EEMALARI/%C4%B0DAR%C4%B0/SKS%20.pdf">Organizasyon Şeması </a></li><li><a class="" href="http://kalite.tarsus.edu.tr/tr/page/gorev-tanimlari/8086#nested-accordionDaire">Görev Tanımları </a></li><li><a class="" href="http://kalite.tarsus.edu.tr/tr/page/is-akis-semalari/8094#nested-accordionDaire">İş Akış Şemaları </a></li><li><a class="" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=200915169&MevzuatTur=3&MevzuatTertip=5">Kamu Hizmetleri Standartları  </a></li><li><a class="" href="">Hizmet Envanteri </a></li><li><a class="" href="/tr/page/birim-ic-degerlendirme-raporu/10386">Birim İç Değerlendirme Raporu </a></li><li><a class="" href="/tr/page/iyilestirme-eylem-plani/11622">İyileştirme Eylem Planı </a></li></ul></li><li><a class="" href="https://kalite.tarsus.edu.tr/tr/page/formlar/10454#nested -accordionSaglik">Formlar </a></li><li><a class="" href="/tr/page/psikolojik-danismanlik-ve-rehberlik-birimi/10452">Psikolojik Danışmanlık ve Rehberlik Birimi </a></li><li><a class="" href="https://ogrencitopluluklari.tarsus.edu.tr/tr">Öğrenci Toplulukları </a></li><li><a class="has-sub" href="">Beslenme Hizmetleri </a><ul class="sub-menu"><li><a class="" href="/tr/page/kantinimiz/2688">Kantinler </a></li><li><a class="" href="/tr/page/yemek-listesi/2581">Yemek Listesi </a></li><li><a class="" href="/tr/page/yemekhane-ve-kantin/2687">Yemek Ücretleri </a></li><li><a class="" href="/tr/page/yemekhanemiz/2689">Yemekhanemiz </a></li></ul></li><li><a class="has-sub" href="">İstatistik ve Raporlar </a><ul class="sub-menu"><li><a class="" href="http://strateji.tarsus.edu.tr/Files/ckFiles/strateji-tarsus-edu-tr/Stratejik%20Plan/2020-2024%20D%C3%B6nemi%20Stratejik%20Plan%C4%B1.pdf">Stratejik Plan </a></li><li><a class="" href="/tr/page/birim-faaliyet-raporlari/9175">Faaliyet Raporları </a></li><li><a class="has-sub" href="/tr/page/anket-sonuc-raporlari/11822">Anket Sonuç Raporları </a><ul class="sub-menu"><li><a class="" href="/tr/page/2025/11947">2025 </a></li><li><a class="" href="/tr/page/2025/11831">2026 </a></li></ul></li></ul></li><li><a class="" href="/tr/page/spor-tesislerimiz/10478">Spor Tesislerimiz </a></li><li><a class="" href="/tr/page/konferans-salonu/10387">Şehit İstihkâm Üsteğmen Ozan Olgu Köreke Konferans Salonu </a></li><li><a class="" href="/tr/page/kizilay-butik/11811">Kızılay Butik </a></li><li><a class="has-sub" href="">Etkinlikler </a><ul class="sub-menu"><li><a class="has-sub" href="">2025 Etkinlikler </a><ul class="sub-menu"><li><a class="" href="/tr/page/ic-dis-paydas-katilimli-etkinlikler/11817">İç / Dış Paydaş Katılımlı Etkinlikler </a></li><li><a class="" href="/tr/page/dezavantajli-gruplara-yonelik-etkinlikler/11819">Dezavantajlı Gruplara Yönelik Etkinlikler </a></li><li><a class="" href="/tr/page/toplumsal-katki-etkinlikleri/11832">Toplumsal Katkı Etkinlikleri </a></li><li><a class="" href="/tr/page/sosyal-sportif-kulturel-etkinlikler/11820">Sosyal, Sportif, Kültürel Etkinlikler </a></li><li><a class="" href="/tr/page/teknik-geziler/11821">Teknik Geziler </a></li></ul></li></ul></li><li><a class="" href="/tr/page/sikca-sorulan-sorular/7897">Sıkça Sorulan Sorular </a></li><li><a class="" href="/tr/contact">İletişim </a></li>
+        </ul>
+    </div>
+</div>
+
+
+
+
+
+                    </div>
+                    <div class="col-md-9">
+                        
+
+
+    <div class="row">
+        <div class="col-md-12">
+            <div class="widget-main">
+                <div class="widget-main-title"><h4 class="widget-title text-center" id="sayfa_ismi4">Yemek Listesi</h4></div>
+            </div>
+            <div style="text-align: justify;" class="blog-post-inner">
+                <table border="1" cellpadding="1" cellspacing="1" style="width:827px;" width="824">
+	<colgroup>
+		<col />
+		<col />
+		<col />
+		<col />
+		<col />
+		<col />
+	</colgroup>
+	<tbody>
+		<tr height="36">
+			<td height="36" style="height: 36px; width: 96px; background-color: rgb(0, 51, 153);"><span style="color:#FFFFFF;"><strong>TARİH</strong></span></td>
+			<td style="width: 151px; background-color: rgb(0, 51, 153);"><span style="color:#FFFFFF;"><strong>ÇORBA</strong></span></td>
+			<td style="width: 153px; background-color: rgb(0, 51, 153);"><span style="color:#FFFFFF;"><strong>ANA YEMEK</strong></span></td>
+			<td style="width: 165px; background-color: rgb(0, 51, 153);"><span style="color:#FFFFFF;"><strong>VEJETARYEN&nbsp;</strong></span></td>
+			<td style="width: 135px; background-color: rgb(0, 51, 153);"><span style="color:#FFFFFF;"><strong>I. YRD. YEMEK</strong></span></td>
+			<td style="width: 127px; background-color: rgb(0, 51, 153);"><span style="color:#FFFFFF;"><strong>II. YRD. YEMEK</strong></span></td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">1.12.2026</td>
+			<td>Kremalı Domates Çorbası</td>
+			<td>Tavuk Meksika Tava&nbsp;</td>
+			<td>Yoğurtlu Karışık Kızartma&nbsp;</td>
+			<td>Nohutlu Bulgur Pilavı</td>
+			<td>Meyve&nbsp;</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">2.12.2026</td>
+			<td>Ezogelin Çorbası&nbsp;</td>
+			<td>Etli Pide&nbsp;</td>
+			<td>Patatesli Börek</td>
+			<td>Mevsim Salata</td>
+			<td>Ayran/Kola/Şalgam&nbsp;</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height: 24px; width: 96px; background-color: rgb(255, 204, 153);"><strong>SENİN MENÜN</strong></td>
+			<td style="background-color: rgb(255, 204, 153);"><strong>Mercimek Çorbası&nbsp;</strong></td>
+			<td style="background-color: rgb(255, 204, 153);"><strong>Sac Kavurma</strong></td>
+			<td style="background-color: rgb(255, 204, 153);"><strong>Peynirli Fırın Böreği</strong></td>
+			<td style="background-color: rgb(255, 204, 153);"><strong>Pirinç Pilavı</strong></td>
+			<td style="background-color: rgb(255, 204, 153);"><strong>Baklava</strong></td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">4.12.2026</td>
+			<td>Yayla Çorbası</td>
+			<td>Tavuk Şinitsel</td>
+			<td>Patates Graten&nbsp;</td>
+			<td>Soslu Makarna&nbsp;</td>
+			<td>Tulumba Tatlı</td>
+		</tr>
+		<tr height="5">
+			<td colspan="6" height="5" style="height: 5px; width: 827px; background-color: rgb(255, 255, 204);">&nbsp;</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">7.12.2026</td>
+			<td>Mercimek Çorbası</td>
+			<td>İçli Köfte</td>
+			<td>Ispanak Graten&nbsp;</td>
+			<td>Yoğurtlu Makarna&nbsp;</td>
+			<td>Muz&nbsp;</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">8.12.2026</td>
+			<td>Şehriye Çorbası</td>
+			<td>Fırın Tavuk</td>
+			<td>Humus&nbsp;</td>
+			<td>Gökkuşağı Pilavı</td>
+			<td>İrmik Helva</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">9.12.2026</td>
+			<td>Tavuk Çorbası</td>
+			<td>Patates Oturtma&nbsp;</td>
+			<td>Patates Graten&nbsp;</td>
+			<td>Şehriyeli Bulgur Pilavı</td>
+			<td>Yoğurt</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">10.12.2026</td>
+			<td>Ezogelin Çorbası</td>
+			<td>Tavuk Tantuni</td>
+			<td>Kısır</td>
+			<td>&nbsp;Ayran Şalgam</td>
+			<td>Muzlu Puding&nbsp;</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">11.12.2026</td>
+			<td>Mercimek Çorbası</td>
+			<td>Balık</td>
+			<td>Kabak Kalye</td>
+			<td>Köylü Patates&nbsp;</td>
+			<td>Tahin Helva&nbsp;</td>
+		</tr>
+		<tr height="5">
+			<td colspan="6" height="5" style="height: 5px; width: 827px; background-color: rgb(255, 255, 204);">&nbsp;</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">14.12.2026</td>
+			<td>Domates Çorbası</td>
+			<td>Pilavüstü Tavuk Döner&nbsp;</td>
+			<td>Bezelye&nbsp;</td>
+			<td>Mevsim Salata&nbsp;</td>
+			<td>Ayran/Kola/Şalgam&nbsp;</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">15.12.2026</td>
+			<td>Mercimek Çorbası</td>
+			<td>Fındık Lahmacun&nbsp;</td>
+			<td>Peynirli Börek&nbsp;</td>
+			<td>Tel Kadayıf&nbsp;</td>
+			<td>Ayran/Kola/Şalgam&nbsp;</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">16.12.2026</td>
+			<td>Sebze Çorbası</td>
+			<td>Susamlı Baget</td>
+			<td>Sebze Haşlama&nbsp;</td>
+			<td>Soslu Makarna&nbsp;</td>
+			<td>Cacık</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">17.12.2026</td>
+			<td>Şehriye Çorbası</td>
+			<td>Kilis Tava&nbsp;</td>
+			<td>Taze Fasulye&nbsp;</td>
+			<td>Meyhane Pilavı</td>
+			<td>Meyve&nbsp;</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">18.12.2026</td>
+			<td>Ezogelin Çorbası</td>
+			<td>Tavuk Roti</td>
+			<td>Kısır&nbsp;</td>
+			<td>Fırın Makarna&nbsp;</td>
+			<td>Havuç Tarator&nbsp;</td>
+		</tr>
+		<tr height="5">
+			<td colspan="6" height="5" style="height: 5px; width: 827px; background-color: rgb(255, 255, 204);">&nbsp;</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">21.12.2026</td>
+			<td>Mercimek Çorbası</td>
+			<td>Et Tantuni</td>
+			<td>Fırın Börek&nbsp;</td>
+			<td>Mevsim Salata&nbsp;</td>
+			<td>Ayran/Kola/Şalgam&nbsp;</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">22.12.2026</td>
+			<td>Domates Çorbası</td>
+			<td>Tavuk Haşlama&nbsp;</td>
+			<td>Sebze Haşlama&nbsp;</td>
+			<td>Mercimekli Bulgur Pilavı</td>
+			<td>Halka Tatlı</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">23.12.2026</td>
+			<td>Ezogelin Çorbası</td>
+			<td>Mantı</td>
+			<td>Kısır&nbsp;</td>
+			<td>Patates Salatası</td>
+			<td>Islak Kek&nbsp;</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">24.12.2026</td>
+			<td>Sakalaçarpan Çorbası</td>
+			<td>Köri Soslu Tavuk</td>
+			<td>Sebze Güveç&nbsp;</td>
+			<td>Şehriyeli Bulgur Pilavı</td>
+			<td>Meyve&nbsp;</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">25.12.2026</td>
+			<td>Mercimek Çorbası</td>
+			<td>Ciğer Kavurma&nbsp;</td>
+			<td>Patatesli Köfte&nbsp;</td>
+			<td>Pirinç Pilavı</td>
+			<td>Ayran/Kola/Şalgam&nbsp;</td>
+		</tr>
+		<tr height="5">
+			<td colspan="6" height="5" style="height: 5px; width: 827px; background-color: rgb(255, 255, 204);">&nbsp;</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">28.12.2026</td>
+			<td>Sebze Çorbası</td>
+			<td>Etli Nohut&nbsp;</td>
+			<td>Nohut</td>
+			<td>Şehriyeli Pirinç Pilavı</td>
+			<td>Turşu</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">29.12.2026</td>
+			<td>Mercimek Çorbası</td>
+			<td>Çıtır Tavuk</td>
+			<td>Humus</td>
+			<td>Soslu Makarna&nbsp;</td>
+			<td>Gazoz</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">30.12.2026</td>
+			<td>Ezogelin Çorbası</td>
+			<td>Fındık Lahmacun&nbsp;</td>
+			<td>Ispanaklı Börek</td>
+			<td>Kakaolu Puding&nbsp;</td>
+			<td>Ayran/Kola/Şalgam&nbsp;</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height:24px;width:96px;">31.12.2026</td>
+			<td>Yayla Çorbası</td>
+			<td>Tavuk Sote&nbsp;</td>
+			<td>Sarımsaklı Köfte&nbsp;</td>
+			<td>Nohutlu Bulgur Pilavı</td>
+			<td>Kakaolu Kek</td>
+		</tr>
+		<tr height="24">
+			<td height="24" style="height: 24px; width: 96px; background-color: rgb(153, 0, 0);"><span style="color:#FFFFFF;">01.01.2027</span></td>
+			<td colspan="5" style="background-color: rgb(153, 0, 0); text-align: center;"><strong><span style="color:#FFFFFF;">MUTLU YILLAR</span></strong></td>
+		</tr>
+	</tbody>
+</table>
+
+
+            </div>
+
+
+
+            
+            
+<style type="text/css">
+    #pdocs a {
+        color: #333;
+    }
+
+    #pdocs ul {
+        padding: 0px;
+        margin: 0px;
+    }
+
+    #pdocs ul, #pdocs li {
+        list-style-type: none;
+    }
+
+    #pdocs table {
+        font-size: 12px;
+    }
+
+        #pdocs table tr td, table tr th {
+            border: 1px solid #ccc;
+            padding: 2px;
+        }
+
+            #pdocs table tr td a {
+                display: block !important;
+                margin: 5px 0px;
+            }
+
+        #pdocs table tr :hover {
+            background-color: #ccc;
+        }
+</style>
+
+
+<div class="blog-post-inner">
+    <div style="background-color:#FFF" class="row">
+        <div id="pdocs">
+
+            <ul></ul>
+
+        </div>
+    </div>
+</div>
+
+
+
+        </div>
+
+
+
+    </div>
+
+
+                    </div>
+
+
+            </div>
+        </div>
+
+
+    </div>
+
+
+    <footer id="footer" class="site-footer">
+        <div class="container" style="background-image: url(/_Resources/images/siluet.png); background-position: center; background-repeat: no-repeat;height:149px;">
+            <div class="row">
+                <div class="col-md-4">
+                    <h4 class="footer-widget-title">İletişim</h4>
+                    <p>Tarsus &#220;niversitesi Rekt&#246;rl&#252;ğ&#252; Sağlık K&#252;lt&#252;r ve Spor Daire Başkanlığı
+Takbaş Mahallesi Kartaltepe Sokak 33400 Tarsus/MERSİN</p>
+                </div>
+                <div class="col-md-3">
+                </div>
+                <div class="col-md-5 text-right">
+                    <p>
+                            <strong>Tel : </strong>
++90 (324) 600 00 33 Dahili: 1308<br />
+
+                            <strong>Faks : </strong>
++90 (324) 600 00 60<br />
+
+                            <strong>E-Posta : </strong>
+sks@tarsus.edu.tr                    </p>
+
+                    <ul class="footer-media-icons pull-right">
+                                                                                                                                                                    </ul>
+
+                </div>
+            </div>
+        </div>
+        <div class="col-md-12 text-center">
+            <div class="bottom-footer">
+                <p class="small-text">© 2018-2026 Bilgi İşlem Daire Başkanlığı</p>
+            </div>
+        </div>
+    </footer>
+    <script type="text/javascript">
+        $(document).ready(function () {
+            //$('body').css('margin-bottom', Math.ceil($('.site-footer').height() + 66) + 'px');
+
+            $("#search-link").click(function (e) {
+                e.preventDefault();
+                $("#search-container").slideToggle();
+            });
+
+        });
+
+        function showLoading() {
+            var html =
+                "<div style=\"width: auto; height: auto; display: block;\" class=\"fancybox-overlay fancybox-overlay-fixed\"> </div>" +
+                    "<div id=\"fancybox-loading\"> " +
+                    "<div></div>" +
+                    "</div>";
+
+            var htmlContent = "<div id=\"divBekle\">" + html + "</div>";
+            $("body").append(htmlContent);
+        }
+
+        function hideLoading() {
+            $("#divBekle").remove();
+        }
+
+        function changeLang(shortTitle) {
+
+            var url = window.location.href;
+
+            if (url.indexOf("/tr/") == -1) {
+                window.location.href = "/" + shortTitle;
+            } else {
+                var newUrl = url.replace("/tr/", "/" + shortTitle + "/");
+                window.location.href = newUrl;
+            }
+        }
+
+    </script>
+    <script src="/_Resources/js/custom.js"></script>
+    <script src="/_Resources/js/plugins.js"></script>
+
+
+
+    
+
+</body>
+</html>
