@@ -951,13 +951,13 @@
       "name": "Ayran"
      },
      {
-      "img": "dishes/faa2e9e4f2.jpg",
-      "kcal": 184,
-      "key": "faa2e9e4f2",
-      "name": "Supangle"
+      "img": "dishes/44abc36c0c.jpg",
+      "kcal": 433,
+      "key": "44abc36c0c",
+      "name": "İrmik Helvası"
      }
     ],
-    "kcal": 789
+    "kcal": 1038
    }
   },
   "2026-12-23": {
@@ -970,9 +970,8 @@
       "name": "Patlıcan Musakka"
      },
      {
-      "kcal": 325,
-      "key": "ee57366d18",
-      "name": "Pirinç Pilavı (Mısırlı)"
+      "key": "18bca46717",
+      "name": "Pirinç Pilavı (Havuçlu)"
      },
      {
       "img": "dishes/91cfb0a127.jpg",
@@ -981,12 +980,12 @@
       "name": "Çoban Salata"
      },
      {
-      "kcal": 96,
-      "key": "f7b84ad85a",
-      "name": "Meyve Suyu"
+      "img": "dishes/997b4ad147.jpg",
+      "kcal": 80,
+      "key": "997b4ad147",
+      "name": "Muz"
      }
-    ],
-    "kcal": 736
+    ]
    }
   },
   "2026-12-24": {
@@ -1051,5 +1050,5 @@
   }
  },
  "university": "inonu",
- "updated": "2026-12-17T01:39:20+03:00"
+ "updated": "2026-12-17T12:52:56+03:00"
 }

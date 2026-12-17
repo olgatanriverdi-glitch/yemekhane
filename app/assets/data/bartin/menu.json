@@ -354,10 +354,10 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 185,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
+      "img": "dishes/5d3038c41b.jpg",
+      "kcal": 140,
+      "key": "5d3038c41b",
+      "name": "Yayla Çorbası"
      },
      {
       "kcal": 450,
@@ -376,17 +376,17 @@
       "name": "Mozaik Pasta"
      }
     ],
-    "kcal": 1290
+    "kcal": 1245
    }
   },
   "2026-12-18": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/4e30e73821.jpg",
-      "kcal": 160,
-      "key": "4e30e73821",
-      "name": "Kremalı Mantar Çorbası"
+      "img": "dishes/8a1d66ed2e.jpg",
+      "kcal": 92,
+      "key": "8a1d66ed2e",
+      "name": "Süzme Mercimek Çorbası"
      },
      {
       "img": "dishes/694df91308.jpg",
@@ -413,7 +413,7 @@
       "name": "Meyve"
      }
     ],
-    "kcal": 906
+    "kcal": 838
    }
   },
   "2026-12-21": {
@@ -690,5 +690,5 @@
   }
  },
  "university": "bartin",
- "updated": "2026-12-17T01:39:20+03:00"
+ "updated": "2026-12-17T12:52:56+03:00"
 }

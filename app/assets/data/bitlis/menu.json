@@ -745,8 +745,9 @@
       "name": "Sade Pirinç Pilavı/Makarna"
      },
      {
-      "key": "3b4bc69308",
-      "name": "Çiğköfte"
+      "img": "dishes/c3352ed568.jpg",
+      "key": "c3352ed568",
+      "name": "Kısır"
      }
     ]
    }
@@ -777,5 +778,5 @@
   }
  },
  "university": "bitlis",
- "updated": "2026-12-17T01:39:20+03:00"
+ "updated": "2026-12-17T12:52:56+03:00"
 }

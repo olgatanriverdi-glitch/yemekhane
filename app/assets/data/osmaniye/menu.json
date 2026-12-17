@@ -316,6 +316,31 @@
    "lunch": {
     "items": [
      {
+      "key": "fa891e5fb9",
+      "name": "Yoğurtlu Patates"
+     },
+     {
+      "img": "dishes/25b07cf14e.jpg",
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/e47540f7f5.jpg",
+      "key": "e47540f7f5",
+      "name": "Domates Çorbası"
+     },
+     {
+      "key": "9dd79c27a4",
+      "name": "İrmik Tatlı"
+     }
+    ],
+    "kcal": 1444
+   }
+  },
+  "2026-12-18": {
+   "lunch": {
+    "items": [
+     {
       "img": "dishes/9f7df34b5a.jpg",
       "key": "9f7df34b5a",
       "name": "Fırın Tavuk But"
@@ -336,31 +361,6 @@
      }
     ],
     "kcal": 1092
-   }
-  },
-  "2026-12-18": {
-   "lunch": {
-    "items": [
-     {
-      "key": "fa891e5fb9",
-      "name": "Yoğurtlu Patates"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/e47540f7f5.jpg",
-      "key": "e47540f7f5",
-      "name": "Domates Çorbası"
-     },
-     {
-      "key": "9dd79c27a4",
-      "name": "İrmik Tatlı"
-     }
-    ],
-    "kcal": 1444
    }
   },
   "2026-12-21": {
@@ -602,5 +602,5 @@
   }
  },
  "university": "osmaniye",
- "updated": "2026-12-17T01:39:20+03:00"
+ "updated": "2026-12-17T12:52:56+03:00"
 }

@@ -644,8 +644,32 @@
      }
     ]
    }
+  },
+  "2026-12-17": {
+   "lunch": {
+    "items": [
+     {
+      "key": "45f0391d45",
+      "name": "Tandır Çorba"
+     },
+     {
+      "img": "dishes/890b8e3990.jpg",
+      "key": "890b8e3990",
+      "name": "Etli Nohut"
+     },
+     {
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/faa2e9e4f2.jpg",
+      "key": "faa2e9e4f2",
+      "name": "Supangle"
+     }
+    ]
+   }
   }
  },
  "university": "omu",
- "updated": "2026-12-17T01:39:20+03:00"
+ "updated": "2026-12-17T12:52:56+03:00"
 }

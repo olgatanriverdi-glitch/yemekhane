@@ -456,8 +456,22 @@
    "lunch": {
     "items": [
      {
-      "key": "82abbde57f",
-      "name": "Balık Şenliği"
+      "key": "aa6193d02d",
+      "name": "Balık Şenliği ** İlçeler İçin \\\" Mercimek Çorba"
+     },
+     {
+      "key": "ca091c66bf",
+      "name": "Izgara Balık"
+     },
+     {
+      "img": "dishes/c96fd73d5f.jpg",
+      "key": "c96fd73d5f",
+      "name": "Salata"
+     },
+     {
+      "img": "dishes/9295c4e37f.jpg",
+      "key": "9295c4e37f",
+      "name": "Helva\\\""
      }
     ],
     "kcal": 975
@@ -543,8 +557,9 @@
       "name": "Bulgur Pilavı"
      },
      {
-      "key": "a3758c8029",
-      "name": "Kutu Yoğurt"
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
      }
     ],
     "kcal": 840
@@ -559,9 +574,9 @@
       "name": "Ezogelin Çorba"
      },
      {
-      "img": "dishes/17d2e9100f.jpg",
-      "key": "17d2e9100f",
-      "name": "Tavuk Döner"
+      "img": "dishes/fe966f7485.jpg",
+      "key": "fe966f7485",
+      "name": "Kıymalı Ispanak"
      },
      {
       "key": "8636bfbc0a",
@@ -630,5 +645,5 @@
   }
  },
  "university": "sinop",
- "updated": "2026-12-17T01:39:20+03:00"
+ "updated": "2026-12-17T12:52:56+03:00"
 }

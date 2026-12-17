@@ -1,66 +1,5 @@
 {
  "days": {
-  "2026-12-15": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/cf7cacfbec.jpg",
-      "key": "cf7cacfbec",
-      "name": "Osmanlı Çorbası"
-     },
-     {
-      "img": "dishes/890b8e3990.jpg",
-      "key": "890b8e3990",
-      "name": "Etli Nohut"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "key": "5b5d73f5c8",
-      "name": "Kırmızı Pancar Turşusu"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "key": "fab279355e",
-      "name": "Kremalı Domates Çorbası"
-     },
-     {
-      "img": "dishes/078c778ebe.jpg",
-      "key": "078c778ebe",
-      "name": "Et Döner"
-     },
-     {
-      "img": "dishes/321b4fe3c9.jpg",
-      "key": "321b4fe3c9",
-      "name": "Mevsim Salatası"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
-      "key": "f3474ec030",
-      "name": "Fındıklı Krem Şokola"
-     },
-     {
-      "key": "96bf98863d",
-      "name": "Garnitür Pirinç Pilavı"
-     }
-    ]
-   }
-  },
   "2026-12-16": {
    "dinner": {
     "items": [
@@ -254,13 +193,14 @@
       "name": "Sebze Graten"
      },
      {
-      "key": "d14bc2ed6a",
-      "name": "Akdeniz Salatası"
-     },
-     {
       "img": "dishes/16f3b1855e.jpg",
       "key": "16f3b1855e",
       "name": "Lokma Tatlısı"
+     },
+     {
+      "img": "dishes/2be1b1ba72.jpg",
+      "key": "2be1b1ba72",
+      "name": "Kola"
      }
     ]
    },
@@ -401,9 +341,9 @@
       "name": "Portakal"
      },
      {
-      "img": "dishes/321b4fe3c9.jpg",
-      "key": "321b4fe3c9",
-      "name": "Mevsim Salatası"
+      "img": "dishes/3b8121367c.jpg",
+      "key": "3b8121367c",
+      "name": "Brokoli Salatası"
      }
     ]
    }
@@ -425,13 +365,13 @@
       "name": "Bulgur Pilavı"
      },
      {
-      "key": "d14bc2ed6a",
-      "name": "Akdeniz Salatası"
-     },
-     {
       "img": "dishes/c47036e360.jpg",
       "key": "c47036e360",
       "name": "Elma"
+     },
+     {
+      "key": "49c423de04",
+      "name": "Yoğurtlu Yeşil Mercimek Salatası"
      },
      {
       "key": "124297d670",
@@ -473,65 +413,6 @@
    "dinner": {
     "items": [
      {
-      "key": "ba810116bb",
-      "name": "Andaloz Çorbası"
-     },
-     {
-      "img": "dishes/3543c91e67.jpg",
-      "key": "3543c91e67",
-      "name": "Hasanpaşa Köfte"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "key": "de84c155eb",
-      "name": "Rus Salatası"
-     },
-     {
-      "img": "dishes/2be1b1ba72.jpg",
-      "key": "2be1b1ba72",
-      "name": "Kola"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "key": "fce91b9059",
-      "name": "Alaca Çorbası"
-     },
-     {
-      "key": "ed740539b7",
-      "name": "Kıymalı Pırasa"
-     },
-     {
-      "key": "cfc8d5c66c",
-      "name": "Peynirli Milföy Böreği"
-     },
-     {
-      "key": "f03644afc2",
-      "name": "Melek Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
-      "img": "dishes/8f15138720.jpg",
-      "key": "8f15138720",
-      "name": "Bademli Muhallebi"
-     }
-    ]
-   }
-  },
-  "2026-12-24": {
-   "dinner": {
-    "items": [
-     {
       "img": "dishes/cf7cacfbec.jpg",
       "key": "cf7cacfbec",
       "name": "Osmanlı Çorbası"
@@ -569,16 +450,75 @@
       "name": "Piliç Pirzola"
      },
      {
-      "key": "0fddc05415",
-      "name": "Kabak Tarator"
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "key": "de84c155eb",
+      "name": "Rus Salatası"
      },
      {
       "key": "f1db7bea12",
       "name": "Havuç-Turp Salatası"
      },
      {
-      "key": "124297d670",
-      "name": "Garnitür Patates Kızartması"
+      "key": "fc38f5c889",
+      "name": "Garnitür Elma Dilim Patates Kızartması"
+     }
+    ]
+   }
+  },
+  "2026-12-24": {
+   "dinner": {
+    "items": [
+     {
+      "key": "ba810116bb",
+      "name": "Andaloz Çorbası"
+     },
+     {
+      "img": "dishes/3543c91e67.jpg",
+      "key": "3543c91e67",
+      "name": "Hasanpaşa Köfte"
+     },
+     {
+      "img": "dishes/18ccb4d264.jpg",
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
+     },
+     {
+      "key": "79ded7ea04",
+      "name": "Havuç Tarator"
+     },
+     {
+      "img": "dishes/2be1b1ba72.jpg",
+      "key": "2be1b1ba72",
+      "name": "Kola"
+     }
+    ]
+   },
+   "lunch": {
+    "items": [
+     {
+      "key": "fce91b9059",
+      "name": "Alaca Çorbası"
+     },
+     {
+      "key": "ed740539b7",
+      "name": "Kıymalı Pırasa"
+     },
+     {
+      "key": "cfc8d5c66c",
+      "name": "Peynirli Milföy Böreği"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     },
+     {
+      "img": "dishes/8f15138720.jpg",
+      "key": "8f15138720",
+      "name": "Bademli Muhallebi"
      }
     ]
    }
@@ -632,9 +572,9 @@
       "name": "Limonata"
      },
      {
-      "img": "dishes/321b4fe3c9.jpg",
-      "key": "321b4fe3c9",
-      "name": "Mevsim Salatası"
+      "img": "dishes/ba50d196d7.jpg",
+      "key": "ba50d196d7",
+      "name": "Kemalpaşa Tatlısı"
      }
     ]
    }
@@ -690,9 +630,9 @@
       "name": "Mısırlı Yoğurt"
      },
      {
-      "img": "dishes/3b8121367c.jpg",
-      "key": "3b8121367c",
-      "name": "Brokoli Salatası"
+      "img": "dishes/9814c6dc58.jpg",
+      "key": "9814c6dc58",
+      "name": "Mandalina"
      },
      {
       "img": "dishes/65dfdea3d4.jpg",
@@ -724,9 +664,9 @@
       "name": "Ayran"
      },
      {
-      "img": "dishes/321b4fe3c9.jpg",
-      "key": "321b4fe3c9",
-      "name": "Mevsim Salatası"
+      "img": "dishes/3b8121367c.jpg",
+      "key": "3b8121367c",
+      "name": "Brokoli Salatası"
      },
      {
       "key": "5377d60513",
@@ -805,13 +745,13 @@
       "name": "Salçalı Makarna"
      },
      {
-      "key": "d14bc2ed6a",
-      "name": "Akdeniz Salatası"
-     },
-     {
       "img": "dishes/c47036e360.jpg",
       "key": "c47036e360",
       "name": "Elma"
+     },
+     {
+      "key": "2a57ab16da",
+      "name": "Havuç Lahana Salatası"
      }
     ]
    }
@@ -914,9 +854,9 @@
       "name": "Kıymalı Kabak"
      },
      {
-      "img": "dishes/c12508390a.jpg",
-      "key": "c12508390a",
-      "name": "Peynirli Gül Böreği"
+      "img": "dishes/53e350c35e.jpg",
+      "key": "53e350c35e",
+      "name": "Peynirli Kol Böreği"
      },
      {
       "img": "dishes/9c8d655ef5.jpg",
@@ -1168,5 +1108,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-12-17T01:39:20+03:00"
+ "updated": "2026-12-17T12:52:56+03:00"
 }
