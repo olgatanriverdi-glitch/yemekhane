@@ -1,16 +1,53 @@
-"""Siirt: ay seçicili HTML listesi, tek liste (öğle).
+"""Siirt: haftalık HTML sayfalarından ayın öğle menüsü.
 
-Seçili ay ve satırdaki gün numarası okunur. Kaynak yıl yazmadığı için
-bugüne en yakın yıl seçilir. Kasım 2026 henüz yalnız 2 Kasım'ı içerir;
-ay seçicisiyle Ekim'in 22 tarihli listesi de doğrulandı. Aylık kaynak.
+Yeni sitede her günün tam tarihi var. Eski ay seçicili listede yıl
+yazmadığı için seçili ay ve gün numarasına en yakın yıl atanır.
 """
 import re
+from calendar import Calendar
+from datetime import date
 from html.parser import HTMLParser
 
-from ..model import TR_KUCUK, baslik_yap_serbest, bugun_tr, gun_icerigi, kisaltma_ac, yil_sec
-from .base import Universite, indir
+from ..model import TR_KUCUK, baslik_yap_serbest, bugun_tr, etiket_temizle, gun_icerigi, kisaltma_ac, yil_sec
+from .base import Universite, indir, saat_duzenle
 
-SAYFA_URL = "https://www.siirt.edu.tr/yemeklistesi.html"
+SAYFA_URL = "https://siirt.edu.tr/tr/yemek-listesi"
+HAFTA = 'class="mp__hafta"'
+
+
+def _haftalik_menu(sayfa: str) -> dict:
+    sonuc = {}
+    gunler = re.findall(r'<li\b[^>]*data-date="([^"]+)"[^>]*>(.*?)(?=<li\b[^>]*data-date=|</ol>)', sayfa, re.S)
+    for tarih, blok in gunler:
+        try:
+            tarih = date.fromisoformat(tarih).isoformat()
+        except ValueError:
+            continue
+        ogle = re.search(r'<section\b[^>]*data-meal="Lunch"[^>]*>(.*?)</section>', blok, re.S)
+        if not ogle:
+            continue
+        ogeler = []
+        for ad, detay in re.findall(r'<span class="mp__kalemyazi">\s*<b>(.*?)</b>(.*?)</span>', ogle[1], re.S):
+            ad = etiket_temizle(ad)
+            if not ad:
+                continue
+            oge = {"name": baslik_yap_serbest(kisaltma_ac(ad))}
+            # Aynı açıklamada önce gramaj ya da hacim yazabilir.
+            k = re.search(r"(\d+)\s*kcal\b", etiket_temizle(detay), re.I)
+            if k and int(k[1]) > 0:
+                oge["kcal"] = int(k[1])
+            ogeler.append(oge)
+        if not ogeler:
+            continue
+        if all(o["name"] == "Tatil" for o in ogeler):
+            ogun = {"items": [], "note": "Tatil"}
+        else:
+            ogun = gun_icerigi(ogeler)
+            toplam = re.search(r'data-total="(\d+)"', ogle[1])
+            if toplam and int(toplam[1]) > 0:
+                ogun["kcal"] = int(toplam[1])
+        sonuc[tarih] = {"lunch": ogun}
+    return sonuc
 
 
 class _ListeOkuyucu(HTMLParser):
@@ -62,6 +99,8 @@ class _ListeOkuyucu(HTMLParser):
 
 
 def sayfa_menu(sayfa: str, bugun=None) -> dict:
+    if HAFTA in sayfa:
+        return _haftalik_menu(sayfa)
     okuyucu = _ListeOkuyucu()
     okuyucu.feed(sayfa)
     if okuyucu.ay is None:
@@ -107,13 +146,39 @@ class SiirtUniversitesi(Universite):
     def __init__(self, indirici=indir, bugun=None):
         self.indir = indirici
         self.bugun = bugun
+        self.sayfa = ""
 
     def menuler(self) -> dict:
         try:
-            sayfa = self.indir(SAYFA_URL).decode("utf-8-sig")
+            self.sayfa = self.indir(SAYFA_URL).decode("utf-8-sig")
         except Exception as e:
-            raise RuntimeError("Siirt: aylık yemek listesi indirilemedi: %s" % e) from e
-        sonuc = sayfa_menu(sayfa, self.bugun)
+            raise RuntimeError("Siirt: yemek listesi indirilemedi: %s" % e) from e
+        bugun = self.bugun or bugun_tr()
+        sonuc = sayfa_menu(self.sayfa, bugun)
+        # Yeni sitede ayın ilk günleri eksik olabiliyor. Önceki kayıtları koru.
+        self.birikimli = HAFTA in self.sayfa
+        if self.birikimli:
+            for hafta in Calendar().monthdatescalendar(bugun.year, bugun.month):
+                if bugun in hafta:
+                    continue
+                url = SAYFA_URL + "?hafta=" + hafta[0].isoformat()
+                try:
+                    sayfa = self.indir(url).decode("utf-8-sig")
+                except (OSError, UnicodeError) as e:
+                    print("UYARI: Siirt: %s haftası indirilemedi: %s" % (hafta[0], e))
+                    continue
+                sonuc.update(_haftalik_menu(sayfa))
+            ay = bugun.isoformat()[:7]
+            sonuc = {t: g for t, g in sonuc.items() if t.startswith(ay)}
         if not sonuc:
             raise RuntimeError("Siirt: seçili ayda tarihli yemek menüsü bulunamadı")
         return sonuc
+
+    def fiyatlar(self) -> list:
+        m = re.search(r'<b>(\d+(?:[,.]\d+)?)\s*₺</b>\s*<span>Öğrenci</span>', self.sayfa)
+        return [{"label": "Öğrenci", "tl": float(m[1].replace(",", "."))}] if m else []
+
+    def saatler(self) -> dict:
+        m = re.search(r'data-servis="Lunch" data-kitle="Student">\s*<b>([^<]+)</b>', self.sayfa)
+        saat = saat_duzenle(m[1]) if m else None
+        return {"lunch": saat} if saat else {}

@@ -262,7 +262,7 @@ class OdtuTesti(unittest.TestCase):
 
     def test_elle_girilen_menu_tutarli(self):
         gunler = elle.yukle("odtu")
-        self.assertEqual(len(gunler), 61)            # 31 Ekim + 30 Kasım günü (hafta sonları dahil)
+        self.assertEqual((min(gunler), max(gunler), len(gunler)), ("2026-10-01", "2026-12-31", 92))
         for tarih, gun in gunler.items():
             self.assertEqual(set(gun), {"lunch", "dinner"}, tarih)
             for ogun in gun.values():
@@ -273,7 +273,7 @@ class OdtuTesti(unittest.TestCase):
 
     def test_kasim_menusu(self):
         """Kasım PDF'inde etsiz/vegan karşılıklar parantez içinde yazıyor; okulun yazdığı gibi korunur (kalori ana kaleme aittir)."""
-        gunler = {t: g for t, g in elle.yukle("odtu").items() if t >= "2026-11"}
+        gunler = {t: g for t, g in elle.yukle("odtu").items() if t.startswith("2026-11-")}
         self.assertEqual((min(gunler), max(gunler), len(gunler)), ("2026-11-01", "2026-11-30", 30))
         self.assertEqual([(o["name"], o["kcal"]) for o in gunler["2026-11-02"]["lunch"]["items"]],
                          [("Şehriye Çorba", 194), ("İzmir Köfte (Vegan Köfte)", 385), ("Sebzeli Bulgur Pilavı", 342), ("Kase Yoğurt", 124)])
@@ -281,6 +281,21 @@ class OdtuTesti(unittest.TestCase):
                          ["Kıymalı Yoğurtlu Mantı Makarna (Peynirli Makarna)", "Zeytinyağlı Barbunya Pilaki"])        # 'Kıy.yoğ. mantı mak.(pey.makarna)', 'Z.Y.' açıldı
         self.assertEqual(gunler["2026-11-01"]["lunch"], gunler["2026-11-01"]["dinner"])                              # hafta sonu: öğle = akşam
         self.assertEqual((gunler["2026-11-30"]["lunch"]["kcal"], gunler["2026-11-30"]["dinner"]["kcal"]), (1194, 866))
+
+    def test_aralik_menusu(self):
+        gunler = {t: g for t, g in elle.yukle("odtu").items() if t.startswith("2026-12-")}
+        self.assertEqual(sorted(gunler), [f"2026-12-{d:02d}" for d in range(1, 32)])
+        for tarih, gun in gunler.items():
+            if date.fromisoformat(tarih).weekday() >= 5:
+                self.assertEqual(gun["lunch"], gun["dinner"], tarih)
+        gun = gunler["2026-12-17"]
+        self.assertEqual([(o["name"], o["kcal"]) for o in gun["lunch"]["items"]],
+                         [("Tarhana Çorba", 175), ("Tavuk Büryan (Pirinç Pilavı)", 617),
+                          ("Zeytinyağlı Sebze Sote", 243), ("Kase Yoğurt", 124)])
+        self.assertEqual([o["name"] for o in gun["dinner"]["items"]],
+                         ["Tarhana Çorba", "Ekşili Sulu Köfte (Erişte Makarna)", "Pırasa Tava", "Meyve"])
+        self.assertEqual((gun["lunch"]["kcal"], gun["dinner"]["kcal"]), (1159, 1032))
+        self.assertEqual(gunler["2026-12-31"]["dinner"]["items"][1], {"name": "Piliç Orman Kebap (Yumurtalı Ispanak)", "kcal": 380})
 
     def _universite(self, okuyucu):
         pdf = sahte_pdf((b"DCTDecode", b"\xff\xd8JPEG\xff\xd9"))
@@ -294,13 +309,13 @@ class OdtuTesti(unittest.TestCase):
     def test_tesseract_yoksa_yalniz_elle_veri(self):
         class Yok:
             kullanilabilir = staticmethod(lambda: False)
-        self.assertEqual(len(self._universite(Yok).menuler()), 61)
+        self.assertEqual(self._universite(Yok).menuler(), elle.yukle("odtu"))
 
     def test_ocr_eksik_gunleri_doldurur_elle_girileni_ezmez(self):
         kasim = ("02.11.2026", "PAZARTESİ", GUN2[2], GUN2[3], GUN2[4], GUN2[5])          # elle girilmiş gün: OCR okuması yok sayılır
-        aralik = ("01.12.2026", "SALI", GUN2[2], GUN2[3], GUN2[4], GUN2[5])             # elle girilmemiş gün: OCR doldurur
+        eksik = ("30.09.2026", "ÇARŞAMBA") + GUN2[2:]      # elle girilen ilk günden önce
         degisik = ("01.10.2026", "PERŞEMBE", [("Başka Çorba", 100), ("Başka Yemek", 200), ("Pilav", 300), ("Meyve", 100)], 700) + GUN1[4:]
-        sayfa = sahte_sayfa([degisik, kasim, aralik])
+        sayfa = sahte_sayfa([eksik, degisik, kasim])
 
         class Sahte:
             kullanilabilir = staticmethod(lambda: True)
@@ -309,11 +324,9 @@ class OdtuTesti(unittest.TestCase):
             def kelimeler(resim, psm):
                 return (GEN, 3507, sayfa)
         m = self._universite(Sahte).menuler()
-        self.assertEqual(len(m), 62)
-        self.assertIn("2026-12-01", m)
-        self.assertEqual(m["2026-10-01"]["lunch"]["items"][0]["name"], "Tarhana Çorba")      # elle girilen korunur
-        self.assertEqual(m["2026-11-02"]["lunch"]["items"][0]["name"], "Şehriye Çorba")      # Kasım'da da elle girilen korunur
-        self.assertEqual([o["name"] for o in m["2026-12-01"]["dinner"]["items"]][-1], "Zeytinyağlı Barbunya")
+        yeni = m.pop("2026-09-30")
+        self.assertEqual(yeni["dinner"]["items"][-1], {"name": "Zeytinyağlı Barbunya", "kcal": 135})
+        self.assertEqual(m, elle.yukle("odtu"))      # elle girilen bütün günler korunur
 
     def test_ocr_hatasi_menuyu_bozmaz(self):
         class Bozuk:
@@ -322,11 +335,11 @@ class OdtuTesti(unittest.TestCase):
             @staticmethod
             def kelimeler(resim, psm):
                 raise RuntimeError("tesseract çöktü")
-        self.assertEqual(len(self._universite(Bozuk).menuler()), 61)
+        self.assertEqual(self._universite(Bozuk).menuler(), elle.yukle("odtu"))
 
     def test_karsilastirma(self):
         elle_gunler = elle.yukle("odtu")
-        ayni, ortak = odtu.karsilastir({"2026-10-01": elle_gunler["2026-10-01"], "2026-10-02": elle_gunler["2026-10-01"], "2026-12-01": {}}, elle_gunler)
+        ayni, ortak = odtu.karsilastir({"2026-10-01": elle_gunler["2026-10-01"], "2026-10-02": elle_gunler["2026-10-01"], "2026-09-30": {}}, elle_gunler)
         self.assertEqual((ayni, ortak), (1, 2))
 
 

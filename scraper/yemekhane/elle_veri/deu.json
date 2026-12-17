@@ -1807,6 +1807,725 @@
     ],
     "kcal": 855
    }
+  },
+  "2026-12-07": {
+   "lunch": {
+    "items": [
+     {
+      "name": "Gemici Kuru Fasulye"
+     },
+     {
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "name": "Yoğurt"
+     },
+     {
+      "name": "Turşu"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 1050
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "name": "Gemici Kuru Fasulye"
+     },
+     {
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "name": "Salata"
+     },
+     {
+      "name": "Meyve"
+     },
+     {
+      "name": "Turşu"
+     }
+    ],
+    "kcal": 950
+   }
+  },
+  "2026-12-08": {
+   "lunch": {
+    "items": [
+     {
+      "name": "Etli Kış Türlüsü"
+     },
+     {
+      "name": "Makarna"
+     },
+     {
+      "name": "Havuç Tarator"
+     },
+     {
+      "name": "Tatlı"
+     }
+    ],
+    "kcal": 1150
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "name": "Kış Türlüsü (Etsiz)"
+     },
+     {
+      "name": "Makarna"
+     },
+     {
+      "name": "Salata"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 995
+   }
+  },
+  "2026-12-09": {
+   "lunch": {
+    "items": [
+     {
+      "name": "Domates Çorbası"
+     },
+     {
+      "name": "Patates Oturtma"
+     },
+     {
+      "name": "Arpa Şehriye Pilavı"
+     },
+     {
+      "name": "Kuru Cacık"
+     }
+    ],
+    "kcal": 1145
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "name": "Domates Çorbası"
+     },
+     {
+      "name": "Patates Yemeği"
+     },
+     {
+      "name": "Arpa Şehriye Pilavı"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 855
+   }
+  },
+  "2026-12-10": {
+   "lunch": {
+    "items": [
+     {
+      "name": "Ezogelin Çorbası"
+     },
+     {
+      "name": "Tavuklu Çökertme Kebabı"
+     },
+     {
+      "name": "Salata"
+     },
+     {
+      "name": "Tatlı"
+     }
+    ],
+    "kcal": 1178
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "name": "Ezogelin Çorbası"
+     },
+     {
+      "name": "Bezelye Yemeği"
+     },
+     {
+      "name": "Salata"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 895
+   }
+  },
+  "2026-12-11": {
+   "lunch": {
+    "items": [
+     {
+      "name": "İzmir Köfte"
+     },
+     {
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "name": "Piyaz"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 958
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "name": "Karışık Kızartma"
+     },
+     {
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "name": "Piyaz"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 925
+   }
+  },
+  "2026-12-14": {
+   "lunch": {
+    "items": [
+     {
+      "name": "Etli Nohut Yemeği"
+     },
+     {
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "name": "Yoğurt"
+     },
+     {
+      "name": "Turşu"
+     },
+     {
+      "name": "Tatlı"
+     }
+    ],
+    "kcal": 1145
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "name": "Nohut Yemeği"
+     },
+     {
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "name": "Salata"
+     },
+     {
+      "name": "Turşu"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 915
+   }
+  },
+  "2026-12-15": {
+   "lunch": {
+    "items": [
+     {
+      "name": "Mantarlı Et Sote"
+     },
+     {
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "name": "Mevsim Salata"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 1285
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "name": "Mantar Sote"
+     },
+     {
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "name": "Mevsim Salata"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 845
+   }
+  },
+  "2026-12-16": {
+   "lunch": {
+    "items": [
+     {
+      "name": "Yayla Çorbası"
+     },
+     {
+      "name": "Kıymalı Bezelye Yemeği"
+     },
+     {
+      "name": "Makarna"
+     },
+     {
+      "name": "Tatlı"
+     }
+    ],
+    "kcal": 1058
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "name": "Mercimek Çorba"
+     },
+     {
+      "name": "Bezelye Yemeği"
+     },
+     {
+      "name": "Makarna"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 890
+   }
+  },
+  "2026-12-17": {
+   "lunch": {
+    "items": [
+     {
+      "name": "Domates Çorbası"
+     },
+     {
+      "name": "Fırın Piliç Baget"
+     },
+     {
+      "name": "Gökkuşağı Pilavı"
+     },
+     {
+      "name": "Ayran"
+     }
+    ],
+    "kcal": 990
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "name": "Domates Çorba"
+     },
+     {
+      "name": "Patates Yemeği"
+     },
+     {
+      "name": "Gökkuşağı Pilavı"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 790
+   }
+  },
+  "2026-12-18": {
+   "lunch": {
+    "items": [
+     {
+      "name": "Terbiyeli Köfte"
+     },
+     {
+      "name": "Domates Soslu Makarna"
+     },
+     {
+      "name": "Salata"
+     },
+     {
+      "name": "Tatlı"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 950
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "name": "Ispanak Yemeği"
+     },
+     {
+      "name": "Domates Soslu Makarna"
+     },
+     {
+      "name": "Salata"
+     },
+     {
+      "name": "Turşu"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 859
+   }
+  },
+  "2026-12-21": {
+   "lunch": {
+    "items": [
+     {
+      "name": "Yeşil Mercimek Yemeği"
+     },
+     {
+      "name": "Erişte"
+     },
+     {
+      "name": "Yoğurt"
+     },
+     {
+      "name": "Turşu"
+     },
+     {
+      "name": "Tatlı"
+     }
+    ],
+    "kcal": 1235
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "name": "Yeşil Mercimek Yemeği"
+     },
+     {
+      "name": "Erişte"
+     },
+     {
+      "name": "Salata"
+     },
+     {
+      "name": "Turşu"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 935
+   }
+  },
+  "2026-12-22": {
+   "lunch": {
+    "items": [
+     {
+      "name": "Orman Kebabı"
+     },
+     {
+      "name": "Nohutlu Pirinç Pilavı"
+     },
+     {
+      "name": "Kuru Cacık"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 975
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "name": "Orman Kebabı (Etsiz)"
+     },
+     {
+      "name": "Nohutlu Pirinç Pilavı"
+     },
+     {
+      "name": "Salata"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 855
+   }
+  },
+  "2026-12-23": {
+   "lunch": {
+    "items": [
+     {
+      "name": "Kıymalı Karnabahar Yemeği"
+     },
+     {
+      "name": "Fırın Makarna"
+     },
+     {
+      "name": "Kırmızı Lahana Turşusu"
+     },
+     {
+      "name": "Tatlı"
+     }
+    ],
+    "kcal": 1215
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "name": "Karnabahar Yemeği"
+     },
+     {
+      "name": "Makarna"
+     },
+     {
+      "name": "Kırmızı Lahana Turşusu"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 815
+   }
+  },
+  "2026-12-24": {
+   "lunch": {
+    "items": [
+     {
+      "name": "Terbiyeli Şehriye Çorbası"
+     },
+     {
+      "name": "Mantarlı Fırın But"
+     },
+     {
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "name": "Ayran"
+     }
+    ],
+    "kcal": 1050
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "name": "Şehriye Çorbası"
+     },
+     {
+      "name": "Mantar Sote"
+     },
+     {
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 920
+   }
+  },
+  "2026-12-25": {
+   "lunch": {
+    "items": [
+     {
+      "name": "Mercimek Çorbası"
+     },
+     {
+      "name": "Püreli Rosto Köfte"
+     },
+     {
+      "name": "Sebzeli Bulgur Pilavı"
+     },
+     {
+      "name": "Tatlı"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 1100
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "name": "Mercimek Çorbası"
+     },
+     {
+      "name": "Patates Yemeği"
+     },
+     {
+      "name": "Sebzeli Bulgur Pilavı"
+     },
+     {
+      "name": "Turşu"
+     },
+     {
+      "name": "Meyve"
+     }
+    ]
+   }
+  },
+  "2026-12-28": {
+   "lunch": {
+    "items": [
+     {
+      "name": "Kuru Fasulye Yemeği"
+     },
+     {
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "name": "Yoğurt"
+     },
+     {
+      "name": "Turşu"
+     },
+     {
+      "name": "Tatlı"
+     }
+    ],
+    "kcal": 1150
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "name": "Kuru Fasulye Yemeği"
+     },
+     {
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "name": "Salata"
+     },
+     {
+      "name": "Turşu"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 975
+   }
+  },
+  "2026-12-29": {
+   "lunch": {
+    "items": [
+     {
+      "name": "Patates Oturtma"
+     },
+     {
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "name": "Mevsim Salata"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 985
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "name": "Patates Oturtma (Etsiz)"
+     },
+     {
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "name": "Mevsim Salata"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 915
+   }
+  },
+  "2026-12-30": {
+   "lunch": {
+    "items": [
+     {
+      "name": "Ezogelin Çorbası"
+     },
+     {
+      "name": "Izgara Köfte + Patates Kızartması"
+     },
+     {
+      "name": "Havuç Tarator"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 960
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "name": "Mantar Sote"
+     },
+     {
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 945
+   }
+  },
+  "2026-12-31": {
+   "lunch": {
+    "items": [
+     {
+      "name": "Mercimek Çorbası"
+     },
+     {
+      "name": "Etli Çökertme Kebabı"
+     },
+     {
+      "name": "Arpa Şehriye Pilavı"
+     },
+     {
+      "name": "Tatlı"
+     }
+    ],
+    "kcal": 1040
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "name": "Mercimek Çorba"
+     },
+     {
+      "name": "Karışık Kızartma"
+     },
+     {
+      "name": "Arpa Şehriye Pilavı"
+     },
+     {
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 885
+   }
   }
  }
 }

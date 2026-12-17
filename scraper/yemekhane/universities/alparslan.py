@@ -1,8 +1,8 @@
-"""Muş Alparslan: yeni SKS sitesinin haftalık gerçek metin PDF'i.
+"""Muş Alparslan: SKS sitesinin haftalık gerçek metin PDF'i.
 
-İlk sayfa menüdür; sonraki sayfalar içerik/alerjen tarifleridir. Tarih ve
-yemeklerin bölünmüş parçaları beş gün sütununda birleştirilir. İki ana
-yemek seçmelidir: kalem kalorileri korunur, ikisi toplanmaz. Öğle listesi.
+İlk sayfadaki beş gün sütununda bölünmüş tarih ve yemek adları birleştirilir.
+Ana yemek seçmeli olduğundan kalem kalorileri korunur ve toplam hesaplanmaz.
+Sonraki sayfalar içerik ve alerjen bilgilerini içerir.
 """
 import html
 import re
@@ -13,16 +13,20 @@ from .. import pdf as pdfmod
 from ..model import baslik_yap_serbest, etiket_temizle, kisaltma_ac
 from .base import Universite, indir
 
-SAYFA_URL = "https://nsks.alparslan.edu.tr/sayfa/50/haftalik-yemek-menusu"
-FIYAT_URL = "https://nsks.alparslan.edu.tr/sayfa/53/universitemizde-alinan-yemek-ucretleri"
+SAYFA_URL = "https://sks.alparslan.edu.tr/page/5183"
+FIYAT_URL = "https://sks.alparslan.edu.tr/page/5395"
 SINIRLAR = (36, 200, 359, 519, 672, 810)
 GUNLER = ("Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma")
 
 
 def pdf_baglantisi(sayfa):
-    for url, ad in re.findall(r'<a\b[^>]*href=[\'"]([^\'"]+)[\'"][^>]*>(.*?)</a>', sayfa, re.S | re.I):
-        if etiket_temizle(ad) == "YEMEK MENÜSÜ" and unquote(url).lower().endswith(".pdf"):
-            return quote(urljoin(SAYFA_URL, html.unescape(unquote(url))), safe=":/()")
+    for url, ad in re.findall(r'<a\b[^>]*\shref=[\'"]([^\'"]+)[\'"][^>]*>(.*?)</a>', sayfa, re.S | re.I):
+        if etiket_temizle(ad) != "YEMEK MENÜSÜ":
+            continue
+        url = urljoin(SAYFA_URL, html.unescape(unquote(url)).strip())
+        # SKS artık PDF'i uzantısız ve her hafta değişen bir belge adresinde sunuyor.
+        if url.lower().endswith(".pdf") or re.fullmatch(r"https://sks\.alparslan\.edu\.tr/document/\d+", url):
+            return quote(url, safe=":/()")
     return None
 
 
@@ -65,9 +69,11 @@ def pdf_menu(veri):
             sonuc[tarih.isoformat()] = {"lunch": {"items": [], "note": "Cumhuriyet Bayramı" if "CUMHURİYET" in metin else "Resmi tatil"}}
             continue
         ogeler, bas = [], 0
-        for k in re.finditer(r"\(\s*(\d+)\s*kal\s*\)", metin, re.I):
+        for k in re.finditer(r"\(\s*(\d+)\s*kal\s*\)(?:\s*(\(Vejetaryen\)))?", metin, re.I):
             ad = metin[bas:k.start()].strip(" .-–/")
             if ad:
+                if k[2]:
+                    ad += " " + k[2]
                 ogeler.append({"name": baslik_yap_serbest(kisaltma_ac(re.sub(r"\s*/\s*", "/", ad))), "kcal": int(k[1])})
             bas = k.end()
         son = metin[bas:].strip(" .-–/")
@@ -81,7 +87,7 @@ def pdf_menu(veri):
 def sayfa_fiyatlar(sayfa):
     for satir in re.findall(r"<tr\b[^>]*>(.*?)</tr>", sayfa, re.S | re.I):
         h = [etiket_temizle(x) for x in re.findall(r"<td\b[^>]*>(.*?)</td>", satir, re.S | re.I)]
-        if len(h) == 2 and h[0] == "Öğrenci":
+        if len(h) == 2 and h[0] in ("Öğrenci", "ÖĞRENCİLERDEN"):
             m = re.fullmatch(r"(\d+(?:[.,]\d+)?)\s*₺", h[1])
             if m:
                 return [{"label": "Öğrenci", "tl": float(m[1].replace(",", "."))}]
