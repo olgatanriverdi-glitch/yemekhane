@@ -446,10 +446,9 @@
       "name": "Süzme Mercimek Çorba"
      },
      {
-      "img": "dishes/85b7944a41.jpg",
       "kcal": 300,
-      "key": "85b7944a41",
-      "name": "Tas Kebabı"
+      "key": "bcecdcb62c",
+      "name": "Tepsi Kebabı /P Atates Püresi"
      },
      {
       "img": "dishes/25b07cf14e.jpg",
@@ -777,5 +776,5 @@
   }
  },
  "university": "bilecik",
- "updated": "2026-12-17T12:52:56+03:00"
+ "updated": "2026-12-17T22:45:55+03:00"
 }

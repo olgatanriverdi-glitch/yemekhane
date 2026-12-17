@@ -574,6 +574,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/ac69cf9e96.jpg",
       "kcal": 165,
       "key": "ac69cf9e96",
       "name": "Şehriyeli Tavuk Çorbası"
@@ -1013,6 +1014,7 @@
       "name": "Bulgur Pilavı"
      },
      {
+      "img": "dishes/39ed9c5568.jpg",
       "kcal": 232,
       "key": "39ed9c5568",
       "name": "Şambaba"
@@ -1474,5 +1476,5 @@
   }
  },
  "university": "kafkas",
- "updated": "2026-12-17T12:52:56+03:00"
+ "updated": "2026-12-17T22:45:55+03:00"
 }

@@ -940,9 +940,8 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/0955218757.jpg",
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
+      "key": "45483a17b3",
+      "name": "Tavuk Çorbası"
      },
      {
       "img": "dishes/d359bab6ba.jpg",
@@ -994,8 +993,9 @@
    "lunch": {
     "items": [
      {
-      "key": "87d38fda80",
-      "name": "Anadolu Çorbası"
+      "img": "dishes/0955218757.jpg",
+      "key": "0955218757",
+      "name": "Mercimek Çorbası"
      },
      {
       "key": "f7aba87974",
@@ -1070,5 +1070,5 @@
   }
  },
  "university": "nevsehir",
- "updated": "2026-12-17T12:52:56+03:00"
+ "updated": "2026-12-17T22:45:55+03:00"
 }
