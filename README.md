@@ -70,7 +70,7 @@ Menüdeki her yemek öğesine `"img": "dishes/<anahtar>.jpg"` eklenir. Görselle
 yayınlamıyorsa tipik saat (öğle 11:00–14:00, akşam 17:00–19:00) `approx: true` ile gelir ve uygulamada "Genelde …" yazar.
 Menüdeki her yemek öğesine `key` eklenir (yemek adından türeyen kimlik). Uygulama puanları bu anahtarla yemek bazlı tutar (`y_<üniversite>_<key>`), tarihten bağımsız.
 
-### Menüyü yalnızca resim olarak yayınlayan okullar (ODTÜ, ASBÜ, DEÜ, GTÜ, Trabzon Üniversitesi)
+### Menülerinde elle veri kullanılan okullar (ODTÜ, ASBÜ, DEÜ, GTÜ, Trabzon Üniversitesi)
 * **ODTÜ** aylık menüyü PDF içinde taranmış JPEG olarak yayınlar. Menü iki yoldan gelir: `scraper/yemekhane/elle_veri/odtu.json` (resimden elle girilmiş ve
   her günün toplam kalorisiyle doğrulanmış günler) ve GitHub Actions'ta tesseract ile PDF'in okunması. OCR'ın okuduğu bir gün yalnızca kalemlerin kalorisi
   yazılı toplama eşitse kabul edilir; elle girilmiş günler önceliklidir, OCR yalnızca girilmemiş günleri doldurur. Actions logunda
@@ -78,12 +78,12 @@ Menüdeki her yemek öğesine `key` eklenir (yemek adından türeyen kimlik). Uy
 * **ASBÜ** aylık görselin yanında `webapi.asbu.edu.tr/webapi/Yemekhane/getGununYemegi` günlük JSON'unu yayınlar. JSON elle veriye eklenir; `birikimli = True` önceki günleri korur.
   `v-` önekli yemek normal ana yemeğin vejetaryen karşılığıdır. 4 Kasım canlı JSON'u aylık görselle karşılaştırıldı: normal 988, vejetaryen 746 kcal. Kasım görseli yayımlanmıştır;
   elle dosyada Ekim korunur, Kasım otomatik birikimi 4 Kasım'dan başlar. Aylık görselin gelecek günleri otomatik okunmaz; API boş/hatalıysa elle veri korunur.
-* **DEÜ** (`sks.deu.edu.tr/yemek-menusu/`, normal liste -> öğle, vegan liste -> vejetaryen; kalem kalorisi yok, günün toplamı var), **GTÜ** (`gtu.edu.tr` 'Yemek Listesi' sayfasındaki `EKİM 2026 MENÜ.jpg`, 7-8 kalem ve
-  kalem kalorisi) ve **Trabzon Üniversitesi** (`sks.trabzon.edu.tr/S/8978`, Excel ekran görüntüsü; her günün toplamı kalem toplamıyla doğrulandı) menüyü her ay yeni bir resim olarak koyar. Üçü de `ElleUniversite`
-  sınıfından türer ve menüleri `elle_veri/deu.json`, `gtu.json`, `trabzon.json` dosyalarından okur. **Her ay başında** (Kasım, Aralık...) okul yeni resmi yayınlayınca bu dosyalara yeni ayın günleri eklenmelidir;
-  aksi halde ay bitince okul uygulamada boş görünür. Tesseract'ın yerel olarak kurulu olmadığı bu üç okulda otomatik okuma denenmedi.
-  **GTÜ 4 Kasım güncellemesi:** tam aylık Kasım dosyası yerine 2–6 Kasım haftalık görseli yayımlanmış; beş gün `gtu.json`'a eklenmiştir. Dosya adı `03 - 06.11.2026 Haftalık Menü Güncel.png`
-  olsa da görsel 2 Kasım'ı da içerir. Seçenekli iki yan yemek ayrı kalemdir, toplam kalorileri üretilmez. 6 Kasım'dan sonrası için yeni görsel elle eklenmelidir.
+* **GTÜ** için robot [aylık HTML menüsünü](https://www.gtu.edu.tr/kategori/1296/0/display.aspx?view=month) otomatik okur. Ayın son yedi gününde gelecek ayı da kontrol eder.
+  Çıktıda okulun yayımladığı öğle menüsü önceliklidir. Okunamayan günler için `elle_veri/gtu.json` kullanılır. Yan yemek seçenekleri ve SALATBAR yemekleri ayrı kalemlerdir. Günün toplam kalorisi yazılmaz.
+* **DEÜ** (`sks.deu.edu.tr/yemek-menusu/`, normal liste -> öğle, vegan liste -> vejetaryen; kalem kalorisi yok, günün toplamı var) ve
+  **Trabzon Üniversitesi** (`sks.trabzon.edu.tr/S/8978`, Excel ekran görüntüsü; her günün toplamı kalem toplamıyla doğrulandı) menüyü her ay yeni bir resim olarak koyar. İkisi de `ElleUniversite`
+  sınıfından türer ve menüleri `elle_veri/deu.json` ve `trabzon.json` dosyalarından okur. **Her ay başında** (Kasım, Aralık...) okul yeni resmi yayınlayınca bu dosyalara yeni ayın günleri eklenmelidir;
+  aksi halde ay bitince okul uygulamada boş görünür. Tesseract'ın yerel olarak kurulu olmadığı bu iki okulda otomatik okuma denenmedi.
 * `elle_veri/<id>.json` biçimi `data/<id>/menu.json` ile aynıdır (`{"days": {"2026-10-01": {"lunch": {...}}}}`).
 
 ### Metin tabanlı PDF yayınlayan okullar (ESTÜ, ÇOMÜ, Samsun Üniversitesi)
