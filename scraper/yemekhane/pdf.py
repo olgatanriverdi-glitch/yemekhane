@@ -74,7 +74,7 @@ def cmap_genislik(akis: bytes) -> int:
 def _dizgi_baytlari(ham: bytes) -> bytes:
     ic = ham[1:-1]
     ic = re.sub(rb"\\([0-7]{1,3})", lambda m: bytes([int(m.group(1), 8) & 255]), ic)
-    return re.sub(rb"\\(.)", lambda m: {b"n": b"\n", b"r": b"\r", b"t": b"\t"}.get(m.group(1), m.group(1)), ic, flags=re.S)
+    return re.sub(rb"\\(.)", lambda m: {b"n": b"\n", b"r": b"\r", b"t": b"\t", b"b": b"\x08", b"f": b"\x0c"}.get(m.group(1), m.group(1)), ic, flags=re.S)
 
 
 def _dizgi(ham: bytes) -> str:
