@@ -2075,8 +2075,136 @@
     ],
     "kcal": 2545
    }
+  },
+  "2026-12-17": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "kcal": 150,
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "img": "dishes/88a7fe4a74.jpg",
+      "kcal": 420,
+      "key": "88a7fe4a74",
+      "name": "Kıymalı Mantı"
+     },
+     {
+      "img": "dishes/2f47d03cf0.jpg",
+      "kcal": 120,
+      "key": "2f47d03cf0",
+      "name": "Zeytinyağlı Taze Fasulye"
+     },
+     {
+      "img": "dishes/99a67d4042.jpg",
+      "kcal": 55,
+      "key": "99a67d4042",
+      "name": "Mevsim Salata"
+     },
+     {
+      "img": "dishes/c27879d4fd.jpg",
+      "kcal": 52,
+      "key": "c27879d4fd",
+      "name": "Meyve/ Elma"
+     },
+     {
+      "img": "dishes/1111aaaae8.jpg",
+      "kcal": 130,
+      "key": "1111aaaae8",
+      "name": "Gf-Kırmızı Mercimek Çorba"
+     },
+     {
+      "img": "dishes/52a786ace5.jpg",
+      "kcal": 420,
+      "key": "52a786ace5",
+      "name": "Gf-Kıymalı Yoğurtlu Makarna"
+     },
+     {
+      "img": "dishes/3a51c5196d.jpg",
+      "kcal": 120,
+      "key": "3a51c5196d",
+      "name": "Gf-Zeytinyağlı Taze Fasulye"
+     },
+     {
+      "kcal": 55,
+      "key": "f869e9df2d",
+      "name": "Gf-Mevsim Salata"
+     },
+     {
+      "kcal": 52,
+      "key": "fdeadf04b0",
+      "name": "Gf-Meyve /Elma"
+     }
+    ],
+    "kcal": 1574
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "kcal": 150,
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "img": "dishes/a3b92ec497.jpg",
+      "kcal": 280,
+      "key": "a3b92ec497",
+      "name": "Yoğurtlu Makarna"
+     },
+     {
+      "img": "dishes/2f47d03cf0.jpg",
+      "kcal": 120,
+      "key": "2f47d03cf0",
+      "name": "Zeytinyağlı Taze Fasulye"
+     },
+     {
+      "img": "dishes/99a67d4042.jpg",
+      "kcal": 55,
+      "key": "99a67d4042",
+      "name": "Mevsim Salata"
+     },
+     {
+      "img": "dishes/c27879d4fd.jpg",
+      "kcal": 52,
+      "key": "c27879d4fd",
+      "name": "Meyve/ Elma"
+     },
+     {
+      "img": "dishes/1111aaaae8.jpg",
+      "kcal": 130,
+      "key": "1111aaaae8",
+      "name": "Gf-Kırmızı Mercimek Çorba"
+     },
+     {
+      "img": "dishes/52a786ace5.jpg",
+      "kcal": 420,
+      "key": "52a786ace5",
+      "name": "Gf-Kıymalı Yoğurtlu Makarna"
+     },
+     {
+      "img": "dishes/3a51c5196d.jpg",
+      "kcal": 120,
+      "key": "3a51c5196d",
+      "name": "Gf-Zeytinyağlı Taze Fasulye"
+     },
+     {
+      "kcal": 55,
+      "key": "f869e9df2d",
+      "name": "Gf-Mevsim Salata"
+     },
+     {
+      "kcal": 52,
+      "key": "fdeadf04b0",
+      "name": "Gf-Meyve /Elma"
+     }
+    ],
+    "kcal": 1434
+   }
   }
  },
  "university": "asbu",
- "updated": "2026-12-17T12:52:56+03:00"
+ "updated": "2026-12-17T23:03:42+03:00"
 }
