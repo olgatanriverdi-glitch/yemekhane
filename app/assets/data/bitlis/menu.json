@@ -775,8 +775,55 @@
      }
     ]
    }
+  },
+  "2026-12-21": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/0955218757.jpg",
+      "key": "0955218757",
+      "name": "Mercimek Çorbası"
+     },
+     {
+      "key": "8bb643e210",
+      "name": "Tavuklu Orman Kebabı /Terbiyeli Köfte/Yoğurtlu Mantı"
+     },
+     {
+      "key": "38edf00819",
+      "name": "Üzümlü Pirinç Pilavı/Salçalı Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     }
+    ]
+   }
+  },
+  "2026-12-22": {
+   "lunch": {
+    "items": [
+     {
+      "key": "fab279355e",
+      "name": "Kremalı Domates Çorbası"
+     },
+     {
+      "key": "0f409e3fab",
+      "name": "Tavuk Izgara/Musakka/Köfte Kızartma"
+     },
+     {
+      "key": "2c26af8c49",
+      "name": "Pirinç Pilavı/Makarna"
+     },
+     {
+      "img": "dishes/3a38c0aebb.jpg",
+      "key": "3a38c0aebb",
+      "name": "Sütlaç"
+     }
+    ]
+   }
   }
  },
  "university": "bitlis",
- "updated": "2026-12-17T12:52:56+03:00"
+ "updated": "2026-12-17T22:45:55+03:00"
 }

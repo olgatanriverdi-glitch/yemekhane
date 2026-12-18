@@ -456,6 +456,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/aa6193d02d.jpg",
       "key": "aa6193d02d",
       "name": "Balık Şenliği ** İlçeler İçin \\\" Mercimek Çorba"
      },
@@ -490,6 +491,7 @@
       "name": "Acı Ekşi Soslu Tavuk"
      },
      {
+      "img": "dishes/5314878cb7.jpg",
       "key": "5314878cb7",
       "name": "Soya Soslu Spagetti"
      },
@@ -645,5 +647,5 @@
   }
  },
  "university": "sinop",
- "updated": "2026-12-17T12:52:56+03:00"
+ "updated": "2026-12-17T22:45:55+03:00"
 }

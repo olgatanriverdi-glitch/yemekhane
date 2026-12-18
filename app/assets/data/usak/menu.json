@@ -124,7 +124,6 @@
       "name": "İzmir Köfte"
      },
      {
-      "img": "dishes/df298795f3.jpg",
       "kcal": 364,
       "key": "df298795f3",
       "name": "Ispanaklı Peynirli Kol Böreği"
@@ -153,7 +152,6 @@
       "name": "Zeytinyağlı Enginar"
      },
      {
-      "img": "dishes/df298795f3.jpg",
       "kcal": 364,
       "key": "df298795f3",
       "name": "Ispanaklı Peynirli Kol Böreği"
@@ -206,7 +204,6 @@
       "name": "Ezogelin Çorbası"
      },
      {
-      "img": "dishes/9ede984b2d.jpg",
       "kcal": 305,
       "key": "9ede984b2d",
       "name": "Etsiz Patates Oturtma"
@@ -971,7 +968,6 @@
       "name": "Tel Şehriye Çorbası"
      },
      {
-      "img": "dishes/9ede984b2d.jpg",
       "kcal": 305,
       "key": "9ede984b2d",
       "name": "Etsiz Patates Oturtma"
@@ -1411,5 +1407,5 @@
   }
  },
  "university": "usak",
- "updated": "2026-12-18T08:32:07+03:00"
+ "updated": "2026-12-18T08:35:16+03:00"
 }

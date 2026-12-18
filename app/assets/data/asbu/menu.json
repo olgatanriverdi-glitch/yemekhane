@@ -1,76 +1,5 @@
 {
  "days": {
-  "2026-11-02": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/f98b465287.jpg",
-      "kcal": 175,
-      "key": "f98b465287",
-      "name": "Yayla Çorba"
-     },
-     {
-      "kcal": 380,
-      "key": "aa7693cadb",
-      "name": "Püreli Köfte"
-     },
-     {
-      "img": "dishes/f79b284db7.jpg",
-      "kcal": 280,
-      "key": "f79b284db7",
-      "name": "Sebzeli Makarna"
-     },
-     {
-      "img": "dishes/647ce15e33.jpg",
-      "kcal": 270,
-      "key": "647ce15e33",
-      "name": "Tulumba"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 55,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     }
-    ],
-    "kcal": 1160
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/f98b465287.jpg",
-      "kcal": 175,
-      "key": "f98b465287",
-      "name": "Yayla Çorba"
-     },
-     {
-      "img": "dishes/2cb78fe7b6.jpg",
-      "kcal": 110,
-      "key": "2cb78fe7b6",
-      "name": "Patates Yemeği"
-     },
-     {
-      "img": "dishes/f79b284db7.jpg",
-      "kcal": 280,
-      "key": "f79b284db7",
-      "name": "Sebzeli Makarna"
-     },
-     {
-      "img": "dishes/647ce15e33.jpg",
-      "kcal": 270,
-      "key": "647ce15e33",
-      "name": "Tulumba"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 55,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     }
-    ],
-    "kcal": 890
-   }
-  },
   "2026-11-03": {
    "lunch": {
     "items": [
@@ -2076,135 +2005,127 @@
     "kcal": 2545
    }
   },
-  "2026-12-17": {
+  "2026-12-18": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 150,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/88a7fe4a74.jpg",
-      "kcal": 420,
-      "key": "88a7fe4a74",
-      "name": "Kıymalı Mantı"
-     },
-     {
-      "img": "dishes/2f47d03cf0.jpg",
+      "img": "dishes/7599097195.jpg",
       "kcal": 120,
-      "key": "2f47d03cf0",
-      "name": "Zeytinyağlı Taze Fasulye"
+      "key": "7599097195",
+      "name": "Domates Çorba"
      },
      {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 55,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
+      "img": "dishes/d151de6ce3.jpg",
+      "kcal": 165,
+      "key": "d151de6ce3",
+      "name": "Çoban Kavurma"
      },
      {
-      "img": "dishes/c27879d4fd.jpg",
-      "kcal": 52,
-      "key": "c27879d4fd",
-      "name": "Meyve/ Elma"
+      "img": "dishes/246525a1c0.jpg",
+      "kcal": 135,
+      "key": "246525a1c0",
+      "name": "Şehriyeli Bulgur Pilavı"
      },
      {
-      "img": "dishes/1111aaaae8.jpg",
-      "kcal": 130,
-      "key": "1111aaaae8",
-      "name": "Gf-Kırmızı Mercimek Çorba"
+      "kcal": 160,
+      "key": "79ded7ea04",
+      "name": "Havuç Tarator"
      },
      {
-      "img": "dishes/52a786ace5.jpg",
-      "kcal": 420,
-      "key": "52a786ace5",
-      "name": "Gf-Kıymalı Yoğurtlu Makarna"
+      "img": "dishes/a6607cdb9a.jpg",
+      "kcal": 165,
+      "key": "a6607cdb9a",
+      "name": "Keşkül"
      },
      {
-      "img": "dishes/3a51c5196d.jpg",
       "kcal": 120,
-      "key": "3a51c5196d",
-      "name": "Gf-Zeytinyağlı Taze Fasulye"
+      "key": "66f8ee6b86",
+      "name": "Gf-Domates Çorba"
      },
      {
-      "kcal": 55,
-      "key": "f869e9df2d",
-      "name": "Gf-Mevsim Salata"
+      "kcal": 165,
+      "key": "f286a83ad4",
+      "name": "Gf-Çoban Kavurma"
      },
      {
-      "kcal": 52,
-      "key": "fdeadf04b0",
-      "name": "Gf-Meyve /Elma"
+      "kcal": 250,
+      "key": "1785595fa6",
+      "name": "Gf-Pirinç Pilavı"
+     },
+     {
+      "kcal": 160,
+      "key": "566498fc75",
+      "name": "Gf-Havuç Tarator"
+     },
+     {
+      "kcal": 165,
+      "key": "b3927eb66f",
+      "name": "Gf-Keşkül"
      }
     ],
-    "kcal": 1574
+    "kcal": 1605
    },
    "vegetarian": {
     "items": [
      {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 150,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/a3b92ec497.jpg",
-      "kcal": 280,
-      "key": "a3b92ec497",
-      "name": "Yoğurtlu Makarna"
-     },
-     {
-      "img": "dishes/2f47d03cf0.jpg",
+      "img": "dishes/7599097195.jpg",
       "kcal": 120,
-      "key": "2f47d03cf0",
-      "name": "Zeytinyağlı Taze Fasulye"
+      "key": "7599097195",
+      "name": "Domates Çorba"
      },
      {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 55,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
+      "img": "dishes/6bdddb27f8.jpg",
+      "kcal": 140,
+      "key": "6bdddb27f8",
+      "name": "Etsiz Türlü"
      },
      {
-      "img": "dishes/c27879d4fd.jpg",
-      "kcal": 52,
-      "key": "c27879d4fd",
-      "name": "Meyve/ Elma"
+      "img": "dishes/246525a1c0.jpg",
+      "kcal": 135,
+      "key": "246525a1c0",
+      "name": "Şehriyeli Bulgur Pilavı"
      },
      {
-      "img": "dishes/1111aaaae8.jpg",
-      "kcal": 130,
-      "key": "1111aaaae8",
-      "name": "Gf-Kırmızı Mercimek Çorba"
+      "kcal": 160,
+      "key": "79ded7ea04",
+      "name": "Havuç Tarator"
      },
      {
-      "img": "dishes/52a786ace5.jpg",
-      "kcal": 420,
-      "key": "52a786ace5",
-      "name": "Gf-Kıymalı Yoğurtlu Makarna"
+      "img": "dishes/a6607cdb9a.jpg",
+      "kcal": 165,
+      "key": "a6607cdb9a",
+      "name": "Keşkül"
      },
      {
-      "img": "dishes/3a51c5196d.jpg",
       "kcal": 120,
-      "key": "3a51c5196d",
-      "name": "Gf-Zeytinyağlı Taze Fasulye"
+      "key": "66f8ee6b86",
+      "name": "Gf-Domates Çorba"
      },
      {
-      "kcal": 55,
-      "key": "f869e9df2d",
-      "name": "Gf-Mevsim Salata"
+      "kcal": 165,
+      "key": "f286a83ad4",
+      "name": "Gf-Çoban Kavurma"
      },
      {
-      "kcal": 52,
-      "key": "fdeadf04b0",
-      "name": "Gf-Meyve /Elma"
+      "kcal": 250,
+      "key": "1785595fa6",
+      "name": "Gf-Pirinç Pilavı"
+     },
+     {
+      "kcal": 160,
+      "key": "566498fc75",
+      "name": "Gf-Havuç Tarator"
+     },
+     {
+      "kcal": 165,
+      "key": "b3927eb66f",
+      "name": "Gf-Keşkül"
      }
     ],
-    "kcal": 1434
+    "kcal": 1580
    }
   }
  },
  "university": "asbu",
- "updated": "2026-12-17T23:03:42+03:00"
+ "updated": "2026-12-18T08:35:16+03:00"
 }

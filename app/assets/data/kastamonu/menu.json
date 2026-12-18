@@ -96,6 +96,7 @@
       "name": "Mercimek Çorba"
      },
      {
+      "img": "dishes/1a9416c3b0.jpg",
       "key": "1a9416c3b0",
       "name": "Etli Taze Fasulye/ Soslu Fırın Tavuk"
      },
@@ -300,6 +301,7 @@
       "name": "Ezogelin Çorba"
      },
      {
+      "img": "dishes/76d2b14b64.jpg",
       "key": "76d2b14b64",
       "name": "Etli Bezelye Yemeği/Püreli Şnitzel"
      },
@@ -320,5 +322,5 @@
   }
  },
  "university": "kastamonu",
- "updated": "2026-12-17T12:52:56+03:00"
+ "updated": "2026-12-17T22:45:55+03:00"
 }
