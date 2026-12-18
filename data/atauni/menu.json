@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-11-02": {
-   "lunch": {
-    "items": [
-     {
-      "key": "171b394fab",
-      "name": "Ezogeli Çorba"
-     },
-     {
-      "img": "dishes/17d2e9100f.jpg",
-      "key": "17d2e9100f",
-      "name": "Tavuk Döner"
-     },
-     {
-      "key": "fef6adada3",
-      "name": "Nohutlu Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ]
-   }
-  },
   "2026-11-03": {
    "lunch": {
     "items": [
@@ -869,5 +845,5 @@
   }
  },
  "university": "atauni",
- "updated": "2026-12-17T22:45:55+03:00"
+ "updated": "2026-12-18T12:39:16+03:00"
 }

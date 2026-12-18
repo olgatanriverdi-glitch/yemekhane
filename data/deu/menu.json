@@ -1,65 +1,5 @@
 {
  "days": {
-  "2026-11-02": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/f81a728d3a.jpg",
-      "key": "f81a728d3a",
-      "name": "Kuru Fasulye"
-     },
-     {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     },
-     {
-      "img": "dishes/ec0228f614.jpg",
-      "key": "ec0228f614",
-      "name": "Turşu"
-     },
-     {
-      "img": "dishes/92485508df.jpg",
-      "key": "92485508df",
-      "name": "Tatlı"
-     }
-    ],
-    "kcal": 1050
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/f81a728d3a.jpg",
-      "key": "f81a728d3a",
-      "name": "Kuru Fasulye"
-     },
-     {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/c96fd73d5f.jpg",
-      "key": "c96fd73d5f",
-      "name": "Salata"
-     },
-     {
-      "img": "dishes/ec0228f614.jpg",
-      "key": "ec0228f614",
-      "name": "Turşu"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 950
-   }
-  },
   "2026-11-03": {
    "lunch": {
     "items": [
@@ -1311,5 +1251,5 @@
   }
  },
  "university": "deu",
- "updated": "2026-12-17T22:45:55+03:00"
+ "updated": "2026-12-18T12:39:16+03:00"
 }

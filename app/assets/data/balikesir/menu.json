@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-11-02": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 182,
-      "key": "eb942d3c5d",
-      "name": "Köylüm Çorbası"
-     },
-     {
-      "kcal": 365,
-      "key": "ba40462d64",
-      "name": "Piliç Adana"
-     },
-     {
-      "img": "dishes/1d9f36bd6a.jpg",
-      "kcal": 332,
-      "key": "1d9f36bd6a",
-      "name": "Domates Soslu Makarna"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 60,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 939
-   }
-  },
   "2026-11-03": {
    "lunch": {
     "items": [
@@ -1048,5 +1019,5 @@
   }
  },
  "university": "balikesir",
- "updated": "2026-12-17T22:45:55+03:00"
+ "updated": "2026-12-18T12:39:16+03:00"
 }

@@ -310,30 +310,30 @@
     "kcal": 985
    }
   },
-  "2026-12-18": {
+  "2026-12-17": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/22dd093862.jpg",
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
+      "img": "dishes/03b9040496.jpg",
+      "key": "03b9040496",
+      "name": "Mantar Çorba"
      },
      {
-      "img": "dishes/85b7944a41.jpg",
-      "key": "85b7944a41",
-      "name": "Tas Kebabı"
+      "img": "dishes/fe966f7485.jpg",
+      "key": "fe966f7485",
+      "name": "Kıymalı Ispanak"
      },
      {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
+      "key": "99f4bc2075",
+      "name": "Cevizli Erişte"
      },
      {
-      "img": "dishes/ea90a960e8.jpg",
-      "key": "ea90a960e8",
-      "name": "Islak Kek"
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
      }
     ],
-    "kcal": 985
+    "kcal": 969
    }
   },
   "2026-12-21": {
@@ -409,8 +409,8 @@
       "name": "Spagetti Napoliten"
      },
      {
-      "key": "0fbdba785a",
-      "name": "Kereviz Tarator"
+      "key": "79ded7ea04",
+      "name": "Havuç Tarator"
      }
     ],
     "kcal": 985
@@ -429,9 +429,9 @@
       "name": "Tavuk Tantuni"
      },
      {
-      "img": "dishes/add3592632.jpg",
-      "key": "add3592632",
-      "name": "Karışık Kızartma"
+      "img": "dishes/7637343502.jpg",
+      "key": "7637343502",
+      "name": "Zeytinyağlı Kereviz"
      },
      {
       "img": "dishes/16b5c22561.jpg",
@@ -439,7 +439,7 @@
       "name": "Ayran"
      }
     ],
-    "kcal": 1078
+    "kcal": 894
    }
   },
   "2026-12-25": {
@@ -573,5 +573,5 @@
   }
  },
  "university": "trakya",
- "updated": "2026-12-17T22:45:55+03:00"
+ "updated": "2026-12-18T12:39:16+03:00"
 }

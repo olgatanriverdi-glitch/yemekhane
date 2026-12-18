@@ -785,8 +785,8 @@
       "name": "Mercimek Çorbası"
      },
      {
-      "key": "8bb643e210",
-      "name": "Tavuklu Orman Kebabı /Terbiyeli Köfte/Yoğurtlu Mantı"
+      "key": "2ae7791a22",
+      "name": "Tavuklu Orman Kebabı /Garnitürlü Fırın Köfte/Yoğurtlu Mantı"
      },
      {
       "key": "38edf00819",
@@ -822,8 +822,32 @@
      }
     ]
    }
+  },
+  "2026-12-23": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "key": "98484044a1",
+      "name": "Tavuk Döner/Sebzeli Köfte/Kuru Fasulye"
+     },
+     {
+      "key": "425323b381",
+      "name": "Sade Pirinç Pilavı/Şehriyeli Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/ec0228f614.jpg",
+      "key": "ec0228f614",
+      "name": "Turşu"
+     }
+    ]
+   }
   }
  },
  "university": "bitlis",
- "updated": "2026-12-17T22:45:55+03:00"
+ "updated": "2026-12-18T12:39:16+03:00"
 }

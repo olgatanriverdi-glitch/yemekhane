@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-11-02": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 150,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "kcal": 380,
-      "key": "1e8cac7c17",
-      "name": "Kıymalı Mevsim Türlü"
-     },
-     {
-      "kcal": 340,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 140,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ],
-    "kcal": 1010
-   }
-  },
   "2026-11-03": {
    "lunch": {
     "items": [
@@ -631,5 +602,5 @@
   }
  },
  "university": "trabzon",
- "updated": "2026-12-17T22:45:55+03:00"
+ "updated": "2026-12-18T12:39:16+03:00"
 }

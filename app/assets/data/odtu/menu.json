@@ -1,64 +1,5 @@
 {
  "days": {
-  "2026-11-02": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/4782e4b30f.jpg",
-      "kcal": 194,
-      "key": "4782e4b30f",
-      "name": "Şehriye Çorba"
-     },
-     {
-      "img": "dishes/91896d567d.jpg",
-      "kcal": 385,
-      "key": "91896d567d",
-      "name": "İzmir Köfte (Vegan Köfte)"
-     },
-     {
-      "kcal": 466,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 65,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 1110
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4782e4b30f.jpg",
-      "kcal": 194,
-      "key": "4782e4b30f",
-      "name": "Şehriye Çorba"
-     },
-     {
-      "img": "dishes/91896d567d.jpg",
-      "kcal": 385,
-      "key": "91896d567d",
-      "name": "İzmir Köfte (Vegan Köfte)"
-     },
-     {
-      "img": "dishes/2356abfde0.jpg",
-      "kcal": 342,
-      "key": "2356abfde0",
-      "name": "Sebzeli Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/36715dbae7.jpg",
-      "kcal": 124,
-      "key": "36715dbae7",
-      "name": "Kase Yoğurt"
-     }
-    ],
-    "kcal": 1045
-   }
-  },
   "2026-11-03": {
    "dinner": {
     "items": [
@@ -1646,5 +1587,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-17T22:45:55+03:00"
+ "updated": "2026-12-18T12:39:16+03:00"
 }

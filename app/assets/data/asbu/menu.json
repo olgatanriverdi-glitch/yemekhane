@@ -1,76 +1,5 @@
 {
  "days": {
-  "2026-11-02": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/f98b465287.jpg",
-      "kcal": 175,
-      "key": "f98b465287",
-      "name": "Yayla Çorba"
-     },
-     {
-      "kcal": 380,
-      "key": "aa7693cadb",
-      "name": "Püreli Köfte"
-     },
-     {
-      "img": "dishes/f79b284db7.jpg",
-      "kcal": 280,
-      "key": "f79b284db7",
-      "name": "Sebzeli Makarna"
-     },
-     {
-      "img": "dishes/647ce15e33.jpg",
-      "kcal": 270,
-      "key": "647ce15e33",
-      "name": "Tulumba"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 55,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     }
-    ],
-    "kcal": 1160
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/f98b465287.jpg",
-      "kcal": 175,
-      "key": "f98b465287",
-      "name": "Yayla Çorba"
-     },
-     {
-      "img": "dishes/2cb78fe7b6.jpg",
-      "kcal": 110,
-      "key": "2cb78fe7b6",
-      "name": "Patates Yemeği"
-     },
-     {
-      "img": "dishes/f79b284db7.jpg",
-      "kcal": 280,
-      "key": "f79b284db7",
-      "name": "Sebzeli Makarna"
-     },
-     {
-      "img": "dishes/647ce15e33.jpg",
-      "kcal": 270,
-      "key": "647ce15e33",
-      "name": "Tulumba"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 55,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     }
-    ],
-    "kcal": 890
-   }
-  },
   "2026-11-03": {
    "lunch": {
     "items": [
@@ -1772,6 +1701,7 @@
       "name": "Vf-Zeytinyağlı Taze Fasulye"
      },
      {
+      "img": "dishes/3453b7c2ab.jpg",
       "kcal": 260,
       "key": "3453b7c2ab",
       "name": "Vf-Nohutlu Pirinç Pilavı"
@@ -1798,6 +1728,7 @@
       "name": "Gf-Et Sote"
      },
      {
+      "img": "dishes/802cfb98cc.jpg",
       "kcal": 260,
       "key": "802cfb98cc",
       "name": "Gf-Nohutlu Pirinç Pilavı"
@@ -2078,5 +2009,5 @@
   }
  },
  "university": "asbu",
- "updated": "2026-12-17T22:45:55+03:00"
+ "updated": "2026-12-18T12:39:16+03:00"
 }
