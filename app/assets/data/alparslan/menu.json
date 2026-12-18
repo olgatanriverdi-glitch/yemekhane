@@ -972,60 +972,24 @@
     "note": "Ana yemek seçmelidir."
    }
   },
-  "2026-12-14": {
+  "2026-12-21": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/d151de6ce3.jpg",
-      "kcal": 340,
-      "key": "d151de6ce3",
-      "name": "Çoban Kavurma"
-     },
-     {
+      "img": "dishes/1e0a78e916.jpg",
       "kcal": 320,
-      "key": "a365b79e23",
-      "name": "Tavuk Kapama"
+      "key": "1e0a78e916",
+      "name": "Orman Kebabı"
      },
      {
-      "kcal": 240,
-      "key": "2b3151d832",
-      "name": "Karnabahar Kızartma (Vejetaryen)"
+      "kcal": 330,
+      "key": "fd44657e50",
+      "name": "Tavuk Pane"
      },
      {
       "kcal": 300,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 130,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 50,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ],
-    "note": "Ana yemek seçmelidir."
-   }
-  },
-  "2026-12-15": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/890b8e3990.jpg",
-      "kcal": 330,
-      "key": "890b8e3990",
-      "name": "Etli Nohut"
-     },
-     {
-      "img": "dishes/4280b45688.jpg",
-      "kcal": 320,
-      "key": "4280b45688",
-      "name": "Tavuk Pirzola"
+      "key": "a954942229",
+      "name": "Yoğurtlu Karışık Kızartma (Vejetaryen)"
      },
      {
       "img": "dishes/25b07cf14e.jpg",
@@ -1034,10 +998,80 @@
       "name": "Bulgur Pilavı"
      },
      {
-      "img": "dishes/5d3038c41b.jpg",
+      "img": "dishes/4fb733faf2.jpg",
+      "kcal": 120,
+      "key": "4fb733faf2",
+      "name": "Ezogelin Çorbası"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "kcal": 90,
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ],
+    "note": "Ana yemek seçmelidir."
+   }
+  },
+  "2026-12-22": {
+   "lunch": {
+    "items": [
+     {
+      "kcal": 330,
+      "key": "32161784d7",
+      "name": "Karışık Musakka"
+     },
+     {
+      "img": "dishes/73140ef6b5.jpg",
+      "kcal": 320,
+      "key": "73140ef6b5",
+      "name": "Tavuk Sarma"
+     },
+     {
+      "img": "dishes/18ccb4d264.jpg",
+      "kcal": 240,
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
+     },
+     {
+      "img": "dishes/bd5a2fd1c7.jpg",
       "kcal": 180,
-      "key": "5d3038c41b",
-      "name": "Yayla Çorbası"
+      "key": "bd5a2fd1c7",
+      "name": "Analı Kızlı Çorbası"
+     },
+     {
+      "img": "dishes/ab0edb6146.jpg",
+      "kcal": 380,
+      "key": "ab0edb6146",
+      "name": "Brownie"
+     }
+    ],
+    "note": "Ana yemek seçmelidir."
+   }
+  },
+  "2026-12-23": {
+   "lunch": {
+    "items": [
+     {
+      "kcal": 330,
+      "key": "652bef5ca9",
+      "name": "Etli Kuru Fasulye (Tavuk Kavurma"
+     },
+     {
+      "kcal": 240,
+      "key": "22c2312c3b",
+      "name": "Yoğurtlu Karnabahar (Vejetaryen)"
+     },
+     {
+      "kcal": 300,
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/78d4dad707.jpg",
+      "kcal": 130,
+      "key": "78d4dad707",
+      "name": "Tarhana Çorbası"
      },
      {
       "img": "dishes/ec0228f614.jpg",
@@ -1048,54 +1082,13 @@
     "note": "Ana yemek seçmelidir."
    }
   },
-  "2026-12-16": {
+  "2026-12-24": {
    "lunch": {
     "items": [
      {
-      "kcal": 320,
-      "key": "8ceb59372b",
-      "name": "Misket Köfte"
-     },
-     {
-      "img": "dishes/9bd36390ba.jpg",
-      "kcal": 300,
-      "key": "9bd36390ba",
-      "name": "Tavuk Fajita"
-     },
-     {
-      "kcal": 200,
-      "key": "3f8024b083",
-      "name": "Yumurtalı Ispanak (Vejetaryen)"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 240,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "kcal": 180,
-      "key": "022ac1cff2",
-      "name": "Lebeniye Çorbası"
-     },
-     {
-      "img": "dishes/3a38c0aebb.jpg",
-      "kcal": 200,
-      "key": "3a38c0aebb",
-      "name": "Sütlaç"
-     }
-    ],
-    "note": "Ana yemek seçmelidir."
-   }
-  },
-  "2026-12-17": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/fb301b2d0e.jpg",
-      "kcal": 350,
-      "key": "fb301b2d0e",
-      "name": "Yoğurtlu Kayseri Mantısı"
+      "kcal": 340,
+      "key": "153994bca2",
+      "name": "Et Sote"
      },
      {
       "kcal": 350,
@@ -1109,34 +1102,33 @@
       "name": "Bulgur Pilavı"
      },
      {
-      "img": "dishes/78d4dad707.jpg",
-      "kcal": 130,
-      "key": "78d4dad707",
-      "name": "Tarhana Çorbası"
+      "kcal": 160,
+      "key": "684652805c",
+      "name": "Ispanak Çorbası"
      },
      {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 90,
-      "key": "ed17271d58",
-      "name": "Meyve"
+      "img": "dishes/2f58be7b7a.jpg",
+      "kcal": 50,
+      "key": "2f58be7b7a",
+      "name": "Cacık"
      }
     ],
     "note": "Ana yemek seçmelidir."
    }
   },
-  "2026-12-18": {
+  "2026-12-25": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/078c778ebe.jpg",
+      "img": "dishes/df8e1e6b52.jpg",
       "kcal": 400,
-      "key": "078c778ebe",
-      "name": "Et Döner"
+      "key": "df8e1e6b52",
+      "name": "Karnıyarık"
      },
      {
-      "kcal": 350,
-      "key": "ddd265d4e1",
-      "name": "Köri Soslu Tavuk Sote"
+      "kcal": 400,
+      "key": "ffaf92e0cd",
+      "name": "Tavada Balık"
      },
      {
       "kcal": 300,
@@ -1150,10 +1142,10 @@
       "name": "Süzme Mercimek Çorbası"
      },
      {
-      "img": "dishes/1087b76fa2.jpg",
-      "kcal": 400,
-      "key": "1087b76fa2",
-      "name": "Revani"
+      "img": "dishes/44abc36c0c.jpg",
+      "kcal": 240,
+      "key": "44abc36c0c",
+      "name": "İrmik Helvası"
      }
     ],
     "note": "Ana yemek seçmelidir."
@@ -1161,5 +1153,5 @@
   }
  },
  "university": "alparslan",
- "updated": "2026-12-18T08:35:16+03:00"
+ "updated": "2026-12-18T18:37:47+03:00"
 }

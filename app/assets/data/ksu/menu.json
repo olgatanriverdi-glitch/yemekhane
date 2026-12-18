@@ -447,16 +447,15 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/20d4375808.jpg",
+      "img": "dishes/bd571c7d2a.jpg",
       "kcal": 372,
-      "key": "20d4375808",
-      "name": "Sahan Köfte"
+      "key": "bd571c7d2a",
+      "name": "Fırın Tavuk"
      },
      {
-      "img": "dishes/7996503754.jpg",
       "kcal": 310,
-      "key": "7996503754",
-      "name": "Peynirli Makarna"
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
      },
      {
       "img": "dishes/4fb733faf2.jpg",
@@ -465,13 +464,13 @@
       "name": "Ezogelin Çorbası"
      },
      {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 50,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
+      "img": "dishes/2f58be7b7a.jpg",
+      "kcal": 106,
+      "key": "2f58be7b7a",
+      "name": "Cacık"
      }
     ],
-    "kcal": 877
+    "kcal": 933
    }
   },
   "2026-12-23": {
@@ -506,15 +505,16 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/73140ef6b5.jpg",
+      "img": "dishes/20d4375808.jpg",
       "kcal": 495,
-      "key": "73140ef6b5",
-      "name": "Tavuk Sarma"
+      "key": "20d4375808",
+      "name": "Sahan Köfte"
      },
      {
+      "img": "dishes/7996503754.jpg",
       "kcal": 305,
-      "key": "64ee306d80",
-      "name": "Mantarlı Pirinç Pilavı"
+      "key": "7996503754",
+      "name": "Peynirli Makarna"
      },
      {
       "img": "dishes/0955218757.jpg",
@@ -523,13 +523,13 @@
       "name": "Mercimek Çorbası"
      },
      {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 106,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
+      "img": "dishes/c96fd73d5f.jpg",
+      "kcal": 50,
+      "key": "c96fd73d5f",
+      "name": "Salata"
      }
     ],
-    "kcal": 1037
+    "kcal": 981
    }
   },
   "2026-12-25": {
@@ -681,5 +681,5 @@
   }
  },
  "university": "ksu",
- "updated": "2026-12-17T22:45:55+03:00"
+ "updated": "2026-12-18T12:39:16+03:00"
 }

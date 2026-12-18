@@ -212,6 +212,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/ac69cf9e96.jpg",
       "key": "ac69cf9e96",
       "name": "Şehriyeli Tavuk Çorbası"
      },
@@ -690,5 +691,5 @@
   }
  },
  "university": "bartin",
- "updated": "2026-12-17T22:45:55+03:00"
+ "updated": "2026-12-18T12:39:16+03:00"
 }

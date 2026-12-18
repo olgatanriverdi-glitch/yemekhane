@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-11-02": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/0955218757.jpg",
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "img": "dishes/5438925b4c.jpg",
-      "key": "5438925b4c",
-      "name": "Etli Barbunya"
-     },
-     {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/ec0228f614.jpg",
-      "key": "ec0228f614",
-      "name": "Turşu"
-     }
-    ],
-    "kcal": 900
-   }
-  },
   "2026-11-03": {
    "lunch": {
     "items": [
@@ -1070,5 +1044,5 @@
   }
  },
  "university": "nevsehir",
- "updated": "2026-12-17T22:45:55+03:00"
+ "updated": "2026-12-18T12:39:16+03:00"
 }

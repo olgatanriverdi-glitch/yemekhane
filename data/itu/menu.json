@@ -1,61 +1,5 @@
 {
  "days": {
-  "2026-12-16": {
-   "dinner": {
-    "items": [
-     {
-      "key": "fce91b9059",
-      "name": "Alaca Çorbası"
-     },
-     {
-      "img": "dishes/fe966f7485.jpg",
-      "key": "fe966f7485",
-      "name": "Kıymalı Ispanak"
-     },
-     {
-      "key": "ce634d7fc2",
-      "name": "Domatesli Biberli Erişte"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     },
-     {
-      "img": "dishes/c2cb7fa47d.jpg",
-      "key": "c2cb7fa47d",
-      "name": "Şöbiyet"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "key": "574f0487e7",
-      "name": "Tel Şehriyeli Havuç Çorbası"
-     },
-     {
-      "img": "dishes/f14f3ecb53.jpg",
-      "key": "f14f3ecb53",
-      "name": "Tavuklu Çökertme Kebabı"
-     },
-     {
-      "img": "dishes/0b9e39c61a.jpg",
-      "key": "0b9e39c61a",
-      "name": "Salçalı Makarna"
-     },
-     {
-      "img": "dishes/2be1b1ba72.jpg",
-      "key": "2be1b1ba72",
-      "name": "Kola"
-     },
-     {
-      "key": "d14bc2ed6a",
-      "name": "Akdeniz Salatası"
-     }
-    ]
-   }
-  },
   "2026-12-17": {
    "dinner": {
     "items": [
@@ -385,6 +329,10 @@
       "img": "dishes/4fb733faf2.jpg",
       "key": "4fb733faf2",
       "name": "Ezogelin Çorbası"
+     },
+     {
+      "key": "643f5376cc",
+      "name": "Fırında Somon"
      },
      {
       "img": "dishes/1e892f0974.jpg",
@@ -1108,5 +1056,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-12-17T22:45:55+03:00"
+ "updated": "2026-12-18T12:39:16+03:00"
 }

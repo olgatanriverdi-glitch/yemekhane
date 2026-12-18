@@ -1701,6 +1701,7 @@
       "name": "Vf-Zeytinyağlı Taze Fasulye"
      },
      {
+      "img": "dishes/3453b7c2ab.jpg",
       "kcal": 260,
       "key": "3453b7c2ab",
       "name": "Vf-Nohutlu Pirinç Pilavı"
@@ -1727,6 +1728,7 @@
       "name": "Gf-Et Sote"
      },
      {
+      "img": "dishes/802cfb98cc.jpg",
       "kcal": 260,
       "key": "802cfb98cc",
       "name": "Gf-Nohutlu Pirinç Pilavı"
@@ -2127,5 +2129,5 @@
   }
  },
  "university": "asbu",
- "updated": "2026-12-18T08:35:16+03:00"
+ "updated": "2026-12-18T18:37:47+03:00"
 }

@@ -1,30 +1,5 @@
 {
  "days": {
-  "2026-12-17": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 189,
-      "key": "3124d9f12d",
-      "name": "Kaş. Domates Ç"
-     },
-     {
-      "key": "f96f467585",
-      "name": "Etli Kış Türlüsü/Tavuk Fajita"
-     },
-     {
-      "kcal": 251,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "kcal": 158,
-      "key": "79ded7ea04",
-      "name": "Havuç Tarator"
-     }
-    ]
-   }
-  },
   "2026-12-18": {
    "lunch": {
     "items": [
@@ -322,5 +297,5 @@
   }
  },
  "university": "kastamonu",
- "updated": "2026-12-17T22:45:55+03:00"
+ "updated": "2026-12-18T12:39:16+03:00"
 }

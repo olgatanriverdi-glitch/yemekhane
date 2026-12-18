@@ -1902,7 +1902,6 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/a211a2ebce.jpg",
       "key": "a211a2ebce",
       "name": "Kıymalı Karnabahar Yemeği"
      },
@@ -2144,7 +2143,6 @@
    "vegetarian": {
     "items": [
      {
-      "img": "dishes/d025936720.jpg",
       "key": "d025936720",
       "name": "Patates Oturtma (Etsiz)"
      },
@@ -2269,5 +2267,5 @@
   }
  },
  "university": "deu",
- "updated": "2026-12-18T08:35:16+03:00"
+ "updated": "2026-12-18T18:37:47+03:00"
 }

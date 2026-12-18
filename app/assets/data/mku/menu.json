@@ -357,33 +357,32 @@
     "kcal": 1240
    }
   },
-  "2026-12-18": {
+  "2026-12-17": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/0955218757.jpg",
-      "kcal": 180,
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
+      "kcal": 80,
+      "key": "3457069bed",
+      "name": "Erişte Çorbası"
+     },
+     {
+      "kcal": 250,
+      "key": "d5a8326029",
+      "name": "Püreli Kaşarlı Köfte"
      },
      {
       "kcal": 300,
-      "key": "63eb4c61a8",
-      "name": "Çıtır Tavuk"
+      "key": "c9bf7aa111",
+      "name": "Meyhane Pilavı"
      },
      {
-      "kcal": 280,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/f9026a5320.jpg",
-      "kcal": 250,
-      "key": "f9026a5320",
-      "name": "Fırın Sütlaç"
+      "img": "dishes/ed17271d58.jpg",
+      "kcal": 80,
+      "key": "ed17271d58",
+      "name": "Meyve"
      }
     ],
-    "kcal": 1010
+    "kcal": 710
    }
   },
   "2026-12-21": {
@@ -655,5 +654,5 @@
   }
  },
  "university": "mku",
- "updated": "2026-12-17T22:45:55+03:00"
+ "updated": "2026-12-18T12:39:16+03:00"
 }

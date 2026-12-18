@@ -358,35 +358,35 @@
     "kcal": 708
    }
   },
-  "2026-12-18": {
+  "2026-12-17": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/41393d3b18.jpg",
-      "kcal": 160,
-      "key": "41393d3b18",
-      "name": "Kremalı Mantar Çorba"
+      "img": "dishes/bf8474c8b9.jpg",
+      "kcal": 185,
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
      },
      {
-      "img": "dishes/2c4b997c75.jpg",
+      "img": "dishes/19732f01d3.jpg",
       "kcal": 250,
-      "key": "2c4b997c75",
-      "name": "Taze Fasulye"
+      "key": "19732f01d3",
+      "name": "Tavuk Şiş"
      },
      {
-      "img": "dishes/af6741872c.jpg",
-      "kcal": 200,
-      "key": "af6741872c",
-      "name": "Fırın Makarna"
+      "img": "dishes/25b07cf14e.jpg",
+      "kcal": 253,
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
      },
      {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 80,
-      "key": "ed17271d58",
-      "name": "Meyve"
+      "img": "dishes/aa2426d85c.jpg",
+      "kcal": 368,
+      "key": "aa2426d85c",
+      "name": "Mozaik Pasta"
      }
     ],
-    "kcal": 690
+    "kcal": 1056
    }
   },
   "2026-12-21": {
@@ -658,5 +658,5 @@
   }
  },
  "university": "karatekin",
- "updated": "2026-12-17T22:45:55+03:00"
+ "updated": "2026-12-18T12:39:16+03:00"
 }

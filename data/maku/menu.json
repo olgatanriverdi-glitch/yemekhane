@@ -1,30 +1,5 @@
 {
  "days": {
-  "2026-11-02": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/7599097195.jpg",
-      "key": "7599097195",
-      "name": "Domates Çorba"
-     },
-     {
-      "img": "dishes/1e0a78e916.jpg",
-      "key": "1e0a78e916",
-      "name": "Orman Kebabı"
-     },
-     {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "key": "1523bef36e",
-      "name": "Makü Çiftlik Yoğurdu"
-     }
-    ],
-    "kcal": 911
-   }
-  },
   "2026-11-03": {
    "lunch": {
     "items": [
@@ -1121,5 +1096,5 @@
   }
  },
  "university": "maku",
- "updated": "2026-12-17T22:45:55+03:00"
+ "updated": "2026-12-18T12:39:16+03:00"
 }

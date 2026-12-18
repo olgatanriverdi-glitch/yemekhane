@@ -881,10 +881,8 @@
       "name": "Yoğurt Çorbası"
      },
      {
-      "img": "dishes/694df91308.jpg",
-      "kcal": 356,
-      "key": "694df91308",
-      "name": "İzmir Köfte"
+      "key": "304ab9fd09",
+      "name": "Kasap Köfte"
      },
      {
       "img": "dishes/921ad76222.jpg",
@@ -893,13 +891,13 @@
       "name": "Peynirli Tepsi Böreği"
      },
      {
-      "img": "dishes/c47036e360.jpg",
-      "kcal": 112,
-      "key": "c47036e360",
-      "name": "Elma"
+      "img": "dishes/9814c6dc58.jpg",
+      "kcal": 72,
+      "key": "9814c6dc58",
+      "name": "Mandalina"
      }
     ],
-    "kcal": 941
+    "kcal": 845
    },
    "vegetarian": {
     "items": [
@@ -922,13 +920,13 @@
       "name": "Peynirli Tepsi Böreği"
      },
      {
-      "img": "dishes/c47036e360.jpg",
-      "kcal": 112,
-      "key": "c47036e360",
-      "name": "Elma"
+      "img": "dishes/9814c6dc58.jpg",
+      "kcal": 72,
+      "key": "9814c6dc58",
+      "name": "Mandalina"
      }
     ],
-    "kcal": 885
+    "kcal": 845
    }
   },
   "2026-12-21": {
@@ -1170,13 +1168,13 @@
       "name": "Patates Kızartması"
      },
      {
-      "img": "dishes/9814c6dc58.jpg",
-      "kcal": 72,
-      "key": "9814c6dc58",
-      "name": "Mandalina"
+      "img": "dishes/c47036e360.jpg",
+      "kcal": 112,
+      "key": "c47036e360",
+      "name": "Elma"
      }
     ],
-    "kcal": 1041
+    "kcal": 1081
    },
    "vegetarian": {
     "items": [
@@ -1197,13 +1195,13 @@
       "name": "Patates Kızartması"
      },
      {
-      "img": "dishes/9814c6dc58.jpg",
-      "kcal": 72,
-      "key": "9814c6dc58",
-      "name": "Mandalina"
+      "img": "dishes/c47036e360.jpg",
+      "kcal": 112,
+      "key": "c47036e360",
+      "name": "Elma"
      }
     ],
-    "kcal": 995
+    "kcal": 1035
    }
   },
   "2026-12-28": {
@@ -1407,5 +1405,5 @@
   }
  },
  "university": "usak",
- "updated": "2026-12-18T08:35:16+03:00"
+ "updated": "2026-12-18T18:37:47+03:00"
 }
