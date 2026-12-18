@@ -883,12 +883,11 @@
       "name": "Sade Pilav"
      },
      {
-      "img": "dishes/af4828c33f.jpg",
-      "key": "af4828c33f",
-      "name": "Un Helvası"
+      "key": "de4f59b568",
+      "name": "Baklava/Makü Ayran"
      }
     ],
-    "kcal": 1330
+    "kcal": 1450
    }
   },
   "2026-12-22": {
@@ -950,8 +949,8 @@
       "name": "Sebze Çorba"
      },
      {
-      "key": "2811b2ca6f",
-      "name": "Kaşarlı Köfte"
+      "key": "97eb307555",
+      "name": "Tepsi Köfte"
      },
      {
       "img": "dishes/7996503754.jpg",
@@ -963,7 +962,7 @@
       "name": "Fındıklı Keşkül"
      }
     ],
-    "kcal": 1312
+    "kcal": 1200
    }
   },
   "2026-12-25": {
@@ -1096,5 +1095,5 @@
   }
  },
  "university": "maku",
- "updated": "2026-12-18T12:39:16+03:00"
+ "updated": "2026-12-18T22:46:57+03:00"
 }
