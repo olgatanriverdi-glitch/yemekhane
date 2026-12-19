@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-11-03": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/da64dc8fd8.jpg",
-      "key": "da64dc8fd8",
-      "name": "Mantar Çorbası"
-     },
-     {
-      "key": "153994bca2",
-      "name": "Et Sote"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/92485508df.jpg",
-      "key": "92485508df",
-      "name": "Tatlı"
-     }
-    ],
-    "kcal": 1092
-   }
-  },
   "2026-11-04": {
    "lunch": {
     "items": [
@@ -1044,5 +1018,5 @@
   }
  },
  "university": "nevsehir",
- "updated": "2026-12-18T22:46:57+03:00"
+ "updated": "2026-12-19T12:16:10+03:00"
 }

@@ -385,6 +385,35 @@
     "kcal": 710
    }
   },
+  "2026-12-18": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/0955218757.jpg",
+      "kcal": 180,
+      "key": "0955218757",
+      "name": "Mercimek Çorbası"
+     },
+     {
+      "kcal": 300,
+      "key": "63eb4c61a8",
+      "name": "Çıtır Tavuk"
+     },
+     {
+      "kcal": 280,
+      "key": "fa4decda6a",
+      "name": "Şehriyeli Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/f9026a5320.jpg",
+      "kcal": 250,
+      "key": "f9026a5320",
+      "name": "Fırın Sütlaç"
+     }
+    ],
+    "kcal": 1010
+   }
+  },
   "2026-12-21": {
    "lunch": {
     "items": [
@@ -654,5 +683,5 @@
   }
  },
  "university": "mku",
- "updated": "2026-12-18T22:46:57+03:00"
+ "updated": "2026-12-19T12:16:10+03:00"
 }

@@ -1,57 +1,5 @@
 {
  "days": {
-  "2026-11-03": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/e47540f7f5.jpg",
-      "key": "e47540f7f5",
-      "name": "Domates Çorbası"
-     },
-     {
-      "img": "dishes/f14f3ecb53.jpg",
-      "key": "f14f3ecb53",
-      "name": "Tavuklu Çökertme Kebabı"
-     },
-     {
-      "img": "dishes/c96fd73d5f.jpg",
-      "key": "c96fd73d5f",
-      "name": "Salata"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1150
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/e47540f7f5.jpg",
-      "key": "e47540f7f5",
-      "name": "Domates Çorbası"
-     },
-     {
-      "img": "dishes/2cb78fe7b6.jpg",
-      "key": "2cb78fe7b6",
-      "name": "Patates Yemeği"
-     },
-     {
-      "img": "dishes/c96fd73d5f.jpg",
-      "key": "c96fd73d5f",
-      "name": "Salata"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 750
-   }
-  },
   "2026-11-04": {
    "lunch": {
     "items": [
@@ -1251,5 +1199,5 @@
   }
  },
  "university": "deu",
- "updated": "2026-12-18T22:46:57+03:00"
+ "updated": "2026-12-19T12:16:10+03:00"
 }

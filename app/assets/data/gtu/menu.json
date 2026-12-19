@@ -1,59 +1,5 @@
 {
  "days": {
-  "2026-11-03": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/495fb304f2.jpg",
-      "kcal": 186,
-      "key": "495fb304f2",
-      "name": "Şehriye Çorbası"
-     },
-     {
-      "img": "dishes/d109793d5d.jpg",
-      "kcal": 439,
-      "key": "d109793d5d",
-      "name": "Izgara Köfte"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 349,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "kcal": 348,
-      "key": "cf328ebe10",
-      "name": "Erişte Kavurma"
-     },
-     {
-      "img": "dishes/3a38c0aebb.jpg",
-      "kcal": 302,
-      "key": "3a38c0aebb",
-      "name": "Sütlaç"
-     },
-     {
-      "img": "dishes/c3352ed568.jpg",
-      "kcal": 153,
-      "key": "c3352ed568",
-      "name": "Kısır"
-     },
-     {
-      "img": "dishes/9e0999f0d7.jpg",
-      "kcal": 49,
-      "key": "9e0999f0d7",
-      "name": "Kıvırcık"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 93,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     }
-    ],
-    "note": "Yan yemekler seçeneklidir; kalorileri toplanmaz."
-   }
-  },
   "2026-11-04": {
    "lunch": {
     "items": [
@@ -476,5 +422,5 @@
   }
  },
  "university": "gtu",
- "updated": "2026-12-18T22:46:57+03:00"
+ "updated": "2026-12-19T12:16:10+03:00"
 }

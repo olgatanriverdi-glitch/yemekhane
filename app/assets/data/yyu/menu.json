@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-03": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 135,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "kcal": 260,
-      "key": "83e159afae",
-      "name": "Fırında Sebzeli Tavuk"
-     },
-     {
-      "img": "dishes/acfd9f660c.jpg",
-      "kcal": 254,
-      "key": "acfd9f660c",
-      "name": "Köri Soslu Makarna"
-     },
-     {
-      "img": "dishes/44abc36c0c.jpg",
-      "kcal": 400,
-      "key": "44abc36c0c",
-      "name": "İrmik Helvası"
-     }
-    ],
-    "kcal": 1049
-   }
-  },
   "2026-11-04": {
    "lunch": {
     "items": [
@@ -1134,5 +1104,5 @@
   }
  },
  "university": "yyu",
- "updated": "2026-12-18T22:46:57+03:00"
+ "updated": "2026-12-19T12:16:10+03:00"
 }

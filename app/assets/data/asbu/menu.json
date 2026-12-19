@@ -1,73 +1,5 @@
 {
  "days": {
-  "2026-11-03": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4782e4b30f.jpg",
-      "kcal": 110,
-      "key": "4782e4b30f",
-      "name": "Şehriye Çorba"
-     },
-     {
-      "kcal": 390,
-      "key": "2bfc4d851e",
-      "name": "Et Tantuni + Lavaş"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 55,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 152,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
-      "kcal": 450,
-      "key": "00b727115e",
-      "name": "Triliçe"
-     }
-    ],
-    "kcal": 1157
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/4782e4b30f.jpg",
-      "kcal": 110,
-      "key": "4782e4b30f",
-      "name": "Şehriye Çorba"
-     },
-     {
-      "kcal": 73,
-      "key": "f658eba786",
-      "name": "Taze Fasüle"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 55,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 152,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
-      "kcal": 450,
-      "key": "00b727115e",
-      "name": "Triliçe"
-     }
-    ],
-    "kcal": 840
-   }
-  },
   "2026-11-04": {
    "lunch": {
     "items": [
@@ -2009,5 +1941,5 @@
   }
  },
  "university": "asbu",
- "updated": "2026-12-18T22:46:57+03:00"
+ "updated": "2026-12-19T12:16:10+03:00"
 }

@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-11-03": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 164,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "kcal": 370,
-      "key": "c474fc27e4",
-      "name": "Macar Kebabı"
-     },
-     {
-      "kcal": 342,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/c96fd73d5f.jpg",
-      "kcal": 75,
-      "key": "c96fd73d5f",
-      "name": "Salata"
-     }
-    ],
-    "kcal": 951
-   }
-  },
   "2026-11-04": {
    "lunch": {
     "items": [
@@ -1019,5 +990,5 @@
   }
  },
  "university": "balikesir",
- "updated": "2026-12-18T22:46:57+03:00"
+ "updated": "2026-12-19T12:16:10+03:00"
 }

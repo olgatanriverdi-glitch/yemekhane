@@ -113,10 +113,12 @@
       "name": "Zeytinyağlı Taze Fasülye"
      },
      {
+      "img": "dishes/6c75c2f363.jpg",
       "key": "6c75c2f363",
       "name": "Tel Şehriye Pirinç Pilavı/Tel Şehriye Bulgur Pilavı"
      },
      {
+      "img": "dishes/9ac57943ad.jpg",
       "key": "9ac57943ad",
       "name": "Ayran/Çoban Salata/Kalburabastı"
      }
@@ -146,10 +148,12 @@
       "name": "Lahana Sarma (Yoğurt)"
      },
      {
+      "img": "dishes/c59f2622c0.jpg",
       "key": "c59f2622c0",
       "name": "Şeh . Pirinç Pilavı/Soslu Penne Makarna"
      },
      {
+      "img": "dishes/82643623c1.jpg",
       "key": "82643623c1",
       "name": "Yoğurt/Yeşil Salata/Browni K Urabiye"
      }
@@ -706,5 +710,5 @@
   }
  },
  "university": "odu",
- "updated": "2026-12-18T22:46:57+03:00"
+ "updated": "2026-12-19T12:16:10+03:00"
 }

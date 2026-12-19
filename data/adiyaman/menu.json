@@ -1,55 +1,5 @@
 {
  "days": {
-  "2026-11-03": {
-   "dinner": {
-    "items": [
-     {
-      "key": "91b51a08b7",
-      "name": "Parmak Kebabı"
-     },
-     {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/d61d397136.jpg",
-      "key": "d61d397136",
-      "name": "Süzme Mercimek Çorba"
-     },
-     {
-      "img": "dishes/3a38c0aebb.jpg",
-      "key": "3a38c0aebb",
-      "name": "Sütlaç"
-     }
-    ],
-    "kcal": 1863
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/2f7edb1f03.jpg",
-      "key": "2f7edb1f03",
-      "name": "Terbiyeli Köfte"
-     },
-     {
-      "img": "dishes/6bfa0ca014.jpg",
-      "key": "6bfa0ca014",
-      "name": "Salçalı Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/de8670087d.jpg",
-      "key": "de8670087d",
-      "name": "Baklava"
-     }
-    ],
-    "kcal": 1551
-   }
-  },
   "2026-11-04": {
    "dinner": {
     "items": [
@@ -2156,5 +2106,5 @@
   }
  },
  "university": "adiyaman",
- "updated": "2026-12-18T22:46:57+03:00"
+ "updated": "2026-12-19T12:16:10+03:00"
 }

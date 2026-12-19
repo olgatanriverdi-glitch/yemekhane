@@ -1,42 +1,5 @@
 {
  "days": {
-  "2026-11-03": {
-   "lunch": {
-    "items": [
-     {
-      "key": "f9e3094533",
-      "name": "Toyga Çorba"
-     },
-     {
-      "kcal": 408,
-      "key": "cf595aeefc",
-      "name": "Etli Filiz Kebabı"
-     },
-     {
-      "kcal": 309,
-      "key": "a9b2ba7a12",
-      "name": "Garnitürlü Püreli Rosto Köfte"
-     },
-     {
-      "kcal": 315,
-      "key": "c9bf7aa111",
-      "name": "Meyhane Pilavı"
-     },
-     {
-      "img": "dishes/de8670087d.jpg",
-      "kcal": 451,
-      "key": "de8670087d",
-      "name": "Baklava"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 74,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ]
-   }
-  },
   "2026-11-04": {
    "lunch": {
     "items": [
@@ -1713,5 +1676,5 @@
   }
  },
  "university": "ktu",
- "updated": "2026-12-18T22:46:57+03:00"
+ "updated": "2026-12-19T12:16:10+03:00"
 }

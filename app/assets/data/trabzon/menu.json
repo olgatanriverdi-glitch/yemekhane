@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-03": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 160,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/0e0e520868.jpg",
-      "kcal": 420,
-      "key": "0e0e520868",
-      "name": "Hünkar Beğendi"
-     },
-     {
-      "kcal": 360,
-      "key": "fef6adada3",
-      "name": "Nohutlu Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/ea90a960e8.jpg",
-      "kcal": 370,
-      "key": "ea90a960e8",
-      "name": "Islak Kek"
-     }
-    ],
-    "kcal": 1310
-   }
-  },
   "2026-11-04": {
    "lunch": {
     "items": [
@@ -602,5 +572,5 @@
   }
  },
  "university": "trabzon",
- "updated": "2026-12-18T22:46:57+03:00"
+ "updated": "2026-12-19T12:16:10+03:00"
 }

@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-11-03": {
-   "lunch": {
-    "items": [
-     {
-      "key": "aa07a5ea54",
-      "name": "Köy Çorba"
-     },
-     {
-      "key": "940a08a203",
-      "name": "Köri Soslu Tavuk"
-     },
-     {
-      "img": "dishes/246525a1c0.jpg",
-      "key": "246525a1c0",
-      "name": "Şehriyeli Bulgur Pilavı"
-     },
-     {
-      "key": "d130afe806",
-      "name": "Mevsim Meyvesi"
-     }
-    ],
-    "kcal": 1007
-   }
-  },
   "2026-11-04": {
    "lunch": {
     "items": [
@@ -1095,5 +1071,5 @@
   }
  },
  "university": "maku",
- "updated": "2026-12-18T22:46:57+03:00"
+ "updated": "2026-12-19T12:16:10+03:00"
 }

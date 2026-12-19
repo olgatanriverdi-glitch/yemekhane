@@ -1,64 +1,5 @@
 {
  "days": {
-  "2026-11-03": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/5abbdce7b9.jpg",
-      "kcal": 185,
-      "key": "5abbdce7b9",
-      "name": "Sebze Çorba"
-     },
-     {
-      "kcal": 406,
-      "key": "b3af37bd4a",
-      "name": "Hindi Ç.Kavurma (Barbunya Yemeği)"
-     },
-     {
-      "img": "dishes/abad8aab8e.jpg",
-      "kcal": 326,
-      "key": "abad8aab8e",
-      "name": "Napoliten Soslu Makarna"
-     },
-     {
-      "img": "dishes/36715dbae7.jpg",
-      "kcal": 124,
-      "key": "36715dbae7",
-      "name": "Kase Yoğurt"
-     }
-    ],
-    "kcal": 1041
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/5abbdce7b9.jpg",
-      "kcal": 185,
-      "key": "5abbdce7b9",
-      "name": "Sebze Çorba"
-     },
-     {
-      "img": "dishes/d7d14f92b5.jpg",
-      "kcal": 403,
-      "key": "d7d14f92b5",
-      "name": "Kıymalı Yoğurtlu Mantı Makarna (Peynirli Makarna)"
-     },
-     {
-      "img": "dishes/38d8401ff1.jpg",
-      "kcal": 332,
-      "key": "38d8401ff1",
-      "name": "Zeytinyağlı Barbunya Pilaki"
-     },
-     {
-      "img": "dishes/faa2e9e4f2.jpg",
-      "kcal": 243,
-      "key": "faa2e9e4f2",
-      "name": "Supangle"
-     }
-    ],
-    "kcal": 1163
-   }
-  },
   "2026-11-04": {
    "dinner": {
     "items": [
@@ -1587,5 +1528,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-18T22:46:57+03:00"
+ "updated": "2026-12-19T12:16:10+03:00"
 }
