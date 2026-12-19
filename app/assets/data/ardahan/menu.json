@@ -55,6 +55,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/fdde04704e.jpg",
       "key": "fdde04704e",
       "name": "Domates Çorbası/Çıtır Ekmek"
      },
@@ -338,6 +339,7 @@
       "name": "Pirinç Pilavı"
      },
      {
+      "img": "dishes/9700ac3b59.jpg",
       "key": "9700ac3b59",
       "name": "Limonlu Muhallebili Kup"
      }
@@ -573,5 +575,5 @@
   }
  },
  "university": "ardahan",
- "updated": "2026-12-19T12:16:10+03:00"
+ "updated": "2026-12-19T18:02:09+03:00"
 }

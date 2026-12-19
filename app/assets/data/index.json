@@ -162,16 +162,7 @@
     "lunch"
    ],
    "name": "Orta Doğu Teknik Üniversitesi",
-   "prices": [
-    {
-     "label": "Öğrenci (Öğle Yemeği)",
-     "tl": 50
-    },
-    {
-     "label": "Öğrenci (Akşam Yemeği)",
-     "tl": 50
-    }
-   ],
+   "prices": [],
    "short": "ODTÜ",
    "source": "https://kafeterya.metu.edu.tr/"
   },
@@ -1742,7 +1733,7 @@
   },
   {
    "city": "Tekirdağ",
-   "firstDay": "2026-11-03",
+   "firstDay": "2026-11-04",
    "hours": {
     "lunch": {
      "approx": false,
@@ -2160,6 +2151,6 @@
    "source": "https://www.istiklal.edu.tr/sksdb/beslenme-ve-kafeterya"
   }
  ],
- "updated": "2026-12-19T12:16:10+03:00",
+ "updated": "2026-12-19T18:02:09+03:00",
  "version": 1
 }
