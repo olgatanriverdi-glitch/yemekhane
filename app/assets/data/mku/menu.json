@@ -187,6 +187,7 @@
       "name": "Ezogelin Çorbası"
      },
      {
+      "img": "dishes/5083539bd3.jpg",
       "kcal": 345,
       "key": "5083539bd3",
       "name": "Belen Tava"
@@ -366,6 +367,7 @@
       "name": "Erişte Çorbası"
      },
      {
+      "img": "dishes/d5a8326029.jpg",
       "kcal": 250,
       "key": "d5a8326029",
       "name": "Püreli Kaşarlı Köfte"
@@ -519,6 +521,7 @@
       "name": "Zeytinyağlı Barbunya"
      },
      {
+      "img": "dishes/6be1e604fc.jpg",
       "kcal": 250,
       "key": "6be1e604fc",
       "name": "Ispanaklı Peynirli Börek"
@@ -662,6 +665,7 @@
       "name": "Ezogelin Çorbası"
      },
      {
+      "img": "dishes/ab5c21a359.jpg",
       "kcal": 280,
       "key": "ab5c21a359",
       "name": "Beyti Kebabı"
@@ -683,5 +687,5 @@
   }
  },
  "university": "mku",
- "updated": "2026-12-19T18:02:09+03:00"
+ "updated": "2026-12-19T22:08:05+03:00"
 }
