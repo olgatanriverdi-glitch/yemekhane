@@ -1,36 +1,5 @@
 {
  "days": {
-  "2026-12-18": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 120,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/e9977e6607.jpg",
-      "kcal": 322,
-      "key": "e9977e6607",
-      "name": "Ekşili Köfte"
-     },
-     {
-      "img": "dishes/abad8aab8e.jpg",
-      "kcal": 365,
-      "key": "abad8aab8e",
-      "name": "Napoliten Soslu Makarna"
-     },
-     {
-      "img": "dishes/a30e52f98f.jpg",
-      "kcal": 251,
-      "key": "a30e52f98f",
-      "name": "Kemalpaşa"
-     }
-    ],
-    "kcal": 1058
-   }
-  },
   "2026-12-21": {
    "lunch": {
     "items": [
@@ -297,5 +266,5 @@
   }
  },
  "university": "kastamonu",
- "updated": "2026-12-18T12:39:16+03:00"
+ "updated": "2026-12-19T22:08:05+03:00"
 }

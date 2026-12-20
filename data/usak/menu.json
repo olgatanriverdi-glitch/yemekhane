@@ -1,62 +1,5 @@
 {
  "days": {
-  "2026-11-04": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/92bfa67ddb.jpg",
-      "kcal": 178,
-      "key": "92bfa67ddb",
-      "name": "Ayranaşı Çorbası"
-     },
-     {
-      "img": "dishes/078c778ebe.jpg",
-      "kcal": 539,
-      "key": "078c778ebe",
-      "name": "Et Döner"
-     },
-     {
-      "img": "dishes/087dc75384.jpg",
-      "kcal": 259,
-      "key": "087dc75384",
-      "name": "Domatesli Bulgur Pilavı"
-     },
-     {
-      "kcal": 300,
-      "key": "99c39afdbd",
-      "name": "Meyveli Keşkül"
-     }
-    ],
-    "kcal": 1276
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/92bfa67ddb.jpg",
-      "kcal": 178,
-      "key": "92bfa67ddb",
-      "name": "Ayranaşı Çorbası"
-     },
-     {
-      "kcal": 261,
-      "key": "8f58a53982",
-      "name": "Sebze Graten"
-     },
-     {
-      "img": "dishes/087dc75384.jpg",
-      "kcal": 259,
-      "key": "087dc75384",
-      "name": "Domatesli Bulgur Pilavı"
-     },
-     {
-      "kcal": 300,
-      "key": "99c39afdbd",
-      "name": "Meyveli Keşkül"
-     }
-    ],
-    "kcal": 998
-   }
-  },
   "2026-11-05": {
    "lunch": {
     "items": [
@@ -871,64 +814,6 @@
     ]
    }
   },
-  "2026-12-18": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/ba724a9a6d.jpg",
-      "kcal": 140,
-      "key": "ba724a9a6d",
-      "name": "Yoğurt Çorbası"
-     },
-     {
-      "key": "304ab9fd09",
-      "name": "Kasap Köfte"
-     },
-     {
-      "img": "dishes/921ad76222.jpg",
-      "kcal": 333,
-      "key": "921ad76222",
-      "name": "Peynirli Tepsi Böreği"
-     },
-     {
-      "img": "dishes/9814c6dc58.jpg",
-      "kcal": 72,
-      "key": "9814c6dc58",
-      "name": "Mandalina"
-     }
-    ],
-    "kcal": 845
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/ba724a9a6d.jpg",
-      "kcal": 140,
-      "key": "ba724a9a6d",
-      "name": "Yoğurt Çorbası"
-     },
-     {
-      "img": "dishes/a1c6654e48.jpg",
-      "kcal": 300,
-      "key": "a1c6654e48",
-      "name": "Mercimek Köftesi"
-     },
-     {
-      "img": "dishes/921ad76222.jpg",
-      "kcal": 333,
-      "key": "921ad76222",
-      "name": "Peynirli Tepsi Böreği"
-     },
-     {
-      "img": "dishes/9814c6dc58.jpg",
-      "kcal": 72,
-      "key": "9814c6dc58",
-      "name": "Mandalina"
-     }
-    ],
-    "kcal": 845
-   }
-  },
   "2026-12-21": {
    "lunch": {
     "items": [
@@ -1405,5 +1290,5 @@
   }
  },
  "university": "usak",
- "updated": "2026-12-18T18:37:47+03:00"
+ "updated": "2026-12-20T08:45:24+03:00"
 }

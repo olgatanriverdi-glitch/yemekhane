@@ -1,30 +1,5 @@
 {
  "days": {
-  "2026-11-03": {
-   "lunch": {
-    "items": [
-     {
-      "key": "7b5c558cf1",
-      "name": "Şefin Özel Çorbası"
-     },
-     {
-      "img": "dishes/f81a728d3a.jpg",
-      "key": "f81a728d3a",
-      "name": "Kuru Fasulye"
-     },
-     {
-      "img": "dishes/28b694241b.jpg",
-      "key": "28b694241b",
-      "name": "Şehriyeli Pilav"
-     },
-     {
-      "img": "dishes/9814c6dc58.jpg",
-      "key": "9814c6dc58",
-      "name": "Mandalina"
-     }
-    ]
-   }
-  },
   "2026-11-04": {
    "lunch": {
     "items": [
@@ -1470,5 +1445,5 @@
   }
  },
  "university": "nku",
- "updated": "2026-12-18T12:39:16+03:00"
+ "updated": "2026-12-19T22:08:05+03:00"
 }

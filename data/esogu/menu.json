@@ -1014,6 +1014,7 @@
       "name": "Mercimek Çorba"
      },
      {
+      "img": "dishes/c86ec13f8f.jpg",
       "kcal": 391,
       "key": "c86ec13f8f",
       "name": "Patatesli Fırın Tavuk"
@@ -1040,6 +1041,7 @@
       "name": "Mercimek Çorba"
      },
      {
+      "img": "dishes/c86ec13f8f.jpg",
       "kcal": 391,
       "key": "c86ec13f8f",
       "name": "Patatesli Fırın Tavuk"
@@ -1183,5 +1185,5 @@
   }
  },
  "university": "esogu",
- "updated": "2026-12-18T18:37:47+03:00"
+ "updated": "2026-12-20T08:45:24+03:00"
 }

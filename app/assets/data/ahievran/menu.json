@@ -1,65 +1,5 @@
 {
  "days": {
-  "2026-11-03": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 145,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "kcal": 580,
-      "key": "1934f73ff5",
-      "name": "Körili Mantarlı Tavuk"
-     },
-     {
-      "img": "dishes/af6741872c.jpg",
-      "kcal": 170,
-      "key": "af6741872c",
-      "name": "Fırın Makarna"
-     },
-     {
-      "img": "dishes/9814c6dc58.jpg",
-      "kcal": 63,
-      "key": "9814c6dc58",
-      "name": "Mandalina"
-     }
-    ],
-    "kcal": 958
-   }
-  },
-  "2026-11-04": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/495fb304f2.jpg",
-      "kcal": 160,
-      "key": "495fb304f2",
-      "name": "Şehriye Çorbası"
-     },
-     {
-      "img": "dishes/5dfc480937.jpg",
-      "kcal": 300,
-      "key": "5dfc480937",
-      "name": "Patlıcan Musakka"
-     },
-     {
-      "kcal": 170,
-      "key": "fef6adada3",
-      "name": "Nohutlu Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 70,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ],
-    "kcal": 700
-   }
-  },
   "2026-11-05": {
    "lunch": {
     "items": [
@@ -189,6 +129,7 @@
       "name": "Ezogelin Çorbası"
      },
      {
+      "img": "dishes/f568b25599.jpg",
       "kcal": 230,
       "key": "f568b25599",
       "name": "Etli Pirinç Pilavı"
@@ -1149,5 +1090,5 @@
   }
  },
  "university": "ahievran",
- "updated": "2026-12-18T18:37:47+03:00"
+ "updated": "2026-12-20T08:45:24+03:00"
 }

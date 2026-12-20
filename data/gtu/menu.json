@@ -1,112 +1,5 @@
 {
  "days": {
-  "2026-11-03": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/495fb304f2.jpg",
-      "kcal": 186,
-      "key": "495fb304f2",
-      "name": "Şehriye Çorbası"
-     },
-     {
-      "img": "dishes/d109793d5d.jpg",
-      "kcal": 439,
-      "key": "d109793d5d",
-      "name": "Izgara Köfte"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 349,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "kcal": 348,
-      "key": "cf328ebe10",
-      "name": "Erişte Kavurma"
-     },
-     {
-      "img": "dishes/3a38c0aebb.jpg",
-      "kcal": 302,
-      "key": "3a38c0aebb",
-      "name": "Sütlaç"
-     },
-     {
-      "img": "dishes/c3352ed568.jpg",
-      "kcal": 153,
-      "key": "c3352ed568",
-      "name": "Kısır"
-     },
-     {
-      "img": "dishes/9e0999f0d7.jpg",
-      "kcal": 49,
-      "key": "9e0999f0d7",
-      "name": "Kıvırcık"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 93,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     }
-    ],
-    "note": "Yan yemekler seçeneklidir; kalorileri toplanmaz."
-   }
-  },
-  "2026-11-04": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 166,
-      "key": "bbc4c1752f",
-      "name": "Şafak Çorbası"
-     },
-     {
-      "img": "dishes/73140ef6b5.jpg",
-      "kcal": 396,
-      "key": "73140ef6b5",
-      "name": "Tavuk Sarma"
-     },
-     {
-      "kcal": 417,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/08bbc9e902.jpg",
-      "kcal": 453,
-      "key": "08bbc9e902",
-      "name": "Pesto Soslu Makarna"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 60,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     },
-     {
-      "img": "dishes/ea0310f0eb.jpg",
-      "kcal": 163,
-      "key": "ea0310f0eb",
-      "name": "Zeytinyağlı Bamya"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 45,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/ed47fcacda.jpg",
-      "kcal": 67,
-      "key": "ed47fcacda",
-      "name": "Pembe Sultan"
-     }
-    ],
-    "note": "Yan yemekler seçeneklidir; kalorileri toplanmaz."
-   }
-  },
   "2026-11-05": {
    "lunch": {
     "items": [
@@ -1665,5 +1558,5 @@
   }
  },
  "university": "gtu",
- "updated": "2026-12-18T18:37:47+03:00"
+ "updated": "2026-12-20T08:45:24+03:00"
 }

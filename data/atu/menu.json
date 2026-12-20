@@ -507,6 +507,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/a8d9308346.jpg",
       "key": "a8d9308346",
       "name": "Adana Kebap"
      },
@@ -678,5 +679,5 @@
   }
  },
  "university": "atu",
- "updated": "2026-12-18T12:39:16+03:00"
+ "updated": "2026-12-19T22:08:05+03:00"
 }

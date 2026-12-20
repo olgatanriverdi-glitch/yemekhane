@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-11-03": {
-   "lunch": {
-    "items": [
-     {
-      "key": "aa07a5ea54",
-      "name": "Köy Çorba"
-     },
-     {
-      "key": "940a08a203",
-      "name": "Köri Soslu Tavuk"
-     },
-     {
-      "img": "dishes/246525a1c0.jpg",
-      "key": "246525a1c0",
-      "name": "Şehriyeli Bulgur Pilavı"
-     },
-     {
-      "key": "d130afe806",
-      "name": "Mevsim Meyvesi"
-     }
-    ],
-    "kcal": 1007
-   }
-  },
   "2026-11-04": {
    "lunch": {
     "items": [
@@ -883,12 +859,11 @@
       "name": "Sade Pilav"
      },
      {
-      "img": "dishes/af4828c33f.jpg",
-      "key": "af4828c33f",
-      "name": "Un Helvası"
+      "key": "de4f59b568",
+      "name": "Baklava/Makü Ayran"
      }
     ],
-    "kcal": 1330
+    "kcal": 1450
    }
   },
   "2026-12-22": {
@@ -950,8 +925,8 @@
       "name": "Sebze Çorba"
      },
      {
-      "key": "2811b2ca6f",
-      "name": "Kaşarlı Köfte"
+      "key": "97eb307555",
+      "name": "Tepsi Köfte"
      },
      {
       "img": "dishes/7996503754.jpg",
@@ -963,7 +938,7 @@
       "name": "Fındıklı Keşkül"
      }
     ],
-    "kcal": 1312
+    "kcal": 1200
    }
   },
   "2026-12-25": {
@@ -1096,5 +1071,5 @@
   }
  },
  "university": "maku",
- "updated": "2026-12-18T12:39:16+03:00"
+ "updated": "2026-12-19T22:08:05+03:00"
 }

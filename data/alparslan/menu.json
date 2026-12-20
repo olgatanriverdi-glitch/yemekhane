@@ -1,71 +1,5 @@
 {
  "days": {
-  "2026-11-03": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/694df91308.jpg",
-      "kcal": 320,
-      "key": "694df91308",
-      "name": "İzmir Köfte"
-     },
-     {
-      "img": "dishes/4280b45688.jpg",
-      "kcal": 320,
-      "key": "4280b45688",
-      "name": "Tavuk Pirzola"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 240,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/987a9aba42.jpg",
-      "kcal": 180,
-      "key": "987a9aba42",
-      "name": "Ayran Aşı Çorbası"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 90,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "note": "Ana yemek seçmelidir."
-   }
-  },
-  "2026-11-04": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/fbb76e65c4.jpg",
-      "kcal": 330,
-      "key": "fbb76e65c4",
-      "name": "Etli Kuru Fasulye"
-     },
-     {
-      "kcal": 310,
-      "key": "f44c8a2284",
-      "name": "Tavuk Kavurma"
-     },
-     {
-      "kcal": 300,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/9219b44db2.jpg",
-      "kcal": 130,
-      "key": "9219b44db2",
-      "name": "Ezogelin Çorbası (Turşu"
-     }
-    ],
-    "note": "Ana yemek seçmelidir."
-   }
-  },
   "2026-11-05": {
    "lunch": {
     "items": [
@@ -1153,5 +1087,5 @@
   }
  },
  "university": "alparslan",
- "updated": "2026-12-18T18:37:47+03:00"
+ "updated": "2026-12-20T08:45:24+03:00"
 }

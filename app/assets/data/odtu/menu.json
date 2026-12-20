@@ -1,120 +1,5 @@
 {
  "days": {
-  "2026-11-03": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/5abbdce7b9.jpg",
-      "kcal": 185,
-      "key": "5abbdce7b9",
-      "name": "Sebze Çorba"
-     },
-     {
-      "kcal": 406,
-      "key": "b3af37bd4a",
-      "name": "Hindi Ç.Kavurma (Barbunya Yemeği)"
-     },
-     {
-      "img": "dishes/abad8aab8e.jpg",
-      "kcal": 326,
-      "key": "abad8aab8e",
-      "name": "Napoliten Soslu Makarna"
-     },
-     {
-      "img": "dishes/36715dbae7.jpg",
-      "kcal": 124,
-      "key": "36715dbae7",
-      "name": "Kase Yoğurt"
-     }
-    ],
-    "kcal": 1041
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/5abbdce7b9.jpg",
-      "kcal": 185,
-      "key": "5abbdce7b9",
-      "name": "Sebze Çorba"
-     },
-     {
-      "img": "dishes/d7d14f92b5.jpg",
-      "kcal": 403,
-      "key": "d7d14f92b5",
-      "name": "Kıymalı Yoğurtlu Mantı Makarna (Peynirli Makarna)"
-     },
-     {
-      "img": "dishes/38d8401ff1.jpg",
-      "kcal": 332,
-      "key": "38d8401ff1",
-      "name": "Zeytinyağlı Barbunya Pilaki"
-     },
-     {
-      "img": "dishes/faa2e9e4f2.jpg",
-      "kcal": 243,
-      "key": "faa2e9e4f2",
-      "name": "Supangle"
-     }
-    ],
-    "kcal": 1163
-   }
-  },
-  "2026-11-04": {
-   "dinner": {
-    "items": [
-     {
-      "kcal": 267,
-      "key": "ed7ac32aa0",
-      "name": "Hanımağa Çorba"
-     },
-     {
-      "kcal": 225,
-      "key": "fe1c202080",
-      "name": "Akdeniz Güveci"
-     },
-     {
-      "img": "dishes/e08dd138c8.jpg",
-      "kcal": 389,
-      "key": "e08dd138c8",
-      "name": "Etli Bulgur Pilavı (Bulgur Pilavı)"
-     },
-     {
-      "img": "dishes/adb485c7e7.jpg",
-      "kcal": 267,
-      "key": "adb485c7e7",
-      "name": "Yellow Velvet"
-     }
-    ],
-    "kcal": 1148
-   },
-   "lunch": {
-    "items": [
-     {
-      "kcal": 267,
-      "key": "ed7ac32aa0",
-      "name": "Hanımağa Çorba"
-     },
-     {
-      "img": "dishes/485e374d2c.jpg",
-      "kcal": 436,
-      "key": "485e374d2c",
-      "name": "Tas Kebap (Kabak Mücver)"
-     },
-     {
-      "kcal": 466,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 65,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 1234
-   }
-  },
   "2026-11-05": {
    "dinner": {
     "items": [
@@ -1940,7 +1825,6 @@
       "name": "Yeşil Mercimek Yemeği"
      },
      {
-      "img": "dishes/84b51a1d46.jpg",
       "kcal": 467,
       "key": "84b51a1d46",
       "name": "Etli Sebzeli Pirinç Pilavı (Pirinç Pilavı)"
@@ -3328,5 +3212,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-18T18:37:47+03:00"
+ "updated": "2026-12-20T08:45:24+03:00"
 }

@@ -846,8 +846,31 @@
      }
     ]
    }
+  },
+  "2026-12-24": {
+   "lunch": {
+    "items": [
+     {
+      "key": "646360f3fe",
+      "name": "Tavuk Suyu Çorbası"
+     },
+     {
+      "key": "abd201eaff",
+      "name": "Fırın Tavuk/Kuru Köfte/Etli Nohut"
+     },
+     {
+      "key": "d85a910f22",
+      "name": "Garnitürlü Pirinç Pilavı/Salçalı Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/9cc15e97bd.jpg",
+      "key": "9cc15e97bd",
+      "name": "Patates Salatası"
+     }
+    ]
+   }
   }
  },
  "university": "bitlis",
- "updated": "2026-12-18T12:39:16+03:00"
+ "updated": "2026-12-19T22:08:05+03:00"
 }

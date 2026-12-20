@@ -1,63 +1,5 @@
 {
  "days": {
-  "2026-12-17": {
-   "dinner": {
-    "items": [
-     {
-      "key": "ba810116bb",
-      "name": "Andaloz Çorbası"
-     },
-     {
-      "key": "738687de7b",
-      "name": "Hardal Soslu Piliç Sote"
-     },
-     {
-      "img": "dishes/f79b284db7.jpg",
-      "key": "f79b284db7",
-      "name": "Sebzeli Makarna"
-     },
-     {
-      "key": "f1c28a04d1",
-      "name": "Kakaolu Kek"
-     },
-     {
-      "img": "dishes/c47036e360.jpg",
-      "key": "c47036e360",
-      "name": "Elma"
-     },
-     {
-      "key": "1045cf4872",
-      "name": "Garnitür Küp Patates Kızartması"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "key": "a4976547e4",
-      "name": "Erzincan Çorbası"
-     },
-     {
-      "img": "dishes/fbb76e65c4.jpg",
-      "key": "fbb76e65c4",
-      "name": "Etli Kuru Fasulye"
-     },
-     {
-      "key": "f03644afc2",
-      "name": "Melek Pilavı"
-     },
-     {
-      "img": "dishes/e430bca6db.jpg",
-      "key": "e430bca6db",
-      "name": "Haydari"
-     },
-     {
-      "key": "3ef45fb941",
-      "name": "Karışık Turşu"
-     }
-    ]
-   }
-  },
   "2026-12-18": {
    "dinner": {
     "items": [
@@ -1056,5 +998,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-12-18T12:39:16+03:00"
+ "updated": "2026-12-19T22:08:05+03:00"
 }

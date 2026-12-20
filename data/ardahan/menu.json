@@ -55,6 +55,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/fdde04704e.jpg",
       "key": "fdde04704e",
       "name": "Domates Çorbası/Çıtır Ekmek"
      },
@@ -338,6 +339,7 @@
       "name": "Pirinç Pilavı"
      },
      {
+      "img": "dishes/9700ac3b59.jpg",
       "key": "9700ac3b59",
       "name": "Limonlu Muhallebili Kup"
      }
@@ -404,6 +406,7 @@
       "name": "Mantar Çorbası"
      },
      {
+      "img": "dishes/718f5b40e0.jpg",
       "key": "718f5b40e0",
       "name": "Fırın Tavuk Şiş/Patates Küp"
      },
@@ -572,5 +575,5 @@
   }
  },
  "university": "ardahan",
- "updated": "2026-12-18T12:39:16+03:00"
+ "updated": "2026-12-19T22:08:05+03:00"
 }

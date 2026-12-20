@@ -1,65 +1,5 @@
 {
  "days": {
-  "2026-11-03": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 160,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/0e0e520868.jpg",
-      "kcal": 420,
-      "key": "0e0e520868",
-      "name": "Hünkar Beğendi"
-     },
-     {
-      "kcal": 360,
-      "key": "fef6adada3",
-      "name": "Nohutlu Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/ea90a960e8.jpg",
-      "kcal": 370,
-      "key": "ea90a960e8",
-      "name": "Islak Kek"
-     }
-    ],
-    "kcal": 1310
-   }
-  },
-  "2026-11-04": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4782e4b30f.jpg",
-      "kcal": 140,
-      "key": "4782e4b30f",
-      "name": "Şehriye Çorba"
-     },
-     {
-      "kcal": 400,
-      "key": "1e3a81be4a",
-      "name": "Mantarlı Tavuk Sote"
-     },
-     {
-      "img": "dishes/a7bc71bd03.jpg",
-      "kcal": 275,
-      "key": "a7bc71bd03",
-      "name": "Sebzeli Bulgur Pilav"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 90,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 905
-   }
-  },
   "2026-11-05": {
    "lunch": {
     "items": [
@@ -981,7 +921,6 @@
       "name": "Soslu Makarna"
      },
      {
-      "img": "dishes/f8997facdc.jpg",
       "kcal": 100,
       "key": "f8997facdc",
       "name": "Brokoli-Karnabahar Salata"
@@ -1289,5 +1228,5 @@
   }
  },
  "university": "trabzon",
- "updated": "2026-12-18T18:37:47+03:00"
+ "updated": "2026-12-20T08:45:24+03:00"
 }
