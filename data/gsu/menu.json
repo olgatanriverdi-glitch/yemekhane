@@ -671,6 +671,7 @@
       "name": "Mercimek Çorba"
      },
      {
+      "img": "dishes/def4e5c500.jpg",
       "key": "def4e5c500",
       "name": "Etli Sarma"
      },
@@ -704,6 +705,7 @@
       "name": "Mercimek Çorba"
      },
      {
+      "img": "dishes/d65a08b1ef.jpg",
       "key": "d65a08b1ef",
       "name": "Etsiz Dolma"
      },
@@ -733,6 +735,7 @@
       "name": "Kaşarlı Cantık"
      },
      {
+      "img": "dishes/03a2d1414d.jpg",
       "key": "03a2d1414d",
       "name": "Zetyinli Makarna"
      },
@@ -782,6 +785,7 @@
       "name": "Domates Çorba"
      },
      {
+      "img": "dishes/5519042877.jpg",
       "key": "5519042877",
       "name": "Etsiz Enginar"
      },
@@ -1117,5 +1121,5 @@
   }
  },
  "university": "gsu",
- "updated": "2026-12-20T08:45:24+03:00"
+ "updated": "2026-12-20T12:24:51+03:00"
 }

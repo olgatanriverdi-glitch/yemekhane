@@ -1,30 +1,5 @@
 {
  "days": {
-  "2026-11-04": {
-   "lunch": {
-    "items": [
-     {
-      "key": "5f0b267259",
-      "name": "Havuç Çorba"
-     },
-     {
-      "img": "dishes/fbb76e65c4.jpg",
-      "key": "fbb76e65c4",
-      "name": "Etli Kuru Fasulye"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/997b4ad147.jpg",
-      "key": "997b4ad147",
-      "name": "Muz"
-     }
-    ]
-   }
-  },
   "2026-11-05": {
    "lunch": {
     "items": [
@@ -917,5 +892,5 @@
   }
  },
  "university": "hitit",
- "updated": "2026-12-19T22:08:05+03:00"
+ "updated": "2026-12-20T12:24:51+03:00"
 }

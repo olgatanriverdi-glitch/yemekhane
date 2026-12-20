@@ -1,30 +1,5 @@
 {
  "days": {
-  "2026-11-04": {
-   "lunch": {
-    "items": [
-     {
-      "key": "92d35b2787",
-      "name": "Yörük Çorbası"
-     },
-     {
-      "img": "dishes/5dfc480937.jpg",
-      "key": "5dfc480937",
-      "name": "Patlıcan Musakka"
-     },
-     {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ],
-    "kcal": 1018
-   }
-  },
   "2026-11-05": {
    "lunch": {
     "items": [
@@ -1018,5 +993,5 @@
   }
  },
  "university": "nevsehir",
- "updated": "2026-12-19T22:08:05+03:00"
+ "updated": "2026-12-20T12:24:51+03:00"
 }

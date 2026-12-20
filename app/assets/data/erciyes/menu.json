@@ -1,59 +1,5 @@
 {
  "days": {
-  "2026-11-04": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/5abbdce7b9.jpg",
-      "kcal": 166,
-      "key": "5abbdce7b9",
-      "name": "Sebze Çorba"
-     },
-     {
-      "kcal": 293,
-      "key": "1e3a81be4a",
-      "name": "Mantarlı Tavuk Sote"
-     },
-     {
-      "kcal": 426,
-      "key": "4e8edd8dc2",
-      "name": "Milföy Börek"
-     },
-     {
-      "kcal": 190,
-      "key": "79ded7ea04",
-      "name": "Havuç Tarator"
-     }
-    ],
-    "kcal": 1075
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/5abbdce7b9.jpg",
-      "kcal": 166,
-      "key": "5abbdce7b9",
-      "name": "Sebze Çorba"
-     },
-     {
-      "kcal": 293,
-      "key": "1e3a81be4a",
-      "name": "Mantarlı Tavuk Sote"
-     },
-     {
-      "kcal": 426,
-      "key": "4e8edd8dc2",
-      "name": "Milföy Börek"
-     },
-     {
-      "kcal": 190,
-      "key": "79ded7ea04",
-      "name": "Havuç Tarator"
-     }
-    ],
-    "kcal": 1075
-   }
-  },
   "2026-11-05": {
    "dinner": {
     "items": [
@@ -2176,5 +2122,5 @@
   }
  },
  "university": "erciyes",
- "updated": "2026-12-19T22:08:05+03:00"
+ "updated": "2026-12-20T12:24:51+03:00"
 }

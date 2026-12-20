@@ -1,67 +1,5 @@
 {
  "days": {
-  "2026-12-18": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/0955218757.jpg",
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "key": "52a050b2a9",
-      "name": "Yoğurtlu Etli Mantı"
-     },
-     {
-      "img": "dishes/6481a77c76.jpg",
-      "key": "6481a77c76",
-      "name": "Barbunya Pilaki"
-     },
-     {
-      "img": "dishes/904e9c87e9.jpg",
-      "key": "904e9c87e9",
-      "name": "Şekerpare"
-     },
-     {
-      "img": "dishes/9814c6dc58.jpg",
-      "key": "9814c6dc58",
-      "name": "Mandalina"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/78d4dad707.jpg",
-      "key": "78d4dad707",
-      "name": "Tarhana Çorbası"
-     },
-     {
-      "key": "8bef5e2efa",
-      "name": "Hamburger Köfte"
-     },
-     {
-      "img": "dishes/233687b1eb.jpg",
-      "key": "233687b1eb",
-      "name": "Mantarlı Makarna"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
-      "key": "2a57ab16da",
-      "name": "Havuç Lahana Salatası"
-     },
-     {
-      "img": "dishes/65dfdea3d4.jpg",
-      "key": "65dfdea3d4",
-      "name": "Garnitür Patates Püresi"
-     }
-    ]
-   }
-  },
   "2026-12-19": {
    "dinner": {
     "items": [
@@ -998,5 +936,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-12-19T22:08:05+03:00"
+ "updated": "2026-12-20T12:24:51+03:00"
 }

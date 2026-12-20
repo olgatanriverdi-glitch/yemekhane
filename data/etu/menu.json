@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-11-04": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 180,
-      "key": "bbc4c1752f",
-      "name": "Şafak Çorbası"
-     },
-     {
-      "kcal": 340,
-      "key": "65d70fe88f",
-      "name": "Tavuk But (Yeşillikle)"
-     },
-     {
-      "img": "dishes/221278edb6.jpg",
-      "kcal": 310,
-      "key": "221278edb6",
-      "name": "Spagetti Napoliten"
-     },
-     {
-      "img": "dishes/3a38c0aebb.jpg",
-      "kcal": 260,
-      "key": "3a38c0aebb",
-      "name": "Sütlaç"
-     }
-    ],
-    "kcal": 1090
-   }
-  },
   "2026-11-05": {
    "lunch": {
     "items": [
@@ -1119,5 +1090,5 @@
   }
  },
  "university": "etu",
- "updated": "2026-12-19T22:08:05+03:00"
+ "updated": "2026-12-20T12:24:51+03:00"
 }

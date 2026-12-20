@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-11-04": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 158,
-      "key": "4ac802d841",
-      "name": "Vitamin Çorbası"
-     },
-     {
-      "kcal": 380,
-      "key": "4c0e6d36bb",
-      "name": "Çiftlik Köfte"
-     },
-     {
-      "img": "dishes/943fe1113c.jpg",
-      "kcal": 320,
-      "key": "943fe1113c",
-      "name": "Erişte"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 110,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     }
-    ],
-    "kcal": 968
-   }
-  },
   "2026-11-05": {
    "lunch": {
     "items": [
@@ -990,5 +961,5 @@
   }
  },
  "university": "balikesir",
- "updated": "2026-12-19T22:08:05+03:00"
+ "updated": "2026-12-20T12:24:51+03:00"
 }

@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-11-04": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/ea0310f0eb.jpg",
-      "key": "ea0310f0eb",
-      "name": "Zeytinyağlı Bamya"
-     },
-     {
-      "img": "dishes/f110121a07.jpg",
-      "key": "f110121a07",
-      "name": "Bolonez Soslu Makarna"
-     },
-     {
-      "key": "997a367c7d",
-      "name": "Makü Ayran"
-     }
-    ],
-    "kcal": 768
-   }
-  },
   "2026-11-05": {
    "lunch": {
     "items": [
@@ -1071,5 +1045,5 @@
   }
  },
  "university": "maku",
- "updated": "2026-12-19T22:08:05+03:00"
+ "updated": "2026-12-20T12:24:51+03:00"
 }

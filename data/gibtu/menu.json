@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-11-04": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/ffdf46359c.jpg",
-      "key": "ffdf46359c",
-      "name": "Tavuklu Orman Kebabı"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/22dd093862.jpg",
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/f9026a5320.jpg",
-      "key": "f9026a5320",
-      "name": "Fırın Sütlaç"
-     }
-    ]
-   }
-  },
   "2026-11-05": {
    "lunch": {
     "items": [
@@ -1032,5 +1006,5 @@
   }
  },
  "university": "gibtu",
- "updated": "2026-12-19T22:08:05+03:00"
+ "updated": "2026-12-20T12:24:51+03:00"
 }

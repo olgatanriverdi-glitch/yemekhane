@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-11-04": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "key": "8fc6499313",
-      "name": "Tavuk Döner/Etli Nuhut/Karnıyarık"
-     },
-     {
-      "key": "0572b46cc3",
-      "name": "İç Pilavı/Salçalı Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ]
-   }
-  },
   "2026-11-05": {
    "lunch": {
     "items": [
@@ -869,8 +845,31 @@
      }
     ]
    }
+  },
+  "2026-12-25": {
+   "lunch": {
+    "items": [
+     {
+      "key": "8903c3124b",
+      "name": "Şehriyeli Çorba"
+     },
+     {
+      "key": "71771a3652",
+      "name": "Kremalı Tavuk/Yufka Kebap/Orman Kebabı"
+     },
+     {
+      "key": "bd19c63f42",
+      "name": "Pirinç Pilavı/ Spagetti"
+     },
+     {
+      "img": "dishes/298e68bde8.jpg",
+      "key": "298e68bde8",
+      "name": "İrmik Tatlısı"
+     }
+    ]
+   }
   }
  },
  "university": "bitlis",
- "updated": "2026-12-19T22:08:05+03:00"
+ "updated": "2026-12-20T12:24:51+03:00"
 }
