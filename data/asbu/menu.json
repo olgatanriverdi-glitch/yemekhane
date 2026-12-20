@@ -1,77 +1,5 @@
 {
  "days": {
-  "2026-11-04": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "kcal": 184,
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "img": "dishes/d9d492e429.jpg",
-      "kcal": 350,
-      "key": "d9d492e429",
-      "name": "Fırında Baget"
-     },
-     {
-      "img": "dishes/f9ea0a5f57.jpg",
-      "kcal": 242,
-      "key": "f9ea0a5f57",
-      "name": "Domates Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 60,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 152,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 988
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "kcal": 184,
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "img": "dishes/e6a398f38f.jpg",
-      "kcal": 181,
-      "key": "e6a398f38f",
-      "name": "Bezelye Yemeği"
-     },
-     {
-      "img": "dishes/f9ea0a5f57.jpg",
-      "kcal": 242,
-      "key": "f9ea0a5f57",
-      "name": "Domates Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 60,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 152,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 819
-   }
-  },
   "2026-11-05": {
    "lunch": {
     "items": [
@@ -1941,5 +1869,5 @@
   }
  },
  "university": "asbu",
- "updated": "2026-12-19T22:08:05+03:00"
+ "updated": "2026-12-20T08:45:24+03:00"
 }

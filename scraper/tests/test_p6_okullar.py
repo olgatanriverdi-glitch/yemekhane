@@ -287,5 +287,42 @@ class P6SozlesmeTesti(unittest.TestCase):
                     u.menuler()
 
 
+
+class GiresunAralikTesti(unittest.TestCase):
+    """Aralık 2026 PDF'i: parça parça metin, ayrı tarih/Enerji parçaları, yanlış yazılmış başlık tarihleri."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.menu = giresun.pdf_menu(oku("giresun_aralik.pdf"))
+
+    def test_gun_araligi(self):
+        self.assertEqual(len(self.menu), 23)
+        self.assertEqual((min(self.menu), max(self.menu)), ("2026-12-01", "2026-12-31"))
+        self.assertTrue(all(len(g["lunch"]["items"]) == 4 for g in self.menu.values()))
+
+    def test_tek_kalorili_gun(self):
+        gun = self.menu["2026-12-02"]["lunch"]
+        self.assertEqual(adlar(gun), ["Sebze Çorba", "Tavuk Döner + Patates Kızartma", "Pirinç Pilavı", "Ayran"])
+        self.assertEqual(gun["kcal"], 935)
+
+    def test_sarilmis_ana_yemek_ve_iki_kalori(self):
+        gun = self.menu["2026-12-01"]["lunch"]
+        self.assertEqual(adlar(gun), ["Toyga Çorba", "Kıymalı Biber Dolma/Tavuk Sote", "Salçalı Makarna", "Tarator"])
+        self.assertEqual(gun["note"], "Ana yemek seçimine göre toplam kalori: 880/911 kcal")
+
+    def test_yanlis_yazilmis_baslik_tarihleri_haftadan_duzeltilir(self):
+        # Kaynakta Cuma "10.12.2026", Salı "22.14.2026" yazılı.
+        self.assertEqual(adlar(self.menu["2026-12-11"]["lunch"])[:2], ["Mercimek Çorba", "Tavuk Döner + Pilav"])
+        self.assertEqual(adlar(self.menu["2026-12-22"]["lunch"])[0], "Tarhana Çorba")
+
+    def test_alt_hafta_basligi_gune_karismaz(self):
+        self.assertEqual(adlar(self.menu["2026-12-21"]["lunch"]), ["Tavuksuyu Çorba", "Etli Türlü", "Nohutlu Pilav", "Yoğurt"])
+
+    def test_aralik_baglantisi_secilir(self):
+        sayfa = ('<a href="https://sksdb.giresun.edu.tr/Files/ckFiles/sksdb-giresun-edu-tr/KASIM%202026%20YEMEK%20MEN%C3%9C%20(2).pdf">Kasım Ayı Yemek Menüsü</a>'
+                 '<a href="/Files/ckFiles/sksdb-giresun-edu-tr/ARALIK%202026%20(1)%20-%20Kopya%20-%20Kopya.pdf">Aralık Ayı Yemek Menüsü</a>')
+        self.assertIn("ARALIK%202026", giresun.pdf_baglantisi(sayfa, date(2026, 12, 17)))
+
+
 if __name__ == "__main__":
     unittest.main()

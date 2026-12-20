@@ -138,5 +138,28 @@ class P9Ayrintilar(unittest.TestCase):
         self.assertIn("1207 / 1142 kcal", day["lunch"]["note"])
 
 
+
+class TarsusAralikTesti(unittest.TestCase):
+    """Aralık 2026: tablo başlığı "ÖĞLE YEMEK LİSTESİ" yerine TARİH/ÇORBA/ANA YEMEK sütun başlığı."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.days = tarsus.sayfa_menu((FIX / "tarsus_aralik.html").read_bytes().decode("utf-8-sig", "replace"))
+
+    def test_gun_araligi(self):
+        self.assertEqual(len(self.days), 23)
+        self.assertEqual((min(self.days), max(self.days)), ("2026-12-01", "2026-12-31"))
+
+    def test_gunun_bes_kalemi(self):
+        self.assertEqual([o["name"] for o in self.days["2026-12-01"]["lunch"]["items"]],
+                         ["Kremalı Domates Çorbası", "Tavuk Meksika Tava", "Yoğurtlu Karışık Kızartma", "Nohutlu Bulgur Pilavı", "Meyve"])
+
+    def test_senin_menun_tarihi_komsulardan(self):
+        self.assertEqual(self.days["2026-12-03"]["lunch"]["items"][1]["name"], "Sac Kavurma")
+
+    def test_yeni_yil_satiri_menu_degil(self):
+        self.assertNotIn("2027-01-01", self.days)
+
+
 if __name__ == "__main__":
     unittest.main()

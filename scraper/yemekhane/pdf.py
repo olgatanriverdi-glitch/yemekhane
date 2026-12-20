@@ -74,7 +74,7 @@ def cmap_genislik(akis: bytes) -> int:
 def _dizgi_baytlari(ham: bytes) -> bytes:
     ic = ham[1:-1]
     ic = re.sub(rb"\\([0-7]{1,3})", lambda m: bytes([int(m.group(1), 8) & 255]), ic)
-    return re.sub(rb"\\(.)", lambda m: {b"n": b"\n", b"r": b"\r", b"t": b"\t"}.get(m.group(1), m.group(1)), ic, flags=re.S)
+    return re.sub(rb"\\(.)", lambda m: {b"n": b"\n", b"r": b"\r", b"t": b"\t", b"b": b"\x08", b"f": b"\x0c"}.get(m.group(1), m.group(1)), ic, flags=re.S)
 
 
 def _dizgi(ham: bytes) -> str:
@@ -105,6 +105,94 @@ def sayfa_metinleri(pdf: bytes, ctm: bool = False) -> list:
             continue
         sayfalar.append(_icerik(akis, adlar, yazitipi, ctm))
     return sayfalar
+
+
+def ttf_gid_haritasi(font: bytes) -> dict:
+    """Gömülü TrueType yazı tipinin cmap tablosundan {glif_no: karakter} (ToUnicode'da eksik kodları tamamlamak için)."""
+    try:
+        tablo_sayisi = int.from_bytes(font[4:6], "big")
+        cmap_ofset = None
+        for i in range(tablo_sayisi):
+            kayit = font[12 + 16 * i:28 + 16 * i]
+            if kayit[:4] == b"cmap":
+                cmap_ofset = int.from_bytes(kayit[8:12], "big")
+        if cmap_ofset is None:
+            return {}
+        sonuc = {}
+        for i in range(int.from_bytes(font[cmap_ofset + 2:cmap_ofset + 4], "big")):
+            ofset = cmap_ofset + int.from_bytes(font[cmap_ofset + 8 + 8 * i:cmap_ofset + 12 + 8 * i], "big")
+            if int.from_bytes(font[ofset:ofset + 2], "big") != 4:
+                continue
+            seg = int.from_bytes(font[ofset + 6:ofset + 8], "big") // 2
+            bitis = ofset + 14
+            baslangic = bitis + 2 * seg + 2
+            delta = baslangic + 2 * seg
+            aralik = delta + 2 * seg
+            for k in range(seg):
+                son = int.from_bytes(font[bitis + 2 * k:bitis + 2 * k + 2], "big")
+                ilk = int.from_bytes(font[baslangic + 2 * k:baslangic + 2 * k + 2], "big")
+                d = int.from_bytes(font[delta + 2 * k:delta + 2 * k + 2], "big")
+                ro = int.from_bytes(font[aralik + 2 * k:aralik + 2 * k + 2], "big")
+                for kod in range(ilk, min(son, 0xFFFE) + 1):
+                    if ro == 0:
+                        gid = (kod + d) & 0xFFFF
+                    else:
+                        konum = aralik + 2 * k + ro + 2 * (kod - ilk)
+                        gid = int.from_bytes(font[konum:konum + 2], "big")
+                        gid = (gid + d) & 0xFFFF if gid else 0
+                    if gid:
+                        sonuc.setdefault(gid, chr(kod))
+        return sonuc
+    except (IndexError, ValueError):
+        return {}
+
+
+def sayfa_icerikleri(pdf: bytes, ctm: bool = False, olcek: bool = False) -> list:
+    """sayfa_metinleri gibi, ama bir sayfanın /Contents dizisindeki birden çok akış (Word çıkışı: metin bloğu akışlar arasında sürer)
+    art arda eklenip tek sayfa olarak okunur. Sayfa nesnesi bulunamazsa sayfa_metinleri sonucu döner."""
+    nes = nesneler(pdf)
+    yazitipi = {}
+    for no, (sozluk, _) in nes.items():
+        m = re.search(rb"/ToUnicode\s+(\d+) 0 R", sozluk)
+        if m and re.search(rb"/Type\s*/Font\b", sozluk) and nes.get(int(m.group(1)), (b"", None))[1]:
+            akis = nes[int(m.group(1))][1]
+            harita = cmap_oku(akis)
+            # ToUnicode'da bulunmayan kodlar (örn. rakamlar) gömülü TrueType'ın cmap tablosundan tamamlanır (CIDToGIDMap Identity).
+            soz = sozluk + nes.get(int(re.search(rb"/DescendantFonts\s*(\d+) 0 R", sozluk).group(1)), (b"", None))[0] if re.search(rb"/DescendantFonts\s*(\d+) 0 R", sozluk) else sozluk
+            torun = re.search(rb"/DescendantFonts\s*\[?\s*(\d+) 0 R", soz)
+            if torun and b"Identity" in sozluk:
+                alt = nes.get(int(torun.group(1)), (b"", None))[0]
+                fd = re.search(rb"/FontDescriptor\s+(\d+) 0 R", alt)
+                ff = re.search(rb"/FontFile2\s+(\d+) 0 R", nes.get(int(fd.group(1)), (b"", None))[0]) if fd else None
+                font = nes.get(int(ff.group(1)), (b"", None))[1] if ff else None
+                if font:
+                    for gid, harf in ttf_gid_haritasi(font).items():
+                        harita.setdefault(gid, harf)
+            genislik = cmap_genislik(akis)
+            if re.search(rb"/Subtype\s*/TrueType", sozluk) and re.search(rb"/Encoding\s*/WinAnsiEncoding", sozluk):
+                genislik = 1   # tek baytlı basit yazı tipi: ToUnicode eksik/yanlış kod uzayı bildirse de kod bir bayttır (≈cp1254)
+                for kod in range(32, 256):
+                    harita.setdefault(kod, bytes([kod]).decode("cp1254", "ignore"))
+            yazitipi[no] = (harita, genislik)
+    adlar = {}
+    for sozluk, _ in nes.values():
+        for m in re.finditer(rb"/Font\s*(?:<<(.*?)>>|(\d+) 0 R)", sozluk, re.S):
+            govde = m.group(1) if m.group(1) is not None else nes.get(int(m.group(2)), (b"", None))[0]
+            for ad, ref in re.findall(rb"/([\w+-]+)\s+(\d+) 0 R", govde):
+                adlar[ad.decode()] = int(ref)
+    sayfalar = []
+    for no in sorted(nes):
+        sozluk = nes[no][0]
+        if not re.search(rb"/Type\s*/Page\b", sozluk):
+            continue
+        m = re.search(rb"/Contents\s*(\[[^\]]*\]|\d+ 0 R)", sozluk)
+        if not m:
+            continue
+        akislar = [nes.get(int(r), (b"", None))[1] for r in re.findall(rb"(\d+) 0 R", m.group(1))]
+        akislar = [a for a in akislar if a]
+        if akislar:
+            sayfalar.append(_icerik(b"\n".join(akislar), adlar, yazitipi, ctm, olcek))
+    return sayfalar or sayfa_metinleri(pdf, ctm)
 
 
 def _icerik_akisi_mi(sozluk: bytes, akis: bytes) -> bool:
@@ -144,7 +232,7 @@ def _carp(m, n):
 _BIRIM = (1.0, 0.0, 0.0, 1.0, 0.0, 0.0)
 
 
-def _icerik(akis: bytes, adlar: dict, yazitipi: dict, ctm: bool = False) -> list:
+def _icerik(akis: bytes, adlar: dict, yazitipi: dict, ctm: bool = False, olcek: bool = False) -> list:
     yigin, sonuc = [], []
     font, boyut, tx, ty, lx, ly, tl = None, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0
     cm, cm_yigin, tlm = _BIRIM, [], _BIRIM          # yalnızca ctm=True: geçerli dönüşüm matrisi, q/Q yığını, metin satır matrisi
@@ -155,9 +243,9 @@ def _icerik(akis: bytes, adlar: dict, yazitipi: dict, ctm: bool = False) -> list
             continue
         try:
             if ctm and t == b"q":
-                cm_yigin.append(cm)
+                cm_yigin.append((cm, font, boyut))
             elif ctm and t == b"Q":
-                cm = cm_yigin.pop() if cm_yigin else _BIRIM
+                cm, font, boyut = cm_yigin.pop() if cm_yigin else (_BIRIM, font, boyut)   # yazı tipi de grafik durumunun parçasıdır
             elif ctm and t == b"cm":
                 cm = _carp(tuple(float(v) for v in yigin[-6:]), cm)
             elif ctm and t == b"Tm":
@@ -202,7 +290,10 @@ def _icerik(akis: bytes, adlar: dict, yazitipi: dict, ctm: bool = False) -> list
                         parca.append(ham.decode("cp1254", "ignore"))
                 metin = "".join(parca)
                 if metin:
-                    sonuc.append((round(tx, 1), round(ty, 1), boyut, metin))
+                    b = boyut
+                    if olcek:   # sayfadaki gerçek yazı boyu: Tf boyutu × metin matrisi × geçerli dönüşüm ölçeği
+                        b = boyut * abs(tlm[0] * tlm[3] - tlm[1] * tlm[2]) ** .5 * abs(cm[0] * cm[3] - cm[1] * cm[2]) ** .5
+                    sonuc.append((round(tx, 1), round(ty, 1), round(b, 4) if olcek else boyut, metin))
         except (IndexError, ValueError):
             pass
         yigin = []

@@ -31,7 +31,7 @@ def yemek_ogeleri(ad_html: str, kalori_html: str) -> list:
     ad = re.sub(r"\s*Karbonhidrat\s*:?.*$", "", ad, flags=re.I)         # '... Karbonhidrat: 18 gr' eki
     ad = re.sub(r"\s*\((yaz|kış)\)", "", ad, flags=re.I)                # 'Mevsim Salata (Yaz)'
     parcalar = [p.strip() for p in ad.split("/") if p.strip()]
-    k = re.search(r"\((\d+)\s*kcal\)", kalori_html or "", re.I)
+    k = re.search(r"\(?(\d+)\s*kcal\)?", kalori_html or "", re.I)
     if len(parcalar) == 1:
         oge = {"name": baslik_yap_serbest(parcalar[0])}
         if k and int(k.group(1)) > 0:
@@ -50,7 +50,7 @@ def gun_icerigi(ogeler: list) -> dict:
 def sayfa_menu(sayfa: str) -> dict:
     """{'2026-10-05': {'items': [...], 'kcal': n} | {'items': [], 'note': 'Tatil: ...'}}"""
     sonuc = {}
-    for hafta in re.finditer(r'<div class="row" id="(\d{8})-(\d{8})">(.*?)(?=<div class="row" id="\d{8}-\d{8}">|<footer|\Z)', sayfa, re.S):
+    for hafta in re.finditer(r'<div class="row[^"]*" id="(\d{8})-(\d{8})">(.*?)(?=<div class="row[^"]*" id="\d{8}-\d{8}">|<footer|\Z)', sayfa, re.S):
         bas = date(int(hafta.group(1)[:4]), int(hafta.group(1)[4:6]), int(hafta.group(1)[6:]))
         son = date(int(hafta.group(2)[:4]), int(hafta.group(2)[4:6]), int(hafta.group(2)[6:]))
         haftagunu = {}
@@ -59,7 +59,7 @@ def sayfa_menu(sayfa: str) -> dict:
             haftagunu[d.weekday()] = d
             d += timedelta(days=1)
         for panel in re.split(r'(?=<div class="col-md-2)', hafta.group(3))[1:]:
-            baslik = re.search(r'yemek-menu-ay">\s*(.*?)\s*</span>', panel, re.S)
+            baslik = re.search(r'yemek-menu-ay">\s*(.*?)\s*</h3>', panel, re.S)   # Aralık: tarih ve gün iç içe span
             if not baslik:
                 continue
             m = re.match(r"(\d{1,2})\s+\S+\s+(\S+)", temiz(baslik.group(1)))

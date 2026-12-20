@@ -9,7 +9,7 @@ from datetime import date
 from unittest import mock
 
 from yemekhane import build, dishes, elle, model, pdf
-from yemekhane.universities import KAYITLI, alku, atauni, comu, cumhuriyet, ege, ikcu, ktu, omu, samsun, sbtu
+from yemekhane.universities import KAYITLI, alku, atauni, comu, cumhuriyet, ege, gtu, ikcu, ktu, omu, samsun, sbtu
 from yemekhane.universities.base import Universite
 
 FIX = os.path.join(os.path.dirname(__file__), "fixtures")
@@ -363,37 +363,111 @@ class PdfGelistirmeTesti(unittest.TestCase):
         self.assertEqual(pdf.cmap_genislik(b"yok"), 2)
 
 
+class GtuTesti(unittest.TestCase):
+    def test_aralik_ayinin_tum_gunleri_elle_veriyle_ayni(self):
+        okunan = gtu.sayfa_menu(oku("gtu_aralik_ay.html"))
+        beklenen = {t: g for t, g in elle.yukle("gtu").items() if t.startswith("2026-12-")}
+        self.assertEqual(len(okunan), 23)
+        self.assertEqual(okunan.keys(), beklenen.keys())
+        for tarih, gun in okunan.items():
+            with self.subTest(tarih=tarih):
+                self.assertEqual(gun, beklenen[tarih])
+
+    def test_menu_girilmemis_gunler_atlanir(self):
+        m = gtu.sayfa_menu(oku("gtu_aralik_ay.html"))
+        self.assertNotIn("2026-11-30", m)
+        self.assertNotIn("2027-01-01", m)
+        self.assertEqual(adlar(m["2026-12-01"]["lunch"])[0], "Yayla Çorbası")
+
+    def test_indirme_hatasinda_uyari_ve_elle_veri(self):
+        u = gtu.GebzeTeknik(mock.Mock(side_effect=OSError("ağ yok")), bugun=date(2026, 12, 17))
+        with mock.patch("builtins.print") as yaz:
+            self.assertEqual(u.menuler(), elle.yukle("gtu"))
+        self.assertIn("UYARI", yaz.call_args.args[0])
+        self.assertEqual((u.id, u.fiyatlar(), u.saatler()), ("gtu", [], {}))
+        self.assertTrue(u.birikimli)
+
+    def test_canli_ogle_menusu_elle_girileni_yeniler(self):
+        indirici = mock.Mock(return_value=oku("gtu_aralik_ay.html", "rb"))
+        u = gtu.GebzeTeknik(indirici, bugun=date(2026, 12, 24))
+        eski = elle.yukle("gtu")
+        aksam = {"items": [{"name": "Mercimek Çorbası"}]}
+        eski["2026-12-17"] = {"lunch": {"items": [{"name": "Eski"}]}, "dinner": aksam}
+        with mock.patch.object(elle, "yukle", return_value=eski):
+            m = u.menuler()
+        indirici.assert_called_once_with(u.kaynak + "?view=month&date=2026-12-24")
+        self.assertEqual(m["2026-12-17"]["lunch"], elle.yukle("gtu")["2026-12-17"]["lunch"])
+        self.assertEqual(m["2026-12-17"]["dinner"], aksam)
+        self.assertIn("2026-11-20", m)
+
+    def test_son_yedi_gunde_gelecek_ayi_da_okur(self):
+        ocak = """<table><thead><tr><th>4 Oca 2027</th></tr></thead>
+            <tbody><tr><td>Tarhana Çorbası ( 204 Kcal)</td></tr></tbody></table>"""
+        indirici = mock.Mock(side_effect=[oku("gtu_aralik_ay.html", "rb"), ocak.encode()])
+        u = gtu.GebzeTeknik(indirici, bugun=date(2026, 12, 25))
+        with mock.patch.object(elle, "yukle", return_value={}):
+            m = u.menuler()
+        self.assertEqual(indirici.call_args_list, [
+            mock.call(u.kaynak + "?view=month&date=2026-12-25"),
+            mock.call(u.kaynak + "?view=month&date=2027-01-01"),
+        ])
+        self.assertEqual((len(m), min(m), max(m)), (24, "2026-12-01", "2027-01-04"))
+        self.assertEqual(m["2027-01-04"]["lunch"]["items"], [{"name": "Tarhana Çorbası", "kcal": 204}])
+
+
 class ElleOkullarTesti(unittest.TestCase):
-    """Resimden elle girilen okullar (DEÜ, GTÜ, Trabzon Üni.): veri kümeleri tutarlı ve eklentiler dosyadan okur."""
+    """Elle girilen okulların verileri tutarlı ve eklentiler dosyadan okur."""
+
+    def test_aralik_hafta_ici_gunleri(self):
+        beklenen = [f"2026-12-{d:02d}" for d in range(1, 32) if date(2026, 12, d).weekday() < 5]
+        for okul in ("deu", "gtu", "trabzon"):
+            with self.subTest(okul=okul):
+                self.assertEqual(sorted(t for t in elle.yukle(okul) if t.startswith("2026-12-")), beklenen)
 
     def test_deu(self):
         m = elle.yukle("deu")
-        self.assertEqual((min(m), max(m)), ("2026-09-28", "2026-12-04"))
+        self.assertEqual((min(m), max(m), len(m)), ("2026-09-28", "2026-12-31", 69))
         self.assertEqual(adlar(m["2026-10-06"]["lunch"]), ["Etli Mevsim Türlü", "Erişte", "Havuç Tarator", "Meyve"])
         self.assertEqual(m["2026-10-06"]["lunch"]["kcal"], 1119)
         self.assertEqual(adlar(m["2026-10-06"]["vegetarian"])[0], "Mevsim Türlü (Etsiz)")
         self.assertEqual(m["2026-10-29"]["lunch"], {"items": [], "note": "Cumhuriyet Bayramı (resmi tatil)"})
         self.assertEqual(sum(1 for t, g in m.items() if t < "2026-11" and g["lunch"]["items"]), 23)         # 23 öğle günü (hafta içi; 28 Ekim yarım gün, 29 Ekim tatil)
 
-    def test_deu_kasim_listesi(self):
-        """Kasım resimleri 2 Kasım - 4 Aralık'ı kapsar: 25 hafta içi günü, normal liste -> öğle, vegan liste -> vejetaryen."""
-        m = {t: g for t, g in elle.yukle("deu").items() if t >= "2026-11"}
-        self.assertEqual((min(m), max(m), len(m)), ("2026-11-02", "2026-12-04", 25))
         for tarih, gun in m.items():
+            if tarih < "2026-11-01":
+                continue
             self.assertEqual(set(gun), {"lunch", "vegetarian"}, tarih)
-            for ogun in gun.values():
+            for tur, ogun in gun.items():
                 self.assertIn(len(ogun["items"]), (4, 5), tarih)
-                self.assertGreater(ogun["kcal"], 0, tarih)                              # kalem kalorisi yok, günün toplamı var
+                if (tarih, tur) == ("2026-12-25", "vegetarian"):
+                    self.assertNotIn("kcal", ogun)      # vegan görselinde yalnızca birim yazıyor
+                else:
+                    self.assertGreater(ogun["kcal"], 0, tarih)
                 self.assertFalse(any("kcal" in o for o in ogun["items"]), tarih)
+
+    def test_deu_kasim_listesi(self):
+        """Kasım görselleri 2 Kasım - 4 Aralık arasındaki 25 hafta içi gününü kapsar."""
+        m = {t: g for t, g in elle.yukle("deu").items() if "2026-11-01" <= t <= "2026-12-04"}
+        self.assertEqual((min(m), max(m), len(m)), ("2026-11-02", "2026-12-04", 25))
         self.assertEqual(adlar(m["2026-11-02"]["lunch"]), ["Kuru Fasulye", "Pirinç Pilavı", "Yoğurt", "Turşu", "Tatlı"])
         self.assertEqual((m["2026-11-02"]["lunch"]["kcal"], m["2026-11-02"]["vegetarian"]["kcal"]), (1050, 950))
         self.assertEqual(adlar(m["2026-11-11"]["lunch"])[2], "Domates Soslu Makarna")           # 'DOM.' açıldı
         self.assertEqual(adlar(m["2026-11-17"]["vegetarian"])[0], "Orman Kebabı (Etsiz)")
         self.assertEqual(adlar(m["2026-12-04"]["vegetarian"])[0], "Kırmızı Pancar Yemeği")       # okulun 'KIRMZI' yazım hatası düzeltildi
 
+    def test_deu_aralik_listesi(self):
+        m = elle.yukle("deu")
+        gun = m["2026-12-17"]
+        self.assertEqual(adlar(gun["lunch"]), ["Domates Çorbası", "Fırın Piliç Baget", "Gökkuşağı Pilavı", "Ayran"])
+        self.assertEqual(adlar(gun["vegetarian"]), ["Domates Çorba", "Patates Yemeği", "Gökkuşağı Pilavı", "Meyve"])
+        self.assertEqual((gun["lunch"]["kcal"], gun["vegetarian"]["kcal"]), (990, 790))
+        self.assertEqual(m["2026-12-25"]["lunch"]["kcal"], 1100)
+        self.assertEqual(adlar(m["2026-12-25"]["vegetarian"]),
+                         ["Mercimek Çorbası", "Patates Yemeği", "Sebzeli Bulgur Pilavı", "Turşu", "Meyve"])
+
     def test_gtu(self):
         m = elle.yukle("gtu")
-        self.assertEqual((min(m), max(m), len(m)), ("2026-10-01", "2026-11-20", 32))
+        self.assertEqual((min(m), max(m), len(m)), ("2026-10-01", "2026-12-31", 55))
         g = m["2026-10-06"]["lunch"]
         self.assertEqual(len(g["items"]), 8)
         self.assertEqual(g["items"][0], {"name": "Yayla Çorba", "kcal": 192})
@@ -401,9 +475,25 @@ class ElleOkullarTesti(unittest.TestCase):
         self.assertNotIn("kcal", m["2026-10-01"]["lunch"])                               # 'MEYVE' kalorisiz: toplam yazılmaz
         self.assertEqual(m["2026-10-28"]["lunch"]["note"], "İyi tatiller")
 
+    def test_gtu_aralik_listesi(self):
+        m = {t: g for t, g in elle.yukle("gtu").items() if t.startswith("2026-12-")}
+        for tarih, gun in m.items():
+            self.assertEqual(set(gun), {"lunch"}, tarih)
+            ogun = gun["lunch"]
+            self.assertNotIn("kcal", ogun, tarih)
+            self.assertEqual(ogun["note"], "Yan yemekler seçeneklidir; kalorileri toplanmaz.", tarih)
+            self.assertEqual(len(ogun["items"]), 7 if tarih == "2026-12-18" else 8, tarih)
+            self.assertTrue(all(o["kcal"] > 0 for o in ogun["items"]), tarih)
+        self.assertEqual(adlar(m["2026-12-16"]["lunch"])[1], "Etli Nohut")
+        self.assertEqual(m["2026-12-17"]["lunch"]["items"][1:4],
+                         [{"name": "Fırın Şiş Köfte", "kcal": 396}, {"name": "Kremalı Makarna", "kcal": 306},
+                          {"name": "Şehriyeli Pirinç Pilavı", "kcal": 417}])
+        self.assertEqual(adlar(m["2026-12-21"]["lunch"])[1:4], ["Hamburger", "Makarna", "Patates Kızartması"])
+        self.assertEqual(m["2026-12-31"]["lunch"]["items"][-1], {"name": "Narlı Mor Lahana Salatası", "kcal": 56})
+
     def test_trabzon_gunluk_toplam_kalem_toplamina_esit(self):
         m = elle.yukle("trabzon")
-        self.assertEqual((min(m), max(m), len(m)), ("2026-10-01", "2026-11-30", 41))         # 20 Ekim + 21 Kasım günü
+        self.assertEqual((min(m), max(m), len(m)), ("2026-10-01", "2026-12-31", 64))
         for tarih, ogun in m.items():
             g = ogun["lunch"]
             self.assertEqual(g["kcal"], sum(o["kcal"] for o in g["items"]), tarih)
@@ -413,9 +503,18 @@ class ElleOkullarTesti(unittest.TestCase):
         self.assertEqual(m["2026-11-03"]["lunch"]["kcal"], 1310)          # okul 1.370 yazmış; kalem toplamı kullanılır
         self.assertEqual(adlar(m["2026-11-30"]["lunch"])[2], "Pirinç Pilavı")                    # okulun 'PİRİRNÇ' yazım hatası düzeltildi
 
+    def test_trabzon_aralik_listesi(self):
+        m = elle.yukle("trabzon")
+        self.assertEqual(adlar(m["2026-12-17"]["lunch"])[1], "Sebzeli Fırın Tavuk")
+        gun = m["2026-12-18"]["lunch"]
+        self.assertEqual([(o["name"], o["kcal"]) for o in gun["items"]],
+                         [("Domates Çorba", 90), ("Püreli Rosto Köfte", 435), ("Peynirli Tepsi Böreği", 450), ("Komposto", 220)])
+        self.assertEqual(gun["kcal"], 1195)      # Excel'deki 1145 yerine dört kalemin toplamı
+        self.assertEqual(adlar(m["2026-12-24"]["lunch"])[1], "Tavuk Külbastı + Patates Kızartma")
+
     def test_siniflar_elle_veriyi_dondurur(self):
-        from yemekhane.universities import deu, gtu, trabzon
-        for sinif, kimlik in ((deu.DokuzEylul(), "deu"), (gtu.GebzeTeknik(), "gtu"), (trabzon.TrabzonUniversitesi(), "trabzon")):
+        from yemekhane.universities import deu, trabzon
+        for sinif, kimlik in ((deu.DokuzEylul(), "deu"), (trabzon.TrabzonUniversitesi(), "trabzon")):
             self.assertEqual(sinif.id, kimlik)
             self.assertEqual(sinif.menuler(), elle.yukle(kimlik))
             self.assertEqual((sinif.fiyatlar(), sinif.saatler()), ([], {}))

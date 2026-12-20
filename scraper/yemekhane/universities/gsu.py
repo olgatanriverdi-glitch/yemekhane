@@ -1,4 +1,8 @@
-"""Galatasaray Üniversitesi: aylık menüler gsu.edu.tr/tr/kesfet/kampuste-yasam/yemek-menusu sayfasında dört PDF olarak yayınlanıyor
+"""Galatasaray Üniversitesi: Aralık 2026'dan itibaren menü sayfada HTML olarak (haftalık pano, '?tarih=YYYY-AA-GG' ile hafta gezinmesi; kalori yok) yayınlanıyor, PDF bağlantısı kalmadı.
+`html_menu` bunu okur: her gün için öğle/akşam 'Standart menü' ('Ana Yemek' + 'Tatlı / Meyve' grupları; 'Diyet' ve sabit 'Salata' grupları alınmaz) ve 'Vegan menü' (öğle -> vegetarian).
+Sayfada PDF bağlantısı hâlâ varsa (Ekim-Kasım biçimi) aşağıdaki PDF yolu kullanılır.
+
+Eski (PDF) biçim: aylık menüler gsu.edu.tr/tr/kesfet/kampuste-yasam/yemek-menusu sayfasında dört PDF olarak yayınlanıyor
 (öğlen, akşam, öğlen vegan, akşam vegan). Bunlar Excel'den üretilmiş metin tabanlı PDF'lerdir ama düzenleri düzensizdir:
 sayfa üzerinde haftalar kronolojik sırada değildir, her satır tek metin parçasında 'ADI 215 ADI 180 ...' biçiminde gelir ve uzun satırlar x ekseninde
 birkaç parçaya bölünebilir. Yalnızca ÖĞLEN PDF'i alınır: akşam PDF'inde bazı harfler metne hiç çıkmıyor (örn. 'MATARÇRBA'), vegan PDF'lerinin düzeni farklıdır.
@@ -9,6 +13,7 @@ gün sayısına eşit değilse (boş hücre, bölünmüş satır) o hafta güven
 """
 import html
 import re
+from urllib.parse import urljoin
 from datetime import date
 
 from .. import pdf
@@ -79,6 +84,47 @@ def sayfa_menu(kelimeler) -> dict:
     return sonuc
 
 
+def _kalemler(blok: str) -> list:
+    """'Ana Yemek' ve 'Tatlı / Meyve' gruplarındaki kalemler (Diyet ve Salata grupları atılır)."""
+    ogeler = []
+    for grup in re.findall(r'<div class="ym-grup[^"]*">(.*?)</ul>', blok, re.S):
+        ad = re.search(r'ym-grup-ad">(.*?)</p>', grup, re.S)
+        if not ad or _kucuk(temiz(ad.group(1))) not in ("ana yemek", "tatlı / meyve"):
+            continue
+        for li in re.findall(r"<li>(.*?)</li>", grup, re.S):
+            if temiz(li):
+                ogeler.append({"name": yemek_adi(temiz(li))})
+    return ogeler
+
+
+def html_menu(sayfa: str) -> dict:
+    """Haftalık HTML panosundan {'2026-12-14': {'lunch': {...}, 'dinner': {...}, 'vegetarian': {...}}, ...} (kalori yayınlanmıyor)."""
+    sonuc = {}
+    for gun in re.split(r'(?=<section class="ym-pano-gun)', sayfa)[1:]:
+        tarih = re.search(r'<time[^>]*datetime="(\d{4}-\d{2}-\d{2})"', gun)
+        if not tarih:
+            continue
+        kayit = {}
+        for ogun in re.split(r'(?=<div class="ym-pano-ogun">)', gun)[1:]:
+            baslik = re.search(r'ym-pano-ogun-baslik">(.*?)</h4>', ogun, re.S)
+            ad = _kucuk(temiz(baslik.group(1))) if baslik else ""
+            anahtar = "lunch" if ad.startswith("öğle") else "dinner" if ad.startswith("akşam") else None
+            if not anahtar:
+                continue
+            standart, _, vegan = ogun.partition('ym-h-menu--vegan')
+            ogeler = _kalemler(standart)
+            if ogeler:
+                kayit[anahtar] = {"items": ogeler}
+            if anahtar == "lunch" and _kalemler(vegan):
+                kayit["vegetarian"] = {"items": _kalemler(vegan)}
+        if kayit:
+            sonuc[tarih.group(1)] = kayit
+    return sonuc
+
+
+HAFTA_SAYISI = 5                      # bugünkü sayfadan sonra kaç hafta ileri bakılır (boş hafta gelince durulur)
+
+
 class GalatasarayUniversitesi(Universite):
     id = "gsu"
     ad = "Galatasaray Üniversitesi"
@@ -90,9 +136,28 @@ class GalatasarayUniversitesi(Universite):
         self.indir = indirici
 
     def menuler(self) -> dict:
-        baglanti = ogle_pdf_baglantisi(self.indir(SAYFA_URL).decode("utf-8", "ignore"))
-        if not baglanti:
-            raise RuntimeError("GSÜ yemek menüsü sayfasında öğlen PDF'i bulunamadı")
-        # sayfanın parçaları birkaç içerik akışına bölünmüş olabilir (tarih başlığı bir akışta, satırlar öbüründe): hepsi birlikte işlenir
-        kelimeler = [k for akis in pdf.sayfa_metinleri(self.indir(baglanti)) for k in akis]
-        return sayfa_menu(kelimeler)
+        sayfa = self.indir(SAYFA_URL).decode("utf-8", "ignore")
+        baglanti = ogle_pdf_baglantisi(sayfa)
+        if baglanti:
+            # sayfanın parçaları birkaç içerik akışına bölünmüş olabilir (tarih başlığı bir akışta, satırlar öbüründe): hepsi birlikte işlenir
+            kelimeler = [k for akis in pdf.sayfa_metinleri(self.indir(baglanti)) for k in akis]
+            return sayfa_menu(kelimeler)
+        sonuc = html_menu(sayfa)
+        if not sonuc:
+            raise RuntimeError("GSÜ yemek menüsü sayfasında ne PDF ne de haftalık menü bulunamadı")
+        for yon, sayi in (("onceki", 1), ("sonraki", HAFTA_SAYISI)):
+            mevcut = sayfa
+            for _ in range(sayi):
+                m = re.search(r'data-ym-%s="([^"]+)"' % yon, mevcut)
+                if not m:
+                    break
+                try:
+                    mevcut = self.indir(urljoin(SAYFA_URL, html.unescape(m.group(1)))).decode("utf-8", "ignore")
+                except Exception as e:
+                    print("UYARI: GSÜ hafta sayfası alınamadı:", e)
+                    break
+                hafta = html_menu(mevcut)
+                if not hafta:
+                    break
+                sonuc.update(hafta)
+        return sonuc

@@ -63,7 +63,79 @@ def yemek_adi(ad):
     return baslik_yap_serbest(kisaltma_ac(ad))
 
 
+# Aralık 2026 PDF'i: metinler parça parça yazılmış, tarih ve "Enerji" başlıkları ayrı parçalar, kalori
+# birkaç satıra bölünmüş ve bazı başlık tarihleri yanlış yazılmış. Beş gün sütunu x konumuyla ayrılır.
+SUTUN_SINIRLARI = (176.0, 338.0, 497.0, 650.0)
+KALORI_X = (124.0, 300.0, 460.0, 620.0, 780.0)  # her sütunda kalori hücresinin en soldaki x'i
+_KALORI_PARCASI = re.compile(r"^[\d\s/]+$|^K?KAL$", re.I)
+
+
+def _sutun(x):
+    return sum(x >= b for b in SUTUN_SINIRLARI)
+
+
+def _satirlar(parcalar):
+    """Aynı sütunda aynı y'deki parçaları soldan sağa birleştirir; (y, metin) listesi, üstten alta."""
+    gruplar = []
+    for x, y, _, t in sorted(parcalar, key=lambda p: (-p[1], p[0])):
+        if gruplar and abs(gruplar[-1][0] - y) < 0.7:
+            gruplar[-1][1].append(t)
+        else:
+            gruplar.append([y, [t]])
+    return [(y, " ".join("".join(p).split())) for y, p in gruplar if "".join(p).strip()]
+
+
+def pdf_menu_parcali(veri):
+    parcalar = [(x, y, b, t) for x, y, b, t in pdf_parcalari(veri) if t.strip()]
+    baslik_satirlari = {}
+    for x, y, _, t in parcalar:
+        m = re.match(r"^\s*(\d{1,2})\.(\d{1,2})\.(\d{4})", t)
+        if m:
+            baslik_satirlari.setdefault(round(y), []).append((_sutun(x), x, m))
+    sonuc = {}
+    ayaklar = [y for _, y, _, t in parcalar if re.match(r"^\s*(Günlük menüde|Kalori hesabı)", t)]
+    alt_sinir = max(ayaklar) + 1 if ayaklar else 80
+    ustler = sorted(baslik_satirlari, reverse=True)
+    for i, y0 in enumerate(ustler):
+        # Başlık tarihlerinden biri yanlış yazılmış olabilir: haftanın Pazartesi'si çoğunluk oyuyla bulunur.
+        pazartesiler = {}
+        for sutun, _, m in baslik_satirlari[y0]:
+            try:
+                pazartesi = date(int(m[3]), int(m[2]), int(m[1])).toordinal() - sutun
+            except ValueError:
+                continue
+            pazartesiler[pazartesi] = pazartesiler.get(pazartesi, 0) + 1
+        if not pazartesiler:
+            continue
+        pazartesi = max(pazartesiler, key=pazartesiler.get)
+        alt = (ustler[i + 1] if i + 1 < len(ustler) else alt_sinir)
+        for sutun in sorted({s for s, _, _ in baslik_satirlari[y0]}):
+            gun = date.fromordinal(pazartesi + sutun)
+            kapsam = [p for p in parcalar if _sutun(p[0]) == sutun and alt + 3 < p[1] < y0 - 1]
+            kalori_parcalari = [p for p in kapsam if p[0] >= KALORI_X[sutun] and _KALORI_PARCASI.match(p[3].strip())]
+            satirlar = [t for _, t in _satirlar([p for p in kapsam if p not in kalori_parcalari])]
+            if len(satirlar) > 4:  # sarılmış ana yemek satırları: ilk satır çorba, son ikisi yan yemekler
+                satirlar = [satirlar[0], " ".join(satirlar[1:-2])] + satirlar[-2:]
+            ogeler = [{"name": yemek_adi(t)} for t in satirlar]
+            if not ogeler:
+                continue
+            metin = " ".join(t for _, t in _satirlar(kalori_parcalari))
+            kaloriler = [int(k) for k in re.findall(r"\d+", metin) if int(k) > 0]
+            ogun = {"items": ogeler}
+            if kaloriler and len(set(kaloriler)) == 1:
+                ogun["kcal"] = kaloriler[0]
+            elif kaloriler:
+                ogun["note"] = "Ana yemek seçimine göre toplam kalori: %s kcal" % "/".join(map(str, kaloriler))
+            sonuc[gun.isoformat()] = {"lunch": ogun}
+    return sonuc
+
+
 def pdf_menu(veri):
+    sonuc = _pdf_menu_tek_parca(veri)
+    return sonuc or pdf_menu_parcali(veri)
+
+
+def _pdf_menu_tek_parca(veri):
     parcalar = pdf_parcalari(veri)
     basliklar = []
     for x, y, _, metin in parcalar:

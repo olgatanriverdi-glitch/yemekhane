@@ -7,7 +7,7 @@ from ._son_pdf import BaglantiliPdfUniversitesi
 SAYFA_URL='https://sks.ksbu.edu.tr/defaultx/slide/5613/ksbu-yemek-listesi'
 SAYI=rb'[-+]?\d+(?:\.\d+)?'
 # PDF'in .05 ölçekli Calibri tablosunun ad/enerji sütunları.
-SUTUNLAR=((65,180,216),(216,314,350),(350,458,505),(505,613,642),(642,738,790))
+SUTUNLAR=((65,180,216),(216,314,350),(350,458,500),(500,613,642),(642,738,790))
 
 
 def harf_genislikleri(veri):
@@ -36,10 +36,10 @@ def harf_genislikleri(veri):
 def harfleri_birlestir(parcalar,genislikler):
     sonuc=''
     onceki=None
-    for x,b,t in sorted(parcalar):
+    for x,b,t in sorted(parcalar,key=lambda p:p[0]):
         if onceki:
             px,pb,pc=onceki
-            aralik=x-px-genislikler.get(pc,506)*pb*.05/1000
+            aralik=x-px-sum(genislikler.get(h,506) for h in pc)*pb/1000
             if aralik>1.1:
                 sonuc+=' '
         sonuc+=t
@@ -51,7 +51,7 @@ def yemek_adi(ad):
     for kalip,yeni in ((r'\bKIY\.LI\s*','Kıymalı '),(r'\bPEY\.Lİ\s*','Peynirli '),
                         (r'\bŞEH\.Lİ\s*','Şehriyeli '),(r'\bKAŞ\.LI\s*','Kaşarlı '),
                         (r'\bZYT\.LI\s*','Zeytinyağlı '),(r'\bYOĞ\.(?=\s|$)','Yoğurt'),
-                        (r'KURUFASÜLYE','Kuru Fasulye')):
+                        (r'\bYOĞ\.LU\s*','Yoğurtlu '),(r'\bM ISIR\b','MISIR'),(r'İÇEÇEK','İÇECEK'),(r'KURUFASÜLYE','Kuru Fasulye')):
         ad=re.sub(kalip,yeni,ad,flags=re.I)
     return oge(ad)
 
@@ -59,18 +59,21 @@ def yemek_adi(ad):
 def pdf_menu(veri):
     widths=harf_genislikleri(veri)
     sonuc={}
-    for sayfa in pdf.sayfa_metinleri(veri,ctm=True):
+    for sayfa in pdf.sayfa_icerikleri(veri,ctm=True,olcek=True):
+        # Aralık PDF'inde tablonun altında "*Menü enerji ..." dipnotu var; en alttaki gün onu kalem saymamalı.
+        dipnot=max([y for x,y,b,c in sayfa if c.lstrip().startswith('*') and y>95],default=95)
+        alt_sinir=dipnot+1 if dipnot>95 else 95
         for sol,kal,sag in SUTUNLAR:
-            parcalar=[(x,y,b,c) for x,y,b,c in sayfa if sol<=x<sag and y>95]
+            parcalar=[(x,y,b,c) for x,y,b,c in sayfa if sol<=x<sag and y>alt_sinir]
             gruplar={}
             for x,y,b,c in parcalar:
                 yy=next((yy for yy in gruplar if abs(yy-y)<.2),y)
                 gruplar.setdefault(yy,[]).append((x,b,c))
             rows=[(y,harfleri_birlestir([p for p in gruplar[y] if p[0]<kal],widths),
                      harfleri_birlestir([p for p in gruplar[y] if p[0]>=kal],widths)) for y in sorted(gruplar,reverse=True)]
-            basliklar=[(y,tarih(ad)) for y,ad,k in rows if tarih(ad)]
+            basliklar=[(y,tarih(ad) or tarih(re.sub(r'\s+','',ad))) for y,ad,k in rows if tarih(ad) or tarih(re.sub(r'\s+','',ad))]
             for n,(ust,t) in enumerate(basliklar):
-                alt=basliklar[n+1][0] if n+1<len(basliklar) else 95
+                alt=basliklar[n+1][0] if n+1<len(basliklar) else alt_sinir
                 adlar,kaloriler=[],[]
                 for y,ad,k in rows:
                     if not alt<y<ust-18:
@@ -84,9 +87,13 @@ def pdf_menu(veri):
                             adlar.append(ad)
                 items=[o for o in (yemek_adi(ad) for ad in adlar) if o]
                 if items:
-                    if len(items)!=4 or len(kaloriler)!=1:
+                    # Aralık PDF'inde bazı günlerin enerji hücresi boş bırakılmış: dört yemek + (tek ya da hiç) enerji.
+                    if len(items)!=4 or len(kaloriler)>1:
                         raise ValueError('KSBÜ: PDF gününde dört yemek ve tek enerji toplamı eşleşmedi (%s)'%t)
-                    sonuc[t.isoformat()]={'lunch':{'items':items,'kcal':kaloriler[0]}}
+                    ogun={'items':items}
+                    if kaloriler:
+                        ogun['kcal']=kaloriler[0]
+                    sonuc[t.isoformat()]={'lunch':ogun}
     return sonuc
 
 
