@@ -305,6 +305,7 @@
       "name": "Brokoli Çorba"
      },
      {
+      "img": "dishes/53da321994.jpg",
       "key": "53da321994",
       "name": "Lahana Kavurma"
      },
@@ -842,6 +843,7 @@
       "name": "İzmir Köfte"
      },
      {
+      "img": "dishes/bda9f1e258.jpg",
       "key": "bda9f1e258",
       "name": "Sebze Soslu Makarna"
      },
@@ -865,6 +867,7 @@
       "name": "Mercimek Çorba"
      },
      {
+      "img": "dishes/bda9f1e258.jpg",
       "key": "bda9f1e258",
       "name": "Sebze Soslu Makarna"
      },
@@ -1121,5 +1124,5 @@
   }
  },
  "university": "gsu",
- "updated": "2026-12-20T12:24:51+03:00"
+ "updated": "2026-12-20T22:21:00+03:00"
 }

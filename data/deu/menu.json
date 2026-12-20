@@ -1800,6 +1800,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/a211a2ebce.jpg",
       "key": "a211a2ebce",
       "name": "Kıymalı Karnabahar Yemeği"
      },
@@ -2165,5 +2166,5 @@
   }
  },
  "university": "deu",
- "updated": "2026-12-20T12:24:51+03:00"
+ "updated": "2026-12-20T22:21:00+03:00"
 }

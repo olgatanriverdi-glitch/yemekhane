@@ -2359,6 +2359,7 @@
       "name": "Mercimek Çorba"
      },
      {
+      "img": "dishes/5a6bedcb4c.jpg",
       "kcal": 436,
       "key": "5a6bedcb4c",
       "name": "Tas Kebabı (Fırın Patates)"
@@ -2389,6 +2390,7 @@
       "name": "Tarhana Çorba"
      },
      {
+      "img": "dishes/9fd456265f.jpg",
       "kcal": 460,
       "key": "9fd456265f",
       "name": "Ekşili Sulu Köfte (Erişte Makarna)"
@@ -2500,6 +2502,7 @@
       "name": "Domates Çorba"
      },
      {
+      "img": "dishes/be01c701fa.jpg",
       "kcal": 248,
       "key": "be01c701fa",
       "name": "Etli Bezelye (Bezelye Yemeği)"
@@ -2528,6 +2531,7 @@
       "name": "Domates Çorba"
      },
      {
+      "img": "dishes/be01c701fa.jpg",
       "kcal": 248,
       "key": "be01c701fa",
       "name": "Etli Bezelye (Bezelye Yemeği)"
@@ -2651,6 +2655,7 @@
       "name": "Pirinç Pilavı"
      },
      {
+      "img": "dishes/86c22edad3.jpg",
       "kcal": 65,
       "key": "86c22edad3",
       "name": "Ayran (Kase Yoğurt)"
@@ -2702,6 +2707,7 @@
       "name": "Domatesli Biberli Barbunya"
      },
      {
+      "img": "dishes/aeaa721825.jpg",
       "kcal": 346,
       "key": "aeaa721825",
       "name": "Kıymalı Makarna (Soslu Makarna)"
@@ -2756,6 +2762,7 @@
       "name": "Çiftlik Kebap (Kapuska)"
      },
      {
+      "img": "dishes/13061b9e6a.jpg",
       "kcal": 377,
       "key": "13061b9e6a",
       "name": "Bulgur Pilavı (Müceddere)"
@@ -2870,6 +2877,7 @@
       "name": "Tavuklu Bezelye (Bezelye Yemeği)"
      },
      {
+      "img": "dishes/22da2bd5f3.jpg",
       "kcal": 379,
       "key": "22da2bd5f3",
       "name": "Domatesli Biberli Bulgur Pilavı"
@@ -2906,6 +2914,7 @@
       "name": "Börek"
      },
      {
+      "img": "dishes/86c22edad3.jpg",
       "kcal": 65,
       "key": "86c22edad3",
       "name": "Ayran (Kase Yoğurt)"
@@ -2934,6 +2943,7 @@
       "name": "Börek"
      },
      {
+      "img": "dishes/86c22edad3.jpg",
       "kcal": 65,
       "key": "86c22edad3",
       "name": "Ayran (Kase Yoğurt)"
@@ -2956,6 +2966,7 @@
       "name": "Akdeniz Usulü Piliç (Vegan Köfte)"
      },
      {
+      "img": "dishes/21f9e517b5.jpg",
       "kcal": 318,
       "key": "21f9e517b5",
       "name": "Domatesli Makarna"
@@ -2982,6 +2993,7 @@
       "name": "Akdeniz Usulü Piliç (Vegan Köfte)"
      },
      {
+      "img": "dishes/21f9e517b5.jpg",
       "kcal": 318,
       "key": "21f9e517b5",
       "name": "Domatesli Makarna"
@@ -3066,6 +3078,7 @@
       "name": "Karnabahar Graten"
      },
      {
+      "img": "dishes/153da4a275.jpg",
       "kcal": 364,
       "key": "153da4a275",
       "name": "Tavuklu Bulgur Pilavı (Bulgur Pilavı)"
@@ -3088,6 +3101,7 @@
       "name": "Tarhana Çorba"
      },
      {
+      "img": "dishes/787a54b37f.jpg",
       "kcal": 614,
       "key": "787a54b37f",
       "name": "Yoğurtlu Soslu İçli Köfte (Vejetaryen İçli Köfte)"
@@ -3098,6 +3112,7 @@
       "name": "Sebzeli Sote"
      },
      {
+      "img": "dishes/86c22edad3.jpg",
       "kcal": 65,
       "key": "86c22edad3",
       "name": "Ayran (Kase Yoğurt)"
@@ -3170,11 +3185,13 @@
       "name": "Albiber Çorba"
      },
      {
+      "img": "dishes/b5d4277ad2.jpg",
       "kcal": 380,
       "key": "b5d4277ad2",
       "name": "Piliç Orman Kebap (Yumurtalı Ispanak)"
      },
      {
+      "img": "dishes/d71bb31ce2.jpg",
       "kcal": 325,
       "key": "d71bb31ce2",
       "name": "Salçalı Makarna (Müceddere)"
@@ -3196,11 +3213,13 @@
       "name": "Albiber Çorba"
      },
      {
+      "img": "dishes/b5d4277ad2.jpg",
       "kcal": 380,
       "key": "b5d4277ad2",
       "name": "Piliç Orman Kebap (Yumurtalı Ispanak)"
      },
      {
+      "img": "dishes/d71bb31ce2.jpg",
       "kcal": 325,
       "key": "d71bb31ce2",
       "name": "Salçalı Makarna (Müceddere)"
@@ -3217,5 +3236,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-20T12:24:51+03:00"
+ "updated": "2026-12-20T22:21:00+03:00"
 }
