@@ -1,0 +1,44 @@
+name: Türkiye'ye özel okullar (bu Mac)
+# GitHub sunucularını engelleyen okullar (build.TURKIYE_ICIN) Türkiye'deki self-hosted runner'da okunur.
+# Yalnız zamanlanmış/elle tetiklenir; PR'larda ÇALIŞMAZ (public depoda dış kodun bu Mac'te çalışmaması için).
+on:
+  schedule:
+    - cron: "47 4,10,16 * * *"    # 07:47, 13:47, 19:47 Türkiye saati
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: robot                    # ana robotla aynı anda yayınlamasın
+  cancel-in-progress: false
+jobs:
+  yerel:
+    if: github.repository == 'olgatanriverdi-glitch/yemekhane'
+    runs-on: [self-hosted, macOS, yemekhane-tr]
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - name: Python ortamı
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/python" -m pip install -q pillow certifi
+          echo "$RUNNER_TEMP/venv/bin" >> "$GITHUB_PATH"
+          echo "SSL_CERT_FILE=$("$RUNNER_TEMP/venv/bin/python" -c 'import certifi;print(certifi.where())')" >> "$GITHUB_ENV"
+      - name: Testler
+        run: cd scraper && python -m unittest discover -s tests -t . 2>&1 | tail -3
+      - name: Menüleri çek
+        run: cd scraper && python -m yemekhane.build --yerel && python -m yemekhane.esitle
+      - name: Değişiklik varsa yayınla
+        run: |
+          git config user.name "yemekhane-bot"
+          git config user.email "bot@users.noreply.github.com"
+          for i in 1 2 3; do
+            git add data app/assets/data
+            if git diff --cached --quiet; then echo "Değişiklik yok"; exit 0; fi
+            git commit -q -m "Menüler güncellendi (Türkiye)"
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Push reddedildi; main'in son hâliyle yeniden hesaplanıyor ($i)"
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            (cd scraper && python -m yemekhane.build --yerel && python -m yemekhane.esitle) || exit 1
+          done
+          exit 1

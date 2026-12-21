@@ -282,3 +282,23 @@ class OrtakFotografButceTesti(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class YerelSecimTesti(unittest.TestCase):
+    def test_yerel_ve_yerel_haric_ayrik_ve_tam(self):
+        from yemekhane import build
+        yerel, koru1 = build.secim(yerel=True)
+        haric, koru2 = build.secim(yerel_haric=True)
+        hepsi, koru3 = build.secim()
+        self.assertTrue(koru1 and koru2 and not koru3)
+        self.assertEqual({u.id for u in yerel}, set(build.TURKIYE_ICIN))
+        self.assertFalse({u.id for u in yerel} & {u.id for u in haric})
+        self.assertEqual(len(yerel) + len(haric), len(hepsi))
+
+    def test_okul_listesi_ve_bilinmeyen_id(self):
+        from yemekhane import build
+        secili, koru = build.secim(okul="samsun, karabuk")
+        self.assertEqual([u.id for u in secili], [u.id for u in build.KAYITLI if u.id in ("samsun", "karabuk")])
+        self.assertTrue(koru)
+        with self.assertRaises(ValueError):
+            build.secim(okul="yok_boyle")

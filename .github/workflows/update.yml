@@ -26,7 +26,7 @@ jobs:
           cd scraper
           python -m unittest discover -s tests -t . || { echo "::warning::Testler bir kez düştü; yeniden deneniyor"; python -m unittest discover -s tests -t .; }
       - name: Menüleri çek
-        run: cd scraper && python -m yemekhane.build
+        run: cd scraper && python -m yemekhane.build --yerel-haric   # Türkiye'ye özel okullar yerel.yml'de
       - name: Uygulamanın çevrimdışı paket verisini eşitle
         run: cd scraper && python -m yemekhane.esitle
       - name: Değişiklik varsa yayınla
@@ -41,6 +41,6 @@ jobs:
             echo "Push reddedildi (main ilerlemiş); main'in son hâliyle yeniden hesaplanıyor ($i)"
             git fetch -q origin main
             git reset -q --hard origin/main
-            (cd scraper && python -m yemekhane.build && python -m yemekhane.esitle) || exit 1
+            (cd scraper && python -m yemekhane.build --yerel-haric && python -m yemekhane.esitle) || exit 1
           done
           exit 1

@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-11-04": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bd01ecb31b.jpg",
-      "key": "bd01ecb31b",
-      "name": "Kıymalı Kapuska"
-     },
-     {
-      "img": "dishes/921ad76222.jpg",
-      "key": "921ad76222",
-      "name": "Peynirli Tepsi Böreği"
-     },
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "img": "dishes/e430bca6db.jpg",
-      "key": "e430bca6db",
-      "name": "Haydari"
-     }
-    ]
-   }
-  },
   "2026-11-17": {
    "lunch": {
     "items": [
@@ -581,8 +555,34 @@
      }
     ]
    }
+  },
+  "2026-12-21": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/a60ac0d42a.jpg",
+      "key": "a60ac0d42a",
+      "name": "Ankara Tava"
+     },
+     {
+      "img": "dishes/e47540f7f5.jpg",
+      "key": "e47540f7f5",
+      "name": "Domates Çorbası"
+     },
+     {
+      "img": "dishes/9c8d655ef5.jpg",
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
+     },
+     {
+      "img": "dishes/c914dabbd7.jpg",
+      "key": "c914dabbd7",
+      "name": "Tel Kadayıf"
+     }
+    ]
+   }
   }
  },
  "university": "mtu",
- "updated": "2026-12-18T18:37:47+03:00"
+ "updated": "2026-12-21T09:51:21+03:00"
 }
