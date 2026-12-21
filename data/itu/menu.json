@@ -1,61 +1,5 @@
 {
  "days": {
-  "2026-12-19": {
-   "dinner": {
-    "items": [
-     {
-      "key": "f734542a51",
-      "name": "Saray Çorbası"
-     },
-     {
-      "img": "dishes/a60ac0d42a.jpg",
-      "key": "a60ac0d42a",
-      "name": "Ankara Tava"
-     },
-     {
-      "key": "8f58a53982",
-      "name": "Sebze Graten"
-     },
-     {
-      "img": "dishes/16f3b1855e.jpg",
-      "key": "16f3b1855e",
-      "name": "Lokma Tatlısı"
-     },
-     {
-      "img": "dishes/2be1b1ba72.jpg",
-      "key": "2be1b1ba72",
-      "name": "Kola"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/5d3038c41b.jpg",
-      "key": "5d3038c41b",
-      "name": "Yayla Çorbası"
-     },
-     {
-      "key": "2f47dfc743",
-      "name": "Sebzeli Piliç Kebap"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/ed47fcacda.jpg",
-      "key": "ed47fcacda",
-      "name": "Pembe Sultan"
-     },
-     {
-      "key": "7c14face05",
-      "name": "Fasulye Piyazı"
-     }
-    ]
-   }
-  },
   "2026-12-20": {
    "dinner": {
     "items": [
@@ -132,9 +76,8 @@
       "name": "Nohutlu Pirinç Pilavı"
      },
      {
-      "img": "dishes/e516c4a18a.jpg",
-      "key": "e516c4a18a",
-      "name": "Tiramisu"
+      "key": "9211f53002",
+      "name": "Kahveli Kek"
      },
      {
       "img": "dishes/2f58be7b7a.jpg",
@@ -230,9 +173,8 @@
       "name": "Şalgam Suyu"
      },
      {
-      "img": "dishes/81112d3d45.jpg",
-      "key": "81112d3d45",
-      "name": "Garnitür Patates Salatası"
+      "key": "3ad9586e62",
+      "name": "Garnitür Patates Sote"
      }
     ]
    }
@@ -274,8 +216,8 @@
       "name": "Kremalı Brokoli Çorbası"
      },
      {
-      "key": "e85b9a750b",
-      "name": "Piliç Pirzola"
+      "key": "c7b2436a13",
+      "name": "Fırın Piliç"
      },
      {
       "key": "8636bfbc0a",
@@ -936,5 +878,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

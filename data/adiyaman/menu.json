@@ -1,57 +1,5 @@
 {
  "days": {
-  "2026-11-05": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/5dfc480937.jpg",
-      "key": "5dfc480937",
-      "name": "Patlıcan Musakka"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 1242
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/694df91308.jpg",
-      "key": "694df91308",
-      "name": "İzmir Köfte"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/f98b465287.jpg",
-      "key": "f98b465287",
-      "name": "Yayla Çorba"
-     },
-     {
-      "img": "dishes/faa2e9e4f2.jpg",
-      "key": "faa2e9e4f2",
-      "name": "Supangle"
-     }
-    ],
-    "kcal": 1519
-   }
-  },
   "2026-11-06": {
    "dinner": {
     "items": [
@@ -2056,5 +2004,5 @@
   }
  },
  "university": "adiyaman",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

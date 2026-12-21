@@ -1,58 +1,5 @@
 {
  "days": {
-  "2026-11-05": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4e30e73821.jpg",
-      "kcal": 179,
-      "key": "4e30e73821",
-      "name": "Kremalı Mantar Çorbası"
-     },
-     {
-      "img": "dishes/890b8e3990.jpg",
-      "kcal": 386,
-      "key": "890b8e3990",
-      "name": "Etli Nohut"
-     },
-     {
-      "kcal": 416,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/73d1d2f278.jpg",
-      "kcal": 329,
-      "key": "73d1d2f278",
-      "name": "Kuskus"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 60,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     },
-     {
-      "img": "dishes/cb4993d46f.jpg",
-      "kcal": 151,
-      "key": "cb4993d46f",
-      "name": "Zeytinyağlı Brokoli"
-     },
-     {
-      "kcal": 57,
-      "key": "b947faf326",
-      "name": "Yeşil Salata"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 105,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ],
-    "note": "Yan yemekler seçeneklidir; kalorileri toplanmaz."
-   }
-  },
   "2026-11-06": {
    "lunch": {
     "items": [
@@ -1558,5 +1505,5 @@
   }
  },
  "university": "gtu",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

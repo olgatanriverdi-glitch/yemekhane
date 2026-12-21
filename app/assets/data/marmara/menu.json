@@ -1,194 +1,6 @@
 {
  "days": {
-  "2026-12-14": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 130,
-      "key": "0afb69c78d",
-      "name": "Kaşarlı Domates Çorbası"
-     },
-     {
-      "kcal": 295,
-      "key": "2022863e61",
-      "name": "Çiftlik Kebabı"
-     },
-     {
-      "kcal": 385,
-      "key": "852788217d",
-      "name": "KFC Tavuk (Alternatif)"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 270,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/0d35dd623a.jpg",
-      "kcal": 100,
-      "key": "0d35dd623a",
-      "name": "Ayran/Limonata"
-     }
-    ],
-    "kcal": 795
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "kcal": 130,
-      "key": "0afb69c78d",
-      "name": "Kaşarlı Domates Çorbası"
-     },
-     {
-      "img": "dishes/99bc13ed25.jpg",
-      "kcal": 180,
-      "key": "99bc13ed25",
-      "name": "Bamya Yemeği"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 270,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/0d35dd623a.jpg",
-      "kcal": 100,
-      "key": "0d35dd623a",
-      "name": "Ayran/Limonata"
-     }
-    ],
-    "kcal": 680
-   }
-  },
-  "2026-12-15": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 115,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "kcal": 295,
-      "key": "0c0321fa13",
-      "name": "Tavuklu Kış Türlüsü"
-     },
-     {
-      "img": "dishes/ae13fe71dc.jpg",
-      "kcal": 245,
-      "key": "ae13fe71dc",
-      "name": "Etli Kuru Fasulye (Alternatif)"
-     },
-     {
-      "kcal": 320,
-      "key": "57d2d2d906",
-      "name": "Mısırlı Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/de8670087d.jpg",
-      "kcal": 300,
-      "key": "de8670087d",
-      "name": "Baklava"
-     }
-    ],
-    "kcal": 1030
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 115,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "img": "dishes/f81a728d3a.jpg",
-      "kcal": 225,
-      "key": "f81a728d3a",
-      "name": "Kuru Fasulye"
-     },
-     {
-      "kcal": 320,
-      "key": "57d2d2d906",
-      "name": "Mısırlı Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/de8670087d.jpg",
-      "kcal": 300,
-      "key": "de8670087d",
-      "name": "Baklava"
-     }
-    ],
-    "kcal": 960
-   }
-  },
-  "2026-12-16": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/78d4dad707.jpg",
-      "kcal": 110,
-      "key": "78d4dad707",
-      "name": "Tarhana Çorbası"
-     },
-     {
-      "img": "dishes/1582424eef.jpg",
-      "kcal": 330,
-      "key": "1582424eef",
-      "name": "Sebzeli Anne Köftesi"
-     },
-     {
-      "kcal": 285,
-      "key": "40bfead94d",
-      "name": "Tavuk Pirzola (Alternatif)"
-     },
-     {
-      "img": "dishes/7996503754.jpg",
-      "kcal": 270,
-      "key": "7996503754",
-      "name": "Peynirli Makarna"
-     },
-     {
-      "kcal": 65,
-      "key": "01db67752e",
-      "name": "Karışık Turşu/Cacık"
-     }
-    ],
-    "kcal": 775
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/78d4dad707.jpg",
-      "kcal": 110,
-      "key": "78d4dad707",
-      "name": "Tarhana Çorbası"
-     },
-     {
-      "img": "dishes/8c4e1b80b1.jpg",
-      "kcal": 120,
-      "key": "8c4e1b80b1",
-      "name": "Kabak Kalye"
-     },
-     {
-      "img": "dishes/7996503754.jpg",
-      "kcal": 270,
-      "key": "7996503754",
-      "name": "Peynirli Makarna"
-     },
-     {
-      "kcal": 65,
-      "key": "01db67752e",
-      "name": "Karışık Turşu/Cacık"
-     }
-    ],
-    "kcal": 565
-   }
-  },
-  "2026-12-17": {
+  "2026-12-21": {
    "lunch": {
     "items": [
      {
@@ -198,30 +10,28 @@
       "name": "Mercimek Çorbası"
      },
      {
-      "img": "dishes/808629f982.jpg",
-      "kcal": 365,
-      "key": "808629f982",
-      "name": "Mantı"
+      "kcal": 340,
+      "key": "3edc3d70e5",
+      "name": "Püreli Rosto Köfte"
      },
      {
-      "img": "dishes/09afdea462.jpg",
-      "kcal": 275,
-      "key": "09afdea462",
-      "name": "Etli Biber Dolma Ve Yoğurt (Alternatif)"
+      "kcal": 325,
+      "key": "4df919210c",
+      "name": "Mantarlı Tavuk Sote (Alternatif)"
      },
      {
-      "kcal": 425,
-      "key": "8f58a53982",
-      "name": "Sebze Graten"
+      "kcal": 260,
+      "key": "1f57e851ea",
+      "name": "Sebzeli Erişte Makarna"
      },
      {
-      "img": "dishes/dc944fba4f.jpg",
-      "kcal": 305,
-      "key": "dc944fba4f",
-      "name": "Kazandibi"
+      "img": "dishes/2f58be7b7a.jpg",
+      "kcal": 45,
+      "key": "2f58be7b7a",
+      "name": "Cacık"
      }
     ],
-    "kcal": 1205
+    "kcal": 755
    },
    "vegetarian": {
     "items": [
@@ -232,89 +42,26 @@
       "name": "Mercimek Çorbası"
      },
      {
-      "img": "dishes/0e1fb63251.jpg",
-      "kcal": 290,
-      "key": "0e1fb63251",
-      "name": "Biber Dolma/Yoğurt"
+      "kcal": 190,
+      "key": "1a817ec3d4",
+      "name": "Mantar Sote"
      },
      {
-      "kcal": 425,
-      "key": "8f58a53982",
-      "name": "Sebze Graten"
+      "kcal": 260,
+      "key": "1f57e851ea",
+      "name": "Sebzeli Erişte Makarna"
      },
      {
-      "img": "dishes/dc944fba4f.jpg",
-      "kcal": 305,
-      "key": "dc944fba4f",
-      "name": "Kazandibi"
+      "img": "dishes/2f58be7b7a.jpg",
+      "kcal": 45,
+      "key": "2f58be7b7a",
+      "name": "Cacık"
      }
     ],
-    "kcal": 1130
-   }
-  },
-  "2026-12-18": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/ba380b9a95.jpg",
-      "kcal": 100,
-      "key": "ba380b9a95",
-      "name": "Sebze çorbası"
-     },
-     {
-      "kcal": 365,
-      "key": "eb695606e6",
-      "name": "Macar Gulaş"
-     },
-     {
-      "kcal": 305,
-      "key": "70e7d1303d",
-      "name": "İnegöl Köfte (Alternatif)"
-     },
-     {
-      "kcal": 225,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/5b7bbc3ecc.jpg",
-      "kcal": 96,
-      "key": "5b7bbc3ecc",
-      "name": "Portakal"
-     }
-    ],
-    "kcal": 786
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/ba380b9a95.jpg",
-      "kcal": 100,
-      "key": "ba380b9a95",
-      "name": "Sebze Çorbası"
-     },
-     {
-      "img": "dishes/72c54af301.jpg",
-      "kcal": 235,
-      "key": "72c54af301",
-      "name": "Barbunya Yemeği"
-     },
-     {
-      "kcal": 225,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/5b7bbc3ecc.jpg",
-      "kcal": 96,
-      "key": "5b7bbc3ecc",
-      "name": "Portakal"
-     }
-    ],
-    "kcal": 656
+    "kcal": 605
    }
   }
  },
  "university": "marmara",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

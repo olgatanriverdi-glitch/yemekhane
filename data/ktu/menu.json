@@ -1,44 +1,5 @@
 {
  "days": {
-  "2026-11-05": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "kcal": 118,
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "img": "dishes/694df91308.jpg",
-      "kcal": 347,
-      "key": "694df91308",
-      "name": "İzmir Köfte"
-     },
-     {
-      "kcal": 397,
-      "key": "b2424ec081",
-      "name": "Tavuklu Filiz Kebabı"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 309,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "kcal": 132,
-      "key": "d8eec38764",
-      "name": "Yoğurtlu Kereviz"
-     },
-     {
-      "kcal": 78,
-      "key": "2f48dae569",
-      "name": "Meşrubat"
-     }
-    ]
-   }
-  },
   "2026-11-06": {
    "lunch": {
     "items": [
@@ -1637,5 +1598,5 @@
   }
  },
  "university": "ktu",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

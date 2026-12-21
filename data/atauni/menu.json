@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-11-05": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/e8b8cd2e28.jpg",
-      "key": "e8b8cd2e28",
-      "name": "Yoğurtlu Şehriye Çorba"
-     },
-     {
-      "img": "dishes/a4afe0f46b.jpg",
-      "key": "a4afe0f46b",
-      "name": "Sebzeli Kebap"
-     },
-     {
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "key": "f7b84ad85a",
-      "name": "Meyve Suyu"
-     }
-    ]
-   }
-  },
   "2026-11-06": {
    "lunch": {
     "items": [
@@ -816,8 +792,34 @@
      }
     ]
    }
+  },
+  "2026-12-22": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/d61d397136.jpg",
+      "key": "d61d397136",
+      "name": "Süzme Mercimek Çorba"
+     },
+     {
+      "img": "dishes/2f7edb1f03.jpg",
+      "key": "2f7edb1f03",
+      "name": "Terbiyeli Köfte"
+     },
+     {
+      "img": "dishes/c1cd803af6.jpg",
+      "key": "c1cd803af6",
+      "name": "Acılı Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/92485508df.jpg",
+      "key": "92485508df",
+      "name": "Tatlı"
+     }
+    ]
+   }
   }
  },
  "university": "atauni",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

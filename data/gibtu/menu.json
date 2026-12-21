@@ -1,30 +1,5 @@
 {
  "days": {
-  "2026-11-05": {
-   "lunch": {
-    "items": [
-     {
-      "key": "153994bca2",
-      "name": "Et Sote"
-     },
-     {
-      "img": "dishes/53e350c35e.jpg",
-      "key": "53e350c35e",
-      "name": "Peynirli Kol Böreği"
-     },
-     {
-      "img": "dishes/e8b8cd2e28.jpg",
-      "key": "e8b8cd2e28",
-      "name": "Yoğurtlu Şehriye Çorba"
-     },
-     {
-      "img": "dishes/9814c6dc58.jpg",
-      "key": "9814c6dc58",
-      "name": "Mandalina"
-     }
-    ]
-   }
-  },
   "2026-11-06": {
    "lunch": {
     "items": [
@@ -1006,5 +981,5 @@
   }
  },
  "university": "gibtu",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

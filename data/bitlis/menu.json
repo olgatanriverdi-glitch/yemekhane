@@ -1,28 +1,5 @@
 {
  "days": {
-  "2026-11-05": {
-   "lunch": {
-    "items": [
-     {
-      "key": "646360f3fe",
-      "name": "Tavuk Suyu Çorbası"
-     },
-     {
-      "key": "12aa2499bf",
-      "name": "Tavuk Roti/Patates Oturtma/Fırın Köfte"
-     },
-     {
-      "key": "39ede29ee8",
-      "name": "Spagetti/Şehriyeli Pirinç"
-     },
-     {
-      "img": "dishes/1f6a358896.jpg",
-      "key": "1f6a358896",
-      "name": "Kadayıf"
-     }
-    ]
-   }
-  },
   "2026-11-06": {
    "lunch": {
     "items": [
@@ -871,5 +848,5 @@
   }
  },
  "university": "bitlis",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

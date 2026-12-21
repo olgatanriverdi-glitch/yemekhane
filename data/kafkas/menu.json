@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-11-05": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 122,
-      "key": "fa3f156c55",
-      "name": "Sütlü Ispanak Çorbası"
-     },
-     {
-      "img": "dishes/0757ae33fc.jpg",
-      "kcal": 251,
-      "key": "0757ae33fc",
-      "name": "Püreli Tas Kebap"
-     },
-     {
-      "kcal": 280,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/ba50d196d7.jpg",
-      "kcal": 252,
-      "key": "ba50d196d7",
-      "name": "Kemalpaşa Tatlısı"
-     }
-    ],
-    "kcal": 905
-   }
-  },
   "2026-11-06": {
    "lunch": {
     "items": [
@@ -1386,5 +1357,5 @@
   }
  },
  "university": "kafkas",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

@@ -693,8 +693,32 @@
      }
     ]
    }
+  },
+  "2026-12-21": {
+   "lunch": {
+    "items": [
+     {
+      "key": "c3014dc010",
+      "name": "Mengen Çorba"
+     },
+     {
+      "key": "30e2ac32ea",
+      "name": "Macar Köfte"
+     },
+     {
+      "img": "dishes/af6741872c.jpg",
+      "key": "af6741872c",
+      "name": "Fırın Makarna"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     }
+    ]
+   }
   }
  },
  "university": "omu",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

@@ -1,36 +1,5 @@
 {
  "days": {
-  "2026-11-05": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/7599097195.jpg",
-      "kcal": 90,
-      "key": "7599097195",
-      "name": "Domates Çorba"
-     },
-     {
-      "img": "dishes/694df91308.jpg",
-      "kcal": 400,
-      "key": "694df91308",
-      "name": "İzmir Köfte"
-     },
-     {
-      "img": "dishes/81c7521b9b.jpg",
-      "kcal": 210,
-      "key": "81c7521b9b",
-      "name": "Kekik Soslu Makarna"
-     },
-     {
-      "img": "dishes/7cfbcf7e87.jpg",
-      "kcal": 120,
-      "key": "7cfbcf7e87",
-      "name": "Yoğurtlu Brokoli Salatası"
-     }
-    ],
-    "kcal": 820
-   }
-  },
   "2026-11-06": {
    "lunch": {
     "items": [
@@ -1228,5 +1197,5 @@
   }
  },
  "university": "trabzon",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

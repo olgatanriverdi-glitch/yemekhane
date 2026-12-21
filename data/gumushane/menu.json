@@ -252,6 +252,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/3457069bed.jpg",
       "key": "3457069bed",
       "name": "Erişte Çorbası"
      },
@@ -498,6 +499,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/3457069bed.jpg",
       "key": "3457069bed",
       "name": "Erişte Çorbası"
      },
@@ -571,5 +573,5 @@
   }
  },
  "university": "gumushane",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

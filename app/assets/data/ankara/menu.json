@@ -1049,8 +1049,29 @@
      }
     ],
     "kcal": 1303,
-    "photo": "photos/lib/a09ddda23d99.jpg",
-    "photoApprox": true
+    "photo": "photos/lib/0ad6da7ca730.jpg"
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "key": "2757293b79",
+      "name": "Akyurt Toyga Çorba"
+     },
+     {
+      "key": "c9b898c507",
+      "name": "Vej. Etsiz Kuru Fasulye"
+     },
+     {
+      "img": "dishes/c0403431e1.jpg",
+      "key": "c0403431e1",
+      "name": "Arpa Şehriye Pilavı"
+     },
+     {
+      "img": "dishes/b0764fe02e.jpg",
+      "key": "b0764fe02e",
+      "name": "Beypazarı Baklavası"
+     }
+    ]
    }
   },
   "2026-12-22": {
@@ -1103,6 +1124,29 @@
      }
     ],
     "kcal": 1279
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/5faf1b0081.jpg",
+      "key": "5faf1b0081",
+      "name": "Kırmızı Mercimek Çorba"
+     },
+     {
+      "key": "2b04e59531",
+      "name": "Vej. Portakallı Kereviz"
+     },
+     {
+      "img": "dishes/18ccb4d264.jpg",
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
+     },
+     {
+      "img": "dishes/ed47fcacda.jpg",
+      "key": "ed47fcacda",
+      "name": "Pembe Sultan"
+     }
+    ]
    }
   },
   "2026-12-23": {
@@ -1158,6 +1202,28 @@
     "kcal": 1181,
     "photo": "photos/lib/afb67ff41e7b.jpg",
     "photoApprox": true
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/4782e4b30f.jpg",
+      "key": "4782e4b30f",
+      "name": "Şehriye Çorba"
+     },
+     {
+      "key": "290685a229",
+      "name": "Vej. Barbunya Pilaki"
+     },
+     {
+      "key": "a4c3742a17",
+      "name": "Sebze Buketi"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ]
    }
   },
   "2026-12-24": {
@@ -1210,6 +1276,29 @@
      }
     ],
     "kcal": 1351
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/5abbdce7b9.jpg",
+      "key": "5abbdce7b9",
+      "name": "Sebze Çorba"
+     },
+     {
+      "img": "dishes/7f54a58f19.jpg",
+      "key": "7f54a58f19",
+      "name": "Vej. Zeytinyağlı Taze Fasulye"
+     },
+     {
+      "key": "f582c87cac",
+      "name": "Şehriyeli Pirinç Pilavı/Turşu"
+     },
+     {
+      "img": "dishes/ad6dd6bafc.jpg",
+      "key": "ad6dd6bafc",
+      "name": "Frambuaz Soslu Muhallebi"
+     }
+    ]
    }
   },
   "2026-12-25": {
@@ -1262,6 +1351,28 @@
      }
     ],
     "kcal": 1142
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "key": "b985befd3c",
+      "name": "Vej. Patatesli Yeşil Mercimek Yemeği"
+     },
+     {
+      "key": "99f4bc2075",
+      "name": "Cevizli Erişte"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ]
    }
   },
   "2026-12-26": {
@@ -1365,6 +1476,29 @@
     "kcal": 1176,
     "photo": "photos/lib/05a967c1c011.jpg",
     "photoApprox": true
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/6b28b8c427.jpg",
+      "key": "6b28b8c427",
+      "name": "Yeşil Mercimek Çorba"
+     },
+     {
+      "key": "5c40d484f8",
+      "name": "Vej. Etsiz Bamya"
+     },
+     {
+      "img": "dishes/e205e270b9.jpg",
+      "key": "e205e270b9",
+      "name": "Soslu Spagetti"
+     },
+     {
+      "img": "dishes/a2dceb2520.jpg",
+      "key": "a2dceb2520",
+      "name": "Coleslaw"
+     }
+    ]
    }
   },
   "2026-12-29": {
@@ -1419,6 +1553,29 @@
     "kcal": 1416,
     "photo": "photos/lib/21ec6ff38593.jpg",
     "photoApprox": true
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/8bc439a379.jpg",
+      "key": "8bc439a379",
+      "name": "Beypazarı Tarhana Çorba"
+     },
+     {
+      "key": "7261e84b76",
+      "name": "Vej. Etsiz Nohut"
+     },
+     {
+      "img": "dishes/0a22f28892.jpg",
+      "key": "0a22f28892",
+      "name": "Bulgur Pilavı/Turşu"
+     },
+     {
+      "img": "dishes/b4bd5e2bab.jpg",
+      "key": "b4bd5e2bab",
+      "name": "Çikolatalı Brownie"
+     }
+    ]
    }
   },
   "2026-12-30": {
@@ -1472,6 +1629,28 @@
      }
     ],
     "kcal": 1451
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/5faf1b0081.jpg",
+      "key": "5faf1b0081",
+      "name": "Kırmızı Mercimek Çorba"
+     },
+     {
+      "key": "f7b52f413a",
+      "name": "Vej. Etsiz Türlü"
+     },
+     {
+      "key": "fa4decda6a",
+      "name": "Şehriyeli Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ]
    }
   },
   "2026-12-31": {
@@ -1525,9 +1704,31 @@
      }
     ],
     "kcal": 1712
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/03b9040496.jpg",
+      "key": "03b9040496",
+      "name": "Mantar Çorba"
+     },
+     {
+      "key": "556fbf3530",
+      "name": "Vej. Ispanak Kavurma/Yoğurt"
+     },
+     {
+      "img": "dishes/40440fb845.jpg",
+      "key": "40440fb845",
+      "name": "İç Pilav"
+     },
+     {
+      "key": "a5a0d426d2",
+      "name": "Love Bombıng"
+     }
+    ]
    }
   }
  },
  "university": "ankara",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

@@ -1,6 +1,5 @@
 {
  "dates": {
-  "2026-11-05": "2d412b1b6c47",
   "2026-11-06": "7b746a136ea2",
   "2026-11-09": "a746873f05e3",
   "2026-11-10": "4efd187fede8",
@@ -30,7 +29,8 @@
   "2026-12-15": "9d7300468c3a",
   "2026-12-16": "8f7ad5cd6692",
   "2026-12-17": "a82185831a06",
-  "2026-12-18": "000921e4ea3c"
+  "2026-12-18": "000921e4ea3c",
+  "2026-12-21": "0ad6da7ca730"
  },
  "main": {
   "025eacfe0c": "8f579a24b2f7",
@@ -63,7 +63,7 @@
   "de62be9b48": "164fe8b5ccd4",
   "ebc25b3f12": "1bef3c58250a",
   "f029cd24e9": "f6784bbc19c2",
-  "fbb76e65c4": "a09ddda23d99",
+  "fbb76e65c4": "0ad6da7ca730",
   "fc648efe4b": "1b48a108505e",
   "ff8bf920a9": "5b1b2aea2001"
  },
@@ -106,6 +106,16 @@
     "İçli Köfte",
     "Zeytinyağlı Taze Fasulye",
     "Halka Tatlı"
+   ]
+  },
+  "0ad6da7ca730": {
+   "added": "2026-12-21",
+   "hash": "8fb02da4e5ebd00bc6f16b00586aa0167ee93f71",
+   "items": [
+    "Sebze Çorba",
+    "Etli Kuru Fasulye",
+    "Şehriyeli Pirinç Pilavı/Turşu",
+    "Frambuaz Soslu Muhallebi"
    ]
   },
   "0c392a343d99": {

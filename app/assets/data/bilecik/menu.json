@@ -447,8 +447,8 @@
      },
      {
       "kcal": 300,
-      "key": "bcecdcb62c",
-      "name": "Tepsi Kebabı /P Atates Püresi"
+      "key": "8ee3526444",
+      "name": "Tepsi Kebabı/Patates Püresi"
      },
      {
       "img": "dishes/25b07cf14e.jpg",
@@ -475,26 +475,23 @@
      },
      {
       "kcal": 130,
-      "key": "baf8da45c0",
-      "name": "Şifa Çorba"
+      "key": "45d738bb6c",
+      "name": "Mahluta Çorba"
      },
      {
-      "img": "dishes/2c4b997c75.jpg",
+      "img": "dishes/85b7944a41.jpg",
       "kcal": 110,
-      "key": "2c4b997c75",
-      "name": "Taze Fasulye"
+      "key": "85b7944a41",
+      "name": "Tas Kebabı"
      },
      {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 300,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
+      "key": "9e49deda00",
+      "name": "Şehriyeli Bulgur Pilavı 300"
      },
      {
-      "img": "dishes/2f58be7b7a.jpg",
       "kcal": 70,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
+      "key": "2f48dae569",
+      "name": "Meşrubat"
      }
     ]
    }
@@ -508,26 +505,27 @@
       "name": "Salı"
      },
      {
+      "img": "dishes/bf8474c8b9.jpg",
       "kcal": 130,
-      "key": "45d738bb6c",
-      "name": "Mahluta Çorba"
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
      },
      {
-      "img": "dishes/a4afe0f46b.jpg",
       "kcal": 200,
-      "key": "a4afe0f46b",
-      "name": "Sebzeli Kebap"
+      "key": "8f76214279",
+      "name": "Tavuk Tantuni"
      },
      {
-      "img": "dishes/246525a1c0.jpg",
+      "img": "dishes/18ccb4d264.jpg",
       "kcal": 220,
-      "key": "246525a1c0",
-      "name": "Şehriyeli Bulgur Pilavı"
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
      },
      {
+      "img": "dishes/2f58be7b7a.jpg",
       "kcal": 100,
-      "key": "2f48dae569",
-      "name": "Meşrubat"
+      "key": "2f58be7b7a",
+      "name": "Cacık"
      }
     ]
    }
@@ -665,8 +663,8 @@
       "name": "Ayran"
      },
      {
-      "key": "0745ae6b58",
-      "name": "*18-30 Yaş Sağlıklı Bireyin Bir Günlük Enerji İhtiyacı ("
+      "key": "029e21a692",
+      "name": "*18-30 Yaş Sağlıklı Bireyin Bir Günlük Enerji İhtiyacı (/Gün) Referans Alınarak Hesaplanmıştır"
      }
     ]
    }
@@ -701,10 +699,6 @@
       "kcal": 230,
       "key": "f2b02cbe7f",
       "name": "Limonlu Kek"
-     },
-     {
-      "key": "f6ce166996",
-      "name": "Gün) Referans Alınarak Hesaplanmıştır"
      }
     ]
    }
@@ -776,5 +770,5 @@
   }
  },
  "university": "bilecik",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

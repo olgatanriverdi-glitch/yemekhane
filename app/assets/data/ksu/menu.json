@@ -416,10 +416,9 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/025eacfe0c.jpg",
-      "kcal": 330,
-      "key": "025eacfe0c",
-      "name": "Etli Taze Fasulye"
+      "kcal": 295,
+      "key": "022d458336",
+      "name": "Mevsim Türlü"
      },
      {
       "img": "dishes/25b07cf14e.jpg",
@@ -440,7 +439,7 @@
       "name": "Meyve"
      }
     ],
-    "kcal": 922
+    "kcal": 887
    }
   },
   "2026-12-22": {
@@ -681,5 +680,5 @@
   }
  },
  "university": "ksu",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

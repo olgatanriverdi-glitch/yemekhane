@@ -1548,14 +1548,14 @@
       "name": "Turşu"
      },
      {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
       "img": "dishes/21ec284574.jpg",
       "key": "21ec284574",
       "name": "Balkabağı Tatlısı"
+     },
+     {
+      "img": "dishes/ea1d0e580f.jpg",
+      "key": "ea1d0e580f",
+      "name": "Kefir"
      }
     ]
    }
@@ -2276,5 +2276,5 @@
   }
  },
  "university": "boun",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

@@ -362,6 +362,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/3457069bed.jpg",
       "kcal": 80,
       "key": "3457069bed",
       "name": "Erişte Çorbası"
@@ -414,36 +415,6 @@
      }
     ],
     "kcal": 1010
-   }
-  },
-  "2026-12-21": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/7a24c96136.jpg",
-      "kcal": 300,
-      "key": "7a24c96136",
-      "name": "Gemici Kuru Fasulye"
-     },
-     {
-      "kcal": 280,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 100,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     },
-     {
-      "img": "dishes/ec0228f614.jpg",
-      "kcal": 25,
-      "key": "ec0228f614",
-      "name": "Turşu"
-     }
-    ],
-    "kcal": 705
    }
   },
   "2026-12-22": {
@@ -687,5 +658,5 @@
   }
  },
  "university": "mku",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

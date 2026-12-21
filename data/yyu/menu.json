@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-11-05": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/b4d3033eb1.jpg",
-      "kcal": 218,
-      "key": "b4d3033eb1",
-      "name": "Ayranaşı Çorba"
-     },
-     {
-      "kcal": 260,
-      "key": "b36a24e405",
-      "name": "Garnitörlü Rulo Köfte"
-     },
-     {
-      "kcal": 250,
-      "key": "57d2d2d906",
-      "name": "Mısırlı Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/91cfb0a127.jpg",
-      "kcal": 76,
-      "key": "91cfb0a127",
-      "name": "Çoban Salata"
-     }
-    ],
-    "kcal": 804
-   }
-  },
   "2026-11-06": {
    "lunch": {
     "items": [
@@ -1073,5 +1044,5 @@
   }
  },
  "university": "yyu",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

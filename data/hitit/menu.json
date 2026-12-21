@@ -1,28 +1,5 @@
 {
  "days": {
-  "2026-11-05": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/a4b09633dc.jpg",
-      "key": "a4b09633dc",
-      "name": "Sebze Çorba (Kış)"
-     },
-     {
-      "key": "b62da8dbfb",
-      "name": "Püreli Kebap"
-     },
-     {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "key": "dcd801c5ff",
-      "name": "Cevizli Midye"
-     }
-    ]
-   }
-  },
   "2026-11-06": {
    "lunch": {
     "items": [
@@ -892,5 +869,5 @@
   }
  },
  "university": "hitit",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

@@ -81,11 +81,11 @@
   },
   {
    "city": "Ankara",
-   "firstDay": "2026-12-18",
+   "firstDay": "2026-12-19",
    "hours": {
     "breakfast": {
      "approx": false,
-     "t": "08:00–09:15"
+     "t": "09:00–10:00"
     },
     "dinner": {
      "approx": false,
@@ -93,11 +93,11 @@
     },
     "lunch": {
      "approx": false,
-     "t": "11:30–14:00"
+     "t": "12:00–13:30"
     },
     "vegetarian": {
      "approx": false,
-     "t": "11:30–14:00"
+     "t": "12:00–13:30"
     }
    },
    "id": "hacettepe",
@@ -144,7 +144,7 @@
   },
   {
    "city": "Ankara",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "dinner": {
      "approx": false,
@@ -254,7 +254,7 @@
   },
   {
    "city": "Eskişehir",
-   "firstDay": "2026-12-14",
+   "firstDay": "2026-12-21",
    "hours": {
     "dinner": {
      "approx": true,
@@ -269,8 +269,7 @@
    "lastDay": "2027-01-01",
    "meals": [
     "dinner",
-    "lunch",
-    "vegetarian"
+    "lunch"
    ],
    "name": "Eskişehir Osmangazi Üniversitesi",
    "prices": [],
@@ -329,7 +328,7 @@
   },
   {
    "city": "İstanbul",
-   "firstDay": "2026-12-19",
+   "firstDay": "2026-12-20",
    "hours": {
     "dinner": {
      "approx": false,
@@ -386,7 +385,7 @@
   },
   {
    "city": "İstanbul",
-   "firstDay": "2026-12-14",
+   "firstDay": "2026-12-21",
    "hours": {
     "lunch": {
      "approx": true,
@@ -394,7 +393,7 @@
     }
    },
    "id": "marmara",
-   "lastDay": "2026-12-18",
+   "lastDay": "2026-12-21",
    "meals": [
     "lunch",
     "vegetarian"
@@ -480,7 +479,7 @@
   },
   {
    "city": "İzmir",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": true,
@@ -500,7 +499,7 @@
   },
   {
    "city": "İzmir",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": true,
@@ -508,7 +507,7 @@
     }
    },
    "id": "ikcu",
-   "lastDay": "2026-12-21",
+   "lastDay": "2026-12-22",
    "meals": [
     "lunch",
     "vegetarian"
@@ -520,7 +519,7 @@
   },
   {
    "city": "Antalya",
-   "firstDay": "2026-11-03",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": true,
@@ -528,7 +527,7 @@
     }
    },
    "id": "alku",
-   "lastDay": "2026-12-18",
+   "lastDay": "2026-12-25",
    "meals": [
     "lunch"
    ],
@@ -597,7 +596,7 @@
   },
   {
    "city": "Erzurum",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": true,
@@ -605,7 +604,7 @@
     }
    },
    "id": "atauni",
-   "lastDay": "2026-12-21",
+   "lastDay": "2026-12-22",
    "meals": [
     "lunch"
    ],
@@ -616,7 +615,7 @@
   },
   {
    "city": "Trabzon",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": true,
@@ -635,7 +634,7 @@
   },
   {
    "city": "Trabzon",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": true,
@@ -662,7 +661,7 @@
     }
    },
    "id": "omu",
-   "lastDay": "2026-12-18",
+   "lastDay": "2026-12-21",
    "meals": [
     "lunch"
    ],
@@ -692,7 +691,7 @@
   },
   {
    "city": "Kocaeli",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": true,
@@ -837,7 +836,7 @@
   },
   {
    "city": "Aydın",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": true,
@@ -845,7 +844,7 @@
     }
    },
    "id": "adu",
-   "lastDay": "2026-12-25",
+   "lastDay": "2026-12-31",
    "meals": [
     "lunch"
    ],
@@ -902,7 +901,7 @@
     }
    },
    "id": "mugla",
-   "lastDay": "2026-12-25",
+   "lastDay": "2026-12-31",
    "meals": [
     "lunch"
    ],
@@ -970,7 +969,7 @@
   },
   {
    "city": "Van",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": true,
@@ -1078,7 +1077,7 @@
   },
   {
    "city": "Kayseri",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": false,
@@ -1097,7 +1096,7 @@
   },
   {
    "city": "Nevşehir",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": true,
@@ -1352,7 +1351,7 @@
   },
   {
    "city": "Kars",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": true,
@@ -1500,7 +1499,7 @@
   },
   {
    "city": "Adıyaman",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "dinner": {
      "approx": true,
@@ -1652,7 +1651,7 @@
   },
   {
    "city": "Burdur",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": true,
@@ -1710,7 +1709,7 @@
   },
   {
    "city": "Balıkesir",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": true,
@@ -1718,7 +1717,7 @@
     }
    },
    "id": "balikesir",
-   "lastDay": "2026-12-18",
+   "lastDay": "2026-12-25",
    "meals": [
     "lunch"
    ],
@@ -1753,7 +1752,7 @@
   },
   {
    "city": "Tekirdağ",
-   "firstDay": "2026-11-04",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": false,
@@ -1761,7 +1760,7 @@
     }
    },
    "id": "nku",
-   "lastDay": "2026-12-18",
+   "lastDay": "2026-12-25",
    "meals": [
     "lunch",
     "vegetarian"
@@ -1844,7 +1843,7 @@
   },
   {
    "city": "Çorum",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": false,
@@ -1863,7 +1862,7 @@
   },
   {
    "city": "Yozgat",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": true,
@@ -1939,7 +1938,7 @@
   },
   {
    "city": "Bitlis",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": true,
@@ -1958,7 +1957,7 @@
   },
   {
    "city": "Batman",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": true,
@@ -2001,7 +2000,7 @@
   },
   {
    "city": "Erzurum",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": true,
@@ -2020,7 +2019,7 @@
   },
   {
    "city": "Ağrı",
-   "firstDay": "2026-11-04",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": true,
@@ -2028,7 +2027,7 @@
     }
    },
    "id": "agri",
-   "lastDay": "2026-12-18",
+   "lastDay": "2026-12-22",
    "meals": [
     "lunch"
    ],
@@ -2058,7 +2057,7 @@
   },
   {
    "city": "Gaziantep",
-   "firstDay": "2026-11-05",
+   "firstDay": "2026-11-06",
    "hours": {
     "lunch": {
      "approx": true,
@@ -2171,6 +2170,6 @@
    "source": "https://www.istiklal.edu.tr/sksdb/beslenme-ve-kafeterya"
   }
  ],
- "updated": "2026-12-21T09:51:21+03:00",
+ "updated": "2026-12-21T13:37:13+03:00",
  "version": 1
 }

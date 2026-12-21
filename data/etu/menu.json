@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-05": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/0955218757.jpg",
-      "kcal": 200,
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "img": "dishes/1e0a78e916.jpg",
-      "kcal": 405,
-      "key": "1e0a78e916",
-      "name": "Orman Kebabı"
-     },
-     {
-      "kcal": 215,
-      "key": "477e08a98b",
-      "name": "Soslu Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 45,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     }
-    ],
-    "kcal": 865
-   }
-  },
   "2026-11-06": {
    "lunch": {
     "items": [
@@ -1090,5 +1060,5 @@
   }
  },
  "university": "etu",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

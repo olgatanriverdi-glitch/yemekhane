@@ -444,10 +444,10 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/da64dc8fd8.jpg",
-      "kcal": 177,
-      "key": "da64dc8fd8",
-      "name": "Mantar Çorbası"
+      "img": "dishes/5d3038c41b.jpg",
+      "kcal": 129,
+      "key": "5d3038c41b",
+      "name": "Yayla Çorbası"
      },
      {
       "key": "aea7ea71cd",
@@ -1208,5 +1208,5 @@
   }
  },
  "university": "neu",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }

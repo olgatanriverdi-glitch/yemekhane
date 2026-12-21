@@ -1,59 +1,5 @@
 {
  "days": {
-  "2026-11-05": {
-   "dinner": {
-    "items": [
-     {
-      "kcal": 156,
-      "key": "7a3b3546ba",
-      "name": "Alaca Çorba"
-     },
-     {
-      "kcal": 294,
-      "key": "ece444f1aa",
-      "name": "Tavuklu Çiftlik Kebap (Bezelye Yemeği)"
-     },
-     {
-      "kcal": 209,
-      "key": "0d17433d45",
-      "name": "Pancarlı Kuskus Salata"
-     },
-     {
-      "kcal": 96,
-      "key": "f7b84ad85a",
-      "name": "Meyve Suyu"
-     }
-    ],
-    "kcal": 755
-   },
-   "lunch": {
-    "items": [
-     {
-      "kcal": 156,
-      "key": "7a3b3546ba",
-      "name": "Alaca Çorba"
-     },
-     {
-      "kcal": 348,
-      "key": "71ae0c412c",
-      "name": "Mantarlı But Izgara (Yumurtalı Ispanak)"
-     },
-     {
-      "img": "dishes/abad8aab8e.jpg",
-      "kcal": 383,
-      "key": "abad8aab8e",
-      "name": "Napoliten Soslu Makarna"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 116,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1003
-   }
-  },
   "2026-11-06": {
    "dinner": {
     "items": [
@@ -3236,5 +3182,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T13:37:13+03:00"
 }
