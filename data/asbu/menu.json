@@ -1,77 +1,5 @@
 {
  "days": {
-  "2026-11-05": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/6b28b8c427.jpg",
-      "kcal": 160,
-      "key": "6b28b8c427",
-      "name": "Yeşil Mercimek Çorba"
-     },
-     {
-      "img": "dishes/cbbbf1a20c.jpg",
-      "kcal": 400,
-      "key": "cbbbf1a20c",
-      "name": "Kıymalı Çökertme"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 337,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 55,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 60,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1012
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/6b28b8c427.jpg",
-      "kcal": 160,
-      "key": "6b28b8c427",
-      "name": "Yeşil Mercimek Çorba"
-     },
-     {
-      "img": "dishes/8abd19cbd6.jpg",
-      "kcal": 120,
-      "key": "8abd19cbd6",
-      "name": "Türlü Yemeği"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 337,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 55,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 60,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 732
-   }
-  },
   "2026-11-06": {
    "lunch": {
     "items": [
@@ -1866,8 +1794,128 @@
     ],
     "kcal": 2545
    }
+  },
+  "2026-12-21": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/7599097195.jpg",
+      "kcal": 110,
+      "key": "7599097195",
+      "name": "Domates Çorba"
+     },
+     {
+      "img": "dishes/a60ac0d42a.jpg",
+      "kcal": 300,
+      "key": "a60ac0d42a",
+      "name": "Ankara Tava"
+     },
+     {
+      "kcal": 55,
+      "key": "0b8510d8e8",
+      "name": "Menekşe Salata"
+     },
+     {
+      "img": "dishes/9c8d655ef5.jpg",
+      "kcal": 120,
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
+     },
+     {
+      "img": "dishes/4b3d132c48.jpg",
+      "kcal": 380,
+      "key": "4b3d132c48",
+      "name": "Kadayıf Tatlısı"
+     },
+     {
+      "kcal": 110,
+      "key": "66f8ee6b86",
+      "name": "Gf-Domates Çorba"
+     },
+     {
+      "kcal": 340,
+      "key": "11d059305a",
+      "name": "Gf-Et Kavurma"
+     },
+     {
+      "kcal": 250,
+      "key": "1785595fa6",
+      "name": "Gf-Pirinç Pilavı"
+     },
+     {
+      "kcal": 55,
+      "key": "e58abdfdb5",
+      "name": "Gf-Menekşe Salata"
+     },
+     {
+      "kcal": 120,
+      "key": "d833202e79",
+      "name": "Gf-Yoğurt"
+     }
+    ],
+    "kcal": 1840
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/7599097195.jpg",
+      "kcal": 110,
+      "key": "7599097195",
+      "name": "Domates Çorba"
+     },
+     {
+      "img": "dishes/c7170df648.jpg",
+      "kcal": 300,
+      "key": "c7170df648",
+      "name": "Etsiz Nohut Yemeği"
+     },
+     {
+      "kcal": 55,
+      "key": "0b8510d8e8",
+      "name": "Menekşe Salata"
+     },
+     {
+      "img": "dishes/9c8d655ef5.jpg",
+      "kcal": 120,
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
+     },
+     {
+      "img": "dishes/4b3d132c48.jpg",
+      "kcal": 380,
+      "key": "4b3d132c48",
+      "name": "Kadayıf Tatlısı"
+     },
+     {
+      "kcal": 110,
+      "key": "66f8ee6b86",
+      "name": "Gf-Domates Çorba"
+     },
+     {
+      "kcal": 340,
+      "key": "11d059305a",
+      "name": "Gf-Et Kavurma"
+     },
+     {
+      "kcal": 250,
+      "key": "1785595fa6",
+      "name": "Gf-Pirinç Pilavı"
+     },
+     {
+      "kcal": 55,
+      "key": "e58abdfdb5",
+      "name": "Gf-Menekşe Salata"
+     },
+     {
+      "kcal": 120,
+      "key": "d833202e79",
+      "name": "Gf-Yoğurt"
+     }
+    ],
+    "kcal": 1840
+   }
   }
  },
  "university": "asbu",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-21T09:51:21+03:00"
 }

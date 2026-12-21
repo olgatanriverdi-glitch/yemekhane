@@ -314,6 +314,28 @@ def indeks_listesi(eski, liste):
     return sonuc
 
 
+# GitHub sunucularını engelleyen, yalnız Türkiye'den okunabilen okullar. Ana robot (GitHub) bunları atlar ki
+# eski veriyle üzerine yazmasın; bu Mac'teki self-hosted robot (.github/workflows/yerel.yml) `--yerel` ile yalnız bunları okur.
+TURKIYE_ICIN = ("samsun", "karabuk", "ahievran", "mtu", "usak", "asbu", "rte")
+
+
+def secim(okul=None, yerel=False, yerel_haric=False):
+    """CLI seçimini okul listesine çevirir: (seçili okullar, diğerleri korunsun mu). Bilinmeyen id -> ValueError."""
+    if okul:
+        istenen = [k.strip() for k in okul.split(",") if k.strip()]
+    elif yerel:
+        istenen = list(TURKIYE_ICIN)
+    elif yerel_haric:
+        return [u for u in KAYITLI if u.id not in TURKIYE_ICIN], True
+    else:
+        return list(KAYITLI), False
+    bilinen = {u.id for u in KAYITLI}
+    bilinmeyen = [k for k in istenen if k not in bilinen]
+    if not istenen or bilinmeyen:
+        raise ValueError(", ".join(bilinmeyen) or "(boş)")
+    return [u for u in KAYITLI if u.id in set(istenen)], True
+
+
 def calistir(cikti: str, uniler=None, koru_digerleri=False) -> int:
     baslangic = time.monotonic()
     simdi = datetime.now(TURKIYE)
@@ -364,15 +386,14 @@ def calistir(cikti: str, uniler=None, koru_digerleri=False) -> int:
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--cikti", default=os.path.join(os.path.dirname(__file__), "..", "..", "data"))
-    p.add_argument("--okul", help="yalnız bu okullar (virgüllü id listesi, ör. samsun,karabuk); diğerleri indekste korunur")
+    g = p.add_mutually_exclusive_group()
+    g.add_argument("--okul", help="yalnız bu okullar (virgüllü id listesi, ör. samsun,karabuk); diğerleri indekste korunur")
+    g.add_argument("--yerel", action="store_true", help="yalnız Türkiye'den okunabilen okullar (TURKIYE_ICIN)")
+    g.add_argument("--yerel-haric", action="store_true", help="TURKIYE_ICIN dışındaki tüm okullar; onların kaydı korunur")
     a = p.parse_args()
-    if a.okul:
-        istenen = [k.strip() for k in a.okul.split(",") if k.strip()]
-        bilinen = {u.id: u for u in KAYITLI}
-        bilinmeyen = [k for k in istenen if k not in bilinen]
-        if not istenen or bilinmeyen:
-            print("HATA: bilinmeyen okul id: %s" % (", ".join(bilinmeyen) or "(boş)"), file=sys.stderr)
-            sys.exit(2)
-        secili = [u for u in KAYITLI if u.id in set(istenen)]
-        sys.exit(calistir(os.path.abspath(a.cikti), secili, koru_digerleri=True))
-    sys.exit(calistir(os.path.abspath(a.cikti)))
+    try:
+        secili, koru = secim(a.okul, a.yerel, a.yerel_haric)
+    except ValueError as e:
+        print("HATA: bilinmeyen okul id: %s" % e, file=sys.stderr)
+        sys.exit(2)
+    sys.exit(calistir(os.path.abspath(a.cikti), secili, koru_digerleri=koru))

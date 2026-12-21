@@ -1,56 +1,5 @@
 {
  "days": {
-  "2026-11-05": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/78d4dad707.jpg",
-      "kcal": 122,
-      "key": "78d4dad707",
-      "name": "Tarhana Çorbası"
-     },
-     {
-      "kcal": 425,
-      "key": "2ee5d82ddf",
-      "name": "Fırında Tavuk Kelebek Pirzola"
-     },
-     {
-      "kcal": 263,
-      "key": "6d0ead057a",
-      "name": "Yoğurtlu Kuskus Salatası"
-     },
-     {
-      "key": "2c18ce2234",
-      "name": "Köstebek Pasta"
-     }
-    ]
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/78d4dad707.jpg",
-      "kcal": 122,
-      "key": "78d4dad707",
-      "name": "Tarhana Çorbası"
-     },
-     {
-      "img": "dishes/e6a398f38f.jpg",
-      "kcal": 219,
-      "key": "e6a398f38f",
-      "name": "Bezelye Yemeği"
-     },
-     {
-      "kcal": 263,
-      "key": "6d0ead057a",
-      "name": "Yoğurtlu Kuskus Salatası"
-     },
-     {
-      "key": "2c18ce2234",
-      "name": "Köstebek Pasta"
-     }
-    ]
-   }
-  },
   "2026-11-06": {
    "lunch": {
     "items": [
@@ -67,6 +16,7 @@
       "name": "İzmir Köfte"
      },
      {
+      "img": "dishes/df298795f3.jpg",
       "kcal": 364,
       "key": "df298795f3",
       "name": "Ispanaklı Peynirli Kol Böreği"
@@ -95,6 +45,7 @@
       "name": "Zeytinyağlı Enginar"
      },
      {
+      "img": "dishes/df298795f3.jpg",
       "kcal": 364,
       "key": "df298795f3",
       "name": "Ispanaklı Peynirli Kol Böreği"
@@ -147,6 +98,7 @@
       "name": "Ezogelin Çorbası"
      },
      {
+      "img": "dishes/9ede984b2d.jpg",
       "kcal": 305,
       "key": "9ede984b2d",
       "name": "Etsiz Patates Oturtma"
@@ -633,6 +585,7 @@
       "name": "Naneli Yoğurt Çorbası"
      },
      {
+      "img": "dishes/603190d2b1.jpg",
       "key": "603190d2b1",
       "name": "Püreli Çoban Kavurma / Karnabahar Kızartması"
      },
@@ -851,6 +804,7 @@
       "name": "Tel Şehriye Çorbası"
      },
      {
+      "img": "dishes/9ede984b2d.jpg",
       "kcal": 305,
       "key": "9ede984b2d",
       "name": "Etsiz Patates Oturtma"
@@ -890,6 +844,7 @@
       "name": "Yoğurtlu Erişte"
      },
      {
+      "img": "dishes/29232a1e35.jpg",
       "kcal": 299,
       "key": "29232a1e35",
       "name": "Sütlü İrmik Tatlısı (A, C, D, K)"
@@ -915,6 +870,7 @@
       "name": "Yoğurtlu Erişte"
      },
      {
+      "img": "dishes/29232a1e35.jpg",
       "kcal": 299,
       "key": "29232a1e35",
       "name": "Sütlü İrmik Tatlısı (A, C, D, K)"
@@ -1127,6 +1083,7 @@
       "name": "Tel Şehriye Çorbası"
      },
      {
+      "img": "dishes/31a4ca1104.jpg",
       "kcal": 224,
       "key": "31a4ca1104",
       "name": "Karışık Kuru Dolma"
@@ -1150,6 +1107,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/8e5d656a89.jpg",
       "kcal": 210,
       "key": "8e5d656a89",
       "name": "Naneli Kırmızı Mercimek Çorbası"
@@ -1177,6 +1135,7 @@
    "vegetarian": {
     "items": [
      {
+      "img": "dishes/8e5d656a89.jpg",
       "kcal": 210,
       "key": "8e5d656a89",
       "name": "Naneli Kırmızı Mercimek Çorbası"
@@ -1290,5 +1249,5 @@
   }
  },
  "university": "usak",
- "updated": "2026-12-20T08:45:24+03:00"
+ "updated": "2026-12-21T09:51:21+03:00"
 }
