@@ -1108,6 +1108,7 @@
       "name": "Etli Nohut"
      },
      {
+      "img": "dishes/d5dcf401f9.jpg",
       "kcal": 305,
       "key": "d5dcf401f9",
       "name": "Tavuk Nugget (Gar)"
@@ -1289,11 +1290,13 @@
       "name": "Domates Çorba"
      },
      {
+      "img": "dishes/ca0f1e9df9.jpg",
       "kcal": 280,
       "key": "ca0f1e9df9",
       "name": "Etli Bamya"
      },
      {
+      "img": "dishes/1e793187d2.jpg",
       "kcal": 365,
       "key": "1e793187d2",
       "name": "Tavuk Cordon Bleu (Marul Havuç)"
@@ -1366,6 +1369,7 @@
       "name": "Ezogelin Çorba"
      },
      {
+      "img": "dishes/725014e01f.jpg",
       "key": "725014e01f",
       "name": "Soslu Penne Makarna"
      },
@@ -1657,5 +1661,5 @@
   }
  },
  "university": "sakarya",
- "updated": "2026-12-22T15:31:26+03:00"
+ "updated": "2026-12-22T23:53:03+03:00"
 }

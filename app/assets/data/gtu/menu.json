@@ -834,6 +834,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/65c7990c24.jpg",
       "kcal": 190,
       "key": "65c7990c24",
       "name": "Havuçlu Şehriye Çorbası"
@@ -893,6 +894,7 @@
       "name": "Alaca Çorbası"
      },
      {
+      "img": "dishes/698250d649.jpg",
       "kcal": 396,
       "key": "698250d649",
       "name": "Fırın Şiş Köfte"
@@ -965,6 +967,7 @@
       "name": "İtalyan Usulü Fırın Sebze"
      },
      {
+      "img": "dishes/72db8542aa.jpg",
       "kcal": 196,
       "key": "72db8542aa",
       "name": "İtalyan Usulü Makarna Salatası"
@@ -1146,6 +1149,7 @@
       "name": "Domates Çorbası"
      },
      {
+      "img": "dishes/bd07616204.jpg",
       "kcal": 351,
       "key": "bd07616204",
       "name": "Soslu Mantı"
@@ -1304,6 +1308,7 @@
       "name": "Brokoli Çorbası"
      },
      {
+      "img": "dishes/8d3b73c689.jpg",
       "kcal": 574,
       "key": "8d3b73c689",
       "name": "Soslu Pideli Köfte"
@@ -1450,5 +1455,5 @@
   }
  },
  "university": "gtu",
- "updated": "2026-12-22T15:31:26+03:00"
+ "updated": "2026-12-22T23:53:03+03:00"
 }
