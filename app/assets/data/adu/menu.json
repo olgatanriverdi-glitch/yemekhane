@@ -1,33 +1,5 @@
 {
  "days": {
-  "2026-11-06": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 170,
-      "key": "ee75ab01ff",
-      "name": "Köylü Çorbası"
-     },
-     {
-      "img": "dishes/88bebdd5cd.jpg",
-      "key": "88bebdd5cd",
-      "name": "Cordon Blue/Patates"
-     },
-     {
-      "img": "dishes/29d7982973.jpg",
-      "kcal": 360,
-      "key": "29d7982973",
-      "name": "Spagetti (Sos)"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 90,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ]
-   }
-  },
   "2026-11-09": {
    "lunch": {
     "items": [
@@ -961,10 +933,10 @@
       "name": "Ezogelin Çorbası"
      },
      {
-      "img": "dishes/60d79896ec.jpg",
-      "kcal": 350,
-      "key": "60d79896ec",
-      "name": "Gemici Usulü Kuru Fasulye"
+      "img": "dishes/fbb76e65c4.jpg",
+      "kcal": 420,
+      "key": "fbb76e65c4",
+      "name": "Etli Kuru Fasulye"
      },
      {
       "kcal": 370,
@@ -1153,5 +1125,5 @@
   }
  },
  "university": "adu",
- "updated": "2026-12-21T13:37:13+03:00"
+ "updated": "2026-12-22T15:31:26+03:00"
 }

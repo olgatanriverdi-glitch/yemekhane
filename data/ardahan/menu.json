@@ -389,9 +389,9 @@
       "name": "Kaşarlı Ispanak Graten"
      },
      {
-      "img": "dishes/8f135693c1.jpg",
-      "key": "8f135693c1",
-      "name": "Çikolatalı Islak Kek"
+      "img": "dishes/16f3b1855e.jpg",
+      "key": "16f3b1855e",
+      "name": "Lokma Tatlısı"
      }
     ],
     "kcal": 1310
@@ -401,9 +401,9 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/da64dc8fd8.jpg",
-      "key": "da64dc8fd8",
-      "name": "Mantar Çorbası"
+      "img": "dishes/78d4dad707.jpg",
+      "key": "78d4dad707",
+      "name": "Tarhana Çorbası"
      },
      {
       "img": "dishes/718f5b40e0.jpg",
@@ -540,12 +540,11 @@
       "name": "Karışık Kızartma"
      },
      {
-      "img": "dishes/16f3b1855e.jpg",
-      "key": "16f3b1855e",
-      "name": "Lokma Tatlısı"
+      "img": "dishes/8f135693c1.jpg",
+      "key": "8f135693c1",
+      "name": "Çikolatalı Islak Kek"
      }
-    ],
-    "kcal": 1315
+    ]
    }
   },
   "2026-12-31": {
@@ -575,5 +574,5 @@
   }
  },
  "university": "ardahan",
- "updated": "2026-12-21T13:37:13+03:00"
+ "updated": "2026-12-22T15:31:26+03:00"
 }

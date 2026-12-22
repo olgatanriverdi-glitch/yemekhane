@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-06": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 200,
-      "key": "1ed74902cd",
-      "name": "Kremalı Tavuk Çorbası"
-     },
-     {
-      "img": "dishes/7e50408774.jpg",
-      "kcal": 400,
-      "key": "7e50408774",
-      "name": "Kıymalı Makarna"
-     },
-     {
-      "img": "dishes/2f47d03cf0.jpg",
-      "kcal": 145,
-      "key": "2f47d03cf0",
-      "name": "Zeytinyağlı Taze Fasulye"
-     },
-     {
-      "img": "dishes/ea90a960e8.jpg",
-      "kcal": 240,
-      "key": "ea90a960e8",
-      "name": "Islak Kek"
-     }
-    ],
-    "kcal": 985
-   }
-  },
   "2026-11-09": {
    "lunch": {
     "items": [
@@ -1060,5 +1030,5 @@
   }
  },
  "university": "etu",
- "updated": "2026-12-21T13:37:13+03:00"
+ "updated": "2026-12-22T15:31:26+03:00"
 }

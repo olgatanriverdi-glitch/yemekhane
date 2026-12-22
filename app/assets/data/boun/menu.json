@@ -1497,13 +1497,13 @@
       "name": "Çiftlik Köfte"
      },
      {
-      "img": "dishes/3bd5f9d265.jpg",
-      "key": "3bd5f9d265",
-      "name": "Kekik Soslu Spagetti"
-     },
-     {
       "key": "57d2d2d906",
       "name": "Mısırlı Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/81c7521b9b.jpg",
+      "key": "81c7521b9b",
+      "name": "Kekik Soslu Makarna"
      },
      {
       "img": "dishes/9c8d655ef5.jpg",
@@ -1792,9 +1792,8 @@
       "name": "Şehriye Çorba"
      },
      {
-      "img": "dishes/85b7944a41.jpg",
-      "key": "85b7944a41",
-      "name": "Tas Kebabı"
+      "key": "dd24072ac5",
+      "name": "Paris Soslu Tavuk"
      },
      {
       "img": "dishes/40440fb845.jpg",
@@ -1819,6 +1818,44 @@
       "img": "dishes/50eab3d432.jpg",
       "key": "50eab3d432",
       "name": "Soda"
+     }
+    ]
+   },
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/6eb67ae880.jpg",
+      "key": "6eb67ae880",
+      "name": "Tavuk Suyu Çorba"
+     },
+     {
+      "img": "dishes/0e0e520868.jpg",
+      "key": "0e0e520868",
+      "name": "Hünkar Beğendi"
+     },
+     {
+      "img": "dishes/25b07cf14e.jpg",
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "key": "57d2d2d906",
+      "name": "Mısırlı Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/904e9c87e9.jpg",
+      "key": "904e9c87e9",
+      "name": "Şekerpare"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
      }
     ]
    }
@@ -2276,5 +2313,5 @@
   }
  },
  "university": "boun",
- "updated": "2026-12-21T13:37:13+03:00"
+ "updated": "2026-12-22T15:31:26+03:00"
 }

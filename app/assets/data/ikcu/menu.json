@@ -1,56 +1,5 @@
 {
  "days": {
-  "2026-11-06": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "key": "aa7693cadb",
-      "name": "Püreli Köfte"
-     },
-     {
-      "key": "3c5f731048",
-      "name": "Bahar Pilavı"
-     },
-     {
-      "img": "dishes/997b4ad147.jpg",
-      "key": "997b4ad147",
-      "name": "Muz"
-     }
-    ]
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "key": "003099ee9f",
-      "name": "Ispanak Graten"
-     },
-     {
-      "img": "dishes/f155434b4e.jpg",
-      "key": "f155434b4e",
-      "name": "Sigara Böreği"
-     },
-     {
-      "img": "dishes/997b4ad147.jpg",
-      "key": "997b4ad147",
-      "name": "Muz"
-     },
-     {
-      "key": "4e93116611",
-      "name": "Yoğurtlu Patlıcan Mezesi"
-     }
-    ]
-   }
-  },
   "2026-11-09": {
    "lunch": {
     "items": [
@@ -1713,8 +1662,59 @@
      }
     ]
    }
+  },
+  "2026-12-23": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/22dd093862.jpg",
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "img": "dishes/978b1567af.jpg",
+      "key": "978b1567af",
+      "name": "Sebzeli Çoban Kavurma"
+     },
+     {
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/5ee638df0e.jpg",
+      "key": "5ee638df0e",
+      "name": "Kalburabastı"
+     }
+    ]
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/22dd093862.jpg",
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "key": "24cbd84a53",
+      "name": "Patlıcan Çığırtma"
+     },
+     {
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/5ee638df0e.jpg",
+      "key": "5ee638df0e",
+      "name": "Kalburabastı"
+     },
+     {
+      "key": "79ded7ea04",
+      "name": "Havuç Tarator"
+     }
+    ]
+   }
   }
  },
  "university": "ikcu",
- "updated": "2026-12-21T13:37:13+03:00"
+ "updated": "2026-12-22T15:31:26+03:00"
 }

@@ -60,8 +60,260 @@
     ],
     "kcal": 605
    }
+  },
+  "2026-12-22": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/4fb733faf2.jpg",
+      "kcal": 115,
+      "key": "4fb733faf2",
+      "name": "Ezogelin Çorbası"
+     },
+     {
+      "img": "dishes/890b8e3990.jpg",
+      "kcal": 285,
+      "key": "890b8e3990",
+      "name": "Etli Nohut"
+     },
+     {
+      "kcal": 280,
+      "key": "11878935a9",
+      "name": "Fırında Tavuklu Sebze Yemeği (Alternatif)"
+     },
+     {
+      "kcal": 225,
+      "key": "fa4decda6a",
+      "name": "Şehriyeli Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/3b140d6d1c.jpg",
+      "kcal": 300,
+      "key": "3b140d6d1c",
+      "name": "Tulumba Tatlısı"
+     }
+    ],
+    "kcal": 925
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/4fb733faf2.jpg",
+      "kcal": 115,
+      "key": "4fb733faf2",
+      "name": "Ezogelin Çorbası"
+     },
+     {
+      "img": "dishes/664bfec39c.jpg",
+      "kcal": 250,
+      "key": "664bfec39c",
+      "name": "Nohut Yemeği"
+     },
+     {
+      "kcal": 225,
+      "key": "fa4decda6a",
+      "name": "Şehriyeli Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/3b140d6d1c.jpg",
+      "kcal": 300,
+      "key": "3b140d6d1c",
+      "name": "Tulumba Tatlısı"
+     }
+    ],
+    "kcal": 890
+   }
+  },
+  "2026-12-23": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/495fb304f2.jpg",
+      "kcal": 100,
+      "key": "495fb304f2",
+      "name": "Şehriye Çorbası"
+     },
+     {
+      "img": "dishes/11e519bd24.jpg",
+      "kcal": 355,
+      "key": "11e519bd24",
+      "name": "Et Yahni"
+     },
+     {
+      "img": "dishes/53c5019a36.jpg",
+      "kcal": 385,
+      "key": "53c5019a36",
+      "name": "Soslu Köfte (Alternatif)"
+     },
+     {
+      "img": "dishes/1fabb7a5f8.jpg",
+      "kcal": 390,
+      "key": "1fabb7a5f8",
+      "name": "Peynirli Su Böreği"
+     },
+     {
+      "img": "dishes/321b4fe3c9.jpg",
+      "kcal": 50,
+      "key": "321b4fe3c9",
+      "name": "Mevsim Salatası"
+     }
+    ],
+    "kcal": 895
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/495fb304f2.jpg",
+      "kcal": 100,
+      "key": "495fb304f2",
+      "name": "Şehriye Çorbası"
+     },
+     {
+      "kcal": 285,
+      "key": "3097d10d18",
+      "name": "Pırasa Yemeği"
+     },
+     {
+      "img": "dishes/1fabb7a5f8.jpg",
+      "kcal": 390,
+      "key": "1fabb7a5f8",
+      "name": "Peynirli Su Böreği"
+     },
+     {
+      "img": "dishes/99a67d4042.jpg",
+      "kcal": 50,
+      "key": "99a67d4042",
+      "name": "Mevsim Salata"
+     }
+    ],
+    "kcal": 825
+   }
+  },
+  "2026-12-24": {
+   "lunch": {
+    "items": [
+     {
+      "kcal": 125,
+      "key": "c76c2455e6",
+      "name": "Köy Çorbası"
+     },
+     {
+      "kcal": 295,
+      "key": "05624683c1",
+      "name": "Etli Kış Türlüsü"
+     },
+     {
+      "kcal": 298,
+      "key": "665c573f95",
+      "name": "Tavuklu Bezelye Yemeği (Alternatif)"
+     },
+     {
+      "kcal": 320,
+      "key": "57d2d2d906",
+      "name": "Mısırlı Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/997b4ad147.jpg",
+      "kcal": 130,
+      "key": "997b4ad147",
+      "name": "Muz"
+     }
+    ],
+    "kcal": 870
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "kcal": 125,
+      "key": "c76c2455e6",
+      "name": "Köy Çorbası"
+     },
+     {
+      "kcal": 270,
+      "key": "9be8fa6a5c",
+      "name": "Kış Türlüsü"
+     },
+     {
+      "kcal": 320,
+      "key": "57d2d2d906",
+      "name": "Mısırlı Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/997b4ad147.jpg",
+      "kcal": 130,
+      "key": "997b4ad147",
+      "name": "Muz"
+     }
+    ],
+    "kcal": 845
+   }
+  },
+  "2026-12-25": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/78d4dad707.jpg",
+      "kcal": 110,
+      "key": "78d4dad707",
+      "name": "Tarhana Çorbası"
+     },
+     {
+      "img": "dishes/571bb3ea03.jpg",
+      "kcal": 380,
+      "key": "571bb3ea03",
+      "name": "İskender"
+     },
+     {
+      "kcal": 385,
+      "key": "311a0e2de0",
+      "name": "Soslu Tavuk Kanat (Alternatif)"
+     },
+     {
+      "img": "dishes/86493234ae.jpg",
+      "kcal": 250,
+      "key": "86493234ae",
+      "name": "Mercimekli Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/faae73b9a3.jpg",
+      "kcal": 320,
+      "key": "faae73b9a3",
+      "name": "Cevizli Kabak Tatlısı"
+     }
+    ],
+    "kcal": 1060
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/78d4dad707.jpg",
+      "kcal": 110,
+      "key": "78d4dad707",
+      "name": "Tarhana Çorbası"
+     },
+     {
+      "img": "dishes/ca947b0d72.jpg",
+      "kcal": 230,
+      "key": "ca947b0d72",
+      "name": "Ispanak yemeği"
+     },
+     {
+      "img": "dishes/86493234ae.jpg",
+      "kcal": 250,
+      "key": "86493234ae",
+      "name": "Mercimekli Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/faae73b9a3.jpg",
+      "kcal": 320,
+      "key": "faae73b9a3",
+      "name": "Cevizli Kabak Tatlısı"
+     }
+    ],
+    "kcal": 910
+   }
   }
  },
  "university": "marmara",
- "updated": "2026-12-21T13:37:13+03:00"
+ "updated": "2026-12-22T15:31:26+03:00"
 }

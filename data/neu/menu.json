@@ -514,10 +514,9 @@
       "name": "Arap Kebabı"
      },
      {
-      "img": "dishes/2356abfde0.jpg",
-      "kcal": 241,
-      "key": "2356abfde0",
-      "name": "Sebzeli Bulgur Pilavı"
+      "kcal": 197,
+      "key": "717cbcb045",
+      "name": "Müceddere"
      },
      {
       "img": "dishes/16b5c22561.jpg",
@@ -526,7 +525,7 @@
       "name": "Ayran"
      }
     ],
-    "kcal": 810
+    "kcal": 766
    }
   },
   "2026-12-25": {
@@ -1208,5 +1207,5 @@
   }
  },
  "university": "neu",
- "updated": "2026-12-21T13:37:13+03:00"
+ "updated": "2026-12-22T15:31:26+03:00"
 }

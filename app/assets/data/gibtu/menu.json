@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-11-06": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4280b45688.jpg",
-      "key": "4280b45688",
-      "name": "Tavuk Pirzola"
-     },
-     {
-      "key": "1f6954870e",
-      "name": "Havuçlu Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "key": "5881be63c6",
-      "name": "Limonlu Revani"
-     }
-    ]
-   }
-  },
   "2026-11-09": {
    "lunch": {
     "items": [
@@ -981,5 +957,5 @@
   }
  },
  "university": "gibtu",
- "updated": "2026-12-21T13:37:13+03:00"
+ "updated": "2026-12-22T15:31:26+03:00"
 }

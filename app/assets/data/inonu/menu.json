@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-06": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/7dd7cc65d7.jpg",
-      "kcal": 200,
-      "key": "7dd7cc65d7",
-      "name": "Patlıcan Tava"
-     },
-     {
-      "kcal": 325,
-      "key": "4d9417b964",
-      "name": "Pirinç Pilavı (Zerdeçallı)"
-     },
-     {
-      "img": "dishes/e47540f7f5.jpg",
-      "kcal": 160,
-      "key": "e47540f7f5",
-      "name": "Domates Çorbası"
-     },
-     {
-      "img": "dishes/faa2e9e4f2.jpg",
-      "kcal": 184,
-      "key": "faa2e9e4f2",
-      "name": "Supangle"
-     }
-    ],
-    "kcal": 869
-   }
-  },
   "2026-11-09": {
    "lunch": {
     "items": [
@@ -1050,5 +1020,5 @@
   }
  },
  "university": "inonu",
- "updated": "2026-12-21T13:37:13+03:00"
+ "updated": "2026-12-22T15:31:26+03:00"
 }

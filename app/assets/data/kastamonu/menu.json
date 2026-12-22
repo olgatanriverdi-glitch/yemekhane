@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-12-21": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/47cea39617.jpg",
-      "kcal": 120,
-      "key": "47cea39617",
-      "name": "Kıy. Tarhana Çorba"
-     },
-     {
-      "img": "dishes/890b8e3990.jpg",
-      "kcal": 246,
-      "key": "890b8e3990",
-      "name": "Etli Nohut"
-     },
-     {
-      "kcal": 247,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 55,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ],
-    "kcal": 668
-   }
-  },
   "2026-12-22": {
    "lunch": {
     "items": [
@@ -266,5 +236,5 @@
   }
  },
  "university": "kastamonu",
- "updated": "2026-12-21T13:37:13+03:00"
+ "updated": "2026-12-22T15:31:26+03:00"
 }

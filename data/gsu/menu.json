@@ -732,13 +732,13 @@
       "name": "Ezogelin Çorba"
      },
      {
-      "key": "cacfc29821",
-      "name": "Kaşarlı Cantık"
+      "img": "dishes/1f6ccd2be7.jpg",
+      "key": "1f6ccd2be7",
+      "name": "Pizza"
      },
      {
-      "img": "dishes/03a2d1414d.jpg",
-      "key": "03a2d1414d",
-      "name": "Zetyinli Makarna"
+      "key": "966398214d",
+      "name": "Patates Kızartması"
      },
      {
       "key": "5f34f26545",
@@ -1109,6 +1109,7 @@
       "name": "Ezogelin Çorba"
      },
      {
+      "img": "dishes/2af4432328.jpg",
       "key": "2af4432328",
       "name": "Pazı Kavurma"
      },
@@ -1125,5 +1126,5 @@
   }
  },
  "university": "gsu",
- "updated": "2026-12-21T13:37:13+03:00"
+ "updated": "2026-12-22T15:31:26+03:00"
 }

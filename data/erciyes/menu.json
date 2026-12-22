@@ -1,92 +1,5 @@
 {
  "days": {
-  "2026-11-05": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/2f7edb1f03.jpg",
-      "kcal": 526,
-      "key": "2f7edb1f03",
-      "name": "Terbiyeli Köfte"
-     },
-     {
-      "kcal": 371,
-      "key": "f8782f5e53",
-      "name": "Erişte Pilavı"
-     },
-     {
-      "kcal": 89,
-      "key": "106e7cdfee",
-      "name": "Kır. Lahana-Havuç Salata"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 96,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1082
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/2f7edb1f03.jpg",
-      "kcal": 526,
-      "key": "2f7edb1f03",
-      "name": "Terbiyeli Köfte"
-     },
-     {
-      "kcal": 371,
-      "key": "f8782f5e53",
-      "name": "Erişte Pilavı"
-     },
-     {
-      "kcal": 89,
-      "key": "106e7cdfee",
-      "name": "Kır. Lahana-Havuç Salata"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 96,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1082
-   }
-  },
-  "2026-11-06": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/7599097195.jpg",
-      "kcal": 219,
-      "key": "7599097195",
-      "name": "Domates Çorba"
-     },
-     {
-      "img": "dishes/1d49307d95.jpg",
-      "kcal": 523,
-      "key": "1d49307d95",
-      "name": "Patates Oturtma"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 105,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/e430bca6db.jpg",
-      "kcal": 97,
-      "key": "e430bca6db",
-      "name": "Haydari"
-     }
-    ],
-    "kcal": 944
-   }
-  },
   "2026-11-09": {
    "dinner": {
     "items": [
@@ -2072,10 +1985,9 @@
       "name": "Şehriye Çorbası"
      },
      {
-      "img": "dishes/5dfc480937.jpg",
-      "kcal": 449,
-      "key": "5dfc480937",
-      "name": "Patlıcan Musakka"
+      "kcal": 318,
+      "key": "411338e940",
+      "name": "Etli Mevsim Türlü"
      },
      {
       "kcal": 265,
@@ -2089,7 +2001,7 @@
       "name": "Yoğurt"
      }
     ],
-    "kcal": 997
+    "kcal": 866
    },
    "lunch": {
     "items": [
@@ -2100,10 +2012,9 @@
       "name": "Şehriye Çorbası"
      },
      {
-      "img": "dishes/5dfc480937.jpg",
-      "kcal": 449,
-      "key": "5dfc480937",
-      "name": "Patlıcan Musakka"
+      "kcal": 318,
+      "key": "411338e940",
+      "name": "Etli Mevsim Türlü"
      },
      {
       "kcal": 265,
@@ -2117,10 +2028,10 @@
       "name": "Yoğurt"
      }
     ],
-    "kcal": 997
+    "kcal": 866
    }
   }
  },
  "university": "erciyes",
- "updated": "2026-12-20T22:21:00+03:00"
+ "updated": "2026-12-22T15:31:26+03:00"
 }

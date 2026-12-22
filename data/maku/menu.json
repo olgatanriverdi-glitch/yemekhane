@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-11-06": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/03b9040496.jpg",
-      "key": "03b9040496",
-      "name": "Mantar Çorba"
-     },
-     {
-      "key": "b74acb187b",
-      "name": "Fesleğen Soslu Köfte"
-     },
-     {
-      "img": "dishes/7766c86468.jpg",
-      "key": "7766c86468",
-      "name": "Tereyağlı Makarna"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     }
-    ],
-    "kcal": 940
-   }
-  },
   "2026-11-09": {
    "lunch": {
     "items": [
@@ -1020,5 +994,5 @@
   }
  },
  "university": "maku",
- "updated": "2026-12-21T13:37:13+03:00"
+ "updated": "2026-12-22T15:31:26+03:00"
 }
