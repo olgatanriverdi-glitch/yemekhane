@@ -1,65 +1,5 @@
 {
  "days": {
-  "2026-11-06": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 220,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "img": "dishes/694df91308.jpg",
-      "kcal": 356,
-      "key": "694df91308",
-      "name": "İzmir Köfte"
-     },
-     {
-      "img": "dishes/df298795f3.jpg",
-      "kcal": 364,
-      "key": "df298795f3",
-      "name": "Ispanaklı Peynirli Kol Böreği"
-     },
-     {
-      "img": "dishes/5b7bbc3ecc.jpg",
-      "kcal": 84,
-      "key": "5b7bbc3ecc",
-      "name": "Portakal"
-     }
-    ],
-    "kcal": 1024
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 220,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "img": "dishes/063b562724.jpg",
-      "kcal": 154,
-      "key": "063b562724",
-      "name": "Zeytinyağlı Enginar"
-     },
-     {
-      "img": "dishes/df298795f3.jpg",
-      "kcal": 364,
-      "key": "df298795f3",
-      "name": "Ispanaklı Peynirli Kol Böreği"
-     },
-     {
-      "img": "dishes/5b7bbc3ecc.jpg",
-      "kcal": 84,
-      "key": "5b7bbc3ecc",
-      "name": "Portakal"
-     }
-    ],
-    "kcal": 822
-   }
-  },
   "2026-11-09": {
    "lunch": {
     "items": [
@@ -1249,5 +1189,5 @@
   }
  },
  "university": "usak",
- "updated": "2026-12-21T09:51:21+03:00"
+ "updated": "2026-12-22T15:35:16+03:00"
 }

@@ -5,7 +5,7 @@ on:
     paths: ["app/**", "site/**", ".github/workflows/pages.yml"]
   # GITHUB_TOKEN ile yapılan robot push'u başka bir push işini tetiklemez.
   workflow_run:
-    workflows: ["Menüleri güncelle"]
+    workflows: ["Menüleri güncelle", "Türkiye'ye özel okullar (bu Mac)"]
     types: [completed]
     branches: [main]
   workflow_dispatch: {}

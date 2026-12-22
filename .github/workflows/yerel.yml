@@ -8,11 +8,14 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: robot                    # ana robotla aynı anda yayınlamasın
+  # Ana robotun "robot" grubunu PAYLAŞMAZ: runner kapalıyken bekleyen iş ana robotu kilitliyordu (21-22 Aralık 2026).
+  # Aynı anda yayınlama çakışmasını aşağıdaki push döngüsü çözer.
+  group: yerel-robot
   cancel-in-progress: false
 jobs:
   yerel:
-    if: github.repository == 'olgatanriverdi-glitch/yemekhane'
+    # Runner kurulunca depo değişkeni YEREL_ROBOT=acik yapılır; o zamana kadar zamanlanmış iş kuyruğa girmeden atlanır.
+    if: github.repository == 'olgatanriverdi-glitch/yemekhane' && (github.event_name == 'workflow_dispatch' || vars.YEREL_ROBOT == 'acik')
     runs-on: [self-hosted, macOS, yemekhane-tr]
     timeout-minutes: 30
     steps:

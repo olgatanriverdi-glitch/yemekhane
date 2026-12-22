@@ -1,64 +1,5 @@
 {
  "days": {
-  "2026-11-05": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/ba724a9a6d.jpg",
-      "kcal": 170,
-      "key": "ba724a9a6d",
-      "name": "Yoğurt Çorbası"
-     },
-     {
-      "img": "dishes/1e0a78e916.jpg",
-      "kcal": 466,
-      "key": "1e0a78e916",
-      "name": "Orman Kebabı"
-     },
-     {
-      "kcal": 170,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/cfca59afeb.jpg",
-      "kcal": 150,
-      "key": "cfca59afeb",
-      "name": "Puding"
-     }
-    ],
-    "kcal": 956
-   }
-  },
-  "2026-11-06": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/0955218757.jpg",
-      "kcal": 195,
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "kcal": 510,
-      "key": "8f76214279",
-      "name": "Tavuk Tantuni"
-     },
-     {
-      "kcal": 230,
-      "key": "229ee8d776",
-      "name": "Ahi Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 23,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 958
-   }
-  },
   "2026-11-09": {
    "lunch": {
     "items": [
@@ -400,6 +341,7 @@
       "name": "Tavuk But"
      },
      {
+      "img": "dishes/9b9a1a14aa.jpg",
       "kcal": 170,
       "key": "9b9a1a14aa",
       "name": "S.Pirinç Pilavı"
@@ -724,6 +666,7 @@
       "name": "Tas Kebabı"
      },
      {
+      "img": "dishes/9b9a1a14aa.jpg",
       "kcal": 170,
       "key": "9b9a1a14aa",
       "name": "S.Pirinç Pilavı"
@@ -957,6 +900,7 @@
       "name": "Nohut Yemeği"
      },
      {
+      "img": "dishes/9b9a1a14aa.jpg",
       "kcal": 170,
       "key": "9b9a1a14aa",
       "name": "S.Pirinç Pilavı"
@@ -1090,5 +1034,5 @@
   }
  },
  "university": "ahievran",
- "updated": "2026-12-20T08:45:24+03:00"
+ "updated": "2026-12-22T15:35:16+03:00"
 }
