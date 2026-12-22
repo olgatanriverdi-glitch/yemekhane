@@ -1,63 +1,5 @@
 {
  "days": {
-  "2026-12-20": {
-   "dinner": {
-    "items": [
-     {
-      "key": "574f0487e7",
-      "name": "Tel Şehriyeli Havuç Çorbası"
-     },
-     {
-      "key": "2ba4042d62",
-      "name": "Fırın Piliç Baget"
-     },
-     {
-      "img": "dishes/ee9340b30e.jpg",
-      "key": "ee9340b30e",
-      "name": "Fesleğenli Makarna"
-     },
-     {
-      "key": "f1db7bea12",
-      "name": "Havuç-Turp Salatası"
-     },
-     {
-      "key": "0fddc05415",
-      "name": "Kabak Tarator"
-     },
-     {
-      "key": "fc38f5c889",
-      "name": "Garnitür Elma Dilim Patates Kızartması"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "key": "82bddc9f12",
-      "name": "Kıymalı Karnabahar"
-     },
-     {
-      "img": "dishes/246525a1c0.jpg",
-      "key": "246525a1c0",
-      "name": "Şehriyeli Bulgur Pilavı"
-     },
-     {
-      "key": "49c423de04",
-      "name": "Yoğurtlu Yeşil Mercimek Salatası"
-     },
-     {
-      "img": "dishes/aa2426d85c.jpg",
-      "key": "aa2426d85c",
-      "name": "Mozaik Pasta"
-     }
-    ]
-   }
-  },
   "2026-12-21": {
    "dinner": {
     "items": [
@@ -878,5 +820,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-12-21T13:37:13+03:00"
+ "updated": "2026-12-22T15:31:26+03:00"
 }

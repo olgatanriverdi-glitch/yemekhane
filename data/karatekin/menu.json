@@ -420,33 +420,34 @@
     "kcal": 690
    }
   },
-  "2026-12-22": {
+  "2026-12-21": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/7599097195.jpg",
-      "kcal": 195,
-      "key": "7599097195",
-      "name": "Domates Çorba"
+      "img": "dishes/22dd093862.jpg",
+      "kcal": 92,
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
      },
      {
-      "kcal": 283,
-      "key": "71127d15c0",
-      "name": "Sebzeli Misket Köfte"
+      "img": "dishes/60d79896ec.jpg",
+      "kcal": 286,
+      "key": "60d79896ec",
+      "name": "Gemici Usulü Kuru Fasulye"
      },
      {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 251,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
+      "kcal": 303,
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
      },
      {
-      "kcal": 59,
-      "key": "f1db7bea12",
-      "name": "Havuç-Turp Salatası"
+      "img": "dishes/2f58be7b7a.jpg",
+      "kcal": 62,
+      "key": "2f58be7b7a",
+      "name": "Cacık"
      }
     ],
-    "kcal": 788
+    "kcal": 743
    }
   },
   "2026-12-23": {
@@ -659,5 +660,5 @@
   }
  },
  "university": "karatekin",
- "updated": "2026-12-21T13:37:13+03:00"
+ "updated": "2026-12-22T15:31:26+03:00"
 }

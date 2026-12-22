@@ -1,64 +1,5 @@
 {
  "days": {
-  "2026-11-06": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 176,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/78120334b2.jpg",
-      "kcal": 267,
-      "key": "78120334b2",
-      "name": "Kıymalı Sandal Sefası (K.Musakka)"
-     },
-     {
-      "img": "dishes/e5c8d49cb8.jpg",
-      "kcal": 318,
-      "key": "e5c8d49cb8",
-      "name": "Börek"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 116,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 877
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 176,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "kcal": 290,
-      "key": "fc2035f912",
-      "name": "Fırın Somon (Yeşillik Garnitür) (Türlü)"
-     },
-     {
-      "img": "dishes/ef3ffda777.jpg",
-      "kcal": 148,
-      "key": "ef3ffda777",
-      "name": "Patates Salatası (Bulgur Pilavı)"
-     },
-     {
-      "img": "dishes/244e9e2e55.jpg",
-      "kcal": 310,
-      "key": "244e9e2e55",
-      "name": "Tahin Helva"
-     }
-    ],
-    "kcal": 924
-   }
-  },
   "2026-11-07": {
    "dinner": {
     "items": [
@@ -3182,5 +3123,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-21T13:37:13+03:00"
+ "updated": "2026-12-22T15:31:26+03:00"
 }

@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-06": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "kcal": 162,
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "kcal": 386,
-      "key": "51d0d3e628",
-      "name": "Piliç İncik"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 292,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 60,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 900
-   }
-  },
   "2026-11-09": {
    "lunch": {
     "items": [
@@ -1080,5 +1050,5 @@
   }
  },
  "university": "balikesir",
- "updated": "2026-12-21T13:37:13+03:00"
+ "updated": "2026-12-22T15:31:26+03:00"
 }
