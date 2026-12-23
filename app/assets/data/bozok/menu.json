@@ -815,8 +815,9 @@
       "name": "Arabaşı Çorba"
      },
      {
-      "key": "1a2b2e2726",
-      "name": "Sosyete Mantı"
+      "img": "dishes/f110121a07.jpg",
+      "key": "f110121a07",
+      "name": "Bolonez Soslu Makarna"
      },
      {
       "img": "dishes/f3f84c9554.jpg",
@@ -829,7 +830,7 @@
       "name": "Kısır"
      }
     ],
-    "kcal": 1170
+    "kcal": 1029
    }
   },
   "2026-12-24": {
@@ -981,5 +982,5 @@
   }
  },
  "university": "bozok",
- "updated": "2026-12-23T13:02:17+03:00"
+ "updated": "2026-12-23T23:44:02+03:00"
 }

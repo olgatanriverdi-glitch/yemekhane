@@ -436,17 +436,19 @@
       "name": "Mercimek Çorbası"
      },
      {
-      "key": "d2c5cd7cbe",
-      "name": "Tavuk Çökertme"
+      "img": "dishes/0428d021a9.jpg",
+      "key": "0428d021a9",
+      "name": "Hamburger"
      },
      {
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
+      "img": "dishes/bac7d91091.jpg",
+      "key": "bac7d91091",
+      "name": "Makarna"
      },
      {
-      "img": "dishes/1087b76fa2.jpg",
-      "key": "1087b76fa2",
-      "name": "Revani"
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
      }
     ]
    }
@@ -578,5 +580,5 @@
   }
  },
  "university": "munzur",
- "updated": "2026-12-23T13:02:17+03:00"
+ "updated": "2026-12-23T23:44:02+03:00"
 }

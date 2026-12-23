@@ -542,39 +542,10 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/5d3038c41b.jpg",
-      "kcal": 130,
-      "key": "5d3038c41b",
-      "name": "Yayla Çorbası"
-     },
-     {
-      "img": "dishes/85b7944a41.jpg",
-      "kcal": 303,
-      "key": "85b7944a41",
-      "name": "Tas Kebabı"
-     },
-     {
-      "kcal": 340,
-      "key": "fef6adada3",
-      "name": "Nohutlu Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/9814c6dc58.jpg",
-      "kcal": 106,
-      "key": "9814c6dc58",
-      "name": "Mandalina"
-     }
-    ],
-    "kcal": 879
-   }
-  },
-  "2026-12-25": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 258,
-      "key": "d57ec2527d",
-      "name": "Paça Çorbası"
+      "img": "dishes/5abbdce7b9.jpg",
+      "kcal": 112,
+      "key": "5abbdce7b9",
+      "name": "Sebze Çorba"
      },
      {
       "kcal": 278,
@@ -588,13 +559,43 @@
       "name": "Bulgur Pilavı"
      },
      {
+      "img": "dishes/9814c6dc58.jpg",
+      "kcal": 106,
+      "key": "9814c6dc58",
+      "name": "Mandalina"
+     }
+    ],
+    "kcal": 769
+   }
+  },
+  "2026-12-25": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "kcal": 195,
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "img": "dishes/85b7944a41.jpg",
+      "kcal": 303,
+      "key": "85b7944a41",
+      "name": "Tas Kebabı"
+     },
+     {
+      "kcal": 340,
+      "key": "fef6adada3",
+      "name": "Nohutlu Pirinç Pilavı"
+     },
+     {
       "img": "dishes/c47036e360.jpg",
       "kcal": 104,
       "key": "c47036e360",
       "name": "Elma"
      }
     ],
-    "kcal": 913
+    "kcal": 942
    }
   },
   "2026-12-28": {
@@ -716,5 +717,5 @@
   }
  },
  "university": "hakkari",
- "updated": "2026-12-23T13:02:17+03:00"
+ "updated": "2026-12-23T23:44:02+03:00"
 }

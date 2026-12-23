@@ -1756,13 +1756,18 @@
       "name": "Soslu Spagetti"
      },
      {
-      "key": "357348c40e",
-      "name": "Çiğ Köfte Islak Kek"
+      "img": "dishes/afebc72602.jpg",
+      "key": "afebc72602",
+      "name": "Çiğ Köfte"
+     },
+     {
+      "key": "74b8be1351",
+      "name": "Yeşil Mercimek Salatası"
      }
     ]
    }
   }
  },
  "university": "ikcu",
- "updated": "2026-12-23T13:02:17+03:00"
+ "updated": "2026-12-23T23:44:02+03:00"
 }

@@ -1672,32 +1672,33 @@
    "dinner": {
     "items": [
      {
-      "key": "fe0f142b52",
-      "name": "Fırın Somon"
+      "img": "dishes/2c4e10d27f.jpg",
+      "key": "2c4e10d27f",
+      "name": "Kıymalı Kuru Fasülye"
      },
      {
-      "img": "dishes/5faf1b0081.jpg",
-      "key": "5faf1b0081",
-      "name": "Kırmızı Mercimek Çorba"
+      "img": "dishes/e3fefbc26e.jpg",
+      "key": "e3fefbc26e",
+      "name": "Tavuksuyu Çorba"
      },
      {
-      "img": "dishes/9cc15e97bd.jpg",
-      "key": "9cc15e97bd",
-      "name": "Patates Salatası"
+      "img": "dishes/25b07cf14e.jpg",
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
      },
      {
-      "img": "dishes/31c7d1ab49.jpg",
-      "key": "31c7d1ab49",
-      "name": "Ayva Tatlısı"
+      "img": "dishes/5ee638df0e.jpg",
+      "key": "5ee638df0e",
+      "name": "Kalburabastı"
      }
     ]
    },
    "lunch": {
     "items": [
      {
-      "img": "dishes/1e0a78e916.jpg",
-      "key": "1e0a78e916",
-      "name": "Orman Kebabı"
+      "img": "dishes/cb0bdfa8a7.jpg",
+      "key": "cb0bdfa8a7",
+      "name": "Arnavut Ciğeri"
      },
      {
       "img": "dishes/bf8474c8b9.jpg",
@@ -1705,14 +1706,13 @@
       "name": "Ezogelin Çorba"
      },
      {
-      "img": "dishes/6bfa0ca014.jpg",
-      "key": "6bfa0ca014",
-      "name": "Salçalı Bulgur Pilavı"
+      "key": "70ddba17c0",
+      "name": "Arpa Şehriyeli Pirinç Pilavı"
      },
      {
-      "img": "dishes/ed47fcacda.jpg",
-      "key": "ed47fcacda",
-      "name": "Pembe Sultan"
+      "img": "dishes/99a67d4042.jpg",
+      "key": "99a67d4042",
+      "name": "Mevsim Salata"
      }
     ]
    },
@@ -1724,28 +1724,27 @@
       "name": "Ezogelin Çorba"
      },
      {
-      "key": "1a817ec3d4",
-      "name": "Mantar Sote"
+      "img": "dishes/0aa8292b7e.jpg",
+      "key": "0aa8292b7e",
+      "name": "Sebzeli Kuru Fasülye"
      },
      {
-      "img": "dishes/ee8e1db5de.jpg",
-      "key": "ee8e1db5de",
-      "name": "Zeytinyağlı Pırasa"
+      "key": "ea8e7410a4",
+      "name": "Karnabahar Graten"
      },
      {
-      "img": "dishes/6bfa0ca014.jpg",
-      "key": "6bfa0ca014",
-      "name": "Salçalı Bulgur Pilavı"
+      "key": "70ddba17c0",
+      "name": "Arpa Şehriyeli Pirinç Pilavı"
      },
      {
-      "img": "dishes/ed47fcacda.jpg",
-      "key": "ed47fcacda",
-      "name": "Pembe Sultan"
+      "img": "dishes/99a67d4042.jpg",
+      "key": "99a67d4042",
+      "name": "Mevsim Salata"
      },
      {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
+      "img": "dishes/9c8d655ef5.jpg",
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
      }
     ]
    }
@@ -1832,5 +1831,5 @@
   }
  },
  "university": "uludag",
- "updated": "2026-12-23T13:02:17+03:00"
+ "updated": "2026-12-23T23:44:02+03:00"
 }

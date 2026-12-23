@@ -162,7 +162,16 @@
     "lunch"
    ],
    "name": "Orta Doğu Teknik Üniversitesi",
-   "prices": [],
+   "prices": [
+    {
+     "label": "Öğrenci (Öğle Yemeği)",
+     "tl": 50
+    },
+    {
+     "label": "Öğrenci (Akşam Yemeği)",
+     "tl": 50
+    }
+   ],
    "short": "ODTÜ",
    "source": "https://kafeterya.metu.edu.tr/"
   },
@@ -1077,7 +1086,7 @@
     }
    },
    "id": "kayseri",
-   "lastDay": "2026-12-25",
+   "lastDay": "2027-01-01",
    "meals": [
     "lunch"
    ],
@@ -2162,6 +2171,6 @@
    "source": "https://www.istiklal.edu.tr/sksdb/beslenme-ve-kafeterya"
   }
  ],
- "updated": "2026-12-23T13:02:17+03:00",
+ "updated": "2026-12-23T23:44:02+03:00",
  "version": 1
 }
