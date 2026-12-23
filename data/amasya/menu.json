@@ -418,9 +418,8 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/4fb733faf2.jpg",
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
+      "key": "b2c1709e30",
+      "name": "Çatal Çorba"
      },
      {
       "key": "9338f5a670",
@@ -436,7 +435,7 @@
       "name": "Kalburabastı"
      }
     ],
-    "kcal": 995
+    "kcal": 1100
    }
   },
   "2026-12-24": {
@@ -593,5 +592,5 @@
   }
  },
  "university": "amasya",
- "updated": "2026-12-22T23:53:03+03:00"
+ "updated": "2026-12-23T13:02:17+03:00"
 }

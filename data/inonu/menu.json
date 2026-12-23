@@ -934,10 +934,10 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/5dfc480937.jpg",
+      "img": "dishes/7dd7cc65d7.jpg",
       "kcal": 200,
-      "key": "5dfc480937",
-      "name": "Patlıcan Musakka"
+      "key": "7dd7cc65d7",
+      "name": "Patlıcan Tava"
      },
      {
       "key": "18bca46717",
@@ -1020,5 +1020,5 @@
   }
  },
  "university": "inonu",
- "updated": "2026-12-22T23:53:03+03:00"
+ "updated": "2026-12-23T13:02:17+03:00"
 }

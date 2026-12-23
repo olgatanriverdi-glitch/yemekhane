@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-12-22": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 120,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/1a9416c3b0.jpg",
-      "key": "1a9416c3b0",
-      "name": "Etli Taze Fasulye/ Soslu Fırın Tavuk"
-     },
-     {
-      "img": "dishes/246525a1c0.jpg",
-      "kcal": 266,
-      "key": "246525a1c0",
-      "name": "Şehriyeli Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/ed47fcacda.jpg",
-      "kcal": 81,
-      "key": "ed47fcacda",
-      "name": "Pembe Sultan"
-     }
-    ]
-   }
-  },
   "2026-12-23": {
    "lunch": {
     "items": [
@@ -236,5 +207,5 @@
   }
  },
  "university": "kastamonu",
- "updated": "2026-12-22T23:53:03+03:00"
+ "updated": "2026-12-23T13:02:17+03:00"
 }

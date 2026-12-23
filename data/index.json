@@ -81,11 +81,11 @@
   },
   {
    "city": "Ankara",
-   "firstDay": "2026-12-20",
+   "firstDay": "2026-12-21",
    "hours": {
     "breakfast": {
      "approx": false,
-     "t": "09:00–10:00"
+     "t": "08:00–09:15"
     },
     "dinner": {
      "approx": false,
@@ -93,11 +93,11 @@
     },
     "lunch": {
      "approx": false,
-     "t": "12:00–13:30"
+     "t": "11:30–14:00"
     },
     "vegetarian": {
      "approx": false,
-     "t": "12:00–13:30"
+     "t": "11:30–14:00"
     }
    },
    "id": "hacettepe",
@@ -144,7 +144,7 @@
   },
   {
    "city": "Ankara",
-   "firstDay": "2026-11-07",
+   "firstDay": "2026-11-08",
    "hours": {
     "dinner": {
      "approx": false,
@@ -162,16 +162,7 @@
     "lunch"
    ],
    "name": "Orta Doğu Teknik Üniversitesi",
-   "prices": [
-    {
-     "label": "Öğrenci (Öğle Yemeği)",
-     "tl": 50
-    },
-    {
-     "label": "Öğrenci (Akşam Yemeği)",
-     "tl": 50
-    }
-   ],
+   "prices": [],
    "short": "ODTÜ",
    "source": "https://kafeterya.metu.edu.tr/"
   },
@@ -329,7 +320,7 @@
   },
   {
    "city": "İstanbul",
-   "firstDay": "2026-12-21",
+   "firstDay": "2026-12-22",
    "hours": {
     "dinner": {
      "approx": false,
@@ -508,7 +499,7 @@
     }
    },
    "id": "ikcu",
-   "lastDay": "2026-12-23",
+   "lastDay": "2026-12-24",
    "meals": [
     "lunch",
     "vegetarian"
@@ -605,7 +596,7 @@
     }
    },
    "id": "atauni",
-   "lastDay": "2026-12-23",
+   "lastDay": "2026-12-24",
    "meals": [
     "lunch"
    ],
@@ -654,7 +645,7 @@
   },
   {
    "city": "Samsun",
-   "firstDay": "2026-11-06",
+   "firstDay": "2026-11-09",
    "hours": {
     "lunch": {
      "approx": true,
@@ -662,7 +653,7 @@
     }
    },
    "id": "omu",
-   "lastDay": "2026-12-21",
+   "lastDay": "2026-12-23",
    "meals": [
     "lunch"
    ],
@@ -894,7 +885,7 @@
   },
   {
    "city": "Muğla",
-   "firstDay": "2026-12-22",
+   "firstDay": "2026-12-23",
    "hours": {
     "lunch": {
      "approx": true,
@@ -1214,7 +1205,7 @@
   },
   {
    "city": "Kastamonu",
-   "firstDay": "2026-12-22",
+   "firstDay": "2026-12-23",
    "hours": {
     "lunch": {
      "approx": false,
@@ -1671,7 +1662,7 @@
   },
   {
    "city": "Isparta",
-   "firstDay": "2026-12-07",
+   "firstDay": "2026-12-21",
    "hours": {
     "lunch": {
      "approx": true,
@@ -2028,7 +2019,7 @@
     }
    },
    "id": "agri",
-   "lastDay": "2026-12-22",
+   "lastDay": "2026-12-25",
    "meals": [
     "lunch"
    ],
@@ -2171,6 +2162,6 @@
    "source": "https://www.istiklal.edu.tr/sksdb/beslenme-ve-kafeterya"
   }
  ],
- "updated": "2026-12-22T23:53:03+03:00",
+ "updated": "2026-12-23T13:02:17+03:00",
  "version": 1
 }

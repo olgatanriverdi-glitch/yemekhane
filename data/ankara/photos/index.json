@@ -30,7 +30,8 @@
   "2026-12-17": "a82185831a06",
   "2026-12-18": "000921e4ea3c",
   "2026-12-21": "0ad6da7ca730",
-  "2026-12-22": "a2663879c827"
+  "2026-12-22": "a2663879c827",
+  "2026-12-23": "1d94f38bdc23"
  },
  "main": {
   "025eacfe0c": "8f579a24b2f7",
@@ -40,7 +41,7 @@
   "211964d15e": "41a246d21c3d",
   "2b6a0527dc": "05a967c1c011",
   "40082e8861": "8f7ad5cd6692",
-  "4008da5374": "afb67ff41e7b",
+  "4008da5374": "1d94f38bdc23",
   "495c83bde2": "000921e4ea3c",
   "4b76564c9a": "001da2fb49d8",
   "50ca989a54": "c4038de991ad",
@@ -157,6 +158,16 @@
     "Izgara Tavuk Kanat/Patates Garnitür",
     "Soslu Makarna",
     "Ayran"
+   ]
+  },
+  "1d94f38bdc23": {
+   "added": "2026-12-23",
+   "hash": "b1697f24176d17e0fee846d92ef262a55879102d",
+   "items": [
+    "Şehriye Çorba",
+    "Pideli Köfte",
+    "Sebze Buketi",
+    "Çikolatalı Brownie"
    ]
   },
   "21ec6ff38593": {

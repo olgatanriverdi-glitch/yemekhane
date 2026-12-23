@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-11-06": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/7d5322c037.jpg",
-      "key": "7d5322c037",
-      "name": "Kremalı Brokoli Çorba"
-     },
-     {
-      "img": "dishes/1d61a72d2c.jpg",
-      "key": "1d61a72d2c",
-      "name": "Kadınbudu Köfte"
-     },
-     {
-      "img": "dishes/9cc15e97bd.jpg",
-      "key": "9cc15e97bd",
-      "name": "Patates Salatası"
-     },
-     {
-      "img": "dishes/ed47fcacda.jpg",
-      "key": "ed47fcacda",
-      "name": "Pembe Sultan"
-     }
-    ]
-   }
-  },
   "2026-11-09": {
    "lunch": {
     "items": [
@@ -717,8 +691,33 @@
      }
     ]
    }
+  },
+  "2026-12-23": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/154f53ef81.jpg",
+      "key": "154f53ef81",
+      "name": "Düğün Çorba"
+     },
+     {
+      "img": "dishes/fbb76e65c4.jpg",
+      "key": "fbb76e65c4",
+      "name": "Etli Kuru Fasulye"
+     },
+     {
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/403a584ec3.jpg",
+      "key": "403a584ec3",
+      "name": "Turşu Kavurma"
+     }
+    ]
+   }
   }
  },
  "university": "omu",
- "updated": "2026-12-21T13:37:13+03:00"
+ "updated": "2026-12-23T13:02:17+03:00"
 }

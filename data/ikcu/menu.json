@@ -1713,8 +1713,56 @@
      }
     ]
    }
+  },
+  "2026-12-24": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/11d5798385.jpg",
+      "key": "11d5798385",
+      "name": "Brokoli Çorba"
+     },
+     {
+      "img": "dishes/9e035ac37c.jpg",
+      "key": "9e035ac37c",
+      "name": "Çıtır Tavuk / Patates"
+     },
+     {
+      "img": "dishes/e205e270b9.jpg",
+      "key": "e205e270b9",
+      "name": "Soslu Spagetti"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ]
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/11d5798385.jpg",
+      "key": "11d5798385",
+      "name": "Brokoli Çorba"
+     },
+     {
+      "key": "fcb4bcad1a",
+      "name": "Karnabahar Yemeği"
+     },
+     {
+      "img": "dishes/e205e270b9.jpg",
+      "key": "e205e270b9",
+      "name": "Soslu Spagetti"
+     },
+     {
+      "key": "357348c40e",
+      "name": "Çiğ Köfte Islak Kek"
+     }
+    ]
+   }
   }
  },
  "university": "ikcu",
- "updated": "2026-12-22T15:31:26+03:00"
+ "updated": "2026-12-23T13:02:17+03:00"
 }

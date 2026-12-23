@@ -1,62 +1,5 @@
 {
  "days": {
-  "2026-12-21": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/64ee8e0b3b.jpg",
-      "key": "64ee8e0b3b",
-      "name": "Düğün Çorbası"
-     },
-     {
-      "img": "dishes/025eacfe0c.jpg",
-      "key": "025eacfe0c",
-      "name": "Etli Taze Fasulye"
-     },
-     {
-      "key": "fef6adada3",
-      "name": "Nohutlu Pirinç Pilavı"
-     },
-     {
-      "key": "9211f53002",
-      "name": "Kahveli Kek"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "key": "b09bac10e9",
-      "name": "Mahluta Çorbası"
-     },
-     {
-      "img": "dishes/e9977e6607.jpg",
-      "key": "e9977e6607",
-      "name": "Ekşili Köfte"
-     },
-     {
-      "img": "dishes/f7b4cf4bd7.jpg",
-      "key": "f7b4cf4bd7",
-      "name": "Arrabiata Soslu Makarna"
-     },
-     {
-      "img": "dishes/5b7bbc3ecc.jpg",
-      "key": "5b7bbc3ecc",
-      "name": "Portakal"
-     },
-     {
-      "img": "dishes/3b8121367c.jpg",
-      "key": "3b8121367c",
-      "name": "Brokoli Salatası"
-     }
-    ]
-   }
-  },
   "2026-12-22": {
    "dinner": {
     "items": [
@@ -820,5 +763,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-12-22T23:53:03+03:00"
+ "updated": "2026-12-23T13:02:17+03:00"
 }

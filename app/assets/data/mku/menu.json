@@ -447,33 +447,35 @@
     "kcal": 705
    }
   },
-  "2026-12-23": {
+  "2026-12-22": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/495fb304f2.jpg",
-      "kcal": 140,
-      "key": "495fb304f2",
-      "name": "Şehriye Çorbası"
+      "img": "dishes/4fb733faf2.jpg",
+      "kcal": 160,
+      "key": "4fb733faf2",
+      "name": "Ezogelin Çorbası"
      },
      {
-      "kcal": 400,
-      "key": "8f76214279",
-      "name": "Tavuk Tantuni"
+      "img": "dishes/af4ebca652.jpg",
+      "kcal": 390,
+      "key": "af4ebca652",
+      "name": "Sebzeli Köfte"
      },
      {
-      "kcal": 285,
-      "key": "8db13541fa",
-      "name": "Patates Kızartma"
+      "img": "dishes/18ccb4d264.jpg",
+      "kcal": 300,
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
      },
      {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 80,
-      "key": "16b5c22561",
-      "name": "Ayran"
+      "img": "dishes/ea90a960e8.jpg",
+      "kcal": 570,
+      "key": "ea90a960e8",
+      "name": "Islak Kek"
      }
     ],
-    "kcal": 905
+    "kcal": 1420
    }
   },
   "2026-12-24": {
@@ -657,5 +659,5 @@
   }
  },
  "university": "mku",
- "updated": "2026-12-22T23:53:03+03:00"
+ "updated": "2026-12-23T13:02:17+03:00"
 }

@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-12-22": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "img": "dishes/85b7944a41.jpg",
-      "key": "85b7944a41",
-      "name": "Tas Kebabı"
-     },
-     {
-      "img": "dishes/d49d331ae3.jpg",
-      "key": "d49d331ae3",
-      "name": "Ispanaklı Gül Böreği"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ]
-   }
-  },
   "2026-12-23": {
    "lunch": {
     "items": [
@@ -200,5 +174,5 @@
   }
  },
  "university": "mugla",
- "updated": "2026-12-22T23:53:03+03:00"
+ "updated": "2026-12-23T13:02:17+03:00"
 }
