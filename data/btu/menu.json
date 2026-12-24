@@ -97,6 +97,7 @@
       "name": "Naneli Yoğurt Çorba"
      },
      {
+      "img": "dishes/9a6f7a63b0.jpg",
       "key": "9a6f7a63b0",
       "name": "Sulu Köfte/Mantar Sote"
      },
@@ -127,6 +128,7 @@
       "name": "Naneli Yoğurt Çorba"
      },
      {
+      "img": "dishes/36638d36bc.jpg",
       "key": "36638d36bc",
       "name": "Hatay Dürüm/Karnıbahar"
      },
@@ -218,6 +220,7 @@
       "name": "Tavuk Suyu Çorba"
      },
      {
+      "img": "dishes/c19d5484db.jpg",
       "key": "c19d5484db",
       "name": "Gemici Usulü Kuru Fasülye"
      },
@@ -276,6 +279,7 @@
       "name": "Ezogelin Çorba"
      },
      {
+      "img": "dishes/5f3b6f61ef.jpg",
       "key": "5f3b6f61ef",
       "name": "Ciğer Tava/Bezelye"
      },
@@ -406,6 +410,7 @@
       "name": "Kremalı Mantar Çorba"
      },
      {
+      "img": "dishes/99e49be554.jpg",
       "key": "99e49be554",
       "name": "Patates Musakka/Mevsim Türlü"
      },
@@ -666,5 +671,5 @@
   }
  },
  "university": "btu",
- "updated": "2026-12-24T13:25:34+03:00"
+ "updated": "2026-12-24T23:40:42+03:00"
 }

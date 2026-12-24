@@ -641,26 +641,25 @@
       "name": "Pazartesi"
      },
      {
-      "img": "dishes/7599097195.jpg",
-      "kcal": 110,
-      "key": "7599097195",
-      "name": "Domates Çorba"
+      "kcal": 130,
+      "key": "baf8da45c0",
+      "name": "Şifa Çorba"
      },
      {
-      "kcal": 140,
-      "key": "940a08a203",
-      "name": "Köri Soslu Tavuk"
+      "key": "5ac9250774",
+      "name": "Domates Soslu Patlıcan 200"
      },
      {
-      "kcal": 300,
-      "key": "177a453af1",
-      "name": "Penne Arabiata"
+      "img": "dishes/25b07cf14e.jpg",
+      "kcal": 220,
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
      },
      {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 65,
-      "key": "16b5c22561",
-      "name": "Ayran"
+      "img": "dishes/ed17271d58.jpg",
+      "kcal": 100,
+      "key": "ed17271d58",
+      "name": "Meyve"
      },
      {
       "key": "029e21a692",
@@ -712,25 +711,26 @@
       "name": "Çarşamba"
      },
      {
-      "kcal": 130,
-      "key": "baf8da45c0",
-      "name": "Şifa Çorba"
+      "img": "dishes/7599097195.jpg",
+      "kcal": 110,
+      "key": "7599097195",
+      "name": "Domates Çorba"
      },
      {
-      "key": "5ac9250774",
-      "name": "Domates Soslu Patlıcan 200"
+      "kcal": 140,
+      "key": "940a08a203",
+      "name": "Köri Soslu Tavuk"
      },
      {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 220,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
+      "kcal": 300,
+      "key": "177a453af1",
+      "name": "Penne Arabiata"
      },
      {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 100,
-      "key": "ed17271d58",
-      "name": "Meyve"
+      "img": "dishes/16b5c22561.jpg",
+      "kcal": 65,
+      "key": "16b5c22561",
+      "name": "Ayran"
      }
     ]
    }
@@ -770,5 +770,5 @@
   }
  },
  "university": "bilecik",
- "updated": "2026-12-24T13:25:34+03:00"
+ "updated": "2026-12-24T23:40:42+03:00"
 }

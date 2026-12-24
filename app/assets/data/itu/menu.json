@@ -150,22 +150,22 @@
       "name": "Mercimek Çorbası"
      },
      {
-      "img": "dishes/abd94319df.jpg",
-      "key": "abd94319df",
-      "name": "Sosyete Mantısı"
+      "img": "dishes/1d49307d95.jpg",
+      "key": "1d49307d95",
+      "name": "Patates Oturtma"
      },
      {
       "key": "02a0ec0e41",
       "name": "Fasulye Pilaki"
      },
      {
-      "key": "3ddbc111d2",
-      "name": "Limonata"
-     },
-     {
       "img": "dishes/ba50d196d7.jpg",
       "key": "ba50d196d7",
       "name": "Kemalpaşa Tatlısı"
+     },
+     {
+      "key": "6d0ead057a",
+      "name": "Yoğurtlu Kuskus Salatası"
      }
     ]
    }
@@ -700,5 +700,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-12-24T13:25:34+03:00"
+ "updated": "2026-12-24T23:40:42+03:00"
 }
