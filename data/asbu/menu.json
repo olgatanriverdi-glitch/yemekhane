@@ -1961,8 +1961,126 @@
     ],
     "kcal": 1565
    }
+  },
+  "2026-12-24": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/5faf1b0081.jpg",
+      "kcal": 130,
+      "key": "5faf1b0081",
+      "name": "Kırmızı Mercimek Çorba"
+     },
+     {
+      "img": "dishes/1e0a78e916.jpg",
+      "kcal": 320,
+      "key": "1e0a78e916",
+      "name": "Orman Kebabı"
+     },
+     {
+      "kcal": 270,
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "kcal": 140,
+      "key": "e9f9b52d12",
+      "name": "Yoğurtlu Mantar Salatası"
+     },
+     {
+      "kcal": 105,
+      "key": "b1be0bdeeb",
+      "name": "Kokteyl Hoşaf"
+     },
+     {
+      "img": "dishes/1111aaaae8.jpg",
+      "kcal": 130,
+      "key": "1111aaaae8",
+      "name": "Gf-Kırmızı Mercimek Çorba"
+     },
+     {
+      "kcal": 320,
+      "key": "a6b1ae4f96",
+      "name": "Gf-Orman Kebabı"
+     },
+     {
+      "kcal": 250,
+      "key": "1785595fa6",
+      "name": "Gf-Pirinç Pilavı"
+     },
+     {
+      "kcal": 140,
+      "key": "1f5b6d4774",
+      "name": "Gf-Yoğurtlu Mantar Salatası"
+     },
+     {
+      "kcal": 105,
+      "key": "d3759aa93e",
+      "name": "Gf-Kokteyl Hoşaf"
+     }
+    ],
+    "kcal": 1910
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/5faf1b0081.jpg",
+      "kcal": 130,
+      "key": "5faf1b0081",
+      "name": "Kırmızı Mercimek Çorba"
+     },
+     {
+      "img": "dishes/07539d3f17.jpg",
+      "kcal": 180,
+      "key": "07539d3f17",
+      "name": "İmam Bayıldı"
+     },
+     {
+      "kcal": 270,
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "kcal": 140,
+      "key": "e9f9b52d12",
+      "name": "Yoğurtlu Mantar Salatası"
+     },
+     {
+      "kcal": 105,
+      "key": "b1be0bdeeb",
+      "name": "Kokteyl Hoşaf"
+     },
+     {
+      "img": "dishes/1111aaaae8.jpg",
+      "kcal": 130,
+      "key": "1111aaaae8",
+      "name": "Gf-Kırmızı Mercimek Çorba"
+     },
+     {
+      "kcal": 320,
+      "key": "a6b1ae4f96",
+      "name": "Gf-Orman Kebabı"
+     },
+     {
+      "kcal": 250,
+      "key": "1785595fa6",
+      "name": "Gf-Pirinç Pilavı"
+     },
+     {
+      "kcal": 140,
+      "key": "1f5b6d4774",
+      "name": "Gf-Yoğurtlu Mantar Salatası"
+     },
+     {
+      "kcal": 105,
+      "key": "d3759aa93e",
+      "name": "Gf-Kokteyl Hoşaf"
+     }
+    ],
+    "kcal": 1770
+   }
   }
  },
  "university": "asbu",
- "updated": "2026-12-22T15:35:16+03:00"
+ "updated": "2026-12-24T18:13:39+03:00"
 }

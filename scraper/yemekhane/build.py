@@ -259,7 +259,25 @@ def _dosyalari_oku(klasor, hedef):
                 yield os.path.join(hedef, os.path.relpath(yol, klasor)), f.read()
 
 
-def raporla(uniler, liste, hatalilar, basarili, simdi, sure):
+def bugunu_eksikler(uniler, cikti, bugun):
+    """Önceki ve sonraki günleri varken yalnızca bugünü olmayan okullar. Bazı siteler bugünün kutusunu farklı
+    işaretler; ayrıştırıcı onu atlarsa menü tam o gün kaybolur ve lastDay ileride olduğu için gecikme görünmez."""
+    if bugun.weekday() > 4:
+        return []
+    eksik = []
+    for u in uniler:
+        try:
+            with open(os.path.join(cikti, u.id, "menu.json"), encoding="utf-8") as f:
+                gunler = json.load(f)["days"]
+        except (OSError, ValueError, KeyError):
+            continue
+        b = bugun.isoformat()
+        if b not in gunler and any(g < b for g in gunler) and any(g > b for g in gunler):
+            eksik.append(u.id)
+    return eksik
+
+
+def raporla(uniler, liste, hatalilar, basarili, simdi, sure, cikti=None):
     bugun = simdi.astimezone(TURKIYE).date()
     kayitlar = {u["id"]: u for u in liste}
     geride, eksik = [], []
@@ -281,6 +299,9 @@ def raporla(uniler, liste, hatalilar, basarili, simdi, sure):
         print("::warning::Okulların %30'dan fazlası güncellenemedi: " + ozet)
     print("GÜNCELLİK (%s, Türkiye): menüsü 3+ gün geride kalan okullar: %s" %
           (bugun, ", ".join("%s (%s, %d gün)" % g for g in geride) or "yok"))
+    bugunsuz = bugunu_eksikler(uniler, cikti, bugun) if cikti else []
+    if bugunsuz:
+        print("::warning::Önceki ve sonraki günleri olup yalnızca bugünü eksik okullar: " + ", ".join(bugunsuz))
     satirlar = ["## Menü robotu", "", ozet, ""]
     if cok_hata:
         satirlar += ["**UYARI: Okulların %30'dan fazlası güncellenemedi.**", ""]
@@ -294,6 +315,8 @@ def raporla(uniler, liste, hatalilar, basarili, simdi, sure):
         satirlar += ["| %s | %s | %d gün |" % g for g in geride]
     else:
         satirlar += ["Yok."]
+    if bugunsuz:
+        satirlar += ["", "**Yalnızca bugünü eksik okullar (ayrıştırıcı atlıyor olabilir):** " + ", ".join(bugunsuz)]
     if eksik:
         satirlar += ["", "Son menü günü bilinmeyen / yayımlanmış kaydı olmayan okullar: " + ", ".join(eksik)]
     yol = os.environ.get("GITHUB_STEP_SUMMARY")
@@ -379,7 +402,7 @@ def calistir(cikti: str, uniler=None, koru_digerleri=False) -> int:
                 {"version": 1, "updated": simdi.isoformat(timespec="seconds"),
                  "universities": indeks_listesi(eski, liste) if koru_digerleri else liste})
             birlikte_yayinla(dosyalar.items())
-    raporla(uniler, liste, hatalilar, basarili, simdi, time.monotonic() - baslangic)
+    raporla(uniler, liste, hatalilar, basarili, simdi, time.monotonic() - baslangic, cikti)
     return 1 if hatalilar and not basarili else 0
 
 

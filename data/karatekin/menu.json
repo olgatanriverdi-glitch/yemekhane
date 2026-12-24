@@ -509,6 +509,35 @@
     "kcal": 1082
    }
   },
+  "2026-12-24": {
+   "lunch": {
+    "items": [
+     {
+      "kcal": 188,
+      "key": "7e85f5098f",
+      "name": "Köylü Çorba"
+     },
+     {
+      "kcal": 213,
+      "key": "552664a671",
+      "name": "Mantarlı Et Sote"
+     },
+     {
+      "img": "dishes/25b07cf14e.jpg",
+      "kcal": 303,
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "kcal": 80,
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 784
+   }
+  },
   "2026-12-25": {
    "lunch": {
     "items": [
@@ -661,5 +690,5 @@
   }
  },
  "university": "karatekin",
- "updated": "2026-12-24T13:25:34+03:00"
+ "updated": "2026-12-24T18:17:43+03:00"
 }

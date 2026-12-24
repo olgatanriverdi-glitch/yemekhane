@@ -932,10 +932,10 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/e2fac9b8dd.jpg",
-      "kcal": 166,
-      "key": "e2fac9b8dd",
-      "name": "Tel Şehriye Çorbası"
+      "img": "dishes/ba380b9a95.jpg",
+      "kcal": 126,
+      "key": "ba380b9a95",
+      "name": "Sebze Çorbası"
      },
      {
       "img": "dishes/0428d021a9.jpg",
@@ -949,21 +949,21 @@
       "name": "Patates Kızartması"
      },
      {
-      "img": "dishes/c47036e360.jpg",
-      "kcal": 112,
-      "key": "c47036e360",
-      "name": "Elma"
+      "img": "dishes/9814c6dc58.jpg",
+      "kcal": 72,
+      "key": "9814c6dc58",
+      "name": "Mandalina"
      }
     ],
-    "kcal": 1081
+    "kcal": 1001
    },
    "vegetarian": {
     "items": [
      {
-      "img": "dishes/e2fac9b8dd.jpg",
-      "kcal": 166,
-      "key": "e2fac9b8dd",
-      "name": "Tel Şehriye Çorbası"
+      "img": "dishes/ba380b9a95.jpg",
+      "kcal": 126,
+      "key": "ba380b9a95",
+      "name": "Sebze Çorbası"
      },
      {
       "kcal": 486,
@@ -976,13 +976,13 @@
       "name": "Patates Kızartması"
      },
      {
-      "img": "dishes/c47036e360.jpg",
-      "kcal": 112,
-      "key": "c47036e360",
-      "name": "Elma"
+      "img": "dishes/9814c6dc58.jpg",
+      "kcal": 72,
+      "key": "9814c6dc58",
+      "name": "Mandalina"
      }
     ],
-    "kcal": 1035
+    "kcal": 955
    }
   },
   "2026-12-28": {
@@ -1189,5 +1189,5 @@
   }
  },
  "university": "usak",
- "updated": "2026-12-22T15:35:16+03:00"
+ "updated": "2026-12-24T18:13:39+03:00"
 }

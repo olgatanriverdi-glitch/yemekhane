@@ -507,6 +507,36 @@
     "kcal": 905
    }
   },
+  "2026-12-24": {
+   "lunch": {
+    "items": [
+     {
+      "kcal": 90,
+      "key": "dde31e726d",
+      "name": "Şefin Çorbası (Etli)"
+     },
+     {
+      "img": "dishes/feba5fe940.jpg",
+      "kcal": 328,
+      "key": "feba5fe940",
+      "name": "Zeytinyağlı Barbunya"
+     },
+     {
+      "img": "dishes/6be1e604fc.jpg",
+      "kcal": 250,
+      "key": "6be1e604fc",
+      "name": "Ispanaklı Peynirli Börek"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "kcal": 80,
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 748
+   }
+  },
   "2026-12-25": {
    "lunch": {
     "items": [
@@ -658,5 +688,5 @@
   }
  },
  "university": "mku",
- "updated": "2026-12-24T13:25:34+03:00"
+ "updated": "2026-12-24T18:17:43+03:00"
 }

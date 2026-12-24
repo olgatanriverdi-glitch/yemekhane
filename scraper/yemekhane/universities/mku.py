@@ -14,7 +14,8 @@ SAYFA_URL = "https://yemekgosterim.mku.edu.tr/home/yemekhane"
 
 def sayfa_menu(sayfa: str) -> dict:
     sonuc = {}
-    for kart in re.split(r'<div\b[^>]*class=[\'"]menu-card[\'"][^>]*>', sayfa, flags=re.I)[1:]:
+    # Bugünün kartında sınıf 'menu-card plt-today' olur.
+    for kart in re.split(r'<div\b[^>]*class=[\'"](?:[^\'"]*\s)?menu-card(?:\s[^\'"]*)?[\'"][^>]*>', sayfa, flags=re.I)[1:]:
         t = re.search(r'<div\b[^>]*class=[\'"]tarih[\'"][^>]*>\s*(\d{1,2})\.(\d{1,2})\.(\d{4})\s*</div>', kart, re.I)
         if not t:
             continue

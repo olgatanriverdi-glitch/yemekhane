@@ -606,8 +606,33 @@
      }
     ]
    }
+  },
+  "2026-12-24": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/c82c273a18.jpg",
+      "key": "c82c273a18",
+      "name": "Tepsi Kebabı"
+     },
+     {
+      "key": "fa4decda6a",
+      "name": "Şehriyeli Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     },
+     {
+      "img": "dishes/53c2975a6e.jpg",
+      "key": "53c2975a6e",
+      "name": "Aşure"
+     }
+    ]
+   }
   }
  },
  "university": "mtu",
- "updated": "2026-12-22T15:35:16+03:00"
+ "updated": "2026-12-24T18:13:39+03:00"
 }
