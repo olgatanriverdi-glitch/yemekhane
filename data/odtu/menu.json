@@ -1,61 +1,5 @@
 {
  "days": {
-  "2026-11-08": {
-   "dinner": {
-    "items": [
-     {
-      "kcal": 152,
-      "key": "990377f8ad",
-      "name": "Saray Çorba"
-     },
-     {
-      "kcal": 385,
-      "key": "e74057c553",
-      "name": "Fırın Köfte (Mantar Sote)"
-     },
-     {
-      "img": "dishes/7f63837141.jpg",
-      "kcal": 367,
-      "key": "7f63837141",
-      "name": "Naneli Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 116,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1020
-   },
-   "lunch": {
-    "items": [
-     {
-      "kcal": 152,
-      "key": "990377f8ad",
-      "name": "Saray Çorba"
-     },
-     {
-      "kcal": 385,
-      "key": "e74057c553",
-      "name": "Fırın Köfte (Mantar Sote)"
-     },
-     {
-      "img": "dishes/7f63837141.jpg",
-      "kcal": 367,
-      "key": "7f63837141",
-      "name": "Naneli Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 116,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1020
-   }
-  },
   "2026-11-09": {
    "dinner": {
     "items": [
@@ -3067,5 +3011,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-23T23:44:02+03:00"
+ "updated": "2026-12-24T13:25:34+03:00"
 }

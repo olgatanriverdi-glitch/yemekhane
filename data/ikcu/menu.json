@@ -1766,8 +1766,59 @@
      }
     ]
    }
+  },
+  "2026-12-25": {
+   "lunch": {
+    "items": [
+     {
+      "key": "1de04edbfa",
+      "name": "Buğday Çorba"
+     },
+     {
+      "key": "4c0e6d36bb",
+      "name": "Çiftlik Köfte"
+     },
+     {
+      "img": "dishes/943fe1113c.jpg",
+      "key": "943fe1113c",
+      "name": "Erişte"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     }
+    ]
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "key": "1de04edbfa",
+      "name": "Buğday Çorba"
+     },
+     {
+      "key": "0429cc6747",
+      "name": "Püreli Sebze Kavurma"
+     },
+     {
+      "img": "dishes/943fe1113c.jpg",
+      "key": "943fe1113c",
+      "name": "Erişte"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     },
+     {
+      "img": "dishes/ea90a960e8.jpg",
+      "key": "ea90a960e8",
+      "name": "Islak Kek"
+     }
+    ]
+   }
   }
  },
  "university": "ikcu",
- "updated": "2026-12-23T23:44:02+03:00"
+ "updated": "2026-12-24T13:25:34+03:00"
 }

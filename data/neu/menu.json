@@ -484,10 +484,9 @@
       "name": "Fırın Tavuk But"
      },
      {
-      "img": "dishes/c0403431e1.jpg",
-      "kcal": 275,
-      "key": "c0403431e1",
-      "name": "Arpa Şehriye Pilavı"
+      "img": "dishes/25b07cf14e.jpg",
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
      },
      {
       "img": "dishes/904e9c87e9.jpg",
@@ -495,28 +494,28 @@
       "key": "904e9c87e9",
       "name": "Şekerpare"
      }
-    ],
-    "kcal": 1334
+    ]
    }
   },
   "2026-12-24": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/78d4dad707.jpg",
-      "kcal": 87,
-      "key": "78d4dad707",
-      "name": "Tarhana Çorbası"
+      "img": "dishes/39bfad465f.jpg",
+      "kcal": 174,
+      "key": "39bfad465f",
+      "name": "Bamya Çorbası"
      },
      {
-      "kcal": 424,
-      "key": "73f4dc9c32",
-      "name": "Arap Kebabı"
+      "img": "dishes/a60ac0d42a.jpg",
+      "kcal": 479,
+      "key": "a60ac0d42a",
+      "name": "Ankara Tava"
      },
      {
-      "kcal": 197,
-      "key": "717cbcb045",
-      "name": "Müceddere"
+      "img": "dishes/53c2975a6e.jpg",
+      "key": "53c2975a6e",
+      "name": "Aşure"
      },
      {
       "img": "dishes/16b5c22561.jpg",
@@ -524,8 +523,7 @@
       "key": "16b5c22561",
       "name": "Ayran"
      }
-    ],
-    "kcal": 766
+    ]
    }
   },
   "2026-12-25": {
@@ -1207,5 +1205,5 @@
   }
  },
  "university": "neu",
- "updated": "2026-12-23T23:44:02+03:00"
+ "updated": "2026-12-24T13:25:34+03:00"
 }

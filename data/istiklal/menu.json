@@ -442,9 +442,8 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/9bd36390ba.jpg",
-      "key": "9bd36390ba",
-      "name": "Tavuk Fajita"
+      "key": "99cd7597c2",
+      "name": "Tavuk Pirzola-Cips"
      },
      {
       "key": "8636bfbc0a",
@@ -594,5 +593,5 @@
   }
  },
  "university": "istiklal",
- "updated": "2026-12-23T23:44:02+03:00"
+ "updated": "2026-12-24T13:25:34+03:00"
 }

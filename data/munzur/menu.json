@@ -462,19 +462,18 @@
       "name": "Kremalı Mantar Çorbası"
      },
      {
-      "img": "dishes/84a1e25e70.jpg",
-      "key": "84a1e25e70",
-      "name": "İnegöl Köfte"
+      "img": "dishes/f36c7de058.jpg",
+      "key": "f36c7de058",
+      "name": "Musakka"
      },
      {
-      "img": "dishes/18ccb4d264.jpg",
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
      },
      {
-      "img": "dishes/99a67d4042.jpg",
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
+      "img": "dishes/9c8d655ef5.jpg",
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
      }
     ]
    }
@@ -580,5 +579,5 @@
   }
  },
  "university": "munzur",
- "updated": "2026-12-23T23:44:02+03:00"
+ "updated": "2026-12-24T13:25:34+03:00"
 }

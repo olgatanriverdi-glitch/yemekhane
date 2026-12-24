@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-12-23": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/dd81bbe4d5.jpg",
-      "kcal": 168,
-      "key": "dd81bbe4d5",
-      "name": "Tavuklu Şehriye Çorba"
-     },
-     {
-      "kcal": 345,
-      "key": "263edd5439",
-      "name": "Püreli Misket Köfte"
-     },
-     {
-      "kcal": 245,
-      "key": "7470f799ca",
-      "name": "Maydanozlu Makarna"
-     },
-     {
-      "img": "dishes/44abc36c0c.jpg",
-      "kcal": 532,
-      "key": "44abc36c0c",
-      "name": "İrmik Helvası"
-     }
-    ],
-    "kcal": 1290
-   }
-  },
   "2026-12-24": {
    "lunch": {
     "items": [
@@ -207,5 +178,5 @@
   }
  },
  "university": "kastamonu",
- "updated": "2026-12-23T23:44:02+03:00"
+ "updated": "2026-12-24T13:25:34+03:00"
 }

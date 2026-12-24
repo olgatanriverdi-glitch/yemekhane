@@ -416,30 +416,30 @@
     "kcal": 960
    }
   },
-  "2026-12-24": {
+  "2026-12-23": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
+      "img": "dishes/d61d397136.jpg",
+      "key": "d61d397136",
+      "name": "Süzme Mercimek Çorba"
      },
      {
-      "key": "8f76214279",
-      "name": "Tavuk Tantuni"
+      "img": "dishes/27f8bf5206.jpg",
+      "key": "27f8bf5206",
+      "name": "Elbasan Tava"
      },
      {
-      "img": "dishes/7637343502.jpg",
-      "key": "7637343502",
-      "name": "Zeytinyağlı Kereviz"
+      "img": "dishes/221278edb6.jpg",
+      "key": "221278edb6",
+      "name": "Spagetti Napoliten"
      },
      {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
+      "key": "79ded7ea04",
+      "name": "Havuç Tarator"
      }
     ],
-    "kcal": 894
+    "kcal": 985
    }
   },
   "2026-12-25": {
@@ -573,5 +573,5 @@
   }
  },
  "university": "trakya",
- "updated": "2026-12-23T23:44:02+03:00"
+ "updated": "2026-12-24T13:25:34+03:00"
 }

@@ -823,55 +823,53 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/fd6f1df9c8.jpg",
-      "key": "fd6f1df9c8",
-      "name": "Toyga Çorbası"
+      "img": "dishes/d61d397136.jpg",
+      "key": "d61d397136",
+      "name": "Süzme Mercimek Çorba"
      },
      {
-      "key": "fd1a7475ad",
-      "name": "Et Haşlama"
+      "key": "153994bca2",
+      "name": "Et Sote"
      },
      {
-      "img": "dishes/bcafe51e20.jpg",
-      "key": "bcafe51e20",
-      "name": "Peynirli Börek"
+      "key": "fef6adada3",
+      "name": "Nohutlu Pirinç Pilavı"
      },
      {
-      "img": "dishes/647ce15e33.jpg",
-      "key": "647ce15e33",
-      "name": "Tulumba"
+      "img": "dishes/c47036e360.jpg",
+      "key": "c47036e360",
+      "name": "Elma"
      }
     ],
-    "kcal": 1043
+    "kcal": 945
    }
   },
   "2026-12-25": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
+      "img": "dishes/f98b465287.jpg",
+      "key": "f98b465287",
+      "name": "Yayla Çorba"
      },
      {
-      "img": "dishes/fbb76e65c4.jpg",
-      "key": "fbb76e65c4",
-      "name": "Etli Kuru Fasulye"
+      "key": "d6c03e9c98",
+      "name": "Fırın Baget"
      },
      {
-      "key": "fc234c58bc",
-      "name": "Tel Şehriyeli Pirinç Pilavı"
+      "img": "dishes/18ccb4d264.jpg",
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
      },
      {
-      "img": "dishes/ec0228f614.jpg",
-      "key": "ec0228f614",
-      "name": "Turşu"
+      "key": "b3743cd135",
+      "name": "Kakaolu Puding"
      }
     ],
-    "kcal": 959
+    "kcal": 986
    }
   }
  },
  "university": "agri",
- "updated": "2026-12-23T23:44:02+03:00"
+ "updated": "2026-12-24T13:25:34+03:00"
 }

@@ -1020,9 +1020,10 @@
       "name": "Domates Çorba"
      },
      {
-      "kcal": 280,
-      "key": "8bf3437eda",
-      "name": "Püreli Etsote"
+      "img": "dishes/878b29f656.jpg",
+      "kcal": 250,
+      "key": "878b29f656",
+      "name": "Etli Türlü"
      },
      {
       "kcal": 270,
@@ -1036,7 +1037,7 @@
       "name": "Ayran"
      }
     ],
-    "kcal": 706
+    "kcal": 676
    }
   },
   "2026-12-28": {
@@ -1160,5 +1161,5 @@
   }
  },
  "university": "yyu",
- "updated": "2026-12-23T23:44:02+03:00"
+ "updated": "2026-12-24T13:25:34+03:00"
 }

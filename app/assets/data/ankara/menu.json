@@ -1275,7 +1275,8 @@
       "name": "Ayran"
      }
     ],
-    "kcal": 1351
+    "kcal": 1351,
+    "photo": "photos/lib/de4c014c9f77.jpg"
    },
    "vegetarian": {
     "items": [
@@ -1730,5 +1731,5 @@
   }
  },
  "university": "ankara",
- "updated": "2026-12-23T23:44:02+03:00"
+ "updated": "2026-12-24T13:25:34+03:00"
 }

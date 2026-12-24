@@ -1,69 +1,5 @@
 {
  "days": {
-  "2026-12-22": {
-   "dinner": {
-    "items": [
-     {
-      "key": "fab279355e",
-      "name": "Kremalı Domates Çorbası"
-     },
-     {
-      "key": "6d7236605f",
-      "name": "Böfstrogonof"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/c47036e360.jpg",
-      "key": "c47036e360",
-      "name": "Elma"
-     },
-     {
-      "key": "49c423de04",
-      "name": "Yoğurtlu Yeşil Mercimek Salatası"
-     },
-     {
-      "key": "124297d670",
-      "name": "Garnitür Patates Kızartması"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "key": "643f5376cc",
-      "name": "Fırında Somon"
-     },
-     {
-      "img": "dishes/1e892f0974.jpg",
-      "key": "1e892f0974",
-      "name": "Sebzeli Arpa Şehriye Pilavı"
-     },
-     {
-      "img": "dishes/dd66771e28.jpg",
-      "key": "dd66771e28",
-      "name": "Yer Fıstıklı İrmik Helvası"
-     },
-     {
-      "img": "dishes/3d7b828baf.jpg",
-      "key": "3d7b828baf",
-      "name": "Şalgam Suyu"
-     },
-     {
-      "key": "3ad9586e62",
-      "name": "Garnitür Patates Sote"
-     }
-    ]
-   }
-  },
   "2026-12-23": {
    "dinner": {
     "items": [
@@ -505,6 +441,7 @@
       "name": "Alaca Çorbası"
      },
      {
+      "img": "dishes/a761173c3d.jpg",
       "key": "a761173c3d",
       "name": "Kıymalı Kabak"
      },
@@ -763,5 +700,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-12-23T23:44:02+03:00"
+ "updated": "2026-12-24T13:25:34+03:00"
 }
