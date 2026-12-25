@@ -1,45 +1,5 @@
 {
  "days": {
-  "2026-11-09": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 155,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/025eacfe0c.jpg",
-      "kcal": 217,
-      "key": "025eacfe0c",
-      "name": "Etli Taze Fasulye"
-     },
-     {
-      "img": "dishes/890b8e3990.jpg",
-      "kcal": 307,
-      "key": "890b8e3990",
-      "name": "Etli Nohut"
-     },
-     {
-      "kcal": 329,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 100,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     },
-     {
-      "img": "dishes/904e9c87e9.jpg",
-      "key": "904e9c87e9",
-      "name": "Şekerpare"
-     }
-    ]
-   }
-  },
   "2026-11-10": {
    "lunch": {
     "items": [
@@ -1559,5 +1519,5 @@
   }
  },
  "university": "ktu",
- "updated": "2026-12-24T23:40:42+03:00"
+ "updated": "2026-12-25T13:35:53+03:00"
 }

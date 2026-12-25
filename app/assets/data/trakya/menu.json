@@ -442,30 +442,30 @@
     "kcal": 985
    }
   },
-  "2026-12-25": {
+  "2026-12-24": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/6eb67ae880.jpg",
-      "key": "6eb67ae880",
-      "name": "Tavuk Suyu Çorba"
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
      },
      {
-      "img": "dishes/fbb76e65c4.jpg",
-      "key": "fbb76e65c4",
-      "name": "Etli Kuru Fasulye"
+      "key": "8f76214279",
+      "name": "Tavuk Tantuni"
      },
      {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
+      "img": "dishes/7637343502.jpg",
+      "key": "7637343502",
+      "name": "Zeytinyağlı Kereviz"
      },
      {
-      "img": "dishes/ec0228f614.jpg",
-      "key": "ec0228f614",
-      "name": "Turşu"
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
      }
     ],
-    "kcal": 823
+    "kcal": 894
    }
   },
   "2026-12-28": {
@@ -573,5 +573,5 @@
   }
  },
  "university": "trakya",
- "updated": "2026-12-24T23:40:42+03:00"
+ "updated": "2026-12-25T13:35:53+03:00"
 }

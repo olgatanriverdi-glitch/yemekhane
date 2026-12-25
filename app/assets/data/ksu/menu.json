@@ -595,9 +595,10 @@
    "lunch": {
     "items": [
      {
-      "kcal": 560,
-      "key": "cba34d7cc6",
-      "name": "Sebzeli Tavuk Haşlama"
+      "img": "dishes/bd571c7d2a.jpg",
+      "kcal": 372,
+      "key": "bd571c7d2a",
+      "name": "Fırın Tavuk"
      },
      {
       "kcal": 300,
@@ -617,7 +618,7 @@
       "name": "Cacık"
      }
     ],
-    "kcal": 1097
+    "kcal": 909
    }
   },
   "2026-12-30": {
@@ -680,5 +681,5 @@
   }
  },
  "university": "ksu",
- "updated": "2026-12-24T23:40:42+03:00"
+ "updated": "2026-12-25T13:35:53+03:00"
 }

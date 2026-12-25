@@ -2060,13 +2060,13 @@
       "name": "Balık Pane"
      },
      {
-      "key": "0b23d10ca9",
-      "name": "Sebzeli Kuskus"
-     },
-     {
       "img": "dishes/d78dc7dace.jpg",
       "key": "d78dc7dace",
       "name": "Soslu Burgu Makarna"
+     },
+     {
+      "key": "e04fa62d86",
+      "name": "Zy.Dolma"
      },
      {
       "img": "dishes/2be1b1ba72.jpg",
@@ -2313,5 +2313,5 @@
   }
  },
  "university": "boun",
- "updated": "2026-12-24T23:40:42+03:00"
+ "updated": "2026-12-25T13:35:53+03:00"
 }

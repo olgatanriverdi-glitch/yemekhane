@@ -579,10 +579,10 @@
       "name": "Kırmızı Mercimek Çorbası"
      },
      {
-      "img": "dishes/26886ee087.jpg",
-      "kcal": 544,
-      "key": "26886ee087",
-      "name": "Pilavüstü Tavuk Döner"
+      "img": "dishes/ae0e2ddc52.jpg",
+      "kcal": 506,
+      "key": "ae0e2ddc52",
+      "name": "Pilavüstü Et Döner"
      },
      {
       "img": "dishes/99a67d4042.jpg",
@@ -597,7 +597,7 @@
       "name": "Ayran"
      }
     ],
-    "kcal": 755
+    "kcal": 717
    }
   },
   "2026-12-29": {
@@ -691,5 +691,5 @@
   }
  },
  "university": "bartin",
- "updated": "2026-12-24T23:40:42+03:00"
+ "updated": "2026-12-25T13:35:53+03:00"
 }

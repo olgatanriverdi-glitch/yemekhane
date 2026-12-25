@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-11-09": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/64ee8e0b3b.jpg",
-      "key": "64ee8e0b3b",
-      "name": "Düğün Çorbası"
-     },
-     {
-      "key": "c0d8b21c06",
-      "name": "Hasanpaşa Köfte/Fırın Güveç/Tavuk Kalamar"
-     },
-     {
-      "key": "099965df21",
-      "name": "Pirinç(Garnitürlü)/Şehriyeli Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ]
-   }
-  },
   "2026-11-10": {
    "lunch": {
     "items": [
@@ -822,8 +798,79 @@
      }
     ]
    }
+  },
+  "2026-12-28": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/64ee8e0b3b.jpg",
+      "key": "64ee8e0b3b",
+      "name": "Düğün Çorbası"
+     },
+     {
+      "key": "dd474e46ee",
+      "name": "Tavuk Sote/Şiş Kebap/Orman Kebap"
+     },
+     {
+      "key": "751e77256a",
+      "name": "Spagetti/Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ]
+   }
+  },
+  "2026-12-29": {
+   "lunch": {
+    "items": [
+     {
+      "key": "c1abdace6a",
+      "name": "Kremalı Mercimek Çorbası"
+     },
+     {
+      "key": "b5e6435192",
+      "name": "Fırın Tavuk/Mevsim Türlü/Biber Dolması"
+     },
+     {
+      "key": "c491379bcc",
+      "name": "Nohutlu Pilavı/Salçalı Makarna"
+     },
+     {
+      "img": "dishes/2cadfd988f.jpg",
+      "key": "2cadfd988f",
+      "name": "Hoşaf"
+     }
+    ]
+   }
+  },
+  "2026-12-30": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "key": "c58487011d",
+      "name": "Tavuk Döner/Kuru Fasulye/İzmir Köfte"
+     },
+     {
+      "key": "b478d065fb",
+      "name": "Şehriyeli Pirinç Pilavı/Salçalı Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     }
+    ]
+   }
   }
  },
  "university": "bitlis",
- "updated": "2026-12-24T23:40:42+03:00"
+ "updated": "2026-12-25T13:35:53+03:00"
 }

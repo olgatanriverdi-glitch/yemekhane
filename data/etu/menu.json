@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-09": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 195,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "img": "dishes/c94ea723fe.jpg",
-      "kcal": 320,
-      "key": "c94ea723fe",
-      "name": "Etli Nohut Yemeği"
-     },
-     {
-      "kcal": 310,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 105,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ],
-    "kcal": 930
-   }
-  },
   "2026-11-10": {
    "lunch": {
     "items": [
@@ -1014,15 +984,15 @@
       "name": "Elbasan Tava"
      },
      {
-      "kcal": 310,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
       "img": "dishes/99a67d4042.jpg",
       "kcal": 45,
       "key": "99a67d4042",
       "name": "Mevsim Salata"
+     },
+     {
+      "kcal": 310,
+      "key": "b6a8224fc4",
+      "name": "Sade Pirinç Pilavı"
      }
     ],
     "kcal": 1080
@@ -1030,5 +1000,5 @@
   }
  },
  "university": "etu",
- "updated": "2026-12-24T23:40:42+03:00"
+ "updated": "2026-12-25T13:35:53+03:00"
 }

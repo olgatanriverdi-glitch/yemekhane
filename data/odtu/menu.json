@@ -1,63 +1,5 @@
 {
  "days": {
-  "2026-11-09": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/7599097195.jpg",
-      "kcal": 166,
-      "key": "7599097195",
-      "name": "Domates Çorba"
-     },
-     {
-      "img": "dishes/9256d173ae.jpg",
-      "kcal": 124,
-      "key": "9256d173ae",
-      "name": "Yeşil Mercimek Yemeği"
-     },
-     {
-      "img": "dishes/39bd9c5363.jpg",
-      "kcal": 346,
-      "key": "39bd9c5363",
-      "name": "Kıymalı Makarna (Peynirli Makarna)"
-     },
-     {
-      "img": "dishes/36715dbae7.jpg",
-      "kcal": 124,
-      "key": "36715dbae7",
-      "name": "Kase Yoğurt"
-     }
-    ],
-    "kcal": 760
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/7599097195.jpg",
-      "kcal": 166,
-      "key": "7599097195",
-      "name": "Domates Çorba"
-     },
-     {
-      "kcal": 593,
-      "key": "d225b08f18",
-      "name": "Hindi Şehriyeli Güveç (Şehriye Pilavı)"
-     },
-     {
-      "kcal": 172,
-      "key": "19ab6a217b",
-      "name": "Yoğurtlu Pırasa Kavurma (P.Graten)"
-     },
-     {
-      "img": "dishes/e516c4a18a.jpg",
-      "kcal": 223,
-      "key": "e516c4a18a",
-      "name": "Tiramisu"
-     }
-    ],
-    "kcal": 1154
-   }
-  },
   "2026-11-10": {
    "dinner": {
     "items": [
@@ -3011,5 +2953,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-24T23:40:42+03:00"
+ "updated": "2026-12-25T13:35:53+03:00"
 }

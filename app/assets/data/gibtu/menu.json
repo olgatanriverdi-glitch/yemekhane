@@ -1,30 +1,5 @@
 {
  "days": {
-  "2026-11-09": {
-   "lunch": {
-    "items": [
-     {
-      "key": "728e698f98",
-      "name": "Etli Kış Dolma"
-     },
-     {
-      "img": "dishes/22dd093862.jpg",
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     },
-     {
-      "img": "dishes/6c33273f58.jpg",
-      "key": "6c33273f58",
-      "name": "Ekler"
-     }
-    ]
-   }
-  },
   "2026-11-10": {
    "lunch": {
     "items": [
@@ -1445,5 +1420,5 @@
   }
  },
  "university": "gibtu",
- "updated": "2026-12-24T23:40:42+03:00"
+ "updated": "2026-12-25T13:35:53+03:00"
 }

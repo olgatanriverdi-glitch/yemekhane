@@ -1,30 +1,5 @@
 {
  "days": {
-  "2026-11-09": {
-   "lunch": {
-    "items": [
-     {
-      "key": "45d738bb6c",
-      "name": "Mahluta Çorba"
-     },
-     {
-      "img": "dishes/1da7bd5f6e.jpg",
-      "key": "1da7bd5f6e",
-      "name": "İçli Köfte"
-     },
-     {
-      "key": "de84c155eb",
-      "name": "Rus Salatası"
-     },
-     {
-      "img": "dishes/2e9a9837b2.jpg",
-      "key": "2e9a9837b2",
-      "name": "Cevizli Baklava"
-     }
-    ],
-    "kcal": 855
-   }
-  },
   "2026-11-10": {
    "lunch": {
     "items": [
@@ -982,5 +957,5 @@
   }
  },
  "university": "bozok",
- "updated": "2026-12-24T23:40:42+03:00"
+ "updated": "2026-12-25T13:35:53+03:00"
 }

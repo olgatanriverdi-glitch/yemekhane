@@ -1,36 +1,5 @@
 {
  "days": {
-  "2026-11-09": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/ca0f1e9df9.jpg",
-      "kcal": 340,
-      "key": "ca0f1e9df9",
-      "name": "Etli Bamya"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "kcal": 400,
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 190,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 80,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ],
-    "kcal": 1010
-   }
-  },
   "2026-11-10": {
    "lunch": {
     "items": [
@@ -1153,5 +1122,5 @@
   }
  },
  "university": "batman",
- "updated": "2026-12-24T23:40:42+03:00"
+ "updated": "2026-12-25T13:35:53+03:00"
 }

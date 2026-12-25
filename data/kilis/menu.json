@@ -449,13 +449,14 @@
    "lunch": {
     "items": [
      {
-      "key": "ba0a3ea870",
-      "name": "Balık Kızartma"
+      "img": "dishes/f81a728d3a.jpg",
+      "key": "f81a728d3a",
+      "name": "Kuru Fasulye"
      },
      {
-      "img": "dishes/c3352ed568.jpg",
-      "key": "c3352ed568",
-      "name": "Kısır"
+      "img": "dishes/246525a1c0.jpg",
+      "key": "246525a1c0",
+      "name": "Şehriyeli Bulgur Pilavı"
      },
      {
       "img": "dishes/d61d397136.jpg",
@@ -463,9 +464,9 @@
       "name": "Süzme Mercimek Çorba"
      },
      {
-      "img": "dishes/244e9e2e55.jpg",
-      "key": "244e9e2e55",
-      "name": "Tahin Helva"
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
      }
     ]
    }
@@ -571,5 +572,5 @@
   }
  },
  "university": "kilis",
- "updated": "2026-12-24T23:40:42+03:00"
+ "updated": "2026-12-25T13:35:53+03:00"
 }

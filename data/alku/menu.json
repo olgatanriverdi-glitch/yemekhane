@@ -1,36 +1,5 @@
 {
  "days": {
-  "2026-11-09": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 269,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "img": "dishes/9efcf143b4.jpg",
-      "kcal": 374,
-      "key": "9efcf143b4",
-      "name": "Kremalı Tavuklu Makarna"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 120,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/de8670087d.jpg",
-      "kcal": 340,
-      "key": "de8670087d",
-      "name": "Baklava"
-     }
-    ],
-    "kcal": 1103
-   }
-  },
   "2026-11-10": {
    "lunch": {
     "items": [
@@ -1006,5 +975,5 @@
   }
  },
  "university": "alku",
- "updated": "2026-12-24T23:40:42+03:00"
+ "updated": "2026-12-25T13:35:53+03:00"
 }

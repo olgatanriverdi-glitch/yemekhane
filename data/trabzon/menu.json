@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-09": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "kcal": 160,
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "img": "dishes/acc00713b7.jpg",
-      "kcal": 500,
-      "key": "acc00713b7",
-      "name": "Etli Pilav"
-     },
-     {
-      "img": "dishes/6481a77c76.jpg",
-      "kcal": 275,
-      "key": "6481a77c76",
-      "name": "Barbunya Pilaki"
-     },
-     {
-      "kcal": 160,
-      "key": "79ded7ea04",
-      "name": "Havuç Tarator"
-     }
-    ],
-    "kcal": 1095
-   }
-  },
   "2026-11-10": {
    "lunch": {
     "items": [
@@ -1168,5 +1138,5 @@
   }
  },
  "university": "trabzon",
- "updated": "2026-12-24T23:40:42+03:00"
+ "updated": "2026-12-25T13:35:53+03:00"
 }

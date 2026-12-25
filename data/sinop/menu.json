@@ -478,32 +478,6 @@
     "kcal": 975
    }
   },
-  "2026-12-24": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "key": "7bae814a67",
-      "name": "Tavuk Sote"
-     },
-     {
-      "img": "dishes/5314878cb7.jpg",
-      "key": "5314878cb7",
-      "name": "Soya Soslu Spagetti"
-     },
-     {
-      "img": "dishes/cfca59afeb.jpg",
-      "key": "cfca59afeb",
-      "name": "Puding"
-     }
-    ],
-    "kcal": 1045
-   }
-  },
   "2026-12-25": {
    "lunch": {
     "items": [
@@ -576,13 +550,13 @@
       "name": "Ezogelin Çorba"
      },
      {
-      "img": "dishes/fe966f7485.jpg",
-      "key": "fe966f7485",
-      "name": "Kıymalı Ispanak"
+      "img": "dishes/0428d021a9.jpg",
+      "key": "0428d021a9",
+      "name": "Hamburger"
      },
      {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
+      "key": "966398214d",
+      "name": "Patates Kızartması"
      },
      {
       "img": "dishes/16b5c22561.jpg",
@@ -624,24 +598,29 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/4fb733faf2.jpg",
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
      },
      {
-      "img": "dishes/0428d021a9.jpg",
-      "key": "0428d021a9",
-      "name": "Hamburger"
+      "img": "dishes/fe966f7485.jpg",
+      "key": "fe966f7485",
+      "name": "Kıymalı Ispanak"
      },
      {
-      "key": "c7bee94cb9",
-      "name": "Patates Kızartma-Ayran"
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/9c8d655ef5.jpg",
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
      }
     ],
-    "kcal": 1145
+    "kcal": 880
    }
   }
  },
  "university": "sinop",
- "updated": "2026-12-24T23:40:42+03:00"
+ "updated": "2026-12-25T13:35:53+03:00"
 }

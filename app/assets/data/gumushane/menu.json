@@ -489,8 +489,9 @@
       "name": "Soslu Makarna"
      },
      {
-      "key": "99411e1bba",
-      "name": "Çatalbastı"
+      "img": "dishes/1087b76fa2.jpg",
+      "key": "1087b76fa2",
+      "name": "Revani"
      }
     ]
    }
@@ -573,5 +574,5 @@
   }
  },
  "university": "gumushane",
- "updated": "2026-12-24T23:40:42+03:00"
+ "updated": "2026-12-25T13:35:53+03:00"
 }
