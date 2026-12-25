@@ -1,76 +1,5 @@
 {
  "days": {
-  "2026-11-09": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/5faf1b0081.jpg",
-      "kcal": 185,
-      "key": "5faf1b0081",
-      "name": "Kırmızı Mercimek Çorba"
-     },
-     {
-      "kcal": 450,
-      "key": "c6d73fa771",
-      "name": "Fettucini Alferoda Mantarlı"
-     },
-     {
-      "img": "dishes/add3592632.jpg",
-      "kcal": 300,
-      "key": "add3592632",
-      "name": "Karışık Kızartma"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 152,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     },
-     {
-      "img": "dishes/1f6a358896.jpg",
-      "kcal": 301,
-      "key": "1f6a358896",
-      "name": "Kadayıf"
-     }
-    ],
-    "kcal": 1388
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/5faf1b0081.jpg",
-      "kcal": 185,
-      "key": "5faf1b0081",
-      "name": "Kırmızı Mercimek Çorba"
-     },
-     {
-      "img": "dishes/a52d5fed84.jpg",
-      "kcal": 230,
-      "key": "a52d5fed84",
-      "name": "Sade Makarna"
-     },
-     {
-      "img": "dishes/add3592632.jpg",
-      "kcal": 300,
-      "key": "add3592632",
-      "name": "Karışık Kızartma"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 152,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     },
-     {
-      "img": "dishes/1f6a358896.jpg",
-      "kcal": 301,
-      "key": "1f6a358896",
-      "name": "Kadayıf"
-     }
-    ],
-    "kcal": 1168
-   }
-  },
   "2026-11-10": {
    "lunch": {
     "items": [
@@ -1962,125 +1891,131 @@
     "kcal": 1565
    }
   },
-  "2026-12-24": {
+  "2026-12-25": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/5faf1b0081.jpg",
-      "kcal": 130,
-      "key": "5faf1b0081",
-      "name": "Kırmızı Mercimek Çorba"
+      "img": "dishes/03b9040496.jpg",
+      "kcal": 150,
+      "key": "03b9040496",
+      "name": "Mantar Çorba"
      },
      {
-      "img": "dishes/1e0a78e916.jpg",
-      "kcal": 320,
-      "key": "1e0a78e916",
-      "name": "Orman Kebabı"
+      "kcal": 230,
+      "key": "50c16612c2",
+      "name": "Etli Kuru Dolma"
      },
      {
-      "kcal": 270,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
+      "img": "dishes/1fabb7a5f8.jpg",
+      "kcal": 280,
+      "key": "1fabb7a5f8",
+      "name": "Peynirli Su Böreği"
+     },
+     {
+      "img": "dishes/9cc15e97bd.jpg",
+      "kcal": 220,
+      "key": "9cc15e97bd",
+      "name": "Patates Salatası"
+     },
+     {
+      "img": "dishes/3a38c0aebb.jpg",
+      "kcal": 120,
+      "key": "3a38c0aebb",
+      "name": "Sütlaç"
+     },
+     {
+      "img": "dishes/f86cc0e3b8.jpg",
+      "kcal": 150,
+      "key": "f86cc0e3b8",
+      "name": "Gf-Mantar Çorba"
+     },
+     {
+      "img": "dishes/3063335d51.jpg",
+      "kcal": 230,
+      "key": "3063335d51",
+      "name": "Gf-Etli Kuru Dolma"
+     },
+     {
+      "kcal": 280,
+      "key": "bc6edbfac5",
+      "name": "Gf-Patates Salatası"
      },
      {
       "kcal": 140,
-      "key": "e9f9b52d12",
-      "name": "Yoğurtlu Mantar Salatası"
+      "key": "9134ecfaf9",
+      "name": "Gf-Meyve Suyu"
      },
      {
-      "kcal": 105,
-      "key": "b1be0bdeeb",
-      "name": "Kokteyl Hoşaf"
-     },
-     {
-      "img": "dishes/1111aaaae8.jpg",
-      "kcal": 130,
-      "key": "1111aaaae8",
-      "name": "Gf-Kırmızı Mercimek Çorba"
-     },
-     {
-      "kcal": 320,
-      "key": "a6b1ae4f96",
-      "name": "Gf-Orman Kebabı"
-     },
-     {
-      "kcal": 250,
-      "key": "1785595fa6",
-      "name": "Gf-Pirinç Pilavı"
-     },
-     {
-      "kcal": 140,
-      "key": "1f5b6d4774",
-      "name": "Gf-Yoğurtlu Mantar Salatası"
-     },
-     {
-      "kcal": 105,
-      "key": "d3759aa93e",
-      "name": "Gf-Kokteyl Hoşaf"
+      "kcal": 120,
+      "key": "17f18176f3",
+      "name": "Gf-Sütlaç"
      }
     ],
-    "kcal": 1910
+    "kcal": 1920
    },
    "vegetarian": {
     "items": [
      {
-      "img": "dishes/5faf1b0081.jpg",
-      "kcal": 130,
-      "key": "5faf1b0081",
-      "name": "Kırmızı Mercimek Çorba"
+      "img": "dishes/03b9040496.jpg",
+      "kcal": 150,
+      "key": "03b9040496",
+      "name": "Mantar Çorba"
      },
      {
-      "img": "dishes/07539d3f17.jpg",
-      "kcal": 180,
-      "key": "07539d3f17",
-      "name": "İmam Bayıldı"
+      "kcal": 160,
+      "key": "6d7828e363",
+      "name": "Etsiz Kuru Dolma"
      },
      {
-      "kcal": 270,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
+      "img": "dishes/1fabb7a5f8.jpg",
+      "kcal": 280,
+      "key": "1fabb7a5f8",
+      "name": "Peynirli Su Böreği"
+     },
+     {
+      "img": "dishes/9cc15e97bd.jpg",
+      "kcal": 220,
+      "key": "9cc15e97bd",
+      "name": "Patates Salatası"
+     },
+     {
+      "img": "dishes/3a38c0aebb.jpg",
+      "kcal": 120,
+      "key": "3a38c0aebb",
+      "name": "Sütlaç"
+     },
+     {
+      "img": "dishes/f86cc0e3b8.jpg",
+      "kcal": 150,
+      "key": "f86cc0e3b8",
+      "name": "Gf-Mantar Çorba"
+     },
+     {
+      "img": "dishes/3063335d51.jpg",
+      "kcal": 230,
+      "key": "3063335d51",
+      "name": "Gf-Etli Kuru Dolma"
+     },
+     {
+      "kcal": 280,
+      "key": "bc6edbfac5",
+      "name": "Gf-Patates Salatası"
      },
      {
       "kcal": 140,
-      "key": "e9f9b52d12",
-      "name": "Yoğurtlu Mantar Salatası"
+      "key": "9134ecfaf9",
+      "name": "Gf-Meyve Suyu"
      },
      {
-      "kcal": 105,
-      "key": "b1be0bdeeb",
-      "name": "Kokteyl Hoşaf"
-     },
-     {
-      "img": "dishes/1111aaaae8.jpg",
-      "kcal": 130,
-      "key": "1111aaaae8",
-      "name": "Gf-Kırmızı Mercimek Çorba"
-     },
-     {
-      "kcal": 320,
-      "key": "a6b1ae4f96",
-      "name": "Gf-Orman Kebabı"
-     },
-     {
-      "kcal": 250,
-      "key": "1785595fa6",
-      "name": "Gf-Pirinç Pilavı"
-     },
-     {
-      "kcal": 140,
-      "key": "1f5b6d4774",
-      "name": "Gf-Yoğurtlu Mantar Salatası"
-     },
-     {
-      "kcal": 105,
-      "key": "d3759aa93e",
-      "name": "Gf-Kokteyl Hoşaf"
+      "kcal": 120,
+      "key": "17f18176f3",
+      "name": "Gf-Sütlaç"
      }
     ],
-    "kcal": 1770
+    "kcal": 1850
    }
   }
  },
  "university": "asbu",
- "updated": "2026-12-24T18:13:39+03:00"
+ "updated": "2026-12-25T18:19:05+03:00"
 }
