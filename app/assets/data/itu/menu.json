@@ -241,9 +241,9 @@
       "name": "Mahluta Çorbası"
      },
      {
-      "img": "dishes/878b29f656.jpg",
-      "key": "878b29f656",
-      "name": "Etli Türlü"
+      "img": "dishes/fe966f7485.jpg",
+      "key": "fe966f7485",
+      "name": "Kıymalı Ispanak"
      },
      {
       "img": "dishes/25b07cf14e.jpg",
@@ -255,9 +255,9 @@
       "name": "Cevizli Sarı Burma"
      },
      {
-      "img": "dishes/2f58be7b7a.jpg",
-      "key": "2f58be7b7a",
-      "name": "Cacık"
+      "img": "dishes/e430bca6db.jpg",
+      "key": "e430bca6db",
+      "name": "Haydari"
      }
     ]
    },
@@ -284,6 +284,10 @@
      {
       "key": "2a57ab16da",
       "name": "Havuç Lahana Salatası"
+     },
+     {
+      "key": "124297d670",
+      "name": "Garnitür Patates Kızartması"
      }
     ]
    }
@@ -533,9 +537,9 @@
       "name": "Osmanlı Çorbası"
      },
      {
-      "img": "dishes/fe966f7485.jpg",
-      "key": "fe966f7485",
-      "name": "Kıymalı Ispanak"
+      "img": "dishes/878b29f656.jpg",
+      "key": "878b29f656",
+      "name": "Etli Türlü"
      },
      {
       "img": "dishes/127bfefbec.jpg",
@@ -548,9 +552,9 @@
       "name": "Kıbrıs Tatlısı"
      },
      {
-      "img": "dishes/e430bca6db.jpg",
-      "key": "e430bca6db",
-      "name": "Haydari"
+      "img": "dishes/2f58be7b7a.jpg",
+      "key": "2f58be7b7a",
+      "name": "Cacık"
      }
     ]
    },
@@ -562,8 +566,9 @@
       "name": "Yayla Çorbası"
      },
      {
-      "key": "bf8fcaa99c",
-      "name": "Bahçıvan Köfte"
+      "img": "dishes/9d174a5157.jpg",
+      "key": "9d174a5157",
+      "name": "Sulu Köfte"
      },
      {
       "key": "ce634d7fc2",
@@ -641,5 +646,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-12-25T13:35:53+03:00"
+ "updated": "2026-12-25T23:34:58+03:00"
 }

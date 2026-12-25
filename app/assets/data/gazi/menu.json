@@ -737,18 +737,18 @@
       "name": "Ezogelin Çorbası"
      },
      {
-      "key": "ed89d84390",
-      "name": "Kıymalı Bezelye"
+      "img": "dishes/d151de6ce3.jpg",
+      "key": "d151de6ce3",
+      "name": "Çoban Kavurma"
      },
      {
-      "img": "dishes/18ccb4d264.jpg",
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
+      "key": "f03644afc2",
+      "name": "Melek Pilavı"
      },
      {
-      "img": "dishes/9c8d655ef5.jpg",
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
      }
     ],
     "kcal": 1200
@@ -761,18 +761,18 @@
       "name": "Ezogelin Çorbası"
      },
      {
-      "key": "c3679051de",
-      "name": "Etsiz Bezelye"
+      "img": "dishes/fec7c66b50.jpg",
+      "key": "fec7c66b50",
+      "name": "Etsiz Patates"
      },
      {
-      "img": "dishes/18ccb4d264.jpg",
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
+      "key": "f03644afc2",
+      "name": "Melek Pilavı"
      },
      {
-      "img": "dishes/9c8d655ef5.jpg",
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
      }
     ]
    }
@@ -882,18 +882,18 @@
       "name": "Kafkas Çorbası"
      },
      {
-      "img": "dishes/d91e36366a.jpg",
-      "key": "d91e36366a",
-      "name": "Mantarlı Çoban Kavurma"
+      "key": "ed89d84390",
+      "name": "Kıymalı Bezelye"
      },
      {
-      "key": "f03644afc2",
-      "name": "Melek Pilavı"
+      "img": "dishes/18ccb4d264.jpg",
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
      },
      {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
+      "img": "dishes/9c8d655ef5.jpg",
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
      }
     ],
     "kcal": 1200
@@ -905,17 +905,18 @@
       "name": "Kafkas Çorbası"
      },
      {
-      "key": "b79321e9e3",
-      "name": "Mantar Kavurma"
+      "key": "c3679051de",
+      "name": "Etsiz Bezelye"
      },
      {
-      "key": "f03644afc2",
-      "name": "Melek Pilavı"
+      "img": "dishes/18ccb4d264.jpg",
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
      },
      {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
+      "img": "dishes/9c8d655ef5.jpg",
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
      }
     ]
    }
@@ -1171,5 +1172,5 @@
   }
  },
  "university": "gazi",
- "updated": "2026-12-25T13:35:53+03:00"
+ "updated": "2026-12-25T23:34:58+03:00"
 }

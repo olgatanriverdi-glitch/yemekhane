@@ -58,6 +58,7 @@
       "name": "Mahluta Çorba"
      },
      {
+      "img": "dishes/d1dc291d82.jpg",
       "key": "d1dc291d82",
       "name": "Çoban Kavurma/Köri Soslu Tavuk"
      },
@@ -87,6 +88,7 @@
       "name": "Püreli Rosto Köfte"
      },
      {
+      "img": "dishes/880ca08158.jpg",
       "key": "880ca08158",
       "name": "Zeytinyağlı Fasulye"
      },
@@ -309,6 +311,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/424a9788d8.jpg",
       "key": "424a9788d8",
       "name": "Ezo Gelin Çorba"
      },
@@ -585,5 +588,5 @@
   }
  },
  "university": "giresun",
- "updated": "2026-12-25T13:35:53+03:00"
+ "updated": "2026-12-25T23:34:58+03:00"
 }
