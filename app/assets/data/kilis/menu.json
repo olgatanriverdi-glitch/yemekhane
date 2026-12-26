@@ -32,6 +32,7 @@
       "name": "Tavuk Şinitzel"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -206,6 +207,7 @@
       "name": "Etli Kuru Fasüye"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -230,6 +232,7 @@
       "name": "Tavuk Tantuni+Lavaş"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -355,6 +358,7 @@
       "name": "Tavuk Pirzola+Cips"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -429,6 +433,7 @@
       "name": "Sultan Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -505,6 +510,7 @@
       "name": "Patates Oturtma"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -572,5 +578,5 @@
   }
  },
  "university": "kilis",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

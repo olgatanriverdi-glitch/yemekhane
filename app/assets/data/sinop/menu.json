@@ -40,6 +40,7 @@
       "name": "Barbunya"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -92,6 +93,7 @@
       "name": "Arnavut Ciğeri"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -233,6 +235,7 @@
       "name": "Et Çökertme"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -324,6 +327,7 @@
       "name": "Et Döner"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -492,6 +496,7 @@
       "name": "İslim Kebabı"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
      },
@@ -608,6 +613,7 @@
       "name": "Kıymalı Ispanak"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -622,5 +628,5 @@
   }
  },
  "university": "sinop",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

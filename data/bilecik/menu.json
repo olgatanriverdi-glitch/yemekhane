@@ -119,6 +119,7 @@
       "name": "Orman Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 250,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -286,6 +287,7 @@
       "name": "Gemici Nohut"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 250,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -419,6 +421,7 @@
       "name": "Kuru Fasulye Yemeği"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 250,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -552,6 +555,7 @@
       "name": "Nohut Yemeği"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 250,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -690,6 +694,7 @@
       "name": "Kuru Fasulye Yemeği"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 250,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -771,5 +776,5 @@
   }
  },
  "university": "bilecik",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

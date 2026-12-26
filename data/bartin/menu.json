@@ -106,6 +106,7 @@
       "name": "Etli Kuru Fasülye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 303,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -223,6 +224,7 @@
       "name": "Pideli Köfte"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 303,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -439,6 +441,7 @@
       "name": "Nugget"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 303,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -675,6 +678,7 @@
       "name": "Orman Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 303,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -691,5 +695,5 @@
   }
  },
  "university": "bartin",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

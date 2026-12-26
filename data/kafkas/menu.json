@@ -77,6 +77,7 @@
       "name": "Sebzeli Köfte"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 280,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -107,6 +108,7 @@
       "name": "Kıymalı Kuru Fasulye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 280,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -136,6 +138,7 @@
       "name": "Yufka Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 280,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -227,6 +230,7 @@
       "name": "Patlıcan Musakka"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 280,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -257,6 +261,7 @@
       "name": "Kıymalı Nohut Yemeği"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 280,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -468,6 +473,7 @@
       "name": "Yufka Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 280,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -558,6 +564,7 @@
       "name": "Mantarlı Et Sote"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 280,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -678,6 +685,7 @@
       "name": "Patlıcan Musakka"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 280,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -707,6 +715,7 @@
       "name": "Kıymalı Kuru Fasulye"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 280,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -979,6 +988,7 @@
       "name": "Püreli Tas Kebap"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 280,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -1129,6 +1139,7 @@
       "name": "Kıymalı Kuru Fasulye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 280,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -1266,5 +1277,5 @@
   }
  },
  "university": "kafkas",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

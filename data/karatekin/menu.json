@@ -16,6 +16,7 @@
       "name": "Pideli Köfte"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 303,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -106,6 +107,7 @@
       "name": "Musakka"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 303,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -228,6 +230,7 @@
       "name": "Avcı Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 303,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -436,6 +439,7 @@
       "name": "Gemici Usulü Kuru Fasulye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 303,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -674,6 +678,7 @@
       "name": "Orman Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 303,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -690,5 +695,5 @@
   }
  },
  "university": "karatekin",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

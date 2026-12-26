@@ -100,6 +100,7 @@
       "name": "Kıymalı Karışık Musakka"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 329,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -138,6 +139,7 @@
       "name": "Etli Türlü"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 329,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -332,6 +334,7 @@
       "name": "Etli Bezelye"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 329,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -572,6 +575,7 @@
       "name": "Bahçıvan Kebap"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 329,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -729,6 +733,7 @@
       "name": "Etli Bezelye"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 329,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -809,6 +814,7 @@
       "name": "Etli Filiz Kebabı"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 329,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -925,6 +931,7 @@
       "name": "Etli Taze Fasulye"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 329,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -1438,6 +1445,7 @@
       "name": "Domates Soslu Fırın Köfte"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 329,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -1480,5 +1488,5 @@
   }
  },
  "university": "ktu",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

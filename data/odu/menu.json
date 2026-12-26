@@ -612,6 +612,7 @@
       "name": "Şehriyeli Pirinç Pilavı/Meyhane Pilavı"
      },
      {
+      "img": "dishes/97443b886f.jpg",
       "key": "97443b886f",
       "name": "Yoğurt/Mevsim Salata/Şekerpare"
      }
@@ -631,6 +632,7 @@
       "name": "Etli Lavaş Tavuk Tantuni Kurufasülye"
      },
      {
+      "img": "dishes/259fe1443f.jpg",
       "key": "259fe1443f",
       "name": "Garnitürlü Fırın Karnabahar, Brokoli,Havuç"
      },
@@ -712,5 +714,5 @@
   }
  },
  "university": "odu",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

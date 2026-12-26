@@ -101,6 +101,7 @@
       "name": "Etli Kuru Fasülye"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 247,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -340,6 +341,7 @@
       "name": "Karışık Kıymalı Musakka"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 247,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -551,6 +553,7 @@
       "name": "Püreli Hasanpaşa Köfte"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 247,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -639,6 +642,7 @@
       "name": "Kıymalı Karışık Musakka"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 247,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -849,6 +853,7 @@
       "name": "Ekşili Sulu Köfte"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 247,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -994,6 +999,7 @@
       "name": "Antep Tava"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 247,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -1100,5 +1106,5 @@
   }
  },
  "university": "yyu",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

@@ -16,6 +16,7 @@
       "name": "Patlıcan Musakka"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "kcal": 326,
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
@@ -77,6 +78,7 @@
       "name": "Etli Nohut"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "kcal": 326,
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
@@ -196,6 +198,7 @@
       "name": "Etli Bezelye"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 326,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -374,6 +377,7 @@
       "name": "Etli Mevsim Türlü"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 326,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -464,6 +468,7 @@
       "name": "Etli Nohut"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 326,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -554,6 +559,7 @@
       "name": "Patates Oturtma"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "kcal": 326,
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
@@ -615,6 +621,7 @@
       "name": "Tavuklu Çökertme Kebabı"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 326,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -690,5 +697,5 @@
   }
  },
  "university": "aksaray",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

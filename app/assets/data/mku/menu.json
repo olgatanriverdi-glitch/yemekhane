@@ -15,6 +15,7 @@
       "name": "Tepsi Kebabı"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 280,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -44,6 +45,7 @@
       "name": "Fırın Baget"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 280,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -134,6 +136,7 @@
       "name": "Tavuk Tandır"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "kcal": 360,
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
@@ -193,6 +196,7 @@
       "name": "Belen Tava"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 280,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -344,6 +348,7 @@
       "name": "Orman Kebabı"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 280,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -403,6 +408,7 @@
       "name": "Çıtır Tavuk"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 280,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -427,6 +433,7 @@
       "name": "Gemici Kuru Fasulye"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 280,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -611,6 +618,7 @@
       "name": "Etli Fırın Nohut"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 280,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -688,5 +696,5 @@
   }
  },
  "university": "mku",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

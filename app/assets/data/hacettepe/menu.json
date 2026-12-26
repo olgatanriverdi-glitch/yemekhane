@@ -1375,6 +1375,7 @@
       "name": "Etli Kuru Fasulye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 343,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -1402,6 +1403,7 @@
       "name": "Etli Kuru Fasulye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 343,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -1429,6 +1431,7 @@
       "name": "Etsiz Kuru Fasulye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 343,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -2431,6 +2434,7 @@
       "name": "Etli Nohut"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 345,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -2459,6 +2463,7 @@
       "name": "Etli Nohut"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 345,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -2481,6 +2486,7 @@
       "name": "Etsiz Nohut"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 345,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -4143,6 +4149,7 @@
       "name": "Bahçevan Kebap"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 343,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -4170,6 +4177,7 @@
       "name": "Bahçevan Kebap"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 343,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -4191,6 +4199,7 @@
       "name": "Etsiz Bezelye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 343,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -4213,5 +4222,5 @@
   }
  },
  "university": "hacettepe",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

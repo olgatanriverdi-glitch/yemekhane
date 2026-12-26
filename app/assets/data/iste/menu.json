@@ -15,6 +15,7 @@
       "name": "Tavuk Tandır"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "kcal": 346,
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
@@ -192,6 +193,7 @@
       "name": "Çiftlik Kebabı"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 326,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -311,6 +313,7 @@
       "name": "Fırın Tavuk But"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 326,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -518,6 +521,7 @@
       "name": "Kayseri Dizi Köfte"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 326,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -578,6 +582,7 @@
       "name": "Tavuk Fajita"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "kcal": 346,
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
@@ -638,6 +643,7 @@
       "name": "Tavuk Sote"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 326,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -683,5 +689,5 @@
   }
  },
  "university": "iste",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

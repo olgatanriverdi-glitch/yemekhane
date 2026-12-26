@@ -38,6 +38,7 @@
       "name": "Tavuk Döner + Patates Kızartma"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -115,6 +116,7 @@
       "name": "Etli Kuru Fasulye"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -245,6 +247,7 @@
       "name": "Tas Kebabı"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -320,6 +323,7 @@
       "name": "F.Tavuk + Patates Kızrt./Etli Bezelye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -446,6 +450,7 @@
       "name": "Kağıt Kebabı/Kuşbaşı Piliç Kızartma"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -523,6 +528,7 @@
       "name": "Etli Kuru Fasulye/F.Soslu Tavuk"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -588,5 +594,5 @@
   }
  },
  "university": "giresun",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

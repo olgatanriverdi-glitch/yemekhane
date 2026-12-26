@@ -14,6 +14,7 @@
       "name": "Fırında Tavuk Baget"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
      },
@@ -92,6 +93,7 @@
       "name": "Tavuk Fajita"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -117,6 +119,7 @@
       "name": "Et Kavurma"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -271,6 +274,7 @@
       "name": "Çıtır Tavuk Baget"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -376,6 +380,7 @@
       "name": "Kıymalı Barbunya"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -425,6 +430,7 @@
       "name": "Tavuklu Çiftlik Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -501,6 +507,7 @@
       "name": "Etli Kuru Fasulye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -593,5 +600,5 @@
   }
  },
  "university": "kmu",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

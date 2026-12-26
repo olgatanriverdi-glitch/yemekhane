@@ -396,6 +396,7 @@
       "name": "Çiftlik Köfte"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -447,6 +448,7 @@
       "name": "Izgara Köfte"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
      },
@@ -500,6 +502,7 @@
       "name": "Bahçıvan Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -523,6 +526,7 @@
       "name": "Fırın Kanat"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -652,6 +656,7 @@
       "name": "Püreli Dalyan Köfte"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -780,6 +785,7 @@
       "name": "Et Sote"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
      },
@@ -845,5 +851,5 @@
   }
  },
  "university": "agri",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

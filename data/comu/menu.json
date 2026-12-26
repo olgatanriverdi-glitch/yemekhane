@@ -830,6 +830,7 @@
       "name": "Etli Nohut"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "kcal": 306,
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
@@ -858,6 +859,7 @@
       "name": "Nohut"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "kcal": 306,
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
@@ -1246,6 +1248,7 @@
       "name": "Ali Nazik"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "kcal": 342,
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
@@ -1274,6 +1277,7 @@
       "name": "Kuru Fasulye"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "kcal": 342,
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
@@ -1353,5 +1357,5 @@
   }
  },
  "university": "comu",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

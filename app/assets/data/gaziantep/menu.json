@@ -45,6 +45,7 @@
       "name": "İzmir Köfte"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 400,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -194,6 +195,7 @@
       "name": "Saçma Tava"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 400,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -400,6 +402,7 @@
       "name": "Et Tantuni"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 400,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -489,6 +492,7 @@
       "name": "Püreli Rosto Köfte"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 400,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -639,6 +643,7 @@
       "name": "Çoban Kavurma"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 400,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -684,5 +689,5 @@
   }
  },
  "university": "gaziantep",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

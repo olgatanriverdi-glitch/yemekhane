@@ -332,6 +332,7 @@
       "name": "Domates Soslu Makarna"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 417,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -384,6 +385,7 @@
       "name": "Kuskus"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 416,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -436,6 +438,7 @@
       "name": "Makarna"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 417,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -488,6 +491,7 @@
       "name": "Soslu Makarna"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 417,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -533,6 +537,7 @@
       "name": "Etli Nohut"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 416,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -644,6 +649,7 @@
       "name": "Napoliten Soslu Makarna"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 417,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -748,6 +754,7 @@
       "name": "Makarna"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 416,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -906,6 +913,7 @@
       "name": "Kremalı Makarna"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 417,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -1107,6 +1115,7 @@
       "name": "Köri Soslu Makarna"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 417,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -1267,6 +1276,7 @@
       "name": "Napoliten Soslu Makarna"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 416,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -1320,6 +1330,7 @@
       "name": "Makarna"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 417,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -1371,6 +1382,7 @@
       "name": "Köri Soslu Makarna"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 416,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -1455,5 +1467,5 @@
   }
  },
  "university": "gtu",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

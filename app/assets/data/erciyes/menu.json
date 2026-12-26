@@ -10,6 +10,7 @@
       "name": "İzmir Köfte"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 380,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -38,6 +39,7 @@
       "name": "İzmir Köfte"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 380,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -428,6 +430,7 @@
       "name": "Patlıcan Musakka"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 380,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -456,6 +459,7 @@
       "name": "Patlıcan Musakka"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 380,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -716,6 +720,7 @@
       "name": "Etli Güveç"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 380,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -742,6 +747,7 @@
       "name": "Etli Güveç"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 380,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -823,6 +829,7 @@
       "name": "Etli Kuru Fasulye"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 380,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -851,6 +858,7 @@
       "name": "Etli Kuru Fasulye"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 380,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -2138,5 +2146,5 @@
   }
  },
  "university": "erciyes",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

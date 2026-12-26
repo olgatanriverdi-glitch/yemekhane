@@ -226,6 +226,7 @@
       "name": "Tas Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 340,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -256,6 +257,7 @@
       "name": "Etli Nohut"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 340,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -347,6 +349,7 @@
       "name": "Tavuk Şiş"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 340,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -406,6 +409,7 @@
       "name": "Tavuk Döner + Patates Kızartma"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 340,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -435,6 +439,7 @@
       "name": "Karışık Musakka"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 350,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -585,6 +590,7 @@
       "name": "Kağıt Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 340,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -765,6 +771,7 @@
       "name": "Çiftlik Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 340,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -915,6 +922,7 @@
       "name": "Terbiyeli Köfte"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 340,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -967,6 +975,7 @@
       "name": "Et Haşlama"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 340,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -1002,6 +1011,7 @@
       "name": "Etli Mevsim Türlü"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 340,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -1031,6 +1041,7 @@
       "name": "Tas Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 340,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -1092,6 +1103,7 @@
       "name": "Hünkar Beğendi"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "kcal": 360,
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
@@ -1108,5 +1120,5 @@
   }
  },
  "university": "trabzon",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

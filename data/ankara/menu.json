@@ -839,6 +839,7 @@
       "name": "İzmir Köfte"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "kcal": 430,
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
@@ -864,6 +865,7 @@
       "name": "Vej. Etsiz Türlü"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
      },
@@ -992,6 +994,7 @@
       "name": "Etli Taze Fasulye"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
      },
@@ -1269,6 +1272,7 @@
       "name": "Et Tantuni/Lavaş/Turşu"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "kcal": 430,
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
@@ -1739,5 +1743,5 @@
   }
  },
  "university": "ankara",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

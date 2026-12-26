@@ -159,6 +159,7 @@
       "name": "Piliç Kebap-Salata-Lavaş"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 380,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -277,6 +278,7 @@
       "name": "Kuru Fasulye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 320,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -333,6 +335,7 @@
       "name": "Tavuk Döner - Elma Dilim Patates"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 320,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -421,6 +424,7 @@
       "name": "Nohut"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 320,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -478,6 +482,7 @@
       "name": "Tavuk Sote"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 320,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -535,6 +540,7 @@
       "name": "Tas Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 320,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -563,6 +569,7 @@
       "name": "Tavuk Döner-Salata"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 320,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -620,6 +627,7 @@
       "name": "Çıtır Tavuk-Elma Dilim Patates"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 380,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -665,5 +673,5 @@
   }
  },
  "university": "klu",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

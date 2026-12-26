@@ -9,6 +9,7 @@
       "name": "Maraş Tava"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 300,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -158,6 +159,7 @@
       "name": "İzmir Köfte"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 300,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -218,6 +220,7 @@
       "name": "Fırın Tavuk"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "kcal": 340,
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
@@ -247,6 +250,7 @@
       "name": "Sebzeli Dana Kavurma"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 300,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -393,6 +397,7 @@
       "name": "Rosto Köfte"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 300,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -452,6 +457,7 @@
       "name": "Fırın Tavuk"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 310,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -481,6 +487,7 @@
       "name": "Arap Tava"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 300,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -601,6 +608,7 @@
       "name": "Fırın Tavuk"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 300,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -659,6 +667,7 @@
       "name": "Et Haşlama"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 300,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -681,5 +690,5 @@
   }
  },
  "university": "ksu",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

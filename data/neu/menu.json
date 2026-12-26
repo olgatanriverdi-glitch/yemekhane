@@ -104,6 +104,7 @@
       "name": "Arap Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -161,6 +162,7 @@
       "name": "Arnavut Ciğeri Soğan Söğüş"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 317,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -420,6 +422,7 @@
       "name": "Nohut Yemeği"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 317,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -723,6 +726,7 @@
       "name": "Hamburger Köfte"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "kcal": 380,
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
@@ -897,6 +901,7 @@
       "name": "Terbiyeli Tavuk Haşlama"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 317,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -1205,5 +1210,5 @@
   }
  },
  "university": "neu",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

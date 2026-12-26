@@ -62,6 +62,7 @@
       "name": "Kuru Köfte/Garnitür"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 336,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -99,6 +100,7 @@
       "name": "Etsiz Kuru Fasulye Yemeği (Merkez Yemekhanede)"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "kcal": 320,
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
@@ -213,6 +215,7 @@
       "name": "Etsiz Bezelye Yemeği (Merkez Yemekhanede)"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 336,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -365,6 +368,7 @@
       "name": "Tavuk Külbastı"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "kcal": 320,
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
@@ -405,6 +409,7 @@
       "name": "Kıymalı Kapuska"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "kcal": 320,
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
@@ -592,6 +597,7 @@
       "name": "Çıtır Tavuk /Gar"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 270,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -706,6 +712,7 @@
       "name": "Etsiz Sandal Sefası (Merkez Yemekhanede)"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 336,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -817,6 +824,7 @@
       "name": "Piliç Fajita"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "kcal": 320,
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
@@ -930,6 +938,7 @@
       "name": "Çıtır Tavuk (Coleslaw Garnitür)"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 270,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -1029,6 +1038,7 @@
       "name": "Domates Çorba"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
      },
@@ -1268,6 +1278,7 @@
       "name": "Etsiz Kağıt Kebabı (Merkez Yemekhanede)"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 336,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -1309,6 +1320,7 @@
       "name": "Etsiz Bamya Yemeği (Merkez Yemekhane)"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 270,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -1421,6 +1433,7 @@
       "name": "Etsiz Kuru Fasulye (Merkez Yemekhanede)"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "kcal": 320,
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
@@ -1495,6 +1508,7 @@
       "name": "Çıtır Tavuk /Gar"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "kcal": 320,
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
@@ -1663,5 +1677,5 @@
   }
  },
  "university": "sakarya",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

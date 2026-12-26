@@ -51,6 +51,7 @@
       "name": "Tavuk Döner"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 283,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -129,6 +130,7 @@
       "name": "Çoban Kavurma"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 283,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -164,6 +166,7 @@
       "name": "Nohut"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 283,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -348,6 +351,7 @@
       "name": "Kıymalı Ali Nazik"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 283,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -554,6 +558,7 @@
       "name": "Tavuk Döner"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 283,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -626,6 +631,7 @@
       "name": "Orman Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 283,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -730,6 +736,7 @@
       "name": "Et Döner"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 283,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -824,5 +831,5 @@
   }
  },
  "university": "sbtu",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }

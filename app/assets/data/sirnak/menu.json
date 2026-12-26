@@ -90,6 +90,7 @@
       "name": "Fırında Güveç"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -115,6 +116,7 @@
       "name": "Fırında Balık+Yeşillik/Tavuk Kavurma"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -244,6 +246,7 @@
       "name": "Tavuk Haşlama/Orman Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -505,6 +508,7 @@
       "name": "Patlıcan Kebabı/Tavuk Kavurma"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -583,6 +587,7 @@
       "name": "Etli Kuru Fasulye/Fırında Tavuk"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -596,5 +601,5 @@
   }
  },
  "university": "sirnak",
- "updated": "2026-12-26T13:01:00+03:00"
+ "updated": "2026-12-26T22:26:17+03:00"
 }
