@@ -1,63 +1,5 @@
 {
  "days": {
-  "2026-11-10": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/f98b465287.jpg",
-      "kcal": 148,
-      "key": "f98b465287",
-      "name": "Yayla Çorba"
-     },
-     {
-      "img": "dishes/025eacfe0c.jpg",
-      "kcal": 305,
-      "key": "025eacfe0c",
-      "name": "Etli Taze Fasulye"
-     },
-     {
-      "img": "dishes/dc4e6bc8cd.jpg",
-      "kcal": 350,
-      "key": "dc4e6bc8cd",
-      "name": "Tereyağlı Bulgur Pilavı"
-     },
-     {
-      "kcal": 120,
-      "key": "95dcc08afb",
-      "name": "Suphangle"
-     }
-    ],
-    "kcal": 923
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/f98b465287.jpg",
-      "kcal": 148,
-      "key": "f98b465287",
-      "name": "Yayla Çorba"
-     },
-     {
-      "img": "dishes/025eacfe0c.jpg",
-      "kcal": 305,
-      "key": "025eacfe0c",
-      "name": "Etli Taze Fasulye"
-     },
-     {
-      "img": "dishes/dc4e6bc8cd.jpg",
-      "kcal": 350,
-      "key": "dc4e6bc8cd",
-      "name": "Tereyağlı Bulgur Pilavı"
-     },
-     {
-      "kcal": 120,
-      "key": "95dcc08afb",
-      "name": "Suphangle"
-     }
-    ],
-    "kcal": 923
-   }
-  },
   "2026-11-11": {
    "dinner": {
     "items": [
@@ -2196,5 +2138,5 @@
   }
  },
  "university": "erciyes",
- "updated": "2026-12-25T23:34:58+03:00"
+ "updated": "2026-12-26T13:01:00+03:00"
 }

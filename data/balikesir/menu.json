@@ -1,36 +1,5 @@
 {
  "days": {
-  "2026-11-10": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/e2134501b4.jpg",
-      "kcal": 285,
-      "key": "e2134501b4",
-      "name": "Nohut"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 292,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 117,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     },
-     {
-      "img": "dishes/44abc36c0c.jpg",
-      "kcal": 408,
-      "key": "44abc36c0c",
-      "name": "İrmik Helvası"
-     }
-    ],
-    "kcal": 1102
-   }
-  },
   "2026-11-11": {
    "lunch": {
     "items": [
@@ -1020,5 +989,5 @@
   }
  },
  "university": "balikesir",
- "updated": "2026-12-25T23:34:58+03:00"
+ "updated": "2026-12-26T13:01:00+03:00"
 }

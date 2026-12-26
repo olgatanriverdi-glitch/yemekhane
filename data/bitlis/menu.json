@@ -1,27 +1,5 @@
 {
  "days": {
-  "2026-11-10": {
-   "lunch": {
-    "items": [
-     {
-      "key": "684652805c",
-      "name": "Ispanak Çorbası"
-     },
-     {
-      "key": "0923d4ce12",
-      "name": "Fırın Kanat/Mantı/Yufka Kebabı"
-     },
-     {
-      "key": "2c26af8c49",
-      "name": "Pirinç Pilavı/Makarna"
-     },
-     {
-      "key": "b3743cd135",
-      "name": "Kakaolu Puding"
-     }
-    ]
-   }
-  },
   "2026-11-11": {
    "lunch": {
     "items": [
@@ -869,8 +847,32 @@
      }
     ]
    }
+  },
+  "2026-12-31": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/ba380b9a95.jpg",
+      "key": "ba380b9a95",
+      "name": "Sebze Çorbası"
+     },
+     {
+      "key": "c3e4284dae",
+      "name": "Şinitzel/Köfte/Tas Kebap/Patates Oturtma"
+     },
+     {
+      "key": "511b2ac91f",
+      "name": "Sade Pirinç Pilavı/Yoğurtlu Makarna"
+     },
+     {
+      "img": "dishes/ba50d196d7.jpg",
+      "key": "ba50d196d7",
+      "name": "Kemalpaşa Tatlısı"
+     }
+    ]
+   }
   }
  },
  "university": "bitlis",
- "updated": "2026-12-25T23:34:58+03:00"
+ "updated": "2026-12-26T13:01:00+03:00"
 }

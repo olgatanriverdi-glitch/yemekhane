@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-11-10": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "img": "dishes/f81a728d3a.jpg",
-      "key": "f81a728d3a",
-      "name": "Kuru Fasulye"
-     },
-     {
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/ec0228f614.jpg",
-      "key": "ec0228f614",
-      "name": "Turşu"
-     }
-    ],
-    "kcal": 934
-   }
-  },
   "2026-11-11": {
    "lunch": {
     "items": [
@@ -842,8 +816,34 @@
     ],
     "kcal": 986
    }
+  },
+  "2026-12-28": {
+   "lunch": {
+    "items": [
+     {
+      "key": "9211a780fd",
+      "name": "Lebeniye Çorba"
+     },
+     {
+      "img": "dishes/d109793d5d.jpg",
+      "key": "d109793d5d",
+      "name": "Izgara Köfte"
+     },
+     {
+      "img": "dishes/c1cd803af6.jpg",
+      "key": "c1cd803af6",
+      "name": "Acılı Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ],
+    "kcal": 973
+   }
   }
  },
  "university": "agri",
- "updated": "2026-12-25T23:34:58+03:00"
+ "updated": "2026-12-26T13:01:00+03:00"
 }

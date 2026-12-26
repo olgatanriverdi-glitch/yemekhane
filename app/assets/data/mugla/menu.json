@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-12-25": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "key": "0e987c96cc",
-      "name": "Arap Tava"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "key": "06ef5ff001",
-      "name": "Fınd.Keşkül"
-     }
-    ]
-   }
-  },
   "2026-12-28": {
    "lunch": {
     "items": [
@@ -126,5 +102,5 @@
   }
  },
  "university": "mugla",
- "updated": "2026-12-25T23:34:58+03:00"
+ "updated": "2026-12-26T13:01:00+03:00"
 }

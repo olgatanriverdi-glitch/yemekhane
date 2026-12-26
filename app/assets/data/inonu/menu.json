@@ -1,32 +1,5 @@
 {
  "days": {
-  "2026-11-10": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/39935d4a76.jpg",
-      "kcal": 180,
-      "key": "39935d4a76",
-      "name": "Kuru Fasulye (Etli)"
-     },
-     {
-      "kcal": 325,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "key": "3ef45fb941",
-      "name": "Karışık Turşu"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 115,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ]
-   }
-  },
   "2026-11-11": {
    "lunch": {
     "items": [
@@ -1109,5 +1082,5 @@
   }
  },
  "university": "inonu",
- "updated": "2026-12-25T23:34:58+03:00"
+ "updated": "2026-12-26T13:01:00+03:00"
 }

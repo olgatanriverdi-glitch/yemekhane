@@ -1,36 +1,5 @@
 {
  "days": {
-  "2026-11-10": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/78d4dad707.jpg",
-      "kcal": 151,
-      "key": "78d4dad707",
-      "name": "Tarhana Çorbası"
-     },
-     {
-      "img": "dishes/bd571c7d2a.jpg",
-      "kcal": 247,
-      "key": "bd571c7d2a",
-      "name": "Fırın Tavuk"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 330,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/faa2e9e4f2.jpg",
-      "kcal": 159,
-      "key": "faa2e9e4f2",
-      "name": "Supangle"
-     }
-    ],
-    "kcal": 887
-   }
-  },
   "2026-11-11": {
    "lunch": {
     "items": [
@@ -1297,5 +1266,5 @@
   }
  },
  "university": "kafkas",
- "updated": "2026-12-25T23:34:58+03:00"
+ "updated": "2026-12-26T13:01:00+03:00"
 }

@@ -1,60 +1,5 @@
 {
  "days": {
-  "2026-12-24": {
-   "dinner": {
-    "items": [
-     {
-      "key": "ba810116bb",
-      "name": "Andaloz Çorbası"
-     },
-     {
-      "img": "dishes/3543c91e67.jpg",
-      "key": "3543c91e67",
-      "name": "Hasanpaşa Köfte"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "key": "79ded7ea04",
-      "name": "Havuç Tarator"
-     },
-     {
-      "img": "dishes/2be1b1ba72.jpg",
-      "key": "2be1b1ba72",
-      "name": "Kola"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "key": "fce91b9059",
-      "name": "Alaca Çorbası"
-     },
-     {
-      "key": "ed740539b7",
-      "name": "Kıymalı Pırasa"
-     },
-     {
-      "key": "cfc8d5c66c",
-      "name": "Peynirli Milföy Böreği"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
-      "img": "dishes/8f15138720.jpg",
-      "key": "8f15138720",
-      "name": "Bademli Muhallebi"
-     }
-    ]
-   }
-  },
   "2026-12-25": {
    "dinner": {
     "items": [
@@ -201,8 +146,8 @@
       "name": "Brokoli Salatası"
      },
      {
-      "key": "5377d60513",
-      "name": "Garnitür Buğday Risotto"
+      "key": "1045cf4872",
+      "name": "Garnitür Küp Patates Kızartması"
      }
     ]
    },
@@ -646,5 +591,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-12-25T23:34:58+03:00"
+ "updated": "2026-12-26T13:01:00+03:00"
 }

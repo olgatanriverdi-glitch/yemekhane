@@ -1,36 +1,5 @@
 {
  "days": {
-  "2026-11-10": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/609e4d1fa0.jpg",
-      "kcal": 114,
-      "key": "609e4d1fa0",
-      "name": "Kremalı Sebze Çorba"
-     },
-     {
-      "img": "dishes/d1006aaca3.jpg",
-      "kcal": 230,
-      "key": "d1006aaca3",
-      "name": "Tavuk Baget/Patates"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 254,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/3acf2087fe.jpg",
-      "kcal": 208,
-      "key": "3acf2087fe",
-      "name": "Kabak Tatlısı"
-     }
-    ],
-    "kcal": 806
-   }
-  },
   "2026-11-11": {
    "lunch": {
     "items": [
@@ -1131,5 +1100,5 @@
   }
  },
  "university": "yyu",
- "updated": "2026-12-25T23:34:58+03:00"
+ "updated": "2026-12-26T13:01:00+03:00"
 }

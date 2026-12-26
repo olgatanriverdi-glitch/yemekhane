@@ -13,6 +13,7 @@
       "name": "İzmir Köfte"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -88,6 +89,7 @@
       "name": "Ispanak Yatağında Tavuk"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "kcal": 435,
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
@@ -540,6 +542,7 @@
       "name": "Etli Patates"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -683,6 +686,7 @@
       "name": "Mitit Köfteli Bezelye"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 435,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -709,6 +713,7 @@
       "name": "Vej. Etsiz Bezelye"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -1619,6 +1624,7 @@
       "name": "Orman Kebap"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 435,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -1644,6 +1650,7 @@
       "name": "Vej. Etsiz Türlü"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -1732,5 +1739,5 @@
   }
  },
  "university": "ankara",
- "updated": "2026-12-25T23:34:58+03:00"
+ "updated": "2026-12-26T13:01:00+03:00"
 }

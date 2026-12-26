@@ -1,63 +1,5 @@
 {
  "days": {
-  "2026-11-10": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "kcal": 175,
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "kcal": 390,
-      "key": "801d1c20ea",
-      "name": "Piliç Kızartma (Bezelye)"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 367,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/a2dceb2520.jpg",
-      "kcal": 139,
-      "key": "a2dceb2520",
-      "name": "Coleslaw"
-     }
-    ],
-    "kcal": 1071
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "kcal": 175,
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "img": "dishes/57667855ea.jpg",
-      "kcal": 329,
-      "key": "57667855ea",
-      "name": "Kuru Fasulye Yemeği"
-     },
-     {
-      "kcal": 462,
-      "key": "1707f328aa",
-      "name": "Etli Pirinç Pilavı (Pirinç Pilavı)"
-     },
-     {
-      "img": "dishes/ec0228f614.jpg",
-      "kcal": 13,
-      "key": "ec0228f614",
-      "name": "Turşu"
-     }
-    ],
-    "kcal": 979
-   }
-  },
   "2026-11-11": {
    "dinner": {
     "items": [
@@ -72,6 +14,7 @@
       "name": "Girit Usulü Musakka (Man.K.Yarık)"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 466,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -353,6 +296,7 @@
       "name": "Etli Kuru Fasulye (Kuru Fasulye Yemeği)"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 466,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -693,6 +637,7 @@
       "name": "Etli Nohut (Nohut Yemeği)"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 466,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -720,6 +665,7 @@
       "name": "Etli Nohut (Nohut Yemeği)"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 466,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -807,6 +753,7 @@
       "name": "Sebzeli Köfte (Falafel Köfte)"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 466,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -1173,6 +1120,7 @@
       "name": "Bilecik Güveci (Yeşil Mercimek Yemeği)"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 466,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -1202,6 +1150,7 @@
       "name": "Mantarlı Tepsi Köfte (Bezelye Yemeği)"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 466,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -1430,6 +1379,7 @@
       "name": "Etli Nohut (Nohut Yemeği)"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 466,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -1457,6 +1407,7 @@
       "name": "Etli Nohut (Nohut Yemeği)"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 466,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -2367,6 +2318,7 @@
       "name": "Tavuk Belen Tava (Yumurtalı Ispanak)"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 466,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -2510,6 +2462,7 @@
       "name": "Etli Kuru Fasulye (Kuru Fasulye Yemeği)"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 466,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -2766,6 +2719,7 @@
       "name": "Etli Nohut (Nohut Yemeği)"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 466,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -2953,5 +2907,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-25T23:34:58+03:00"
+ "updated": "2026-12-26T13:01:00+03:00"
 }

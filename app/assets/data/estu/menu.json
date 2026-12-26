@@ -135,6 +135,7 @@
       "name": "Sahan Köfte"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 380,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -163,6 +164,7 @@
       "name": "Patates Yemeği"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 380,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -252,6 +254,7 @@
       "name": "Kıymalı Taze Fasulye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 370,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -280,6 +283,7 @@
       "name": "Zeytinyağlı Taze Fasulye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 370,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -425,6 +429,7 @@
       "name": "Alinazik"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "kcal": 385,
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
@@ -452,6 +457,7 @@
       "name": "Zeytinyağlı Pırasa Yemeği"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "kcal": 385,
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
@@ -537,6 +543,7 @@
       "name": "Etli Kuru Fasulye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 370,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -565,6 +572,7 @@
       "name": "Gemici Kuru Fasulye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 370,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -825,6 +833,7 @@
       "name": "Şinitzel + Garnitür"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 370,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -851,6 +860,7 @@
       "name": "Zeytinyağlı Karnabahar"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 370,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -1044,6 +1054,7 @@
       "name": "Mantarlı Tavuk Sote"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 380,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -1069,6 +1080,7 @@
       "name": "Mantar Sote"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 380,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -1314,5 +1326,5 @@
   }
  },
  "university": "estu",
- "updated": "2026-12-25T23:34:58+03:00"
+ "updated": "2026-12-26T13:01:00+03:00"
 }

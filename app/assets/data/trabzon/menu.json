@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-10": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4782e4b30f.jpg",
-      "kcal": 140,
-      "key": "4782e4b30f",
-      "name": "Şehriye Çorba"
-     },
-     {
-      "kcal": 430,
-      "key": "72ee32990d",
-      "name": "Tavuk Külbastı + Patates Kızartma"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 210,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/3a38c0aebb.jpg",
-      "kcal": 240,
-      "key": "3a38c0aebb",
-      "name": "Sütlaç"
-     }
-    ],
-    "kcal": 1020
-   }
-  },
   "2026-11-11": {
    "lunch": {
     "items": [
@@ -1138,5 +1108,5 @@
   }
  },
  "university": "trabzon",
- "updated": "2026-12-25T23:34:58+03:00"
+ "updated": "2026-12-26T13:01:00+03:00"
 }

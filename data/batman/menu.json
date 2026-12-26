@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-10": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/87f2f5b320.jpg",
-      "kcal": 300,
-      "key": "87f2f5b320",
-      "name": "Fırında Tavuk"
-     },
-     {
-      "kcal": 360,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/495fb304f2.jpg",
-      "kcal": 260,
-      "key": "495fb304f2",
-      "name": "Şehriye Çorbası"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 80,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1000
-   }
-  },
   "2026-11-11": {
    "lunch": {
     "items": [
@@ -1122,5 +1092,5 @@
   }
  },
  "university": "batman",
- "updated": "2026-12-25T23:34:58+03:00"
+ "updated": "2026-12-26T13:01:00+03:00"
 }

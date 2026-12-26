@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-11-10": {
-   "lunch": {
-    "items": [
-     {
-      "key": "940a08a203",
-      "name": "Köri Soslu Tavuk"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/f717db877b.jpg",
-      "key": "f717db877b",
-      "name": "Kaşarlı Domates Çorba"
-     },
-     {
-      "key": "ad69bb254a",
-      "name": "Gavurdağı Salatası"
-     }
-    ]
-   }
-  },
   "2026-11-11": {
    "lunch": {
     "items": [
@@ -1420,5 +1396,5 @@
   }
  },
  "university": "gibtu",
- "updated": "2026-12-25T23:34:58+03:00"
+ "updated": "2026-12-26T13:01:00+03:00"
 }

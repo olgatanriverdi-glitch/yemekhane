@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-11-10": {
-   "lunch": {
-    "items": [
-     {
-      "key": "0f459ccea9",
-      "name": "Düğürcük Çorbası"
-     },
-     {
-      "img": "dishes/bd4d7a02c4.jpg",
-      "key": "bd4d7a02c4",
-      "name": "Kıymalı Yumurta"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/c96fd73d5f.jpg",
-      "key": "c96fd73d5f",
-      "name": "Salata"
-     }
-    ],
-    "kcal": 902
-   }
-  },
   "2026-11-11": {
    "lunch": {
     "items": [
@@ -1022,5 +996,5 @@
   }
  },
  "university": "nevsehir",
- "updated": "2026-12-25T23:34:58+03:00"
+ "updated": "2026-12-26T13:01:00+03:00"
 }

@@ -538,6 +538,36 @@
     "kcal": 784
    }
   },
+  "2026-12-25": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/2c0e163a7d.jpg",
+      "kcal": 180,
+      "key": "2c0e163a7d",
+      "name": "Tarhana Çorba"
+     },
+     {
+      "kcal": 400,
+      "key": "c6b645443b",
+      "name": "Tavuklu Saray Kebabı"
+     },
+     {
+      "img": "dishes/bac7d91091.jpg",
+      "kcal": 251,
+      "key": "bac7d91091",
+      "name": "Makarna"
+     },
+     {
+      "img": "dishes/1087b76fa2.jpg",
+      "kcal": 348,
+      "key": "1087b76fa2",
+      "name": "Revani"
+     }
+    ],
+    "kcal": 1179
+   }
+  },
   "2026-12-28": {
    "lunch": {
     "items": [
@@ -660,5 +690,5 @@
   }
  },
  "university": "karatekin",
- "updated": "2026-12-25T23:34:58+03:00"
+ "updated": "2026-12-26T13:01:00+03:00"
 }

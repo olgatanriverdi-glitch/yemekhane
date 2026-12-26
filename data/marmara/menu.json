@@ -82,6 +82,7 @@
       "name": "Fırında Tavuklu Sebze Yemeği (Alternatif)"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 225,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -110,6 +111,7 @@
       "name": "Nohut Yemeği"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 225,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -315,5 +317,5 @@
   }
  },
  "university": "marmara",
- "updated": "2026-12-25T23:34:58+03:00"
+ "updated": "2026-12-26T13:01:00+03:00"
 }
