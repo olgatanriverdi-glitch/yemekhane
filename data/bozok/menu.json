@@ -140,6 +140,7 @@
       "name": "Kremalı Sebze Çorba"
      },
      {
+      "img": "dishes/1adee52c3e.jpg",
       "key": "1adee52c3e",
       "name": "Fırın Special But"
      },
@@ -899,6 +900,7 @@
       "name": "Toyga Çorba"
      },
      {
+      "img": "dishes/1adee52c3e.jpg",
       "key": "1adee52c3e",
       "name": "Fırın Special But"
      },
@@ -917,5 +919,5 @@
   }
  },
  "university": "bozok",
- "updated": "2026-12-27T13:19:06+03:00"
+ "updated": "2026-12-27T22:48:43+03:00"
 }

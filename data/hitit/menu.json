@@ -158,6 +158,7 @@
       "name": "Tavuk Pirzola (Elma Dilim Patates)"
      },
      {
+      "img": "dishes/e67808d067.jpg",
       "key": "e67808d067",
       "name": "Makarna (Mantarlı)"
      },
@@ -418,6 +419,7 @@
       "name": "Kıymalı Ispanak"
      },
      {
+      "img": "dishes/e67808d067.jpg",
       "key": "e67808d067",
       "name": "Makarna (Mantarlı)"
      },
@@ -902,5 +904,5 @@
   }
  },
  "university": "hitit",
- "updated": "2026-12-27T13:19:06+03:00"
+ "updated": "2026-12-27T22:48:43+03:00"
 }
