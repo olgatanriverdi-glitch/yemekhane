@@ -1,30 +1,5 @@
 {
  "days": {
-  "2026-11-11": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4782e4b30f.jpg",
-      "key": "4782e4b30f",
-      "name": "Şehriye Çorba"
-     },
-     {
-      "key": "263edd5439",
-      "name": "Püreli Misket Köfte"
-     },
-     {
-      "img": "dishes/d6133570b0.jpg",
-      "key": "d6133570b0",
-      "name": "Peynirli Maydanozlu Makarna"
-     },
-     {
-      "key": "d130afe806",
-      "name": "Mevsim Meyvesi"
-     }
-    ],
-    "kcal": 964
-   }
-  },
   "2026-11-12": {
    "lunch": {
     "items": [
@@ -946,5 +921,5 @@
   }
  },
  "university": "maku",
- "updated": "2026-12-26T22:26:17+03:00"
+ "updated": "2026-12-27T13:19:06+03:00"
 }

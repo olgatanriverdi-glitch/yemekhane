@@ -1,65 +1,5 @@
 {
  "days": {
-  "2026-11-11": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/694df91308.jpg",
-      "kcal": 404,
-      "key": "694df91308",
-      "name": "İzmir Köfte"
-     },
-     {
-      "img": "dishes/fa4decda6a.jpg",
-      "kcal": 380,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 105,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/53c2975a6e.jpg",
-      "kcal": 411,
-      "key": "53c2975a6e",
-      "name": "Aşure"
-     }
-    ],
-    "kcal": 1300
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/694df91308.jpg",
-      "kcal": 404,
-      "key": "694df91308",
-      "name": "İzmir Köfte"
-     },
-     {
-      "img": "dishes/fa4decda6a.jpg",
-      "kcal": 380,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 105,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/53c2975a6e.jpg",
-      "kcal": 411,
-      "key": "53c2975a6e",
-      "name": "Aşure"
-     }
-    ],
-    "kcal": 1300
-   }
-  },
   "2026-11-12": {
    "dinner": {
     "items": [
@@ -2146,5 +2086,5 @@
   }
  },
  "university": "erciyes",
- "updated": "2026-12-26T22:26:17+03:00"
+ "updated": "2026-12-27T13:19:06+03:00"
 }

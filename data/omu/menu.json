@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-11-11": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/26886ee087.jpg",
-      "key": "26886ee087",
-      "name": "Pilavüstü Tavuk Döner"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ]
-   }
-  },
   "2026-11-13": {
    "lunch": {
     "items": [
@@ -728,5 +702,5 @@
   }
  },
  "university": "omu",
- "updated": "2026-12-26T22:26:17+03:00"
+ "updated": "2026-12-27T13:19:06+03:00"
 }

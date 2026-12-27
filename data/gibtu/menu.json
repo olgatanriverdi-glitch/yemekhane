@@ -1,30 +1,5 @@
 {
  "days": {
-  "2026-11-11": {
-   "lunch": {
-    "items": [
-     {
-      "key": "8b94f6d69b",
-      "name": "Etli Nohut Sulusu"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     },
-     {
-      "img": "dishes/b6bfa358ce.jpg",
-      "key": "b6bfa358ce",
-      "name": "Trileçe"
-     }
-    ]
-   }
-  },
   "2026-11-12": {
    "lunch": {
     "items": [
@@ -1407,5 +1382,5 @@
   }
  },
  "university": "gibtu",
- "updated": "2026-12-26T22:26:17+03:00"
+ "updated": "2026-12-27T13:19:06+03:00"
 }

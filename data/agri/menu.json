@@ -1,30 +1,5 @@
 {
  "days": {
-  "2026-11-11": {
-   "lunch": {
-    "items": [
-     {
-      "key": "c1da620c7b",
-      "name": "Romen Çorba"
-     },
-     {
-      "key": "743f549655",
-      "name": "Tavuk Izgara"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/ed47fcacda.jpg",
-      "key": "ed47fcacda",
-      "name": "Pembe Sultan"
-     }
-    ],
-    "kcal": 961
-   }
-  },
   "2026-11-12": {
    "lunch": {
     "items": [
@@ -851,5 +826,5 @@
   }
  },
  "university": "agri",
- "updated": "2026-12-26T22:26:17+03:00"
+ "updated": "2026-12-27T13:19:06+03:00"
 }

@@ -1,45 +1,5 @@
 {
  "days": {
-  "2026-11-11": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4782e4b30f.jpg",
-      "kcal": 108,
-      "key": "4782e4b30f",
-      "name": "Şehriye Çorba"
-     },
-     {
-      "kcal": 534,
-      "key": "2e83fdab75",
-      "name": "Patates Garnitürlü Fırın Tavuk But"
-     },
-     {
-      "img": "dishes/1097fc6f54.jpg",
-      "kcal": 330,
-      "key": "1097fc6f54",
-      "name": "Orman Kebap"
-     },
-     {
-      "img": "dishes/c0403431e1.jpg",
-      "kcal": 335,
-      "key": "c0403431e1",
-      "name": "Arpa Şehriye Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 74,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
-      "kcal": 80,
-      "key": "c3590ffbc9",
-      "name": "Mor Lahana-Havuç Salata"
-     }
-    ]
-   }
-  },
   "2026-11-12": {
    "lunch": {
     "items": [
@@ -1488,5 +1448,5 @@
   }
  },
  "university": "ktu",
- "updated": "2026-12-26T22:26:17+03:00"
+ "updated": "2026-12-27T13:19:06+03:00"
 }

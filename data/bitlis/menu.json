@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-11-11": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "key": "238d702db5",
-      "name": "Tavuk Döner/Terbiyeli Köfte/Kuru Fasulye"
-     },
-     {
-      "key": "f193762c16",
-      "name": "Şehriyeli Pirinç/Salçalı Bulgur"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ]
-   }
-  },
   "2026-11-12": {
    "lunch": {
     "items": [
@@ -874,5 +850,5 @@
   }
  },
  "university": "bitlis",
- "updated": "2026-12-26T22:26:17+03:00"
+ "updated": "2026-12-27T13:19:06+03:00"
 }

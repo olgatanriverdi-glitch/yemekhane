@@ -1,54 +1,5 @@
 {
  "days": {
-  "2026-11-10": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/d61d397136.jpg",
-      "key": "d61d397136",
-      "name": "Süzme Mercimek Çorba"
-     },
-     {
-      "key": "7bae814a67",
-      "name": "Tavuk Sote"
-     },
-     {
-      "img": "dishes/246525a1c0.jpg",
-      "key": "246525a1c0",
-      "name": "Şehriyeli Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/92485508df.jpg",
-      "key": "92485508df",
-      "name": "Tatlı"
-     }
-    ]
-   }
-  },
-  "2026-11-11": {
-   "lunch": {
-    "items": [
-     {
-      "key": "9161e29eb6",
-      "name": "Erzurum Kesme Çorba"
-     },
-     {
-      "key": "4d0676c683",
-      "name": "Fırın Köfte"
-     },
-     {
-      "img": "dishes/221278edb6.jpg",
-      "key": "221278edb6",
-      "name": "Spagetti Napoliten"
-     },
-     {
-      "img": "dishes/92485508df.jpg",
-      "key": "92485508df",
-      "name": "Tatlı"
-     }
-    ]
-   }
-  },
   "2026-11-12": {
    "lunch": {
     "items": [
@@ -87,6 +38,7 @@
       "name": "Tavuk Döner"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
      },
@@ -287,6 +239,7 @@
       "name": "Tavuk Döner"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -439,6 +392,7 @@
       "name": "Bayburt Tava"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -486,6 +440,7 @@
       "name": "Etli Nohut"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -609,6 +564,7 @@
       "name": "Tavuk Döner"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -734,6 +690,7 @@
       "name": "Orman Kebap"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
      },
@@ -832,6 +789,7 @@
       "name": "Tavuk Döner"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -842,8 +800,32 @@
      }
     ]
    }
+  },
+  "2026-12-28": {
+   "lunch": {
+    "items": [
+     {
+      "key": "0eb79005b9",
+      "name": "Süzme Merc. Çorba"
+     },
+     {
+      "img": "dishes/5de18824bc.jpg",
+      "key": "5de18824bc",
+      "name": "Çökertme Kebap"
+     },
+     {
+      "img": "dishes/fa4decda6a.jpg",
+      "key": "fa4decda6a",
+      "name": "Şehriyeli Pirinç Pilavı"
+     },
+     {
+      "key": "3ef45fb941",
+      "name": "Karışık Turşu"
+     }
+    ]
+   }
   }
  },
  "university": "atauni",
- "updated": "2026-12-25T23:34:58+03:00"
+ "updated": "2026-12-27T13:19:06+03:00"
 }

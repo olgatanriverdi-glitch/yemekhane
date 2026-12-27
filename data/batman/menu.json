@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-11": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 400,
-      "key": "fd1a7475ad",
-      "name": "Et Haşlama"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 260,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 190,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "img": "dishes/c96fd73d5f.jpg",
-      "kcal": 80,
-      "key": "c96fd73d5f",
-      "name": "Salata"
-     }
-    ],
-    "kcal": 930
-   }
-  },
   "2026-11-12": {
    "lunch": {
     "items": [
@@ -1105,5 +1075,5 @@
   }
  },
  "university": "batman",
- "updated": "2026-12-26T22:26:17+03:00"
+ "updated": "2026-12-27T13:19:06+03:00"
 }

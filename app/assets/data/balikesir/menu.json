@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-11": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/ba380b9a95.jpg",
-      "kcal": 154,
-      "key": "ba380b9a95",
-      "name": "Sebze Çorbası"
-     },
-     {
-      "kcal": 410,
-      "key": "fae4005a06",
-      "name": "Yoğurtlu Sultan Köfte"
-     },
-     {
-      "img": "dishes/943fe1113c.jpg",
-      "kcal": 320,
-      "key": "943fe1113c",
-      "name": "Erişte"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 100,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 986
-   }
-  },
   "2026-11-12": {
    "lunch": {
     "items": [
@@ -996,5 +966,5 @@
   }
  },
  "university": "balikesir",
- "updated": "2026-12-26T22:26:17+03:00"
+ "updated": "2026-12-27T13:19:06+03:00"
 }

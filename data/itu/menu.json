@@ -1,61 +1,5 @@
 {
  "days": {
-  "2026-12-25": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/5d3038c41b.jpg",
-      "key": "5d3038c41b",
-      "name": "Yayla Çorbası"
-     },
-     {
-      "key": "d5cf3c6e6a",
-      "name": "Soya Soslu Piliç Kavurma"
-     },
-     {
-      "img": "dishes/ee9340b30e.jpg",
-      "key": "ee9340b30e",
-      "name": "Fesleğenli Makarna"
-     },
-     {
-      "key": "347d0474b1",
-      "name": "Havuçlu Kereviz"
-     },
-     {
-      "img": "dishes/a3d80c5897.jpg",
-      "key": "a3d80c5897",
-      "name": "Armut"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/0955218757.jpg",
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "img": "dishes/1d49307d95.jpg",
-      "key": "1d49307d95",
-      "name": "Patates Oturtma"
-     },
-     {
-      "key": "02a0ec0e41",
-      "name": "Fasulye Pilaki"
-     },
-     {
-      "img": "dishes/ba50d196d7.jpg",
-      "key": "ba50d196d7",
-      "name": "Kemalpaşa Tatlısı"
-     },
-     {
-      "key": "6d0ead057a",
-      "name": "Yoğurtlu Kuskus Salatası"
-     }
-    ]
-   }
-  },
   "2026-12-26": {
    "dinner": {
     "items": [
@@ -595,5 +539,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-12-26T22:26:17+03:00"
+ "updated": "2026-12-27T13:19:06+03:00"
 }
