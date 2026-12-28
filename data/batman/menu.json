@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-12": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 320,
-      "key": "ba83926255",
-      "name": "Buhara Tavuk Kavurma/Balık"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "kcal": 360,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/0955218757.jpg",
-      "kcal": 180,
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "img": "dishes/298e68bde8.jpg",
-      "kcal": 240,
-      "key": "298e68bde8",
-      "name": "İrmik Tatlısı"
-     }
-    ],
-    "kcal": 1100
-   }
-  },
   "2026-11-13": {
    "lunch": {
     "items": [
@@ -1075,5 +1045,5 @@
   }
  },
  "university": "batman",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

@@ -498,32 +498,6 @@
     "kcal": 823
    }
   },
-  "2026-12-28": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/154f53ef81.jpg",
-      "key": "154f53ef81",
-      "name": "Düğün Çorba"
-     },
-     {
-      "img": "dishes/890b8e3990.jpg",
-      "key": "890b8e3990",
-      "name": "Etli Nohut"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "key": "ee86556110",
-      "name": "Havuç Mor Lahana Salata"
-     }
-    ],
-    "kcal": 805
-   }
-  },
   "2026-12-29": {
    "lunch": {
     "items": [
@@ -604,5 +578,5 @@
   }
  },
  "university": "trakya",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

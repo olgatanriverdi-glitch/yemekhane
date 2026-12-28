@@ -1,36 +1,5 @@
 {
  "days": {
-  "2026-11-12": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/64ee8e0b3b.jpg",
-      "kcal": 120,
-      "key": "64ee8e0b3b",
-      "name": "Düğün Çorbası"
-     },
-     {
-      "img": "dishes/edbc433fe1.jpg",
-      "kcal": 226,
-      "key": "edbc433fe1",
-      "name": "Soslu Tavuk"
-     },
-     {
-      "img": "dishes/bcafe51e20.jpg",
-      "kcal": 259,
-      "key": "bcafe51e20",
-      "name": "Peynirli Börek"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 74,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 679
-   }
-  },
   "2026-11-13": {
    "lunch": {
     "items": [
@@ -1247,5 +1216,5 @@
   }
  },
  "university": "kafkas",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

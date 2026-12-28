@@ -1,33 +1,5 @@
 {
  "days": {
-  "2026-11-12": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 180,
-      "key": "9ce3b32f40",
-      "name": "Yoğurtlu Erişte Çorba"
-     },
-     {
-      "img": "dishes/73cbb656ad.jpg",
-      "kcal": 300,
-      "key": "73cbb656ad",
-      "name": "Tavuk Pirzola /Patates"
-     },
-     {
-      "kcal": 270,
-      "key": "b9498c0c6f",
-      "name": "Garnitürlü Pirinç Pilavı"
-     },
-     {
-      "kcal": 76,
-      "key": "bdd38fc456",
-      "name": "Marul Salatası"
-     }
-    ],
-    "kcal": 826
-   }
-  },
   "2026-11-13": {
    "lunch": {
     "items": [
@@ -1078,5 +1050,5 @@
   }
  },
  "university": "yyu",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

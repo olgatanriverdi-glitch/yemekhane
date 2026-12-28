@@ -1,32 +1,5 @@
 {
  "days": {
-  "2026-11-12": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "img": "dishes/4280b45688.jpg",
-      "key": "4280b45688",
-      "name": "Tavuk Pirzola"
-     },
-     {
-      "img": "dishes/fa4decda6a.jpg",
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 779
-   }
-  },
   "2026-11-13": {
    "lunch": {
     "items": [
@@ -839,7 +812,8 @@
       "key": "16b5c22561",
       "name": "Ayran"
      }
-    ]
+    ],
+    "kcal": 732
    }
   },
   "2026-12-29": {
@@ -919,5 +893,5 @@
   }
  },
  "university": "bozok",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

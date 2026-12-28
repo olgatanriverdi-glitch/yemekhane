@@ -1,44 +1,5 @@
 {
  "days": {
-  "2026-11-12": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/97a7f04327.jpg",
-      "kcal": 171,
-      "key": "97a7f04327",
-      "name": "Piyaz"
-     },
-     {
-      "kcal": 290,
-      "key": "fd1a7475ad",
-      "name": "Et Haşlama"
-     },
-     {
-      "kcal": 347,
-      "key": "888f38956c",
-      "name": "Domates Soslu Fırın Köfte"
-     },
-     {
-      "img": "dishes/5fb25ab5c6.jpg",
-      "key": "5fb25ab5c6",
-      "name": "Mısırlı Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/3b140d6d1c.jpg",
-      "kcal": 296,
-      "key": "3b140d6d1c",
-      "name": "Tulumba Tatlısı"
-     },
-     {
-      "img": "dishes/e430bca6db.jpg",
-      "kcal": 126,
-      "key": "e430bca6db",
-      "name": "Haydari"
-     }
-    ]
-   }
-  },
   "2026-11-13": {
    "lunch": {
     "items": [
@@ -1448,5 +1409,5 @@
   }
  },
  "university": "ktu",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

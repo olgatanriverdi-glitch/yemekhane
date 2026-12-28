@@ -1,58 +1,5 @@
 {
  "days": {
-  "2026-11-12": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/7599097195.jpg",
-      "key": "7599097195",
-      "name": "Domates Çorba"
-     },
-     {
-      "key": "f51438fd0c",
-      "name": "Ispanak Beğendili Tavuk"
-     },
-     {
-      "img": "dishes/943fe1113c.jpg",
-      "key": "943fe1113c",
-      "name": "Erişte"
-     },
-     {
-      "img": "dishes/c47036e360.jpg",
-      "key": "c47036e360",
-      "name": "Elma"
-     }
-    ]
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/7599097195.jpg",
-      "key": "7599097195",
-      "name": "Domates Çorba"
-     },
-     {
-      "key": "3749ba35c2",
-      "name": "Z.Y. Börülce"
-     },
-     {
-      "img": "dishes/943fe1113c.jpg",
-      "key": "943fe1113c",
-      "name": "Erişte"
-     },
-     {
-      "img": "dishes/c47036e360.jpg",
-      "key": "c47036e360",
-      "name": "Elma"
-     },
-     {
-      "img": "dishes/4cbf7321d6.jpg",
-      "key": "4cbf7321d6",
-      "name": "Mercimek Köfte"
-     }
-    ]
-   }
-  },
   "2026-11-13": {
    "lunch": {
     "items": [
@@ -1721,8 +1668,55 @@
      }
     ]
    }
+  },
+  "2026-12-29": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/22dd093862.jpg",
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "key": "940a08a203",
+      "name": "Köri Soslu Tavuk"
+     },
+     {
+      "img": "dishes/bac7d91091.jpg",
+      "key": "bac7d91091",
+      "name": "Makarna"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ]
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/22dd093862.jpg",
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "key": "003099ee9f",
+      "name": "Ispanak Graten"
+     },
+     {
+      "img": "dishes/570e72e762.jpg",
+      "key": "570e72e762",
+      "name": "Siğara Böreği"
+     },
+     {
+      "key": "ff5cae4963",
+      "name": "Mevsim Meyvesi Haydari"
+     }
+    ]
+   }
   }
  },
  "university": "ikcu",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

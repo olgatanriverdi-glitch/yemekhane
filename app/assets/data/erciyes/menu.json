@@ -1,59 +1,5 @@
 {
  "days": {
-  "2026-11-12": {
-   "dinner": {
-    "items": [
-     {
-      "kcal": 285,
-      "key": "f7a29fce75",
-      "name": "Sütlü Badem Çorbası"
-     },
-     {
-      "kcal": 229,
-      "key": "e85b9a750b",
-      "name": "Piliç Pirzola"
-     },
-     {
-      "img": "dishes/7996503754.jpg",
-      "kcal": 384,
-      "key": "7996503754",
-      "name": "Peynirli Makarna"
-     },
-     {
-      "kcal": 45,
-      "key": "0d48cde11a",
-      "name": "Söğüş Salata"
-     }
-    ],
-    "kcal": 943
-   },
-   "lunch": {
-    "items": [
-     {
-      "kcal": 285,
-      "key": "f7a29fce75",
-      "name": "Sütlü Badem Çorbası"
-     },
-     {
-      "kcal": 229,
-      "key": "e85b9a750b",
-      "name": "Piliç Pirzola"
-     },
-     {
-      "img": "dishes/7996503754.jpg",
-      "kcal": 384,
-      "key": "7996503754",
-      "name": "Peynirli Makarna"
-     },
-     {
-      "kcal": 45,
-      "key": "0d48cde11a",
-      "name": "Söğüş Salata"
-     }
-    ],
-    "kcal": 943
-   }
-  },
   "2026-11-13": {
    "dinner": {
     "items": [
@@ -2086,5 +2032,5 @@
   }
  },
  "university": "erciyes",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

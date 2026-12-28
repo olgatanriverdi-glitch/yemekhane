@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-12": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 210,
-      "key": "0e987c96cc",
-      "name": "Arap Tava"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 290,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/5d3038c41b.jpg",
-      "kcal": 115,
-      "key": "5d3038c41b",
-      "name": "Yayla Çorbası"
-     },
-     {
-      "img": "dishes/244e9e2e55.jpg",
-      "kcal": 225,
-      "key": "244e9e2e55",
-      "name": "Tahin Helva"
-     }
-    ],
-    "kcal": 840
-   }
-  },
   "2026-11-13": {
    "lunch": {
     "items": [
@@ -1062,5 +1032,5 @@
   }
  },
  "university": "inonu",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

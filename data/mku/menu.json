@@ -573,36 +573,6 @@
     "kcal": 1040
    }
   },
-  "2026-12-28": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 160,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "kcal": 300,
-      "key": "03aa8ead0c",
-      "name": "Kremalı Mantarlı Tavuk Sote"
-     },
-     {
-      "img": "dishes/246525a1c0.jpg",
-      "kcal": 280,
-      "key": "246525a1c0",
-      "name": "Şehriyeli Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/c96fd73d5f.jpg",
-      "kcal": 70,
-      "key": "c96fd73d5f",
-      "name": "Salata"
-     }
-    ],
-    "kcal": 810
-   }
-  },
   "2026-12-29": {
    "lunch": {
     "items": [
@@ -696,5 +666,5 @@
   }
  },
  "university": "mku",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

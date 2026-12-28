@@ -1,54 +1,5 @@
 {
  "days": {
-  "2026-11-12": {
-   "lunch": {
-    "items": [
-     {
-      "key": "2ba4042d62",
-      "name": "Fırın Piliç Baget"
-     },
-     {
-      "key": "30a3126a63",
-      "name": "Gökkuşağı Pilavı"
-     },
-     {
-      "img": "dishes/c96fd73d5f.jpg",
-      "key": "c96fd73d5f",
-      "name": "Salata"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 990
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/147267fb87.jpg",
-      "key": "147267fb87",
-      "name": "Kapuska"
-     },
-     {
-      "key": "30a3126a63",
-      "name": "Gökkuşağı Pilavı"
-     },
-     {
-      "img": "dishes/c96fd73d5f.jpg",
-      "key": "c96fd73d5f",
-      "name": "Salata"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 750
-   }
-  },
   "2026-11-13": {
    "lunch": {
     "items": [
@@ -1921,5 +1872,5 @@
   }
  },
  "university": "deu",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-12": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 160,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "kcal": 435,
-      "key": "3edc3d70e5",
-      "name": "Püreli Rosto Köfte"
-     },
-     {
-      "img": "dishes/921ad76222.jpg",
-      "kcal": 450,
-      "key": "921ad76222",
-      "name": "Peynirli Tepsi Böreği"
-     },
-     {
-      "img": "dishes/a765c7c985.jpg",
-      "kcal": 220,
-      "key": "a765c7c985",
-      "name": "Komposto"
-     }
-    ],
-    "kcal": 1265
-   }
-  },
   "2026-11-13": {
    "lunch": {
     "items": [
@@ -1090,5 +1060,5 @@
   }
  },
  "university": "trabzon",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

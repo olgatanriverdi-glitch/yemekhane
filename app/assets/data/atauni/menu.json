@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-11-12": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/41393d3b18.jpg",
-      "key": "41393d3b18",
-      "name": "Kremalı Mantar Çorba"
-     },
-     {
-      "key": "153994bca2",
-      "name": "Et Sote"
-     },
-     {
-      "img": "dishes/c1cd803af6.jpg",
-      "key": "c1cd803af6",
-      "name": "Acılı Bulgur Pilavı"
-     },
-     {
-      "key": "92d8a6cea4",
-      "name": "Marul Salata"
-     }
-    ]
-   }
-  },
   "2026-11-13": {
    "lunch": {
     "items": [
@@ -824,8 +800,32 @@
      }
     ]
    }
+  },
+  "2026-12-29": {
+   "lunch": {
+    "items": [
+     {
+      "key": "c8b7607655",
+      "name": "Domates Çorba (Kış)"
+     },
+     {
+      "img": "dishes/1097fc6f54.jpg",
+      "key": "1097fc6f54",
+      "name": "Orman Kebap"
+     },
+     {
+      "img": "dishes/fa4decda6a.jpg",
+      "key": "fa4decda6a",
+      "name": "Şehriyeli Pirinç Pilavı"
+     },
+     {
+      "key": "f7b84ad85a",
+      "name": "Meyve Suyu"
+     }
+    ]
+   }
   }
  },
  "university": "atauni",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

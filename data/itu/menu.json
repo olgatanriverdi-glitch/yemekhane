@@ -1,68 +1,5 @@
 {
  "days": {
-  "2026-12-26": {
-   "dinner": {
-    "items": [
-     {
-      "key": "fce91b9059",
-      "name": "Alaca Çorbası"
-     },
-     {
-      "img": "dishes/bd01ecb31b.jpg",
-      "key": "bd01ecb31b",
-      "name": "Kıymalı Kapuska"
-     },
-     {
-      "img": "dishes/af6741872c.jpg",
-      "key": "af6741872c",
-      "name": "Fırın Makarna"
-     },
-     {
-      "img": "dishes/099956f884.jpg",
-      "key": "099956f884",
-      "name": "Cevizli Tel Kadayıf"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/78d4dad707.jpg",
-      "key": "78d4dad707",
-      "name": "Tarhana Çorbası"
-     },
-     {
-      "img": "dishes/85b7944a41.jpg",
-      "key": "85b7944a41",
-      "name": "Tas Kebabı"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "key": "8c848d47af",
-      "name": "Mısırlı Yoğurt"
-     },
-     {
-      "img": "dishes/9814c6dc58.jpg",
-      "key": "9814c6dc58",
-      "name": "Mandalina"
-     },
-     {
-      "img": "dishes/65dfdea3d4.jpg",
-      "key": "65dfdea3d4",
-      "name": "Garnitür Patates Püresi"
-     }
-    ]
-   }
-  },
   "2026-12-27": {
    "dinner": {
     "items": [
@@ -146,9 +83,9 @@
       "name": "Cevizli Sarı Burma"
      },
      {
-      "img": "dishes/e430bca6db.jpg",
-      "key": "e430bca6db",
-      "name": "Haydari"
+      "img": "dishes/9c8d655ef5.jpg",
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
      }
     ]
    },
@@ -206,8 +143,8 @@
       "name": "Haydari"
      },
      {
-      "key": "5b5d73f5c8",
-      "name": "Kırmızı Pancar Turşusu"
+      "key": "3ef45fb941",
+      "name": "Karışık Turşu"
      }
     ]
    },
@@ -539,5 +476,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

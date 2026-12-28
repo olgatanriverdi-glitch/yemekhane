@@ -1,30 +1,5 @@
 {
  "days": {
-  "2026-11-12": {
-   "lunch": {
-    "items": [
-     {
-      "key": "2feeec4594",
-      "name": "Köy Usulü Mercimek Çorbası"
-     },
-     {
-      "img": "dishes/05403cc507.jpg",
-      "key": "05403cc507",
-      "name": "Etli Güveç"
-     },
-     {
-      "key": "90bcc80bec",
-      "name": "Tepsi Böreği Kıymalı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 955
-   }
-  },
   "2026-11-13": {
    "lunch": {
     "items": [
@@ -823,8 +798,59 @@
     ],
     "kcal": 973
    }
+  },
+  "2026-12-29": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "img": "dishes/85b7944a41.jpg",
+      "key": "85b7944a41",
+      "name": "Tas Kebabı"
+     },
+     {
+      "key": "b9498c0c6f",
+      "name": "Garnitürlü Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/de8670087d.jpg",
+      "key": "de8670087d",
+      "name": "Baklava"
+     }
+    ],
+    "kcal": 986
+   }
+  },
+  "2026-12-30": {
+   "lunch": {
+    "items": [
+     {
+      "key": "7e85f5098f",
+      "name": "Köylü Çorba"
+     },
+     {
+      "key": "7003f8baf8",
+      "name": "Tavuk Bonfile"
+     },
+     {
+      "img": "dishes/a52d5fed84.jpg",
+      "key": "a52d5fed84",
+      "name": "Sade Makarna"
+     },
+     {
+      "img": "dishes/9c8d655ef5.jpg",
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
+     }
+    ],
+    "kcal": 942
+   }
   }
  },
  "university": "agri",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

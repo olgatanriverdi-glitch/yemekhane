@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-11-12": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/ba380b9a95.jpg",
-      "kcal": 140,
-      "key": "ba380b9a95",
-      "name": "Sebze Çorbası"
-     },
-     {
-      "kcal": 440,
-      "key": "1e08fd427a",
-      "name": "Tavuk Etli Filiz Kebabı"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "kcal": 380,
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 90,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ]
-   }
-  },
   "2026-11-13": {
    "lunch": {
     "items": [
@@ -940,8 +911,8 @@
      },
      {
       "kcal": 500,
-      "key": "4518776d09",
-      "name": "Parmak Köfte&Püre"
+      "key": "ea21290d8b",
+      "name": "Rosto Köfte&Püre"
      },
      {
       "img": "dishes/bac7d91091.jpg",
@@ -1046,5 +1017,5 @@
   }
  },
  "university": "adu",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

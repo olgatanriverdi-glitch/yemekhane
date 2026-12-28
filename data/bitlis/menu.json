@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-11-12": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/5d3038c41b.jpg",
-      "key": "5d3038c41b",
-      "name": "Yayla Çorbası"
-     },
-     {
-      "key": "bb5dd7c16f",
-      "name": "Tavuk Sarma/Patlıcan Musakka/Yoğurtlu Sebze Kızartma"
-     },
-     {
-      "key": "099965df21",
-      "name": "Pirinç(Garnitürlü)/Şehriyeli Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/298e68bde8.jpg",
-      "key": "298e68bde8",
-      "name": "İrmik Tatlısı"
-     }
-    ]
-   }
-  },
   "2026-11-13": {
    "lunch": {
     "items": [
@@ -850,5 +826,5 @@
   }
  },
  "university": "bitlis",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

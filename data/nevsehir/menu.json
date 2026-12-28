@@ -1,32 +1,5 @@
 {
  "days": {
-  "2026-11-12": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/726d1be46a.jpg",
-      "key": "726d1be46a",
-      "name": "Mısır Çorbası"
-     },
-     {
-      "img": "dishes/c7cadac826.jpg",
-      "key": "c7cadac826",
-      "name": "Bahçıvan Kebabı"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ],
-    "kcal": 860
-   }
-  },
   "2026-11-13": {
    "lunch": {
     "items": [
@@ -986,5 +959,5 @@
   }
  },
  "university": "nevsehir",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

@@ -472,6 +472,7 @@
       "name": "Lavaşlı Izgara Köfte"
      },
      {
+      "img": "dishes/2ed410e92d.jpg",
       "key": "2ed410e92d",
       "name": "Nohutlu Pirinç Pilavı 279"
      },
@@ -525,6 +526,7 @@
       "name": "Çiftlik Köfte"
      },
      {
+      "img": "dishes/31b5d56712.jpg",
       "kcal": 338,
       "key": "31b5d56712",
       "name": "Mıs. Pirinç Pilavı"
@@ -1172,5 +1174,5 @@
   }
  },
  "university": "aybu",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

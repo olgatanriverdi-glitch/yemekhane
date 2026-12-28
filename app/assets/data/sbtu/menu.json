@@ -742,18 +742,21 @@
       "name": "Pirinç Pilavı"
      },
      {
-      "img": "dishes/e430bca6db.jpg",
-      "kcal": 64,
-      "key": "e430bca6db",
-      "name": "Haydari"
+      "img": "dishes/c96fd73d5f.jpg",
+      "key": "c96fd73d5f",
+      "name": "Salata"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
      },
      {
       "kcal": 128,
       "key": "df74becef0",
       "name": "Roll Ekmek"
      }
-    ],
-    "kcal": 974
+    ]
    }
   },
   "2026-12-30": {
@@ -831,5 +834,5 @@
   }
  },
  "university": "sbtu",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }

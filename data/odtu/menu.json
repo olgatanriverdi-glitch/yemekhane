@@ -1,61 +1,5 @@
 {
  "days": {
-  "2026-11-12": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/f98b465287.jpg",
-      "kcal": 141,
-      "key": "f98b465287",
-      "name": "Yayla Çorba"
-     },
-     {
-      "kcal": 403,
-      "key": "d0e4b35a1e",
-      "name": "Akdeniz Köfte (Barbunya Yemeği)"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 325,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 116,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 985
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/f98b465287.jpg",
-      "kcal": 141,
-      "key": "f98b465287",
-      "name": "Yayla Çorba"
-     },
-     {
-      "kcal": 154,
-      "key": "de64d1024f",
-      "name": "Beğendili Baget (Su Böreği)"
-     },
-     {
-      "kcal": 349,
-      "key": "123769709e",
-      "name": "Taze Fasulye Diblesi (Taze Fasulye Yemeği)"
-     },
-     {
-      "kcal": 96,
-      "key": "f7b84ad85a",
-      "name": "Meyve Suyu"
-     }
-    ],
-    "kcal": 740
-   }
-  },
   "2026-11-13": {
    "dinner": {
     "items": [
@@ -2850,5 +2794,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-27T22:48:43+03:00"
+ "updated": "2026-12-28T14:32:26+03:00"
 }
