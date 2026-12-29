@@ -1,61 +1,5 @@
 {
  "days": {
-  "2026-11-14": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/03b9040496.jpg",
-      "kcal": 155,
-      "key": "03b9040496",
-      "name": "Mantar Çorba"
-     },
-     {
-      "kcal": 201,
-      "key": "0daf9e9611",
-      "name": "Etli Sebze Sote (Falafel Köfte)"
-     },
-     {
-      "kcal": 365,
-      "key": "ac86933bd5",
-      "name": "Yoğurtlu Şehriye Salatası (Şehriye Pilavı)"
-     },
-     {
-      "img": "dishes/cfca59afeb.jpg",
-      "kcal": 246,
-      "key": "cfca59afeb",
-      "name": "Puding"
-     }
-    ],
-    "kcal": 967
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/03b9040496.jpg",
-      "kcal": 155,
-      "key": "03b9040496",
-      "name": "Mantar Çorba"
-     },
-     {
-      "kcal": 201,
-      "key": "0daf9e9611",
-      "name": "Etli Sebze Sote (Falafel Köfte)"
-     },
-     {
-      "kcal": 365,
-      "key": "ac86933bd5",
-      "name": "Yoğurtlu Şehriye Salatası (Şehriye Pilavı)"
-     },
-     {
-      "img": "dishes/cfca59afeb.jpg",
-      "kcal": 246,
-      "key": "cfca59afeb",
-      "name": "Puding"
-     }
-    ],
-    "kcal": 967
-   }
-  },
   "2026-11-15": {
    "dinner": {
     "items": [
@@ -2738,5 +2682,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-29T14:00:12+03:00"
+ "updated": "2026-12-30T00:51:40+03:00"
 }

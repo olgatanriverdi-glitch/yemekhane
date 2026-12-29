@@ -144,7 +144,7 @@
   },
   {
    "city": "Ankara",
-   "firstDay": "2026-11-14",
+   "firstDay": "2026-11-15",
    "hours": {
     "dinner": {
      "approx": false,
@@ -374,7 +374,7 @@
     }
    },
    "id": "boun",
-   "lastDay": "2027-01-03",
+   "lastDay": "2027-01-31",
    "meals": [
     "dinner",
     "lunch"
@@ -508,7 +508,7 @@
     }
    },
    "id": "ikcu",
-   "lastDay": "2026-12-30",
+   "lastDay": "2026-12-31",
    "meals": [
     "lunch",
     "vegetarian"
@@ -605,7 +605,7 @@
     }
    },
    "id": "atauni",
-   "lastDay": "2026-12-30",
+   "lastDay": "2026-12-31",
    "meals": [
     "lunch"
    ],
@@ -624,7 +624,7 @@
     }
    },
    "id": "ktu",
-   "lastDay": "2027-01-01",
+   "lastDay": "2027-01-08",
    "meals": [
     "lunch"
    ],
@@ -894,7 +894,7 @@
   },
   {
    "city": "Muğla",
-   "firstDay": "2026-12-29",
+   "firstDay": "2026-12-30",
    "hours": {
     "lunch": {
      "approx": true,
@@ -1214,7 +1214,7 @@
   },
   {
    "city": "Kastamonu",
-   "firstDay": "2026-12-29",
+   "firstDay": "2026-12-30",
    "hours": {
     "lunch": {
      "approx": false,
@@ -1852,7 +1852,7 @@
     }
    },
    "id": "hitit",
-   "lastDay": "2026-12-31",
+   "lastDay": "2027-01-08",
    "meals": [
     "lunch"
    ],
@@ -2171,6 +2171,6 @@
    "source": "https://www.istiklal.edu.tr/sksdb/beslenme-ve-kafeterya"
   }
  ],
- "updated": "2026-12-29T14:00:12+03:00",
+ "updated": "2026-12-30T00:51:40+03:00",
  "version": 1
 }

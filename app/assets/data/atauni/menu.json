@@ -811,8 +811,8 @@
       "name": "Sebzeli Misket Köfte"
      },
      {
-      "key": "0634577ebd",
-      "name": "Alf.Soslu Fettucini"
+      "key": "77e91005ef",
+      "name": "Alf.Soslu Fettucini (Mantarlı)"
      },
      {
       "img": "dishes/92485508df.jpg",
@@ -821,8 +821,33 @@
      }
     ]
    }
+  },
+  "2026-12-31": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/aa33e149cf.jpg",
+      "key": "aa33e149cf",
+      "name": "Yoğurt Çorba"
+     },
+     {
+      "img": "dishes/0757ae33fc.jpg",
+      "key": "0757ae33fc",
+      "name": "Püreli Tas Kebap"
+     },
+     {
+      "img": "dishes/c1cd803af6.jpg",
+      "key": "c1cd803af6",
+      "name": "Acılı Bulgur Pilavı"
+     },
+     {
+      "key": "92d8a6cea4",
+      "name": "Marul Salata"
+     }
+    ]
+   }
   }
  },
  "university": "atauni",
- "updated": "2026-12-29T14:00:12+03:00"
+ "updated": "2026-12-30T00:51:40+03:00"
 }

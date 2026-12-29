@@ -535,8 +535,9 @@
       "name": "Çökertme Kebabı"
      },
      {
-      "key": "3cc5bc0b3d",
-      "name": "Zeytinyağlı Dolma"
+      "img": "dishes/18ccb4d264.jpg",
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
      },
      {
       "img": "dishes/bf8474c8b9.jpg",
@@ -578,5 +579,5 @@
   }
  },
  "university": "kilis",
- "updated": "2026-12-29T14:00:12+03:00"
+ "updated": "2026-12-30T00:51:40+03:00"
 }

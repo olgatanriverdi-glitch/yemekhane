@@ -603,35 +603,34 @@
     "kcal": 810
    }
   },
-  "2026-12-30": {
+  "2026-12-29": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/4e30e73821.jpg",
-      "kcal": 220,
-      "key": "4e30e73821",
-      "name": "Kremalı Mantar Çorbası"
+      "img": "dishes/ba724a9a6d.jpg",
+      "kcal": 170,
+      "key": "ba724a9a6d",
+      "name": "Yoğurt Çorbası"
      },
      {
-      "img": "dishes/bd571c7d2a.jpg",
-      "kcal": 300,
-      "key": "bd571c7d2a",
-      "name": "Fırın Tavuk"
+      "kcal": 290,
+      "key": "ebcaaa0382",
+      "name": "Etli Fırın Nohut"
      },
      {
-      "img": "dishes/246525a1c0.jpg",
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 280,
-      "key": "246525a1c0",
-      "name": "Şehriyeli Bulgur Pilavı"
+      "key": "fa4decda6a",
+      "name": "Şehriyeli Pirinç Pilavı"
      },
      {
-      "img": "dishes/3a38c0aebb.jpg",
-      "kcal": 220,
-      "key": "3a38c0aebb",
-      "name": "Sütlaç"
+      "img": "dishes/ec0228f614.jpg",
+      "kcal": 25,
+      "key": "ec0228f614",
+      "name": "Turşu"
      }
     ],
-    "kcal": 1020
+    "kcal": 765
    }
   },
   "2026-12-31": {
@@ -666,5 +665,5 @@
   }
  },
  "university": "mku",
- "updated": "2026-12-29T14:00:12+03:00"
+ "updated": "2026-12-30T00:51:40+03:00"
 }

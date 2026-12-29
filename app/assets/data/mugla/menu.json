@@ -1,30 +1,5 @@
 {
  "days": {
-  "2026-12-29": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/e2fac9b8dd.jpg",
-      "key": "e2fac9b8dd",
-      "name": "Tel Şehriye Çorbası"
-     },
-     {
-      "key": "4d74fa9394",
-      "name": "Kaşarlı Fırın Köfte"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/5ee638df0e.jpg",
-      "key": "5ee638df0e",
-      "name": "Kalburabastı"
-     }
-    ]
-   }
-  },
   "2026-12-30": {
    "lunch": {
     "items": [
@@ -203,5 +178,5 @@
   }
  },
  "university": "mugla",
- "updated": "2026-12-29T14:00:12+03:00"
+ "updated": "2026-12-30T00:51:40+03:00"
 }
