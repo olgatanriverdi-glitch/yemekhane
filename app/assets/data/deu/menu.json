@@ -1,56 +1,5 @@
 {
  "days": {
-  "2026-11-13": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "key": "03015b3a20",
-      "name": "Hasanpaşa Köfte & Püre"
-     },
-     {
-      "img": "dishes/97a7f04327.jpg",
-      "key": "97a7f04327",
-      "name": "Piyaz"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 950
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "img": "dishes/e6a398f38f.jpg",
-      "key": "e6a398f38f",
-      "name": "Bezelye Yemeği"
-     },
-     {
-      "img": "dishes/97a7f04327.jpg",
-      "key": "97a7f04327",
-      "name": "Piyaz"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 760
-   }
-  },
   "2026-11-16": {
    "lunch": {
     "items": [
@@ -1872,5 +1821,5 @@
   }
  },
  "university": "deu",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

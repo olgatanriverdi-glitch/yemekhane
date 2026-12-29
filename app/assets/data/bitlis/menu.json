@@ -1,28 +1,5 @@
 {
  "days": {
-  "2026-11-13": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/0955218757.jpg",
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "key": "73c14b2c44",
-      "name": "Kremalı Tavuk Sote/İzmir Köfte/Kavurma"
-     },
-     {
-      "key": "2c26af8c49",
-      "name": "Pirinç Pilavı/Makarna"
-     },
-     {
-      "key": "508976ab70",
-      "name": "Ayran Aşı"
-     }
-    ]
-   }
-  },
   "2026-11-16": {
    "lunch": {
     "items": [
@@ -826,5 +803,5 @@
   }
  },
  "university": "bitlis",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

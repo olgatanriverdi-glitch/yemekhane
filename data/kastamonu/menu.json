@@ -1,33 +1,5 @@
 {
  "days": {
-  "2026-12-28": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 185,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/76d2b14b64.jpg",
-      "key": "76d2b14b64",
-      "name": "Etli Bezelye Yemeği/Püreli Şnitzel"
-     },
-     {
-      "img": "dishes/5b853e51e0.jpg",
-      "kcal": 219,
-      "key": "5b853e51e0",
-      "name": "Şehriye Pilavı"
-     },
-     {
-      "kcal": 158,
-      "key": "79ded7ea04",
-      "name": "Havuç Tarator"
-     }
-    ]
-   }
-  },
   "2026-12-29": {
    "lunch": {
     "items": [
@@ -119,5 +91,5 @@
   }
  },
  "university": "kastamonu",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

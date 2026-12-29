@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-11-13": {
-   "lunch": {
-    "items": [
-     {
-      "key": "7a3b3546ba",
-      "name": "Alaca Çorba"
-     },
-     {
-      "img": "dishes/7e2a438be8.jpg",
-      "key": "7e2a438be8",
-      "name": "Tavuk Haşlama"
-     },
-     {
-      "img": "dishes/c0403431e1.jpg",
-      "key": "c0403431e1",
-      "name": "Arpa Şehriye Pilavı"
-     },
-     {
-      "img": "dishes/92485508df.jpg",
-      "key": "92485508df",
-      "name": "Tatlı"
-     }
-    ],
-    "kcal": 1188
-   }
-  },
   "2026-11-16": {
    "lunch": {
     "items": [
@@ -1148,5 +1122,5 @@
   }
  },
  "university": "maku",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

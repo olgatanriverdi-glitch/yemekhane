@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-11-13": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 286,
-      "key": "1fe0ace611",
-      "name": "Ekşili Çorba"
-     },
-     {
-      "kcal": 480,
-      "key": "df0025a7ad",
-      "name": "Acem Pilavı"
-     },
-     {
-      "img": "dishes/f06ea6287d.jpg",
-      "kcal": 261,
-      "key": "f06ea6287d",
-      "name": "Yoğurtlu Karışık Kızartma"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 75,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1102
-   }
-  },
   "2026-11-16": {
    "lunch": {
     "items": [
@@ -1014,5 +985,5 @@
   }
  },
  "university": "alku",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

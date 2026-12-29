@@ -1,57 +1,5 @@
 {
  "days": {
-  "2026-11-13": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/7cb2113a31.jpg",
-      "key": "7cb2113a31",
-      "name": "Terbiyeli Tel Şehriye Çorba"
-     },
-     {
-      "img": "dishes/fbb76e65c4.jpg",
-      "key": "fbb76e65c4",
-      "name": "Etli Kuru Fasulye"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "key": "79ded7ea04",
-      "name": "Havuç Tarator"
-     }
-    ]
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/7cb2113a31.jpg",
-      "key": "7cb2113a31",
-      "name": "Terbiyeli Tel Şehriye Çorba"
-     },
-     {
-      "img": "dishes/f81a728d3a.jpg",
-      "key": "f81a728d3a",
-      "name": "Kuru Fasulye"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "key": "79ded7ea04",
-      "name": "Havuç Tarator"
-     },
-     {
-      "key": "9cae3738c8",
-      "name": "Pancar Turşusu"
-     }
-    ]
-   }
-  },
   "2026-11-16": {
    "lunch": {
     "items": [
@@ -1715,8 +1663,57 @@
      }
     ]
    }
+  },
+  "2026-12-30": {
+   "lunch": {
+    "items": [
+     {
+      "key": "e319eebcd3",
+      "name": "Kesme Çorba"
+     },
+     {
+      "key": "263edd5439",
+      "name": "Püreli Misket Köfte"
+     },
+     {
+      "key": "3c5f731048",
+      "name": "Bahar Pilavı"
+     },
+     {
+      "img": "dishes/dc944fba4f.jpg",
+      "key": "dc944fba4f",
+      "name": "Kazandibi"
+     }
+    ]
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "key": "e319eebcd3",
+      "name": "Kesme Çorba"
+     },
+     {
+      "key": "b16963bbe2",
+      "name": "Kuru Börülce Yemeği"
+     },
+     {
+      "key": "3c5f731048",
+      "name": "Bahar Pilavı"
+     },
+     {
+      "img": "dishes/dc944fba4f.jpg",
+      "key": "dc944fba4f",
+      "name": "Kazandibi"
+     },
+     {
+      "img": "dishes/963385cde3.jpg",
+      "key": "963385cde3",
+      "name": "Acılı Ezme"
+     }
+    ]
+   }
   }
  },
  "university": "ikcu",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

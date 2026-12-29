@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-11-13": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/0955218757.jpg",
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "key": "f7aba87974",
-      "name": "Izgara Tavuk"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/92485508df.jpg",
-      "key": "92485508df",
-      "name": "Tatlı"
-     }
-    ],
-    "kcal": 1187
-   }
-  },
   "2026-11-16": {
    "lunch": {
     "items": [
@@ -959,5 +933,5 @@
   }
  },
  "university": "nevsehir",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

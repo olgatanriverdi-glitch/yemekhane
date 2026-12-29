@@ -1,6 +1,5 @@
 {
  "dates": {
-  "2026-11-13": "8a9afd398373",
   "2026-11-16": "c1397cac871e",
   "2026-11-17": "60eab455cb15",
   "2026-11-18": "6c2b5a59d5a6",
@@ -29,7 +28,8 @@
   "2026-12-22": "a2663879c827",
   "2026-12-23": "1d94f38bdc23",
   "2026-12-24": "de4c014c9f77",
-  "2026-12-25": "617c96fedec9"
+  "2026-12-25": "617c96fedec9",
+  "2026-12-28": "ab3ef2416e1f"
  },
  "main": {
   "025eacfe0c": "8f579a24b2f7",
@@ -38,7 +38,7 @@
   "1da7bd5f6e": "fb6cb3d76923",
   "211964d15e": "41a246d21c3d",
   "2708894824": "617c96fedec9",
-  "2b6a0527dc": "05a967c1c011",
+  "2b6a0527dc": "ab3ef2416e1f",
   "40082e8861": "8f7ad5cd6692",
   "4008da5374": "1d94f38bdc23",
   "495c83bde2": "000921e4ea3c",
@@ -488,6 +488,16 @@
     "İzmir Köfte",
     "Sade Pirinç Pilavı",
     "Meyve"
+   ]
+  },
+  "ab3ef2416e1f": {
+   "added": "2026-12-28",
+   "hash": "948ba89accd9333a01700b77fbb779650e795249",
+   "items": [
+    "Yeşil Mercimek Çorba",
+    "Kajun Baharatlı Tavuk/Ketçap-mayonez",
+    "Soslu Spagetti",
+    "Coleslaw"
    ]
   },
   "ae8faa9af025": {

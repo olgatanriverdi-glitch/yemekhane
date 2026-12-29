@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-11-13": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/d457650f14.jpg",
-      "key": "d457650f14",
-      "name": "Etli Bamya Yemeği"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/f98b465287.jpg",
-      "key": "f98b465287",
-      "name": "Yayla Çorba"
-     },
-     {
-      "img": "dishes/de8670087d.jpg",
-      "key": "de8670087d",
-      "name": "Baklava"
-     }
-    ]
-   }
-  },
   "2026-11-16": {
    "lunch": {
     "items": [
@@ -868,13 +842,13 @@
    "lunch": {
     "items": [
      {
-      "key": "de56a03fc7",
-      "name": "Patates Püresi Yatağında Tavuk Sote"
+      "key": "fe46fe5dae",
+      "name": "Tavuk Sote+ Patates Püresi"
      },
      {
-      "img": "dishes/d6133570b0.jpg",
-      "key": "d6133570b0",
-      "name": "Peynirli Maydanozlu Makarna"
+      "img": "dishes/7996503754.jpg",
+      "key": "7996503754",
+      "name": "Peynirli Makarna"
      },
      {
       "key": "b8df3d0220",
@@ -1357,5 +1331,5 @@
   }
  },
  "university": "gibtu",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-13": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "kcal": 110,
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "kcal": 180,
-      "key": "411338e940",
-      "name": "Etli Mevsim Türlü"
-     },
-     {
-      "img": "dishes/b81f8dd2b7.jpg",
-      "kcal": 270,
-      "key": "b81f8dd2b7",
-      "name": "Nohutlu Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 82,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ],
-    "kcal": 642
-   }
-  },
   "2026-11-16": {
    "lunch": {
     "items": [
@@ -938,9 +908,10 @@
       "name": "Ezogelin Çorba"
      },
      {
-      "kcal": 250,
-      "key": "f69bafe20f",
-      "name": "Antep Tava"
+      "img": "dishes/2c5a28d231.jpg",
+      "kcal": 270,
+      "key": "2c5a28d231",
+      "name": "Etli Patates"
      },
      {
       "img": "dishes/fa4decda6a.jpg",
@@ -955,7 +926,7 @@
       "name": "Cacık"
      }
     ],
-    "kcal": 674
+    "kcal": 694
    }
   },
   "2026-12-29": {
@@ -1050,5 +1021,5 @@
   }
  },
  "university": "yyu",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

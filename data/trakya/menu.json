@@ -498,29 +498,30 @@
     "kcal": 823
    }
   },
-  "2026-12-29": {
+  "2026-12-28": {
    "lunch": {
     "items": [
      {
-      "key": "73dd9b0857",
-      "name": "Arabaşı Çorba"
+      "img": "dishes/154f53ef81.jpg",
+      "key": "154f53ef81",
+      "name": "Düğün Çorba"
      },
      {
-      "key": "05624683c1",
-      "name": "Etli Kış Türlüsü"
+      "img": "dishes/890b8e3990.jpg",
+      "key": "890b8e3990",
+      "name": "Etli Nohut"
      },
      {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
+      "img": "dishes/8636bfbc0a.jpg",
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
      },
      {
-      "img": "dishes/9c8d655ef5.jpg",
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
+      "key": "ee86556110",
+      "name": "Havuç Mor Lahana Salata"
      }
     ],
-    "kcal": 803
+    "kcal": 805
    }
   },
   "2026-12-30": {
@@ -578,5 +579,5 @@
   }
  },
  "university": "trakya",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

@@ -1,36 +1,5 @@
 {
  "days": {
-  "2026-11-13": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 136,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "img": "dishes/af4ebca652.jpg",
-      "kcal": 237,
-      "key": "af4ebca652",
-      "name": "Sebzeli Köfte"
-     },
-     {
-      "img": "dishes/fa4decda6a.jpg",
-      "kcal": 280,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/904e9c87e9.jpg",
-      "kcal": 125,
-      "key": "904e9c87e9",
-      "name": "Şekerpare"
-     }
-    ],
-    "kcal": 778
-   }
-  },
   "2026-11-16": {
    "lunch": {
     "items": [
@@ -1216,5 +1185,5 @@
   }
  },
  "university": "kafkas",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

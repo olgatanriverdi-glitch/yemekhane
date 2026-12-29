@@ -1,43 +1,5 @@
 {
  "days": {
-  "2026-11-13": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 155,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/fbb76e65c4.jpg",
-      "kcal": 274,
-      "key": "fbb76e65c4",
-      "name": "Etli Kuru Fasulye"
-     },
-     {
-      "kcal": 322,
-      "key": "4ec520b02b",
-      "name": "Kıymalı Karışık Musakka"
-     },
-     {
-      "img": "dishes/fa4decda6a.jpg",
-      "kcal": 329,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "key": "ae37bcc569",
-      "name": "Ayva Komposto"
-     },
-     {
-      "img": "dishes/a3d80c5897.jpg",
-      "key": "a3d80c5897",
-      "name": "Armut"
-     }
-    ]
-   }
-  },
   "2026-11-16": {
    "lunch": {
     "items": [
@@ -168,6 +130,7 @@
       "name": "Tavuk Sote"
      },
      {
+      "img": "dishes/82bddc9f12.jpg",
       "key": "82bddc9f12",
       "name": "Kıymalı Karnabahar"
      },
@@ -1409,5 +1372,5 @@
   }
  },
  "university": "ktu",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

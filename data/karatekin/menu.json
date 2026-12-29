@@ -572,35 +572,34 @@
     "kcal": 1179
    }
   },
-  "2026-12-29": {
+  "2026-12-28": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/4782e4b30f.jpg",
-      "kcal": 165,
-      "key": "4782e4b30f",
-      "name": "Şehriye Çorba"
+      "img": "dishes/22dd093862.jpg",
+      "kcal": 92,
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
      },
      {
-      "img": "dishes/415cd292c5.jpg",
-      "kcal": 370,
-      "key": "415cd292c5",
-      "name": "Kıymalı Patates Oturtma"
+      "kcal": 300,
+      "key": "1239a3d57c",
+      "name": "Şnitzel"
      },
      {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 251,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
+      "img": "dishes/bac7d91091.jpg",
+      "kcal": 252,
+      "key": "bac7d91091",
+      "name": "Makarna"
      },
      {
-      "img": "dishes/c96fd73d5f.jpg",
-      "kcal": 100,
-      "key": "c96fd73d5f",
-      "name": "Salata"
+      "img": "dishes/16b5c22561.jpg",
+      "kcal": 60,
+      "key": "16b5c22561",
+      "name": "Ayran"
      }
     ],
-    "kcal": 886
+    "kcal": 704
    }
   },
   "2026-12-30": {
@@ -665,5 +664,5 @@
   }
  },
  "university": "karatekin",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

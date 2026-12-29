@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-11-13": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 340,
-      "key": "ce42fdde83",
-      "name": "Et/Tavuk Hamburger"
-     },
-     {
-      "kcal": 310,
-      "key": "966398214d",
-      "name": "Patates Kızartması"
-     },
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 190,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 90,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 930
-   }
-  },
   "2026-11-16": {
    "lunch": {
     "items": [
@@ -1045,5 +1016,5 @@
   }
  },
  "university": "batman",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

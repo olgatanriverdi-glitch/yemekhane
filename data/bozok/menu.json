@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-11-13": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/7599097195.jpg",
-      "key": "7599097195",
-      "name": "Domates Çorba"
-     },
-     {
-      "key": "75aab91079",
-      "name": "Yufkalı Kebap"
-     },
-     {
-      "img": "dishes/6bfa0ca014.jpg",
-      "key": "6bfa0ca014",
-      "name": "Salçalı Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/3acf2087fe.jpg",
-      "key": "3acf2087fe",
-      "name": "Kabak Tatlısı"
-     }
-    ],
-    "kcal": 793
-   }
-  },
   "2026-11-16": {
    "lunch": {
     "items": [
@@ -320,6 +294,7 @@
       "name": "Fırında Tavuk Baget"
      },
      {
+      "img": "dishes/46416d5193.jpg",
       "key": "46416d5193",
       "name": "Salçalı Çubuk Makarna"
      },
@@ -398,6 +373,7 @@
       "name": "Belen Tava"
      },
      {
+      "img": "dishes/550fadb785.jpg",
       "key": "550fadb785",
       "name": "Yeşil Merc. Bulgur Pilavı"
      },
@@ -893,5 +869,5 @@
   }
  },
  "university": "bozok",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

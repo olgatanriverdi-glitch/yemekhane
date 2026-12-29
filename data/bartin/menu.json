@@ -607,9 +607,10 @@
    "lunch": {
     "items": [
      {
-      "kcal": 153,
-      "key": "9000b924d9",
-      "name": "Cennet Çorbası"
+      "img": "dishes/4e30e73821.jpg",
+      "kcal": 160,
+      "key": "4e30e73821",
+      "name": "Kremalı Mantar Çorbası"
      },
      {
       "img": "dishes/415cd292c5.jpg",
@@ -624,13 +625,13 @@
       "name": "Bulgur Pilavı"
      },
      {
-      "img": "dishes/6481a77c76.jpg",
-      "kcal": 332,
-      "key": "6481a77c76",
-      "name": "Barbunya Pilaki"
+      "img": "dishes/ed17271d58.jpg",
+      "kcal": 80,
+      "key": "ed17271d58",
+      "name": "Meyve"
      }
     ],
-    "kcal": 1106
+    "kcal": 861
    }
   },
   "2026-12-30": {
@@ -695,5 +696,5 @@
   }
  },
  "university": "bartin",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

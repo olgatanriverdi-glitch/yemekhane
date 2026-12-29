@@ -1,65 +1,5 @@
 {
  "days": {
-  "2026-11-13": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/a577bbfc25.jpg",
-      "kcal": 546,
-      "key": "a577bbfc25",
-      "name": "Tas Kebap"
-     },
-     {
-      "img": "dishes/2356abfde0.jpg",
-      "kcal": 307,
-      "key": "2356abfde0",
-      "name": "Sebzeli Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 136,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 96,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1085
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/a577bbfc25.jpg",
-      "kcal": 546,
-      "key": "a577bbfc25",
-      "name": "Tas Kebap"
-     },
-     {
-      "img": "dishes/2356abfde0.jpg",
-      "kcal": 307,
-      "key": "2356abfde0",
-      "name": "Sebzeli Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 136,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 96,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1085
-   }
-  },
   "2026-11-16": {
    "dinner": {
     "items": [
@@ -2032,5 +1972,5 @@
   }
  },
  "university": "erciyes",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

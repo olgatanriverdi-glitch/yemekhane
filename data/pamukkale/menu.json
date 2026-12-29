@@ -1,102 +1,5 @@
 {
  "days": {
-  "2026-11-13": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/79c6c69fa3.jpg",
-      "kcal": 144,
-      "key": "79c6c69fa3",
-      "name": "Arpa Şehriye Çorba"
-     },
-     {
-      "img": "dishes/32b33057f9.jpg",
-      "kcal": 364,
-      "key": "32b33057f9",
-      "name": "Patates Musakka"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 291,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 118,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     }
-    ],
-    "kcal": 917
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/5d3038c41b.jpg",
-      "kcal": 158,
-      "key": "5d3038c41b",
-      "name": "Yayla Çorbası"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "kcal": 270,
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/feba5fe940.jpg",
-      "kcal": 195,
-      "key": "feba5fe940",
-      "name": "Zeytinyağlı Barbunya"
-     },
-     {
-      "kcal": 59,
-      "key": "48684b2e73",
-      "name": "Sebze Kavurması"
-     },
-     {
-      "img": "dishes/b933cbd8aa.jpg",
-      "kcal": 258,
-      "key": "b933cbd8aa",
-      "name": "Zeytinyağlı Bezelye"
-     },
-     {
-      "kcal": 200,
-      "key": "20d3652469",
-      "name": "Pembe Sultann"
-     },
-     {
-      "kcal": 213,
-      "key": "ea8e7410a4",
-      "name": "Karnabahar Graten"
-     },
-     {
-      "img": "dishes/997b4ad147.jpg",
-      "key": "997b4ad147",
-      "name": "Muz"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 82,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 118,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 89,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     }
-    ]
-   }
-  },
   "2026-11-23": {
    "lunch": {
     "items": [
@@ -2858,5 +2761,5 @@
   }
  },
  "university": "pamukkale",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

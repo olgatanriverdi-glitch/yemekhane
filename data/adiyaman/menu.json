@@ -1,56 +1,5 @@
 {
  "days": {
-  "2026-11-13": {
-   "dinner": {
-    "items": [
-     {
-      "key": "c705096c80",
-      "name": "Etli Sultan Kebabı"
-     },
-     {
-      "img": "dishes/6bfa0ca014.jpg",
-      "key": "6bfa0ca014",
-      "name": "Salçalı Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/f98b465287.jpg",
-      "key": "f98b465287",
-      "name": "Yayla Çorba"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1190
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/e06561b6ca.jpg",
-      "key": "e06561b6ca",
-      "name": "Kıymalı Kol Böreği"
-     },
-     {
-      "img": "dishes/d61d397136.jpg",
-      "key": "d61d397136",
-      "name": "Süzme Mercimek Çorba"
-     },
-     {
-      "img": "dishes/c96fd73d5f.jpg",
-      "key": "c96fd73d5f",
-      "name": "Salata"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 961
-   }
-  },
   "2026-11-16": {
    "dinner": {
     "items": [
@@ -1775,5 +1724,5 @@
   }
  },
  "university": "adiyaman",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

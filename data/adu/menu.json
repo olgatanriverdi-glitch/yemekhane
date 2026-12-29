@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-11-13": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/e47540f7f5.jpg",
-      "kcal": 160,
-      "key": "e47540f7f5",
-      "name": "Domates Çorbası"
-     },
-     {
-      "kcal": 460,
-      "key": "a595908e72",
-      "name": "Mengen Musakka"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "kcal": 360,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/ea90a960e8.jpg",
-      "kcal": 450,
-      "key": "ea90a960e8",
-      "name": "Islak Kek"
-     }
-    ]
-   }
-  },
   "2026-11-16": {
    "lunch": {
     "items": [
@@ -1017,5 +988,5 @@
   }
  },
  "university": "adu",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

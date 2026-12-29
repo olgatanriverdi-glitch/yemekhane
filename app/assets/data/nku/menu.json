@@ -1,51 +1,5 @@
 {
  "days": {
-  "2026-11-13": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "key": "163a93e42e",
-      "name": "Dana Çoban Kavurma"
-     },
-     {
-      "key": "65b330f30e",
-      "name": "Sade Pilav"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ]
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "key": "6c2a316e47",
-      "name": "Sebze Haşlama"
-     },
-     {
-      "key": "65b330f30e",
-      "name": "Sade Pilav"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ]
-   }
-  },
   "2026-11-16": {
    "lunch": {
     "items": [
@@ -407,6 +361,7 @@
       "name": "Geleneksel Yayla Çorba"
      },
      {
+      "img": "dishes/7773f7402d.jpg",
       "key": "7773f7402d",
       "name": "Anne Köftesi"
      },
@@ -1261,6 +1216,7 @@
       "name": "Ezogelin Çorba"
      },
      {
+      "img": "dishes/7773f7402d.jpg",
       "key": "7773f7402d",
       "name": "Anne Köftesi"
      },
@@ -1456,6 +1412,7 @@
       "name": "Yayla Çorba"
      },
      {
+      "img": "dishes/88fc025dd1.jpg",
       "key": "88fc025dd1",
       "name": "Dana Kavurma"
      },
@@ -1522,5 +1479,5 @@
   }
  },
  "university": "nku",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }

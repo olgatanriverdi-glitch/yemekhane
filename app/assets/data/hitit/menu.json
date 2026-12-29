@@ -1,30 +1,5 @@
 {
  "days": {
-  "2026-11-13": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/79c6c69fa3.jpg",
-      "key": "79c6c69fa3",
-      "name": "Arpa Şehriye Çorba"
-     },
-     {
-      "key": "ccf62d2852",
-      "name": "Fırın Levrek"
-     },
-     {
-      "img": "dishes/6481a77c76.jpg",
-      "key": "6481a77c76",
-      "name": "Barbunya Pilaki"
-     },
-     {
-      "img": "dishes/244e9e2e55.jpg",
-      "key": "244e9e2e55",
-      "name": "Tahin Helva"
-     }
-    ]
-   }
-  },
   "2026-11-16": {
    "lunch": {
     "items": [
@@ -259,6 +234,7 @@
       "name": "Çıtır Tavuk"
      },
      {
+      "img": "dishes/892ed05793.jpg",
       "key": "892ed05793",
       "name": "Makarna (Salçalı)"
      },
@@ -282,6 +258,7 @@
       "name": "Akdeniz Usulü Ispanak"
      },
      {
+      "img": "dishes/892ed05793.jpg",
       "key": "892ed05793",
       "name": "Makarna (Salçalı)"
      },
@@ -306,6 +283,7 @@
       "name": "Ezogelin Çorba"
      },
      {
+      "img": "dishes/8643be846a.jpg",
       "key": "8643be846a",
       "name": "Rosto Et"
      },
@@ -611,6 +589,7 @@
       "name": "Akdeniz Usulü Ispanak"
      },
      {
+      "img": "dishes/892ed05793.jpg",
       "key": "892ed05793",
       "name": "Makarna (Salçalı)"
      },
@@ -867,6 +846,7 @@
       "name": "Ekşili Köfte"
      },
      {
+      "img": "dishes/892ed05793.jpg",
       "key": "892ed05793",
       "name": "Makarna (Salçalı)"
      },
@@ -880,5 +860,5 @@
   }
  },
  "university": "hitit",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T03:13:08+03:00"
 }
