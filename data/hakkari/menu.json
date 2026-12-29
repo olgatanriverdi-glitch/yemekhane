@@ -658,11 +658,17 @@
      },
      {
       "kcal": 250,
-      "key": "91545ef038",
-      "name": "Muzlu Puding"
+      "key": "b3743cd135",
+      "name": "Kakaolu Puding"
+     },
+     {
+      "img": "dishes/c47036e360.jpg",
+      "kcal": 104,
+      "key": "c47036e360",
+      "name": "Elma"
      }
     ],
-    "kcal": 1076
+    "kcal": 1180
    }
   },
   "2026-12-30": {
@@ -726,5 +732,5 @@
   }
  },
  "university": "hakkari",
- "updated": "2026-12-29T03:13:08+03:00"
+ "updated": "2026-12-29T14:00:12+03:00"
 }

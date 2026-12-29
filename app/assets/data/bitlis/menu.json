@@ -9,10 +9,12 @@
       "name": "Süzme Mercimek Çorbası"
      },
      {
+      "img": "dishes/49e356aea6.jpg",
       "key": "49e356aea6",
       "name": "Fırın Tavuk/Mantı/Güveç"
      },
      {
+      "img": "dishes/c0f70b9b0a.jpg",
       "key": "c0f70b9b0a",
       "name": "Şehriyeli Pirinç Pilavı/Bulgur Pilavı"
      },
@@ -36,6 +38,7 @@
       "name": "Sebzeli Tavuk Sote/Sultan Kebabı/Fırın Köfte"
      },
      {
+      "img": "dishes/cc9c0c4e8a.jpg",
       "key": "cc9c0c4e8a",
       "name": "Pirinç Pilavı/Salçalı Makarna"
      },
@@ -60,6 +63,7 @@
       "name": "Tavuk Döner/Tas Kebap/Karnıyarık"
      },
      {
+      "img": "dishes/c4ff181bef.jpg",
       "key": "c4ff181bef",
       "name": "Kuş Üzümlü Pirinç Pilavı/Bulgur Pilavı"
      },
@@ -343,6 +347,7 @@
       "name": "Tavuk Roti/Biber Dolma/Ekşili Köfte"
      },
      {
+      "img": "dishes/c0f70b9b0a.jpg",
       "key": "c0f70b9b0a",
       "name": "Şehriyeli Pirinç Pilavı/ Bulgur Pilavı"
      },
@@ -803,5 +808,5 @@
   }
  },
  "university": "bitlis",
- "updated": "2026-12-29T03:13:08+03:00"
+ "updated": "2026-12-29T14:00:12+03:00"
 }

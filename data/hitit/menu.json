@@ -542,6 +542,7 @@
       "name": "Etli Nohut"
      },
      {
+      "img": "dishes/109c0feacd.jpg",
       "key": "109c0feacd",
       "name": "Pirinç Pilavı (Bezelyeli)"
      },
@@ -613,6 +614,7 @@
       "name": "Et Haşlama"
      },
      {
+      "img": "dishes/109c0feacd.jpg",
       "key": "109c0feacd",
       "name": "Pirinç Pilavı (Bezelyeli)"
      },
@@ -860,5 +862,5 @@
   }
  },
  "university": "hitit",
- "updated": "2026-12-29T03:13:08+03:00"
+ "updated": "2026-12-29T14:00:12+03:00"
 }

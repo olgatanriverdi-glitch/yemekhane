@@ -700,8 +700,32 @@
      }
     ]
    }
+  },
+  "2026-12-29": {
+   "lunch": {
+    "items": [
+     {
+      "key": "45d738bb6c",
+      "name": "Mahluta Çorba"
+     },
+     {
+      "img": "dishes/fe966f7485.jpg",
+      "key": "fe966f7485",
+      "name": "Kıymalı Ispanak"
+     },
+     {
+      "key": "4e8edd8dc2",
+      "name": "Milföy Börek"
+     },
+     {
+      "img": "dishes/9c8d655ef5.jpg",
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
+     }
+    ]
+   }
   }
  },
  "university": "omu",
- "updated": "2026-12-29T03:13:08+03:00"
+ "updated": "2026-12-29T14:00:12+03:00"
 }

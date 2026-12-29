@@ -775,6 +775,7 @@
       "name": "Arabaşı Çorba"
      },
      {
+      "img": "dishes/3b7f2a204b.jpg",
       "key": "3b7f2a204b",
       "name": "Adana Köfte/ Lavaş"
      },
@@ -830,6 +831,7 @@
       "name": "Et Tandır"
      },
      {
+      "img": "dishes/5122d87e04.jpg",
       "key": "5122d87e04",
       "name": "Garnitürlü Yoğurtlu Makarna"
      },
@@ -869,5 +871,5 @@
   }
  },
  "university": "bozok",
- "updated": "2026-12-29T03:13:08+03:00"
+ "updated": "2026-12-29T14:00:12+03:00"
 }

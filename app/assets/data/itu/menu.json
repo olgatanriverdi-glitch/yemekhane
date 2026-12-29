@@ -1,66 +1,5 @@
 {
  "days": {
-  "2026-12-27": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/23d0bb7dd1.jpg",
-      "key": "23d0bb7dd1",
-      "name": "Sebzeli Mantar Çorbası"
-     },
-     {
-      "key": "d5587f8693",
-      "name": "Piliç Kavurma"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
-      "img": "dishes/3b8121367c.jpg",
-      "key": "3b8121367c",
-      "name": "Brokoli Salatası"
-     },
-     {
-      "key": "1045cf4872",
-      "name": "Garnitür Küp Patates Kızartması"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "key": "f734542a51",
-      "name": "Saray Çorbası"
-     },
-     {
-      "img": "dishes/890b8e3990.jpg",
-      "key": "890b8e3990",
-      "name": "Etli Nohut"
-     },
-     {
-      "img": "dishes/fa4decda6a.jpg",
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "key": "3ef45fb941",
-      "name": "Karışık Turşu"
-     },
-     {
-      "img": "dishes/7f43705206.jpg",
-      "key": "7f43705206",
-      "name": "Osmanlı Tulumba Tatlısı"
-     }
-    ]
-   }
-  },
   "2026-12-28": {
    "dinner": {
     "items": [
@@ -476,5 +415,5 @@
   }
  },
  "university": "itu",
- "updated": "2026-12-28T14:32:26+03:00"
+ "updated": "2026-12-29T14:00:12+03:00"
 }

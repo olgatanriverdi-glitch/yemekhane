@@ -787,8 +787,9 @@
       "name": "Tas Kebabı"
      },
      {
-      "key": "b9498c0c6f",
-      "name": "Garnitürlü Pirinç Pilavı"
+      "img": "dishes/8636bfbc0a.jpg",
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
      },
      {
       "img": "dishes/de8670087d.jpg",
@@ -853,5 +854,5 @@
   }
  },
  "university": "agri",
- "updated": "2026-12-29T03:13:08+03:00"
+ "updated": "2026-12-29T14:00:12+03:00"
 }

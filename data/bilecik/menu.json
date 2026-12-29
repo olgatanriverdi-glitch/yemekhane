@@ -729,9 +729,10 @@
       "name": "Köri Soslu Tavuk"
      },
      {
+      "img": "dishes/18ccb4d264.jpg",
       "kcal": 300,
-      "key": "177a453af1",
-      "name": "Penne Arabiata"
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
      },
      {
       "img": "dishes/16b5c22561.jpg",
@@ -777,5 +778,5 @@
   }
  },
  "university": "bilecik",
- "updated": "2026-12-29T03:13:08+03:00"
+ "updated": "2026-12-29T14:00:12+03:00"
 }

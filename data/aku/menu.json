@@ -44,6 +44,7 @@
       "name": "Patlıcan Parmak Kebap"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 315,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -105,6 +106,7 @@
       "name": "Orman Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 315,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -163,6 +165,7 @@
       "name": "Sebzeli Baget Yahni"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 315,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -297,5 +300,5 @@
   }
  },
  "university": "aku",
- "updated": "2026-12-10T21:14:22+03:00"
+ "updated": "2026-12-29T14:00:12+03:00"
 }

@@ -29,7 +29,8 @@
   "2026-12-23": "1d94f38bdc23",
   "2026-12-24": "de4c014c9f77",
   "2026-12-25": "617c96fedec9",
-  "2026-12-28": "ab3ef2416e1f"
+  "2026-12-28": "ab3ef2416e1f",
+  "2026-12-29": "cf7c0e590a19"
  },
  "main": {
   "025eacfe0c": "8f579a24b2f7",
@@ -51,7 +52,7 @@
   "63aa93689c": "8bb27a0bad0c",
   "694df91308": "a82185831a06",
   "7bae814a67": "841a2d2af8ed",
-  "890b8e3990": "21ec6ff38593",
+  "890b8e3990": "cf7c0e590a19",
   "91d34270c6": "8a9afd398373",
   "9bd36390ba": "3d079491ea57",
   "9f0828ef41": "4b9dc9995fd3",
@@ -578,6 +579,16 @@
     "Pilav Üstü Tavuk Döner",
     "Menekşe Salata",
     "Ayran"
+   ]
+  },
+  "cf7c0e590a19": {
+   "added": "2026-12-29",
+   "hash": "9ada0d6be04a11be7fa285652a474d3f9e82e8f0",
+   "items": [
+    "Beypazarı Tarhana Çorba",
+    "Etli Nohut",
+    "Bulgur Pilavı/Turşu",
+    "Çikolatalı Brownie"
    ]
   },
   "d586769bf8d6": {

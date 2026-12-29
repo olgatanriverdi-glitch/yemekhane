@@ -940,19 +940,18 @@
       "name": "Patates Oturtma"
      },
      {
-      "img": "dishes/fa4decda6a.jpg",
-      "kcal": 310,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
       "img": "dishes/16b5c22561.jpg",
       "kcal": 60,
       "key": "16b5c22561",
       "name": "Ayran"
+     },
+     {
+      "kcal": 270,
+      "key": "5051a6bf1f",
+      "name": "Çalı Pilavı"
      }
     ],
-    "kcal": 990
+    "kcal": 950
    }
   },
   "2026-12-30": {
@@ -1013,5 +1012,5 @@
   }
  },
  "university": "etu",
- "updated": "2026-12-29T03:13:08+03:00"
+ "updated": "2026-12-29T14:00:12+03:00"
 }
