@@ -770,6 +770,7 @@
       "name": "Şehriyeli Pilav"
      },
      {
+      "img": "dishes/5f34f26545.jpg",
       "key": "5f34f26545",
       "name": "Profiterol"
      }
@@ -1436,9 +1437,9 @@
       "name": "Yayla Çorba"
      },
      {
-      "img": "dishes/b933cbd8aa.jpg",
-      "key": "b933cbd8aa",
-      "name": "Zeytinyağlı Bezelye"
+      "img": "dishes/727ce256ef.jpg",
+      "key": "727ce256ef",
+      "name": "Zeytinyağlı Kuru Fasulye"
      },
      {
       "img": "dishes/25b07cf14e.jpg",
@@ -1475,9 +1476,32 @@
       "name": "Karışık İçecek"
      }
     ]
+   },
+   "vegetarian": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "img": "dishes/3d253903d7.jpg",
+      "key": "3d253903d7",
+      "name": "Yeşil Mercimek"
+     },
+     {
+      "img": "dishes/28b694241b.jpg",
+      "key": "28b694241b",
+      "name": "Şehriyeli Pilav"
+     },
+     {
+      "key": "034a7d358a",
+      "name": "Karışık İçecek"
+     }
+    ]
    }
   }
  },
  "university": "nku",
- "updated": "2026-12-30T00:51:40+03:00"
+ "updated": "2026-12-30T13:46:55+03:00"
 }

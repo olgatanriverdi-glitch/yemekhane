@@ -81,11 +81,11 @@
   },
   {
    "city": "Ankara",
-   "firstDay": "2026-12-27",
+   "firstDay": "2026-12-28",
    "hours": {
     "breakfast": {
      "approx": false,
-     "t": "09:00–10:00"
+     "t": "08:00–09:15"
     },
     "dinner": {
      "approx": false,
@@ -93,11 +93,11 @@
     },
     "lunch": {
      "approx": false,
-     "t": "12:00–13:30"
+     "t": "11:30–14:00"
     },
     "vegetarian": {
      "approx": false,
-     "t": "12:00–13:30"
+     "t": "11:30–14:00"
     }
    },
    "id": "hacettepe",
@@ -147,12 +147,12 @@
    "firstDay": "2026-11-15",
    "hours": {
     "dinner": {
-     "approx": false,
-     "t": "17:00–18:30"
+     "approx": true,
+     "t": "17:00–19:00"
     },
     "lunch": {
-     "approx": false,
-     "t": "11:30–14:00"
+     "approx": true,
+     "t": "11:00–14:00"
     }
    },
    "id": "odtu",
@@ -162,16 +162,7 @@
     "lunch"
    ],
    "name": "Orta Doğu Teknik Üniversitesi",
-   "prices": [
-    {
-     "label": "Öğrenci (Öğle Yemeği)",
-     "tl": 50
-    },
-    {
-     "label": "Öğrenci (Akşam Yemeği)",
-     "tl": 50
-    }
-   ],
+   "prices": [],
    "short": "ODTÜ",
    "source": "https://kafeterya.metu.edu.tr/"
   },
@@ -329,7 +320,7 @@
   },
   {
    "city": "İstanbul",
-   "firstDay": "2026-12-28",
+   "firstDay": "2026-12-29",
    "hours": {
     "dinner": {
      "approx": false,
@@ -341,7 +332,7 @@
     }
    },
    "id": "itu",
-   "lastDay": "2027-01-03",
+   "lastDay": "2027-01-31",
    "meals": [
     "dinner",
     "lunch"
@@ -423,7 +414,7 @@
     }
    },
    "id": "gsu",
-   "lastDay": "2026-12-31",
+   "lastDay": "2027-01-29",
    "meals": [
     "dinner",
     "lunch",
@@ -1086,7 +1077,7 @@
     }
    },
    "id": "kayseri",
-   "lastDay": "2027-01-01",
+   "lastDay": "2027-01-08",
    "meals": [
     "lunch"
    ],
@@ -1105,7 +1096,7 @@
     }
    },
    "id": "nevsehir",
-   "lastDay": "2027-01-01",
+   "lastDay": "2027-01-08",
    "meals": [
     "lunch"
    ],
@@ -1222,7 +1213,7 @@
     }
    },
    "id": "kastamonu",
-   "lastDay": "2026-12-31",
+   "lastDay": "2027-01-28",
    "meals": [
     "lunch"
    ],
@@ -2171,6 +2162,6 @@
    "source": "https://www.istiklal.edu.tr/sksdb/beslenme-ve-kafeterya"
   }
  ],
- "updated": "2026-12-30T00:51:40+03:00",
+ "updated": "2026-12-30T13:46:55+03:00",
  "version": 1
 }

@@ -512,6 +512,7 @@
       "name": "Domates Soslu Makarna"
      },
      {
+      "img": "dishes/5f34f26545.jpg",
       "key": "5f34f26545",
       "name": "Profiterol"
      },
@@ -2203,13 +2204,13 @@
       "name": "Soğuk Çay"
      },
      {
-      "img": "dishes/9c8d655ef5.jpg",
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     },
-     {
       "key": "c328a5fb68",
       "name": "Kırmızı Pancar Salata"
+     },
+     {
+      "img": "dishes/c47036e360.jpg",
+      "key": "c47036e360",
+      "name": "Elma"
      }
     ]
    },
@@ -3811,6 +3812,7 @@
       "name": "Domatesli Bulgur Pilavı"
      },
      {
+      "img": "dishes/5f34f26545.jpg",
       "key": "5f34f26545",
       "name": "Profiterol"
      },
@@ -4507,5 +4509,5 @@
   }
  },
  "university": "boun",
- "updated": "2026-12-30T00:51:40+03:00"
+ "updated": "2026-12-30T13:46:55+03:00"
 }

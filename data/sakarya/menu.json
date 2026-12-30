@@ -850,20 +850,20 @@
       "name": "Misket Köfte"
      },
      {
-      "kcal": 335,
-      "key": "c7bc12dc62",
-      "name": "Tavuk Etli Çardak Kebabı"
-     },
-     {
       "img": "dishes/550466382c.jpg",
       "key": "550466382c",
       "name": "Etsiz Kağıt Kebabı (Merkez Yemekhanede)"
      },
      {
-      "img": "dishes/5b853e51e0.jpg",
-      "kcal": 430,
-      "key": "5b853e51e0",
-      "name": "Şehriye Pilavı"
+      "img": "dishes/17d2e9100f.jpg",
+      "kcal": 419,
+      "key": "17d2e9100f",
+      "name": "Tavuk Döner"
+     },
+     {
+      "kcal": 340,
+      "key": "cb3bc29161",
+      "name": "Arp.Şehriyeli Pilav"
      },
      {
       "img": "dishes/99a67d4042.jpg",
@@ -1675,5 +1675,5 @@
   }
  },
  "university": "sakarya",
- "updated": "2026-12-30T00:51:40+03:00"
+ "updated": "2026-12-30T13:46:55+03:00"
 }

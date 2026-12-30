@@ -705,27 +705,28 @@
    "lunch": {
     "items": [
      {
-      "key": "45d738bb6c",
-      "name": "Mahluta Çorba"
+      "key": "e0c756bec5",
+      "name": "Köylü Makarna"
      },
      {
-      "img": "dishes/fe966f7485.jpg",
-      "key": "fe966f7485",
-      "name": "Kıymalı Ispanak"
+      "img": "dishes/e9977e6607.jpg",
+      "key": "e9977e6607",
+      "name": "Ekşili Köfte"
      },
      {
-      "key": "4e8edd8dc2",
-      "name": "Milföy Börek"
+      "img": "dishes/18ccb4d264.jpg",
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
      },
      {
-      "img": "dishes/9c8d655ef5.jpg",
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
+      "img": "dishes/997b4ad147.jpg",
+      "key": "997b4ad147",
+      "name": "Muz"
      }
     ]
    }
   }
  },
  "university": "omu",
- "updated": "2026-12-30T00:51:40+03:00"
+ "updated": "2026-12-30T13:46:55+03:00"
 }

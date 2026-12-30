@@ -1638,7 +1638,8 @@
       "name": "Meyve"
      }
     ],
-    "kcal": 1451
+    "kcal": 1451,
+    "photo": "photos/lib/e563fb5f6949.jpg"
    },
    "vegetarian": {
     "items": [
@@ -1741,5 +1742,5 @@
   }
  },
  "university": "ankara",
- "updated": "2026-12-30T00:51:40+03:00"
+ "updated": "2026-12-30T13:46:55+03:00"
 }

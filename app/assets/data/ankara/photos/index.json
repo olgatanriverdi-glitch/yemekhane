@@ -30,12 +30,14 @@
   "2026-12-24": "de4c014c9f77",
   "2026-12-25": "617c96fedec9",
   "2026-12-28": "ab3ef2416e1f",
-  "2026-12-29": "cf7c0e590a19"
+  "2026-12-29": "cf7c0e590a19",
+  "2026-12-30": "e563fb5f6949"
  },
  "main": {
   "025eacfe0c": "8f579a24b2f7",
   "04aa480c87": "ae8faa9af025",
   "0d239a15f0": "0c392a343d99",
+  "1097fc6f54": "e563fb5f6949",
   "1da7bd5f6e": "fb6cb3d76923",
   "211964d15e": "41a246d21c3d",
   "2708894824": "617c96fedec9",
@@ -629,6 +631,16 @@
     "Çökertme Kebap",
     "Sade Pirinç Pilavı",
     "Kakaolu Puding"
+   ]
+  },
+  "e563fb5f6949": {
+   "added": "2026-12-30",
+   "hash": "29282956dc4d19df920c275c008bed6524ef77d9",
+   "items": [
+    "Kırmızı Mercimek Çorba",
+    "Orman Kebap",
+    "Şehriyeli Pirinç Pilavı",
+    "Meyve"
    ]
   },
   "f6784bbc19c2": {

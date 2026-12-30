@@ -65,6 +65,7 @@
       "name": "Anadolu Çorba"
      },
      {
+      "img": "dishes/5f34f26545.jpg",
       "key": "5f34f26545",
       "name": "Profiterol"
      }
@@ -832,6 +833,7 @@
       "name": "Mercimek Çorba"
      },
      {
+      "img": "dishes/5f34f26545.jpg",
       "key": "5f34f26545",
       "name": "Profiterol"
      }
@@ -1331,5 +1333,5 @@
   }
  },
  "university": "gibtu",
- "updated": "2026-12-30T00:51:40+03:00"
+ "updated": "2026-12-30T13:46:55+03:00"
 }
