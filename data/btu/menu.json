@@ -649,14 +649,14 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/154f53ef81.jpg",
-      "key": "154f53ef81",
-      "name": "Düğün Çorba"
+      "img": "dishes/6eb67ae880.jpg",
+      "key": "6eb67ae880",
+      "name": "Tavuk Suyu Çorba"
      },
      {
-      "img": "dishes/fb5011ef8b.jpg",
-      "key": "fb5011ef8b",
-      "name": "Kuru Fasülye"
+      "img": "dishes/e2134501b4.jpg",
+      "key": "e2134501b4",
+      "name": "Nohut"
      },
      {
       "img": "dishes/8636bfbc0a.jpg",
@@ -679,5 +679,5 @@
   }
  },
  "university": "btu",
- "updated": "2026-12-30T13:46:55+03:00"
+ "updated": "2026-12-31T00:25:52+03:00"
 }

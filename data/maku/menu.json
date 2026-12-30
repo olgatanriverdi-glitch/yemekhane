@@ -270,6 +270,7 @@
       "name": "Et Sote"
      },
      {
+      "img": "dishes/175cc9ed30.jpg",
       "key": "175cc9ed30",
       "name": "Tereyağlı Pirinç Pilavı"
      },
@@ -855,6 +856,7 @@
       "name": "Etli Kuru Fasulye"
      },
      {
+      "img": "dishes/175cc9ed30.jpg",
       "key": "175cc9ed30",
       "name": "Tereyağlı Pirinç Pilavı"
      },
@@ -1082,6 +1084,7 @@
       "name": "Etli Bezelye"
      },
      {
+      "img": "dishes/175cc9ed30.jpg",
       "key": "175cc9ed30",
       "name": "Tereyağlı Pirinç Pilavı"
      },
@@ -1122,5 +1125,5 @@
   }
  },
  "university": "maku",
- "updated": "2026-12-30T13:46:55+03:00"
+ "updated": "2026-12-31T00:25:52+03:00"
 }

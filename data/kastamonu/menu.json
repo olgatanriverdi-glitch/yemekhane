@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-12-30": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 134,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "kcal": 370,
-      "key": "3edc3d70e5",
-      "name": "Püreli Rosto Köfte"
-     },
-     {
-      "img": "dishes/abad8aab8e.jpg",
-      "kcal": 365,
-      "key": "abad8aab8e",
-      "name": "Napoliten Soslu Makarna"
-     },
-     {
-      "img": "dishes/3a38c0aebb.jpg",
-      "kcal": 210,
-      "key": "3a38c0aebb",
-      "name": "Sütlaç"
-     }
-    ],
-    "kcal": 1079
-   }
-  },
   "2026-12-31": {
    "lunch": {
     "items": [
@@ -608,8 +578,39 @@
     ],
     "kcal": 1335
    }
+  },
+  "2027-01-29": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/22dd093862.jpg",
+      "kcal": 120,
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "img": "dishes/c632c923d8.jpg",
+      "kcal": 164,
+      "key": "c632c923d8",
+      "name": "Kağıt Kebabı"
+     },
+     {
+      "img": "dishes/8636bfbc0a.jpg",
+      "kcal": 247,
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/c47036e360.jpg",
+      "kcal": 84,
+      "key": "c47036e360",
+      "name": "Elma"
+     }
+    ],
+    "kcal": 615
+   }
   }
  },
  "university": "kastamonu",
- "updated": "2026-12-30T13:46:55+03:00"
+ "updated": "2026-12-31T00:25:52+03:00"
 }
