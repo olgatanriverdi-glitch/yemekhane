@@ -578,23 +578,22 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
+      "img": "dishes/87bd497d59.jpg",
+      "key": "87bd497d59",
+      "name": "Tel Şehriye Çorba"
      },
      {
       "key": "21cc05fd35",
       "name": "Tavuk Şinitzel/Patates Kızartma"
      },
      {
-      "img": "dishes/18ccb4d264.jpg",
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
+      "img": "dishes/c0403431e1.jpg",
+      "key": "c0403431e1",
+      "name": "Arpa Şehriye Pilavı"
      },
      {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
+      "key": "0d754f3e4d",
+      "name": "Ayran/Tarator"
      }
     ],
     "kcal": 1136
@@ -602,5 +601,5 @@
   }
  },
  "university": "ohu",
- "updated": "2026-12-31T00:25:52+03:00"
+ "updated": "2026-12-31T13:58:06+03:00"
 }

@@ -814,6 +814,7 @@
       "name": "Et Döner"
      },
      {
+      "img": "dishes/b499958737.jpg",
       "key": "b499958737",
       "name": "Etsiz Pırasa Yemeği (Merkez Yemekhanede)"
      },
@@ -894,8 +895,8 @@
       "name": "Etsiz Bezelye Yemeği (Merkez Yemekhanede)"
      },
      {
-      "key": "2797bce2f6",
-      "name": "Top Çıtır Tavuk (Garnitür)"
+      "key": "16e815f07a",
+      "name": "Çıtır Tavuk /Gar"
      },
      {
       "img": "dishes/0b9e39c61a.jpg",
@@ -1675,5 +1676,5 @@
   }
  },
  "university": "sakarya",
- "updated": "2026-12-31T00:25:52+03:00"
+ "updated": "2026-12-31T13:58:06+03:00"
 }

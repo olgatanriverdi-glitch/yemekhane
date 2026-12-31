@@ -725,8 +725,33 @@
      }
     ]
    }
+  },
+  "2026-12-31": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/22dd093862.jpg",
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "key": "80b8230d0f",
+      "name": "Garnitürlü Tavuk Izgara"
+     },
+     {
+      "img": "dishes/ccc329e06a.jpg",
+      "key": "ccc329e06a",
+      "name": "Sebzeli Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ]
+   }
   }
  },
  "university": "omu",
- "updated": "2026-12-31T00:25:52+03:00"
+ "updated": "2026-12-31T13:58:06+03:00"
 }

@@ -2687,11 +2687,6 @@
    "vegetarian": {
     "items": [
      {
-      "kcal": 102,
-      "key": "a54e0bbf24",
-      "name": "Semizotu Çorbası"
-     },
-     {
       "img": "dishes/bebb3f5417.jpg",
       "kcal": 276,
       "key": "bebb3f5417",
@@ -2746,6 +2741,12 @@
       "kcal": 82,
       "key": "2f58be7b7a",
       "name": "Cacık"
+     },
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "kcal": 210,
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
      }
     ]
    }
@@ -2761,5 +2762,5 @@
   }
  },
  "university": "pamukkale",
- "updated": "2026-12-31T00:25:52+03:00"
+ "updated": "2026-12-31T13:58:06+03:00"
 }

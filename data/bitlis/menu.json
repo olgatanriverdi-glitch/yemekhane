@@ -805,8 +805,55 @@
      }
     ]
    }
+  },
+  "2027-01-04": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/0955218757.jpg",
+      "key": "0955218757",
+      "name": "Mercimek Çorbası"
+     },
+     {
+      "key": "b109c87baf",
+      "name": "Hasanpaşa Köfte/Fırın Tavuk/Mantı"
+     },
+     {
+      "key": "56974d446c",
+      "name": "Spagetti/Sade Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/9814c6dc58.jpg",
+      "key": "9814c6dc58",
+      "name": "Mandalina"
+     }
+    ]
+   }
+  },
+  "2027-01-05": {
+   "lunch": {
+    "items": [
+     {
+      "key": "646360f3fe",
+      "name": "Tavuk Suyu Çorbası"
+     },
+     {
+      "key": "41d9e6616f",
+      "name": "Arap Tavası/Tavuk Sote/Etli Nohut"
+     },
+     {
+      "key": "b478d065fb",
+      "name": "Şehriyeli Pirinç Pilavı/Salçalı Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/2cadfd988f.jpg",
+      "key": "2cadfd988f",
+      "name": "Hoşaf"
+     }
+    ]
+   }
   }
  },
  "university": "bitlis",
- "updated": "2026-12-31T00:25:52+03:00"
+ "updated": "2026-12-31T13:58:06+03:00"
 }

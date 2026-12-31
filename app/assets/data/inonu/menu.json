@@ -767,6 +767,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/4011962ce1.jpg",
       "kcal": 180,
       "key": "4011962ce1",
       "name": "Tavuk Köfte"
@@ -1182,5 +1183,5 @@
   }
  },
  "university": "inonu",
- "updated": "2026-12-31T00:25:52+03:00"
+ "updated": "2026-12-31T13:58:06+03:00"
 }

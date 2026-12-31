@@ -31,7 +31,8 @@
   "2026-12-25": "617c96fedec9",
   "2026-12-28": "ab3ef2416e1f",
   "2026-12-29": "cf7c0e590a19",
-  "2026-12-30": "e563fb5f6949"
+  "2026-12-30": "e563fb5f6949",
+  "2026-12-31": "fd86a4602cba"
  },
  "main": {
   "025eacfe0c": "8f579a24b2f7",
@@ -41,6 +42,7 @@
   "1da7bd5f6e": "fb6cb3d76923",
   "211964d15e": "41a246d21c3d",
   "2708894824": "617c96fedec9",
+  "2803633aa3": "fd86a4602cba",
   "2b6a0527dc": "ab3ef2416e1f",
   "40082e8861": "8f7ad5cd6692",
   "4008da5374": "1d94f38bdc23",
@@ -681,6 +683,16 @@
     "İçli Köfte",
     "Sebze Graten",
     "Meyve"
+   ]
+  },
+  "fd86a4602cba": {
+   "added": "2026-12-31",
+   "hash": "960992a71a265dc4ee64a55b266cb7a9e0452733",
+   "items": [
+    "Mantar Çorba",
+    "Kemiksiz Tavuk Pirzola/Patates Garnitür",
+    "İç Pilav",
+    "Love Bombıng"
    ]
   }
  }

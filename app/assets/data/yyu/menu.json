@@ -762,6 +762,7 @@
       "name": "Erişteli Yeşil Mercimek"
      },
      {
+      "img": "dishes/5086cf7ce9.jpg",
       "kcal": 306,
       "key": "5086cf7ce9",
       "name": "Ekşili Sulu Köfte"
@@ -849,6 +850,7 @@
       "name": "Toyga Çorba"
      },
      {
+      "img": "dishes/17c421e42f.jpg",
       "kcal": 230,
       "key": "17c421e42f",
       "name": "Etli Patates Oturtma"
@@ -1021,5 +1023,5 @@
   }
  },
  "university": "yyu",
- "updated": "2026-12-31T00:25:52+03:00"
+ "updated": "2026-12-31T13:58:06+03:00"
 }

@@ -697,8 +697,9 @@
       "name": "Garnitürlü Pilav"
      },
      {
-      "key": "842a1c0bc0",
-      "name": "Tahinli Kemalpaşa"
+      "img": "dishes/c914dabbd7.jpg",
+      "key": "c914dabbd7",
+      "name": "Tel Kadayıf"
      },
      {
       "img": "dishes/5b7bbc3ecc.jpg",
@@ -1836,5 +1837,5 @@
   }
  },
  "university": "gsu",
- "updated": "2026-12-31T00:25:52+03:00"
+ "updated": "2026-12-31T13:58:06+03:00"
 }
