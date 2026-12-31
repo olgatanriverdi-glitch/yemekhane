@@ -1,52 +1,5 @@
 {
  "days": {
-  "2026-11-16": {
-   "lunch": {
-    "items": [
-     {
-      "key": "d7e347c1b4",
-      "name": "Geleneksel Tarhana Çorba"
-     },
-     {
-      "key": "94dbc8f7aa",
-      "name": "Meşhur Tekirdağ Köfte"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ]
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "key": "d7e347c1b4",
-      "name": "Geleneksel Tarhana Çorba"
-     },
-     {
-      "img": "dishes/e284be2c52.jpg",
-      "key": "e284be2c52",
-      "name": "Ispanak"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ]
-   }
-  },
   "2026-11-17": {
    "lunch": {
     "items": [
@@ -1503,5 +1456,5 @@
   }
  },
  "university": "nku",
- "updated": "2026-12-31T13:58:06+03:00"
+ "updated": "2027-01-01T00:25:13+03:00"
 }

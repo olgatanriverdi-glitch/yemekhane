@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-12-31": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/0955218757.jpg",
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "img": "dishes/bd571c7d2a.jpg",
-      "key": "bd571c7d2a",
-      "name": "Fırın Tavuk"
-     },
-     {
-      "img": "dishes/40440fb845.jpg",
-      "key": "40440fb845",
-      "name": "İç Pilav"
-     },
-     {
-      "img": "dishes/faa2e9e4f2.jpg",
-      "key": "faa2e9e4f2",
-      "name": "Supangle"
-     }
-    ]
-   }
-  },
   "2027-01-04": {
    "lunch": {
     "items": [
@@ -153,5 +127,5 @@
   }
  },
  "university": "mugla",
- "updated": "2026-12-31T13:58:06+03:00"
+ "updated": "2027-01-01T00:25:13+03:00"
 }

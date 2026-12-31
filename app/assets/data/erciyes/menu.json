@@ -1,75 +1,5 @@
 {
  "days": {
-  "2026-11-16": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/7599097195.jpg",
-      "kcal": 219,
-      "key": "7599097195",
-      "name": "Domates Çorba"
-     },
-     {
-      "kcal": 295,
-      "key": "7ec07f176e",
-      "name": "Piliç Sinitzel"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "kcal": 302,
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 70,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
-      "img": "dishes/244e9e2e55.jpg",
-      "kcal": 226,
-      "key": "244e9e2e55",
-      "name": "Tahin Helva"
-     }
-    ],
-    "kcal": 1112
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/7599097195.jpg",
-      "kcal": 219,
-      "key": "7599097195",
-      "name": "Domates Çorba"
-     },
-     {
-      "kcal": 295,
-      "key": "7ec07f176e",
-      "name": "Piliç Sinitzel"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "kcal": 302,
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 70,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
-      "img": "dishes/244e9e2e55.jpg",
-      "kcal": 226,
-      "key": "244e9e2e55",
-      "name": "Tahin Helva"
-     }
-    ],
-    "kcal": 1112
-   }
-  },
   "2026-11-17": {
    "dinner": {
     "items": [
@@ -2260,5 +2190,5 @@
   }
  },
  "university": "erciyes",
- "updated": "2026-12-31T13:58:06+03:00"
+ "updated": "2027-01-01T00:25:13+03:00"
 }

@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-16": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 135,
-      "key": "f9e3094533",
-      "name": "Toyga Çorba"
-     },
-     {
-      "img": "dishes/f71bbead41.jpg",
-      "kcal": 335,
-      "key": "f71bbead41",
-      "name": "Etli Kuru Fasülye"
-     },
-     {
-      "img": "dishes/fa4decda6a.jpg",
-      "kcal": 247,
-      "key": "fa4decda6a",
-      "name": "Şehriyeli Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/ec0228f614.jpg",
-      "kcal": 72,
-      "key": "ec0228f614",
-      "name": "Turşu"
-     }
-    ],
-    "kcal": 789
-   }
-  },
   "2026-11-17": {
    "lunch": {
     "items": [
@@ -1023,5 +993,5 @@
   }
  },
  "university": "yyu",
- "updated": "2026-12-31T13:58:06+03:00"
+ "updated": "2027-01-01T00:25:13+03:00"
 }

@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-11-16": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/7e9b1956f4.jpg",
-      "key": "7e9b1956f4",
-      "name": "Burdur Tarhana Çorba"
-     },
-     {
-      "img": "dishes/11e519bd24.jpg",
-      "key": "11e519bd24",
-      "name": "Et Yahni"
-     },
-     {
-      "img": "dishes/40440fb845.jpg",
-      "key": "40440fb845",
-      "name": "İç Pilav"
-     },
-     {
-      "key": "997a367c7d",
-      "name": "Makü Ayran"
-     }
-    ],
-    "kcal": 930
-   }
-  },
   "2026-11-17": {
    "lunch": {
     "items": [
@@ -1125,5 +1099,5 @@
   }
  },
  "university": "maku",
- "updated": "2026-12-31T13:58:06+03:00"
+ "updated": "2027-01-01T00:25:13+03:00"
 }

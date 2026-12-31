@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-16": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 390,
-      "key": "f60abccf41",
-      "name": "Etli Nohut/Mantı"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 260,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/aea2ed31ba.jpg",
-      "kcal": 230,
-      "key": "aea2ed31ba",
-      "name": "Terbiyeli Tavuk Çorbası"
-     },
-     {
-      "img": "dishes/ec0228f614.jpg",
-      "kcal": 65,
-      "key": "ec0228f614",
-      "name": "Turşu"
-     }
-    ],
-    "kcal": 945
-   }
-  },
   "2026-11-17": {
    "lunch": {
     "items": [
@@ -1014,8 +984,37 @@
     ],
     "kcal": 890
    }
+  },
+  "2027-01-31": {
+   "lunch": {
+    "items": [
+     {
+      "kcal": 320,
+      "key": "022d458336",
+      "name": "Mevsim Türlü"
+     },
+     {
+      "kcal": 290,
+      "key": "c9bf7aa111",
+      "name": "Meyhane Pilavı"
+     },
+     {
+      "img": "dishes/4fb733faf2.jpg",
+      "kcal": 190,
+      "key": "4fb733faf2",
+      "name": "Ezogelin Çorbası"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "kcal": 90,
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 890
+   }
   }
  },
  "university": "batman",
- "updated": "2026-12-31T13:58:06+03:00"
+ "updated": "2027-01-01T00:25:13+03:00"
 }

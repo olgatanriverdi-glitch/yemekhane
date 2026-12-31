@@ -1,32 +1,5 @@
 {
  "days": {
-  "2026-11-16": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/0955218757.jpg",
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "img": "dishes/d359bab6ba.jpg",
-      "key": "d359bab6ba",
-      "name": "Kıymalı Ispanak-Yoğurt"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 921
-   }
-  },
   "2026-11-17": {
    "lunch": {
     "items": [
@@ -1045,9 +1018,9 @@
       "name": "Tarhana Çorbası"
      },
      {
-      "img": "dishes/712effcf50.jpg",
-      "key": "712effcf50",
-      "name": "Patlıcan Kebabı"
+      "img": "dishes/5dfc480937.jpg",
+      "key": "5dfc480937",
+      "name": "Patlıcan Musakka"
      },
      {
       "img": "dishes/8636bfbc0a.jpg",
@@ -1065,5 +1038,5 @@
   }
  },
  "university": "nevsehir",
- "updated": "2026-12-31T13:58:06+03:00"
+ "updated": "2027-01-01T00:25:13+03:00"
 }

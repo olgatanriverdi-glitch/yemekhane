@@ -1,62 +1,5 @@
 {
  "days": {
-  "2026-11-16": {
-   "dinner": {
-    "items": [
-     {
-      "kcal": 112,
-      "key": "fee54a4d62",
-      "name": "Kafkas Çorba"
-     },
-     {
-      "img": "dishes/70d03ebb5e.jpg",
-      "kcal": 407,
-      "key": "70d03ebb5e",
-      "name": "Etli Kuru Fasulye (Kuru Fasulye Yemeği)"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "kcal": 466,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 65,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 1050
-   },
-   "lunch": {
-    "items": [
-     {
-      "kcal": 112,
-      "key": "fee54a4d62",
-      "name": "Kafkas Çorba"
-     },
-     {
-      "kcal": 407,
-      "key": "f99b14675f",
-      "name": "Püreli Tepsi Köfte (Vegan Köfte)"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 377,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 116,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1012
-   }
-  },
   "2026-11-17": {
    "dinner": {
     "items": [
@@ -2626,5 +2569,5 @@
   }
  },
  "university": "odtu",
- "updated": "2026-12-31T13:58:06+03:00"
+ "updated": "2027-01-01T00:25:13+03:00"
 }

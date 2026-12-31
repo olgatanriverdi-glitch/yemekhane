@@ -1,31 +1,5 @@
 {
  "days": {
-  "2026-11-16": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/8a1d66ed2e.jpg",
-      "key": "8a1d66ed2e",
-      "name": "Süzme Mercimek Çorbası"
-     },
-     {
-      "img": "dishes/49e356aea6.jpg",
-      "key": "49e356aea6",
-      "name": "Fırın Tavuk/Mantı/Güveç"
-     },
-     {
-      "img": "dishes/c0f70b9b0a.jpg",
-      "key": "c0f70b9b0a",
-      "name": "Şehriyeli Pirinç Pilavı/Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ]
-   }
-  },
   "2026-11-17": {
    "lunch": {
     "items": [
@@ -852,8 +826,32 @@
      }
     ]
    }
+  },
+  "2027-01-06": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "key": "9569932b84",
+      "name": "Tavuk Döner/Orman Kebap/Patates Oturtma"
+     },
+     {
+      "key": "159d058275",
+      "name": "Nohutlu Pirinç Pilavı/Makarna"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     }
+    ]
+   }
   }
  },
  "university": "bitlis",
- "updated": "2026-12-31T13:58:06+03:00"
+ "updated": "2027-01-01T00:25:13+03:00"
 }

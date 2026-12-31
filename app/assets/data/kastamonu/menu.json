@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-12-31": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 168,
-      "key": "990377f8ad",
-      "name": "Saray Çorba"
-     },
-     {
-      "img": "dishes/d151de6ce3.jpg",
-      "kcal": 332,
-      "key": "d151de6ce3",
-      "name": "Çoban Kavurma"
-     },
-     {
-      "kcal": 263,
-      "key": "f8f083a95b",
-      "name": "Şehriyeli Pirinç P"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 35,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     }
-    ],
-    "kcal": 798
-   }
-  },
   "2027-01-04": {
    "lunch": {
     "items": [
@@ -613,5 +584,5 @@
   }
  },
  "university": "kastamonu",
- "updated": "2026-12-31T13:58:06+03:00"
+ "updated": "2027-01-01T00:25:13+03:00"
 }

@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-16": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 121,
-      "key": "05624683c1",
-      "name": "Etli Kış Türlüsü"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "kcal": 325,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/0955218757.jpg",
-      "kcal": 180,
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 150,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     }
-    ],
-    "kcal": 776
-   }
-  },
   "2026-11-17": {
    "lunch": {
     "items": [
@@ -1183,5 +1153,5 @@
   }
  },
  "university": "inonu",
- "updated": "2026-12-31T13:58:06+03:00"
+ "updated": "2027-01-01T00:25:13+03:00"
 }

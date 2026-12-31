@@ -1,67 +1,5 @@
 {
  "days": {
-  "2026-11-16": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/664bfec39c.jpg",
-      "key": "664bfec39c",
-      "name": "Nohut Yemeği"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/ec0228f614.jpg",
-      "key": "ec0228f614",
-      "name": "Turşu"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     },
-     {
-      "img": "dishes/92485508df.jpg",
-      "key": "92485508df",
-      "name": "Tatlı"
-     }
-    ],
-    "kcal": 1235
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/664bfec39c.jpg",
-      "key": "664bfec39c",
-      "name": "Nohut Yemeği"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/c96fd73d5f.jpg",
-      "key": "c96fd73d5f",
-      "name": "Salata"
-     },
-     {
-      "img": "dishes/ec0228f614.jpg",
-      "key": "ec0228f614",
-      "name": "Turşu"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 875
-   }
-  },
   "2026-11-17": {
    "lunch": {
     "items": [
@@ -1823,5 +1761,5 @@
   }
  },
  "university": "deu",
- "updated": "2026-12-31T13:58:06+03:00"
+ "updated": "2027-01-01T00:25:13+03:00"
 }

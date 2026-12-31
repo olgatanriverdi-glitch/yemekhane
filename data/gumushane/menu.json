@@ -115,6 +115,7 @@
       "name": "Tavuk Sote"
      },
      {
+      "img": "dishes/ccc329e06a.jpg",
       "key": "ccc329e06a",
       "name": "Sebzeli Pirinç Pilavı"
      },
@@ -214,6 +215,7 @@
       "name": "Piliç Şiş"
      },
      {
+      "img": "dishes/ccc329e06a.jpg",
       "key": "ccc329e06a",
       "name": "Sebzeli Pirinç Pilavı"
      },
@@ -580,5 +582,5 @@
   }
  },
  "university": "gumushane",
- "updated": "2026-12-31T13:58:06+03:00"
+ "updated": "2027-01-01T00:25:13+03:00"
 }

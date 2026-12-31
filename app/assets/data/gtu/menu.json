@@ -1,55 +1,5 @@
 {
  "days": {
-  "2026-11-16": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 227,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "kcal": 462,
-      "key": "3cf6c5ef39",
-      "name": "Kremalı İsveç Köfte"
-     },
-     {
-      "kcal": 416,
-      "key": "e7a136fcd5",
-      "name": "Pirinç Pilav"
-     },
-     {
-      "kcal": 398,
-      "key": "99f4bc2075",
-      "name": "Cevizli Erişte"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 60,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     },
-     {
-      "kcal": 57,
-      "key": "b947faf326",
-      "name": "Yeşil Salata"
-     },
-     {
-      "kcal": 25,
-      "key": "3ef45fb941",
-      "name": "Karışık Turşu"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "kcal": 93,
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     }
-    ],
-    "note": "Yan yemekler seçeneklidir; kalorileri toplanmaz."
-   }
-  },
   "2026-11-17": {
    "lunch": {
     "items": [
@@ -497,6 +447,7 @@
       "name": "Şehriyeli Pirinç Pilavı"
      },
      {
+      "img": "dishes/f8275a5831.jpg",
       "kcal": 90,
       "key": "f8275a5831",
       "name": "İçecek"
@@ -965,6 +916,7 @@
       "name": "Patates Kızartması"
      },
      {
+      "img": "dishes/f8275a5831.jpg",
       "kcal": 90,
       "key": "f8275a5831",
       "name": "İçecek"
@@ -1015,6 +967,7 @@
       "name": "Patates Kızartması"
      },
      {
+      "img": "dishes/f8275a5831.jpg",
       "kcal": 90,
       "key": "f8275a5831",
       "name": "İçecek"
@@ -1388,6 +1341,7 @@
       "name": "Pirinç Pilavı"
      },
      {
+      "img": "dishes/f8275a5831.jpg",
       "kcal": 90,
       "key": "f8275a5831",
       "name": "İçecek"
@@ -1467,5 +1421,5 @@
   }
  },
  "university": "gtu",
- "updated": "2026-12-31T13:58:06+03:00"
+ "updated": "2027-01-01T00:25:13+03:00"
 }

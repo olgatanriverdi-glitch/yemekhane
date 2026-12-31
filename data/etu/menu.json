@@ -1,34 +1,5 @@
 {
  "days": {
-  "2026-11-16": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 180,
-      "key": "bbc4c1752f",
-      "name": "Şafak Çorbası"
-     },
-     {
-      "kcal": 375,
-      "key": "362e322857",
-      "name": "Tavuk Nugget (Patates Kızartması İle)"
-     },
-     {
-      "img": "dishes/18ccb4d264.jpg",
-      "kcal": 310,
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 60,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 925
-   }
-  },
   "2026-11-17": {
    "lunch": {
     "items": [
@@ -1012,5 +983,5 @@
   }
  },
  "university": "etu",
- "updated": "2026-12-31T13:58:06+03:00"
+ "updated": "2027-01-01T00:25:13+03:00"
 }

@@ -1,28 +1,5 @@
 {
  "days": {
-  "2026-11-16": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/7e2a438be8.jpg",
-      "key": "7e2a438be8",
-      "name": "Tavuk Haşlama"
-     },
-     {
-      "key": "343b2b32b4",
-      "name": "Peynirli Maydanozlu Kol Böreği"
-     },
-     {
-      "key": "539b744617",
-      "name": "Salçalı Şehriye Çorba"
-     },
-     {
-      "key": "78448d9ec8",
-      "name": "Cevizli Browni"
-     }
-    ]
-   }
-  },
   "2026-11-17": {
    "lunch": {
     "items": [
@@ -1333,5 +1310,5 @@
   }
  },
  "university": "gibtu",
- "updated": "2026-12-31T13:58:06+03:00"
+ "updated": "2027-01-01T00:25:13+03:00"
 }

@@ -1,36 +1,5 @@
 {
  "days": {
-  "2026-11-16": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/0955218757.jpg",
-      "kcal": 137,
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "img": "dishes/7cd7f2621e.jpg",
-      "kcal": 380,
-      "key": "7cd7f2621e",
-      "name": "Kıymalı Kuru Fasulye"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "kcal": 280,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/e430bca6db.jpg",
-      "kcal": 112,
-      "key": "e430bca6db",
-      "name": "Haydari"
-     }
-    ],
-    "kcal": 909
-   }
-  },
   "2026-11-17": {
    "lunch": {
     "items": [
@@ -1185,5 +1154,5 @@
   }
  },
  "university": "kafkas",
- "updated": "2026-12-31T13:58:06+03:00"
+ "updated": "2027-01-01T00:25:13+03:00"
 }

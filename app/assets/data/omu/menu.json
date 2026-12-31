@@ -1,28 +1,5 @@
 {
  "days": {
-  "2026-11-16": {
-   "lunch": {
-    "items": [
-     {
-      "key": "c3014dc010",
-      "name": "Mengen Çorba"
-     },
-     {
-      "img": "dishes/ca947b0d72.jpg",
-      "key": "ca947b0d72",
-      "name": "Ispanak Yemeği"
-     },
-     {
-      "key": "95c20a9481",
-      "name": "Cevizli Erişte Pilavı"
-     },
-     {
-      "key": "79ded7ea04",
-      "name": "Havuç Tarator"
-     }
-    ]
-   }
-  },
   "2026-11-17": {
    "lunch": {
     "items": [
@@ -753,5 +730,5 @@
   }
  },
  "university": "omu",
- "updated": "2026-12-31T13:58:06+03:00"
+ "updated": "2027-01-01T00:25:13+03:00"
 }
