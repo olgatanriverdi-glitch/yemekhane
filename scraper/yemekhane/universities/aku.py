@@ -13,7 +13,8 @@ from ..model import ay_no, baslik_yap_serbest, gun_icerigi, kisaltma_ac
 from .base import Universite, indir
 
 SAYFA_URL = "https://skultur.aku.edu.tr/2025/08/29/yemek-listesi/"
-HAFTA = re.compile(r"^(\d{1,2})\s*[-–]\s*(\d{1,2})\s+(\S+)\s+(\d{4})$")
+# '02-06 KASIM 2026', '30 KASIM-04 ARALIK 2026', '28 ARALIK 2026-1 OCAK 2027'
+HAFTA = re.compile(r"^(\d{1,2})(?:\s+([^\W\d]+)(?:\s+(\d{4}))?)?\s*[-–]\s*(\d{1,2})\s+([^\W\d]+)\s+(\d{4})$")
 GUNLER = ("PAZARTESİ", "SALI", "ÇARŞAMBA", "PERŞEMBE", "CUMA")
 KALEM = re.compile(r"^(.+?)\s*\((\d+)\s*kcal\)\s*$", re.I)
 
@@ -38,11 +39,13 @@ def pdf_menu(veri: bytes) -> dict:
         haftalar = []
         for metin, _, _, y, _ in satirlar:
             h = HAFTA.fullmatch(metin.strip())
-            if not h or not ay_no(h.group(3)):
+            if not h or not ay_no(h.group(5)) or (h.group(2) and not ay_no(h.group(2))):
                 continue
             try:
-                ilk = date(int(h.group(4)), ay_no(h.group(3)), int(h.group(1)))
-                son = date(ilk.year, ilk.month, int(h.group(2)))
+                son = date(int(h.group(6)), ay_no(h.group(5)), int(h.group(4)))
+                ilk_ay = ay_no(h.group(2)) if h.group(2) else son.month
+                ilk_yil = int(h.group(3)) if h.group(3) else son.year - (ilk_ay > son.month)
+                ilk = date(ilk_yil, ilk_ay, int(h.group(1)))
             except ValueError:
                 continue
             if ilk.weekday() == 0 and (son - ilk).days == 4:
@@ -55,12 +58,20 @@ def pdf_menu(veri: bytes) -> dict:
             if [s[0].strip() for s in basliklar] != list(GUNLER):
                 continue
             ogeler = [[] for _ in GUNLER]
+            yarim = [None] * len(GUNLER)  # alt satıra taşan yemek adının ilk yarısı: (metin, y)
             for metin, x, _, y, _ in sorted(alan, key=lambda s: -s[3]):
-                k = KALEM.fullmatch(metin.strip())
-                if not k or y >= min(s[3] for s in basliklar):
+                if y >= min(s[3] for s in basliklar):
                     continue
                 sutun = min(range(5), key=lambda n: abs(basliklar[n][1] - x))
-                oge = {"name": baslik_yap_serbest(kisaltma_ac(k.group(1).strip()))}
+                k = KALEM.fullmatch(metin.strip())
+                if not k:
+                    yarim[sutun] = (metin.strip(), y)
+                    continue
+                ad = k.group(1).strip()
+                if yarim[sutun] and yarim[sutun][1] - y <= 10 and yarim[sutun][0] != "TATİL":
+                    ad = yarim[sutun][0] + " " + ad
+                yarim[sutun] = None
+                oge = {"name": baslik_yap_serbest(kisaltma_ac(ad))}
                 if int(k.group(2)) > 0:
                     oge["kcal"] = int(k.group(2))
                 ogeler[sutun].append(oge)

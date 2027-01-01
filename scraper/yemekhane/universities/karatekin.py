@@ -15,7 +15,8 @@ SAYFA_URL = "https://www.karatekin.edu.tr/yemek-listesi"
 
 def sayfa_menu(sayfa: str) -> dict:
     sonuc = {}
-    for kart in re.findall(r'<article\b[^>]*class=[\'"]food-menu-day-card[\'"][^>]*>(.*?)</article>', sayfa, re.S | re.I):
+    # Bugünün kartında sınıf 'food-menu-day-card is-today' olur.
+    for kart in re.findall(r'<article\b[^>]*class=[\'"][^\'"]*\bfood-menu-day-card\b[^\'"]*[\'"][^>]*>(.*?)</article>', sayfa, re.S | re.I):
         baslik = re.search(r'<h2\b[^>]*class=[\'"]food-menu-day-heading[\'"][^>]*>(.*?)</h2>', kart, re.S | re.I)
         t = re.fullmatch(r"(\d{1,2})\s+(\S+)\s+\S+\s+(\d{4})", etiket_temizle(baslik.group(1))) if baslik else None
         ay = ay_no(t.group(2)) if t else None

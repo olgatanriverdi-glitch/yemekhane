@@ -1,280 +1,6 @@
 {
  "days": {
-  "2026-12-01": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4782e4b30f.jpg",
-      "kcal": 165,
-      "key": "4782e4b30f",
-      "name": "Şehriye Çorba"
-     },
-     {
-      "img": "dishes/4008da5374.jpg",
-      "kcal": 409,
-      "key": "4008da5374",
-      "name": "Pideli Köfte"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "kcal": 303,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/904e9c87e9.jpg",
-      "kcal": 200,
-      "key": "904e9c87e9",
-      "name": "Şekerpare"
-     }
-    ],
-    "kcal": 1077
-   }
-  },
-  "2026-12-02": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/a78f83ec68.jpg",
-      "kcal": 117,
-      "key": "a78f83ec68",
-      "name": "Mısır Çorba"
-     },
-     {
-      "kcal": 380,
-      "key": "a17c828005",
-      "name": "Behçıvan Kebabı"
-     },
-     {
-      "img": "dishes/c0403431e1.jpg",
-      "kcal": 350,
-      "key": "c0403431e1",
-      "name": "Arpa Şehriye Pilavı"
-     },
-     {
-      "img": "dishes/afebc72602.jpg",
-      "kcal": 163,
-      "key": "afebc72602",
-      "name": "Çiğ Köfte"
-     }
-    ],
-    "kcal": 1010
-   }
-  },
-  "2026-12-03": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 185,
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/9efcf143b4.jpg",
-      "kcal": 791,
-      "key": "9efcf143b4",
-      "name": "Kremalı Tavuklu Makarna"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 59,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "kcal": 93,
-      "key": "f7b84ad85a",
-      "name": "Meyve Suyu"
-     }
-    ],
-    "kcal": 1128
-   }
-  },
-  "2026-12-04": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/d61d397136.jpg",
-      "kcal": 92,
-      "key": "d61d397136",
-      "name": "Süzme Mercimek Çorba"
-     },
-     {
-      "img": "dishes/f36c7de058.jpg",
-      "kcal": 220,
-      "key": "f36c7de058",
-      "name": "Musakka"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "kcal": 303,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 60,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ],
-    "kcal": 675
-   }
-  },
-  "2026-12-07": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "kcal": 180,
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "img": "dishes/26886ee087.jpg",
-      "kcal": 544,
-      "key": "26886ee087",
-      "name": "Pilavüstü Tavuk Döner"
-     },
-     {
-      "img": "dishes/99a67d4042.jpg",
-      "kcal": 59,
-      "key": "99a67d4042",
-      "name": "Mevsim Salata"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 60,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 843
-   }
-  },
-  "2026-12-08": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/5abbdce7b9.jpg",
-      "kcal": 115,
-      "key": "5abbdce7b9",
-      "name": "Sebze Çorba"
-     },
-     {
-      "img": "dishes/d151de6ce3.jpg",
-      "kcal": 370,
-      "key": "d151de6ce3",
-      "name": "Çoban Kavurma"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 251,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/de8670087d.jpg",
-      "kcal": 360,
-      "key": "de8670087d",
-      "name": "Baklava"
-     }
-    ],
-    "kcal": 1096
-   }
-  },
-  "2026-12-09": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 92,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/77798bcfb4.jpg",
-      "kcal": 300,
-      "key": "77798bcfb4",
-      "name": "Nugget"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "kcal": 232,
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 60,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 684
-   }
-  },
-  "2026-12-10": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/f98b465287.jpg",
-      "kcal": 140,
-      "key": "f98b465287",
-      "name": "Yayla Çorba"
-     },
-     {
-      "kcal": 480,
-      "key": "1a8ca76659",
-      "name": "Avcı Kebabı"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "kcal": 303,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/c96fd73d5f.jpg",
-      "kcal": 59,
-      "key": "c96fd73d5f",
-      "name": "Salata"
-     }
-    ],
-    "kcal": 982
-   }
-  },
-  "2026-12-11": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 188,
-      "key": "7e85f5098f",
-      "name": "Köylü Çorba"
-     },
-     {
-      "kcal": 300,
-      "key": "9c7633de95",
-      "name": "Kıymalı Nohut Tava"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 251,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/ea90a960e8.jpg",
-      "kcal": 190,
-      "key": "ea90a960e8",
-      "name": "Islak Kek"
-     }
-    ],
-    "kcal": 929
-   }
-  },
-  "2026-12-14": {
+  "2027-01-04": {
    "lunch": {
     "items": [
      {
@@ -285,8 +11,8 @@
      },
      {
       "kcal": 476,
-      "key": "da7702e5f5",
-      "name": "İskerder Kebab (Yoğurt)"
+      "key": "0978bae746",
+      "name": "İskender Kebap (Yoğurtlu)"
      },
      {
       "img": "dishes/25b07cf14e.jpg",
@@ -304,36 +30,7 @@
     "kcal": 878
    }
   },
-  "2026-12-15": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "kcal": 180,
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "kcal": 250,
-      "key": "263d3468ac",
-      "name": "Fırın Tavuk/Adana Kebap"
-     },
-     {
-      "kcal": 287,
-      "key": "99f4bc2075",
-      "name": "Cevizli Erişte"
-     },
-     {
-      "img": "dishes/ed47fcacda.jpg",
-      "kcal": 115,
-      "key": "ed47fcacda",
-      "name": "Pembe Sultan"
-     }
-    ],
-    "kcal": 832
-   }
-  },
-  "2026-12-16": {
+  "2027-01-05": {
    "lunch": {
     "items": [
      {
@@ -343,9 +40,10 @@
       "name": "Domates Çorba"
      },
      {
+      "img": "dishes/a8071a33a4.jpg",
       "kcal": 313,
-      "key": "e94033e3c8",
-      "name": "Tavuk Hamburger"
+      "key": "a8071a33a4",
+      "name": "Tavuk Burger"
      },
      {
       "kcal": 107,
@@ -354,14 +52,74 @@
      },
      {
       "kcal": 93,
-      "key": "f7614f5443",
-      "name": "Meyva Suyu"
+      "key": "f7b84ad85a",
+      "name": "Meyve Suyu"
      }
     ],
     "kcal": 708
    }
   },
-  "2026-12-17": {
+  "2027-01-06": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/2c0e163a7d.jpg",
+      "kcal": 121,
+      "key": "2c0e163a7d",
+      "name": "Tarhana Çorba"
+     },
+     {
+      "kcal": 438,
+      "key": "1178938d99",
+      "name": "Nohutlu Pilav Üstü Tiftik Tavuk"
+     },
+     {
+      "img": "dishes/ec0228f614.jpg",
+      "kcal": 54,
+      "key": "ec0228f614",
+      "name": "Turşu"
+     },
+     {
+      "img": "dishes/130325aac9.jpg",
+      "kcal": 90,
+      "key": "130325aac9",
+      "name": "Ezme"
+     }
+    ],
+    "kcal": 703
+   }
+  },
+  "2027-01-07": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/a78f83ec68.jpg",
+      "kcal": 117,
+      "key": "a78f83ec68",
+      "name": "Mısır Çorba"
+     },
+     {
+      "kcal": 308,
+      "key": "aa7693cadb",
+      "name": "Püreli Köfte"
+     },
+     {
+      "img": "dishes/2356abfde0.jpg",
+      "kcal": 252,
+      "key": "2356abfde0",
+      "name": "Sebzeli Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "kcal": 60,
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ],
+    "kcal": 737
+   }
+  },
+  "2027-01-08": {
    "lunch": {
     "items": [
      {
@@ -371,251 +129,41 @@
       "name": "Ezogelin Çorba"
      },
      {
-      "img": "dishes/19732f01d3.jpg",
-      "kcal": 250,
-      "key": "19732f01d3",
-      "name": "Tavuk Şiş"
+      "img": "dishes/9efcf143b4.jpg",
+      "kcal": 791,
+      "key": "9efcf143b4",
+      "name": "Kremalı Tavuklu Makarna"
      },
      {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 253,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/aa2426d85c.jpg",
-      "kcal": 368,
-      "key": "aa2426d85c",
-      "name": "Mozaik Pasta"
-     }
-    ],
-    "kcal": 1056
-   }
-  },
-  "2026-12-18": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/41393d3b18.jpg",
-      "kcal": 160,
-      "key": "41393d3b18",
-      "name": "Kremalı Mantar Çorba"
-     },
-     {
-      "img": "dishes/2c4b997c75.jpg",
-      "kcal": 250,
-      "key": "2c4b997c75",
-      "name": "Taze Fasulye"
-     },
-     {
-      "img": "dishes/af6741872c.jpg",
-      "kcal": 200,
-      "key": "af6741872c",
-      "name": "Fırın Makarna"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 80,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 690
-   }
-  },
-  "2026-12-21": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 92,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/60d79896ec.jpg",
-      "kcal": 286,
-      "key": "60d79896ec",
-      "name": "Gemici Usulü Kuru Fasulye"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "kcal": 303,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 62,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ],
-    "kcal": 743
-   }
-  },
-  "2026-12-22": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/7599097195.jpg",
-      "kcal": 195,
-      "key": "7599097195",
-      "name": "Domates Çorba"
-     },
-     {
-      "kcal": 283,
-      "key": "71127d15c0",
-      "name": "Sebzeli Misket Köfte"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 251,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
+      "img": "dishes/c96fd73d5f.jpg",
       "kcal": 59,
-      "key": "f1db7bea12",
-      "name": "Havuç-Turp Salatası"
+      "key": "c96fd73d5f",
+      "name": "Salata"
+     },
+     {
+      "img": "dishes/de8670087d.jpg",
+      "kcal": 360,
+      "key": "de8670087d",
+      "name": "Baklava"
      }
     ],
-    "kcal": 788
+    "kcal": 1395
    }
   },
-  "2026-12-23": {
+  "2027-01-11": {
    "lunch": {
     "items": [
      {
-      "img": "dishes/609e4d1fa0.jpg",
+      "img": "dishes/5abbdce7b9.jpg",
       "kcal": 110,
-      "key": "609e4d1fa0",
-      "name": "Kremalı Sebze Çorba"
+      "key": "5abbdce7b9",
+      "name": "Sebze Çorba"
      },
      {
-      "kcal": 208,
-      "key": "5d6edb0261",
-      "name": "Piliç Roti"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "kcal": 232,
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/35fc6d36dc.jpg",
-      "kcal": 532,
-      "key": "35fc6d36dc",
-      "name": "İrmik Helva"
-     }
-    ],
-    "kcal": 1082
-   }
-  },
-  "2026-12-24": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 188,
-      "key": "7e85f5098f",
-      "name": "Köylü Çorba"
-     },
-     {
-      "kcal": 213,
-      "key": "552664a671",
-      "name": "Mantarlı Et Sote"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "kcal": 303,
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 80,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 784
-   }
-  },
-  "2026-12-25": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/2c0e163a7d.jpg",
-      "kcal": 180,
-      "key": "2c0e163a7d",
-      "name": "Tarhana Çorba"
-     },
-     {
-      "kcal": 400,
-      "key": "c6b645443b",
-      "name": "Tavuklu Saray Kebabı"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "kcal": 251,
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/1087b76fa2.jpg",
-      "kcal": 348,
-      "key": "1087b76fa2",
-      "name": "Revani"
-     }
-    ],
-    "kcal": 1179
-   }
-  },
-  "2026-12-28": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/22dd093862.jpg",
-      "kcal": 92,
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "kcal": 300,
-      "key": "1239a3d57c",
-      "name": "Şnitzel"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "kcal": 252,
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "kcal": 60,
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 704
-   }
-  },
-  "2026-12-29": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4782e4b30f.jpg",
-      "kcal": 165,
-      "key": "4782e4b30f",
-      "name": "Şehriye Çorba"
-     },
-     {
-      "img": "dishes/415cd292c5.jpg",
-      "kcal": 370,
-      "key": "415cd292c5",
-      "name": "Kıymalı Patates Oturtma"
+      "img": "dishes/890b8e3990.jpg",
+      "kcal": 330,
+      "key": "890b8e3990",
+      "name": "Etli Nohut"
      },
      {
       "img": "dishes/25b07cf14e.jpg",
@@ -625,20 +173,50 @@
      },
      {
       "img": "dishes/c96fd73d5f.jpg",
-      "kcal": 100,
+      "kcal": 59,
       "key": "c96fd73d5f",
       "name": "Salata"
      }
     ],
-    "kcal": 886
+    "kcal": 750
    }
   },
-  "2026-12-31": {
+  "2027-01-12": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/4782e4b30f.jpg",
+      "kcal": 141,
+      "key": "4782e4b30f",
+      "name": "Şehriye Çorba"
+     },
+     {
+      "kcal": 380,
+      "key": "1e3a81be4a",
+      "name": "Mantarlı Tavuk Sote"
+     },
+     {
+      "img": "dishes/bac7d91091.jpg",
+      "kcal": 232,
+      "key": "bac7d91091",
+      "name": "Makarna"
+     },
+     {
+      "img": "dishes/e430bca6db.jpg",
+      "kcal": 64,
+      "key": "e430bca6db",
+      "name": "Haydari"
+     }
+    ],
+    "kcal": 817
+   }
+  },
+  "2027-01-13": {
    "lunch": {
     "items": [
      {
       "img": "dishes/bf8474c8b9.jpg",
-      "kcal": 185,
+      "kcal": 175,
       "key": "bf8474c8b9",
       "name": "Ezogelin Çorba"
      },
@@ -656,15 +234,379 @@
      },
      {
       "img": "dishes/ed17271d58.jpg",
-      "kcal": 60,
+      "kcal": 80,
       "key": "ed17271d58",
       "name": "Meyve"
      }
     ],
-    "kcal": 804
+    "kcal": 814
+   }
+  },
+  "2027-01-14": {
+   "lunch": {
+    "items": [
+     {
+      "kcal": 188,
+      "key": "7e85f5098f",
+      "name": "Köylü Çorba"
+     },
+     {
+      "img": "dishes/bd571c7d2a.jpg",
+      "kcal": 260,
+      "key": "bd571c7d2a",
+      "name": "Fırın Tavuk"
+     },
+     {
+      "img": "dishes/bac7d91091.jpg",
+      "kcal": 232,
+      "key": "bac7d91091",
+      "name": "Makarna"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "kcal": 60,
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ],
+    "kcal": 740
+   }
+  },
+  "2027-01-15": {
+   "lunch": {
+    "items": [
+     {
+      "kcal": 160,
+      "key": "f31d52a3b0",
+      "name": "Kremalı Mantarlı Çorba"
+     },
+     {
+      "img": "dishes/415cd292c5.jpg",
+      "kcal": 470,
+      "key": "415cd292c5",
+      "name": "Kıymalı Patates Oturtma"
+     },
+     {
+      "img": "dishes/25b07cf14e.jpg",
+      "kcal": 251,
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/ba50d196d7.jpg",
+      "kcal": 167,
+      "key": "ba50d196d7",
+      "name": "Kemalpaşa Tatlısı"
+     }
+    ],
+    "kcal": 1048
+   }
+  },
+  "2027-01-18": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/2c0e163a7d.jpg",
+      "kcal": 180,
+      "key": "2c0e163a7d",
+      "name": "Tarhana Çorba"
+     },
+     {
+      "img": "dishes/40082e8861.jpg",
+      "kcal": 544,
+      "key": "40082e8861",
+      "name": "Pilav Üstü Tavuk Döner"
+     },
+     {
+      "img": "dishes/c96fd73d5f.jpg",
+      "kcal": 59,
+      "key": "c96fd73d5f",
+      "name": "Salata"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "kcal": 60,
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ],
+    "kcal": 843
+   }
+  },
+  "2027-01-19": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/7599097195.jpg",
+      "kcal": 195,
+      "key": "7599097195",
+      "name": "Domates Çorba"
+     },
+     {
+      "kcal": 425,
+      "key": "948239442f",
+      "name": "Kilis Tava"
+     },
+     {
+      "img": "dishes/25b07cf14e.jpg",
+      "kcal": 251,
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "kcal": 62,
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     }
+    ],
+    "kcal": 933
+   }
+  },
+  "2027-01-20": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/22dd093862.jpg",
+      "kcal": 92,
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "img": "dishes/e9977e6607.jpg",
+      "kcal": 283,
+      "key": "e9977e6607",
+      "name": "Ekşili Köfte"
+     },
+     {
+      "img": "dishes/af6741872c.jpg",
+      "kcal": 303,
+      "key": "af6741872c",
+      "name": "Fırın Makarna"
+     },
+     {
+      "img": "dishes/35fc6d36dc.jpg",
+      "kcal": 532,
+      "key": "35fc6d36dc",
+      "name": "İrmik Helva"
+     }
+    ],
+    "kcal": 1210
+   }
+  },
+  "2027-01-21": {
+   "lunch": {
+    "items": [
+     {
+      "kcal": 150,
+      "key": "5a3a0bfe26",
+      "name": "Minestrone Çorba"
+     },
+     {
+      "img": "dishes/c7cadac826.jpg",
+      "kcal": 380,
+      "key": "c7cadac826",
+      "name": "Bahçıvan Kebabı"
+     },
+     {
+      "img": "dishes/c0403431e1.jpg",
+      "kcal": 350,
+      "key": "c0403431e1",
+      "name": "Arpa Şehriye Pilavı"
+     },
+     {
+      "img": "dishes/afebc72602.jpg",
+      "kcal": 163,
+      "key": "afebc72602",
+      "name": "Çiğ Köfte"
+     }
+    ],
+    "kcal": 1043
+   }
+  },
+  "2027-01-22": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/0031f3b1cf.jpg",
+      "kcal": 370,
+      "key": "0031f3b1cf",
+      "name": "Beyran Çorba"
+     },
+     {
+      "img": "dishes/60d79896ec.jpg",
+      "kcal": 286,
+      "key": "60d79896ec",
+      "name": "Gemici Usulü Kuru Fasulye"
+     },
+     {
+      "img": "dishes/8636bfbc0a.jpg",
+      "kcal": 303,
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/ea90a960e8.jpg",
+      "kcal": 190,
+      "key": "ea90a960e8",
+      "name": "Islak Kek"
+     }
+    ],
+    "kcal": 1149
+   }
+  },
+  "2027-01-25": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/22dd093862.jpg",
+      "kcal": 92,
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "img": "dishes/890b8e3990.jpg",
+      "kcal": 300,
+      "key": "890b8e3990",
+      "name": "Etli Nohut"
+     },
+     {
+      "img": "dishes/8636bfbc0a.jpg",
+      "kcal": 303,
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "kcal": 62,
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     }
+    ],
+    "kcal": 757
+   }
+  },
+  "2027-01-26": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/4782e4b30f.jpg",
+      "kcal": 141,
+      "key": "4782e4b30f",
+      "name": "Şehriye Çorba"
+     },
+     {
+      "kcal": 262,
+      "key": "aea7ea71cd",
+      "name": "Rosto Köfte"
+     },
+     {
+      "img": "dishes/25b07cf14e.jpg",
+      "kcal": 251,
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "kcal": 80,
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ],
+    "kcal": 734
+   }
+  },
+  "2027-01-27": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/2c0e163a7d.jpg",
+      "kcal": 180,
+      "key": "2c0e163a7d",
+      "name": "Tarhana Çorba"
+     },
+     {
+      "img": "dishes/7e2a438be8.jpg",
+      "kcal": 297,
+      "key": "7e2a438be8",
+      "name": "Tavuk Haşlama"
+     },
+     {
+      "img": "dishes/bac7d91091.jpg",
+      "kcal": 232,
+      "key": "bac7d91091",
+      "name": "Makarna"
+     },
+     {
+      "img": "dishes/130325aac9.jpg",
+      "kcal": 90,
+      "key": "130325aac9",
+      "name": "Ezme"
+     }
+    ],
+    "kcal": 799
+   }
+  },
+  "2027-01-28": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/a78f83ec68.jpg",
+      "kcal": 117,
+      "key": "a78f83ec68",
+      "name": "Mısır Çorba"
+     },
+     {
+      "kcal": 338,
+      "key": "b728c6e0b9",
+      "name": "Kıymalı Karnıbahar Graten"
+     },
+     {
+      "img": "dishes/8636bfbc0a.jpg",
+      "kcal": 303,
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "kcal": 132,
+      "key": "b3743cd135",
+      "name": "Kakaolu Puding"
+     }
+    ],
+    "kcal": 890
+   }
+  },
+  "2027-01-29": {
+   "lunch": {
+    "items": [
+     {
+      "kcal": 93,
+      "key": "c3014dc010",
+      "name": "Mengen Çorba"
+     },
+     {
+      "img": "dishes/05403cc507.jpg",
+      "kcal": 200,
+      "key": "05403cc507",
+      "name": "Etli Güveç"
+     },
+     {
+      "img": "dishes/25b07cf14e.jpg",
+      "kcal": 251,
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/ed47fcacda.jpg",
+      "kcal": 115,
+      "key": "ed47fcacda",
+      "name": "Pembe Sultan"
+     }
+    ],
+    "kcal": 659
    }
   }
  },
  "university": "karatekin",
- "updated": "2026-12-30T13:46:55+03:00"
+ "updated": "2027-01-01T14:37:11+03:00"
 }

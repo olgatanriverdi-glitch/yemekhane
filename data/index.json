@@ -192,7 +192,7 @@
   },
   {
    "city": "Ankara",
-   "firstDay": "2026-11-09",
+   "firstDay": "2026-11-17",
    "hours": {
     "lunch": {
      "approx": false,
@@ -204,7 +204,7 @@
     }
    },
    "id": "asbu",
-   "lastDay": "2026-12-22",
+   "lastDay": "2026-12-25",
    "meals": [
     "lunch",
     "vegetarian"
@@ -866,7 +866,7 @@
   },
   {
    "city": "Karabük",
-   "firstDay": "2026-12-01",
+   "firstDay": "2027-01-04",
    "hours": {
     "lunch": {
      "approx": true,
@@ -874,7 +874,7 @@
     }
    },
    "id": "karabuk",
-   "lastDay": "2026-12-31",
+   "lastDay": "2027-01-29",
    "meals": [
     "lunch"
    ],
@@ -1116,7 +1116,7 @@
   },
   {
    "city": "Kırşehir",
-   "firstDay": "2026-11-09",
+   "firstDay": "2026-11-17",
    "hours": {
     "lunch": {
      "approx": true,
@@ -1124,7 +1124,7 @@
     }
    },
    "id": "ahievran",
-   "lastDay": "2026-12-25",
+   "lastDay": "2027-01-08",
    "meals": [
     "lunch"
    ],
@@ -1186,7 +1186,7 @@
   },
   {
    "city": "Çankırı",
-   "firstDay": "2026-12-01",
+   "firstDay": "2027-01-04",
    "hours": {
     "lunch": {
      "approx": true,
@@ -1194,7 +1194,7 @@
     }
    },
    "id": "karatekin",
-   "lastDay": "2026-12-31",
+   "lastDay": "2027-01-29",
    "meals": [
     "lunch"
    ],
@@ -1681,7 +1681,7 @@
   },
   {
    "city": "Uşak",
-   "firstDay": "2026-11-09",
+   "firstDay": "2026-11-17",
    "hours": {
     "lunch": {
      "approx": true,
@@ -1689,7 +1689,7 @@
     }
    },
    "id": "usak",
-   "lastDay": "2026-12-31",
+   "lastDay": "2027-01-18",
    "meals": [
     "lunch",
     "vegetarian"
@@ -1900,7 +1900,7 @@
     }
    },
    "id": "rte",
-   "lastDay": "2026-12-22",
+   "lastDay": "2026-12-25",
    "meals": [
     "lunch"
    ],
@@ -2095,7 +2095,7 @@
     }
    },
    "id": "mtu",
-   "lastDay": "2026-12-22",
+   "lastDay": "2027-01-01",
    "meals": [
     "lunch"
    ],
@@ -2162,6 +2162,6 @@
    "source": "https://www.istiklal.edu.tr/sksdb/beslenme-ve-kafeterya"
   }
  ],
- "updated": "2027-01-01T14:07:05+03:00",
+ "updated": "2027-01-01T14:37:11+03:00",
  "version": 1
 }
