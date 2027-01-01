@@ -81,7 +81,7 @@
   },
   {
    "city": "Ankara",
-   "firstDay": "2026-12-29",
+   "firstDay": "2026-12-30",
    "hours": {
     "breakfast": {
      "approx": false,
@@ -320,7 +320,7 @@
   },
   {
    "city": "İstanbul",
-   "firstDay": "2026-12-30",
+   "firstDay": "2026-12-31",
    "hours": {
     "dinner": {
      "approx": false,
@@ -353,7 +353,7 @@
   },
   {
    "city": "İstanbul",
-   "firstDay": "2026-12-01",
+   "firstDay": "2027-01-01",
    "hours": {
     "dinner": {
      "approx": false,
@@ -1229,7 +1229,7 @@
   },
   {
    "city": "Sinop",
-   "firstDay": "2026-12-01",
+   "firstDay": "2027-01-01",
    "hours": {
     "lunch": {
      "approx": true,
@@ -1237,7 +1237,7 @@
     }
    },
    "id": "sinop",
-   "lastDay": "2026-12-31",
+   "lastDay": "2027-01-31",
    "meals": [
     "lunch"
    ],
@@ -1911,7 +1911,7 @@
   },
   {
    "city": "Gümüşhane",
-   "firstDay": "2026-12-01",
+   "firstDay": "2027-01-04",
    "hours": {
     "lunch": {
      "approx": true,
@@ -1919,7 +1919,7 @@
     }
    },
    "id": "gumushane",
-   "lastDay": "2026-12-31",
+   "lastDay": "2027-01-15",
    "meals": [
     "lunch"
    ],
@@ -2162,6 +2162,6 @@
    "source": "https://www.istiklal.edu.tr/sksdb/beslenme-ve-kafeterya"
   }
  ],
- "updated": "2027-01-01T00:25:13+03:00",
+ "updated": "2027-01-01T14:07:05+03:00",
  "version": 1
 }

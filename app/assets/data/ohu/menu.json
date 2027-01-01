@@ -74,6 +74,7 @@
       "name": "Soslu Makarna"
      },
      {
+      "img": "dishes/6382f29ca0.jpg",
       "key": "6382f29ca0",
       "name": "Mevsim Salata/İrmik Helva 950/1265"
      }
@@ -217,6 +218,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/87ddb18a5b.jpg",
       "key": "87ddb18a5b",
       "name": "Kremalı Şehriye Çorba"
      },
@@ -521,5 +523,5 @@
   }
  },
  "university": "ohu",
- "updated": "2027-01-01T00:25:13+03:00"
+ "updated": "2027-01-01T14:07:05+03:00"
 }

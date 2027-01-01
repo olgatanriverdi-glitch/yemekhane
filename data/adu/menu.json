@@ -596,6 +596,7 @@
       "name": "Et Döner&Salata"
      },
      {
+      "img": "dishes/fc234c58bc.jpg",
       "kcal": 370,
       "key": "fc234c58bc",
       "name": "Tel Şehriyeli Pirinç Pilavı"
@@ -771,6 +772,7 @@
       "name": "Etli Kuru Fasulye"
      },
      {
+      "img": "dishes/fc234c58bc.jpg",
       "kcal": 370,
       "key": "fc234c58bc",
       "name": "Tel Şehriyeli Pirinç Pilavı"
@@ -945,6 +947,7 @@
       "name": "Manisa Kebabı"
      },
      {
+      "img": "dishes/fc234c58bc.jpg",
       "kcal": 370,
       "key": "fc234c58bc",
       "name": "Tel Şehriyeli Pirinç Pilavı"
@@ -1003,6 +1006,7 @@
       "name": "Etli Kuru Fasulye"
      },
      {
+      "img": "dishes/fc234c58bc.jpg",
       "kcal": 370,
       "key": "fc234c58bc",
       "name": "Tel Şehriyeli Pirinç Pilavı"
@@ -1105,5 +1109,5 @@
   }
  },
  "university": "adu",
- "updated": "2027-01-01T00:25:13+03:00"
+ "updated": "2027-01-01T14:07:05+03:00"
 }

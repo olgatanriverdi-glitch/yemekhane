@@ -363,10 +363,10 @@
       "name": "Mercimek Çorba"
      },
      {
-      "img": "dishes/078c778ebe.jpg",
-      "kcal": 447,
-      "key": "078c778ebe",
-      "name": "Et Döner"
+      "img": "dishes/17d2e9100f.jpg",
+      "kcal": 420,
+      "key": "17d2e9100f",
+      "name": "Tavuk Döner"
      },
      {
       "img": "dishes/8636bfbc0a.jpg",
@@ -381,7 +381,7 @@
       "name": "Ayran"
      }
     ],
-    "kcal": 988
+    "kcal": 961
    },
    "lunch": {
     "items": [
@@ -392,10 +392,10 @@
       "name": "Mercimek Çorba"
      },
      {
-      "img": "dishes/078c778ebe.jpg",
-      "kcal": 447,
-      "key": "078c778ebe",
-      "name": "Et Döner"
+      "img": "dishes/17d2e9100f.jpg",
+      "kcal": 420,
+      "key": "17d2e9100f",
+      "name": "Tavuk Döner"
      },
      {
       "img": "dishes/8636bfbc0a.jpg",
@@ -410,7 +410,7 @@
       "name": "Ayran"
      }
     ],
-    "kcal": 988
+    "kcal": 961
    },
    "vegetarian": {
     "items": [
@@ -1230,5 +1230,5 @@
   }
  },
  "university": "esogu",
- "updated": "2027-01-01T00:25:13+03:00"
+ "updated": "2027-01-01T14:07:05+03:00"
 }

@@ -153,6 +153,7 @@
       "name": "Zeytinyağlı Enginar Dolma"
      },
      {
+      "img": "dishes/53653f0d64.jpg",
       "key": "53653f0d64",
       "name": "Zerdeçallı Bulgur Salata"
      },
@@ -573,6 +574,7 @@
    "dinner": {
     "items": [
      {
+      "img": "dishes/bef832a740.jpg",
       "key": "bef832a740",
       "name": "Domatesli Biberli Tavuk Pirzola / Patates Kızartması"
      },
@@ -1377,6 +1379,7 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/bef832a740.jpg",
       "key": "bef832a740",
       "name": "Domatesli Biberli Tavuk Pirzola / Patates Kızartması"
      },
@@ -1417,6 +1420,7 @@
       "name": "Arpa Şehriyeli Pirinç Pilavı"
      },
      {
+      "img": "dishes/d38a779f6c.jpg",
       "key": "d38a779f6c",
       "name": "Renk Cümbüşü"
      },
@@ -1590,5 +1594,5 @@
   }
  },
  "university": "uludag",
- "updated": "2027-01-01T00:25:13+03:00"
+ "updated": "2027-01-01T14:07:05+03:00"
 }

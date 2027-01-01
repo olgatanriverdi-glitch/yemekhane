@@ -1,63 +1,5 @@
 {
  "days": {
-  "2026-12-30": {
-   "dinner": {
-    "items": [
-     {
-      "key": "ba810116bb",
-      "name": "Andaloz Çorbası"
-     },
-     {
-      "img": "dishes/1e0a78e916.jpg",
-      "key": "1e0a78e916",
-      "name": "Orman Kebabı"
-     },
-     {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/321b4fe3c9.jpg",
-      "key": "321b4fe3c9",
-      "name": "Mevsim Salatası"
-     },
-     {
-      "img": "dishes/2be1b1ba72.jpg",
-      "key": "2be1b1ba72",
-      "name": "Kola"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "key": "fce91b9059",
-      "name": "Alaca Çorbası"
-     },
-     {
-      "img": "dishes/a761173c3d.jpg",
-      "key": "a761173c3d",
-      "name": "Kıymalı Kabak"
-     },
-     {
-      "img": "dishes/53e350c35e.jpg",
-      "key": "53e350c35e",
-      "name": "Peynirli Kol Böreği"
-     },
-     {
-      "img": "dishes/9c8d655ef5.jpg",
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
-     },
-     {
-      "img": "dishes/f3f84c9554.jpg",
-      "key": "f3f84c9554",
-      "name": "Browni"
-     }
-    ]
-   }
-  },
   "2026-12-31": {
    "dinner": {
     "items": [
@@ -1988,5 +1930,5 @@
   }
  },
  "university": "itu",
- "updated": "2027-01-01T00:25:13+03:00"
+ "updated": "2027-01-01T14:07:05+03:00"
 }
