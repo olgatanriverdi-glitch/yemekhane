@@ -1,10 +1,5 @@
 {
  "dates": {
-  "2026-11-10": "4efd187fede8",
-  "2026-11-11": "fb6cb3d76923",
-  "2026-11-12": "05a967c1c011",
-  "2026-11-13": "8a9afd398373",
-  "2026-11-16": "c1397cac871e",
   "2026-11-17": "60eab455cb15",
   "2026-11-18": "6c2b5a59d5a6",
   "2026-11-19": "afb67ff41e7b",
@@ -32,16 +27,22 @@
   "2026-12-22": "a2663879c827",
   "2026-12-23": "1d94f38bdc23",
   "2026-12-24": "de4c014c9f77",
-  "2026-12-25": "617c96fedec9"
+  "2026-12-25": "617c96fedec9",
+  "2026-12-28": "ab3ef2416e1f",
+  "2026-12-29": "cf7c0e590a19",
+  "2026-12-30": "e563fb5f6949",
+  "2026-12-31": "fd86a4602cba"
  },
  "main": {
   "025eacfe0c": "8f579a24b2f7",
   "04aa480c87": "ae8faa9af025",
   "0d239a15f0": "0c392a343d99",
+  "1097fc6f54": "e563fb5f6949",
   "1da7bd5f6e": "fb6cb3d76923",
   "211964d15e": "41a246d21c3d",
   "2708894824": "617c96fedec9",
-  "2b6a0527dc": "05a967c1c011",
+  "2803633aa3": "fd86a4602cba",
+  "2b6a0527dc": "ab3ef2416e1f",
   "40082e8861": "8f7ad5cd6692",
   "4008da5374": "1d94f38bdc23",
   "495c83bde2": "000921e4ea3c",
@@ -54,7 +55,7 @@
   "63aa93689c": "8bb27a0bad0c",
   "694df91308": "a82185831a06",
   "7bae814a67": "841a2d2af8ed",
-  "890b8e3990": "21ec6ff38593",
+  "890b8e3990": "cf7c0e590a19",
   "91d34270c6": "8a9afd398373",
   "9bd36390ba": "3d079491ea57",
   "9f0828ef41": "4b9dc9995fd3",
@@ -493,6 +494,16 @@
     "Meyve"
    ]
   },
+  "ab3ef2416e1f": {
+   "added": "2026-12-28",
+   "hash": "948ba89accd9333a01700b77fbb779650e795249",
+   "items": [
+    "Yeşil Mercimek Çorba",
+    "Kajun Baharatlı Tavuk/Ketçap-mayonez",
+    "Soslu Spagetti",
+    "Coleslaw"
+   ]
+  },
   "ae8faa9af025": {
    "added": "2026-11-26",
    "hash": "b06994a3bf90d37d0f814ac76fded6ccb1aeb1e9",
@@ -573,6 +584,16 @@
     "Ayran"
    ]
   },
+  "cf7c0e590a19": {
+   "added": "2026-12-29",
+   "hash": "9ada0d6be04a11be7fa285652a474d3f9e82e8f0",
+   "items": [
+    "Beypazarı Tarhana Çorba",
+    "Etli Nohut",
+    "Bulgur Pilavı/Turşu",
+    "Çikolatalı Brownie"
+   ]
+  },
   "d586769bf8d6": {
    "added": "2026-12-11",
    "hash": "65003d09a496dd7f590a98afe7d1404020c2a11b",
@@ -613,6 +634,16 @@
     "Kakaolu Puding"
    ]
   },
+  "e563fb5f6949": {
+   "added": "2026-12-30",
+   "hash": "29282956dc4d19df920c275c008bed6524ef77d9",
+   "items": [
+    "Kırmızı Mercimek Çorba",
+    "Orman Kebap",
+    "Şehriyeli Pirinç Pilavı",
+    "Meyve"
+   ]
+  },
   "f6784bbc19c2": {
    "added": "2026-10-13",
    "hash": "c854aa1c3b36c9811d7729f831c144bb8d822549",
@@ -651,6 +682,16 @@
     "İçli Köfte",
     "Sebze Graten",
     "Meyve"
+   ]
+  },
+  "fd86a4602cba": {
+   "added": "2026-12-31",
+   "hash": "960992a71a265dc4ee64a55b266cb7a9e0452733",
+   "items": [
+    "Mantar Çorba",
+    "Kemiksiz Tavuk Pirzola/Patates Garnitür",
+    "İç Pilav",
+    "Love Bombıng"
    ]
   }
  }

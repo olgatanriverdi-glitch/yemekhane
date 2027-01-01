@@ -62,6 +62,7 @@
       "name": "Püreli Tavuk Kavurması"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -86,6 +87,7 @@
       "name": "Etsiz Kabak Yemeği"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -209,6 +211,7 @@
       "name": "Kıymalı Bezelye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -232,6 +235,7 @@
       "name": "Etsiz Bezelye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -257,6 +261,7 @@
       "name": "Etli Kuru Fasülye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -281,6 +286,7 @@
       "name": "Etsiz Kuru Fasülye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -501,6 +507,7 @@
       "name": "Tas Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -524,6 +531,7 @@
       "name": "Etsiz Patates"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -694,6 +702,7 @@
       "name": "Beşamelli Karnabahar"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -717,6 +726,7 @@
       "name": "Beşamelli Sebze"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -737,18 +747,18 @@
       "name": "Ezogelin Çorbası"
      },
      {
-      "key": "ed89d84390",
-      "name": "Kıymalı Bezelye"
+      "img": "dishes/d151de6ce3.jpg",
+      "key": "d151de6ce3",
+      "name": "Çoban Kavurma"
      },
      {
-      "img": "dishes/18ccb4d264.jpg",
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
+      "key": "f03644afc2",
+      "name": "Melek Pilavı"
      },
      {
-      "img": "dishes/9c8d655ef5.jpg",
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
      }
     ],
     "kcal": 1200
@@ -761,18 +771,18 @@
       "name": "Ezogelin Çorbası"
      },
      {
-      "key": "c3679051de",
-      "name": "Etsiz Bezelye"
+      "img": "dishes/fec7c66b50.jpg",
+      "key": "fec7c66b50",
+      "name": "Etsiz Patates"
      },
      {
-      "img": "dishes/18ccb4d264.jpg",
-      "key": "18ccb4d264",
-      "name": "Soslu Makarna"
+      "key": "f03644afc2",
+      "name": "Melek Pilavı"
      },
      {
-      "img": "dishes/9c8d655ef5.jpg",
-      "key": "9c8d655ef5",
-      "name": "Yoğurt"
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
      }
     ]
    }
@@ -809,6 +819,7 @@
       "name": "Domates Çorbası"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -882,18 +893,18 @@
       "name": "Kafkas Çorbası"
      },
      {
-      "img": "dishes/d91e36366a.jpg",
-      "key": "d91e36366a",
-      "name": "Mantarlı Çoban Kavurma"
+      "key": "ed89d84390",
+      "name": "Kıymalı Bezelye"
      },
      {
-      "key": "f03644afc2",
-      "name": "Melek Pilavı"
+      "img": "dishes/18ccb4d264.jpg",
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
      },
      {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
+      "img": "dishes/9c8d655ef5.jpg",
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
      }
     ],
     "kcal": 1200
@@ -905,17 +916,18 @@
       "name": "Kafkas Çorbası"
      },
      {
-      "key": "b79321e9e3",
-      "name": "Mantar Kavurma"
+      "key": "c3679051de",
+      "name": "Etsiz Bezelye"
      },
      {
-      "key": "f03644afc2",
-      "name": "Melek Pilavı"
+      "img": "dishes/18ccb4d264.jpg",
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
      },
      {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
+      "img": "dishes/9c8d655ef5.jpg",
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
      }
     ]
    }
@@ -930,22 +942,22 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/0955218757.jpg",
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
+      "key": "684652805c",
+      "name": "Ispanak Çorbası"
      },
      {
-      "img": "dishes/890b8e3990.jpg",
-      "key": "890b8e3990",
-      "name": "Etli Nohut"
+      "key": "153994bca2",
+      "name": "Et Sote"
      },
      {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
+      "img": "dishes/25b07cf14e.jpg",
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
      },
      {
-      "key": "6b5f616248",
-      "name": "Yoğurtlu Pancar"
+      "img": "dishes/3ab5b14f23.jpg",
+      "key": "3ab5b14f23",
+      "name": "Kuru Cacık"
      }
     ],
     "kcal": 1200
@@ -953,22 +965,23 @@
    "vegetarian": {
     "items": [
      {
-      "img": "dishes/0955218757.jpg",
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
+      "key": "684652805c",
+      "name": "Ispanak Çorbası"
      },
      {
-      "img": "dishes/c7170df648.jpg",
-      "key": "c7170df648",
-      "name": "Etsiz Nohut Yemeği"
+      "img": "dishes/fec7c66b50.jpg",
+      "key": "fec7c66b50",
+      "name": "Etsiz Patates"
      },
      {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
+      "img": "dishes/25b07cf14e.jpg",
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
      },
      {
-      "key": "6b5f616248",
-      "name": "Yoğurtlu Pancar"
+      "img": "dishes/3ab5b14f23.jpg",
+      "key": "3ab5b14f23",
+      "name": "Kuru Cacık"
      }
     ]
    }
@@ -977,18 +990,18 @@
    "lunch": {
     "items": [
      {
-      "key": "684652805c",
-      "name": "Ispanak Çorbası"
+      "key": "783b2a9b05",
+      "name": "Peskütan Çorbası"
      },
      {
-      "img": "dishes/85b7944a41.jpg",
-      "key": "85b7944a41",
-      "name": "Tas Kebabı"
+      "img": "dishes/cb43cec819.jpg",
+      "key": "cb43cec819",
+      "name": "Tavuk Baget/Pat Kız"
      },
      {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
+      "img": "dishes/8636bfbc0a.jpg",
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
      },
      {
       "img": "dishes/ed17271d58.jpg",
@@ -1001,18 +1014,17 @@
    "vegetarian": {
     "items": [
      {
-      "key": "684652805c",
-      "name": "Ispanak Çorbası"
+      "key": "783b2a9b05",
+      "name": "Peskütan Çorbası"
      },
      {
-      "img": "dishes/dbae728869.jpg",
-      "key": "dbae728869",
-      "name": "Etsiz Patates Yemeği"
+      "key": "4fb92e151c",
+      "name": "Etsiz Mantar Yemeği"
      },
      {
-      "img": "dishes/25b07cf14e.jpg",
-      "key": "25b07cf14e",
-      "name": "Bulgur Pilavı"
+      "img": "dishes/8636bfbc0a.jpg",
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
      },
      {
       "img": "dishes/ed17271d58.jpg",
@@ -1026,24 +1038,23 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/495fb304f2.jpg",
-      "key": "495fb304f2",
-      "name": "Şehriye Çorbası"
+      "img": "dishes/fec80c98f8.jpg",
+      "key": "fec80c98f8",
+      "name": "Kırmızı Mercimek Çorbası"
      },
      {
-      "img": "dishes/02f7afb0d6.jpg",
-      "key": "02f7afb0d6",
-      "name": "Mantar Soslu Sahan Köfte"
+      "img": "dishes/890b8e3990.jpg",
+      "key": "890b8e3990",
+      "name": "Etli Nohut"
      },
      {
-      "img": "dishes/943fe1113c.jpg",
-      "key": "943fe1113c",
-      "name": "Erişte"
+      "key": "f03644afc2",
+      "name": "Melek Pilavı"
      },
      {
-      "img": "dishes/3844b17b36.jpg",
-      "key": "3844b17b36",
-      "name": "Sup"
+      "img": "dishes/c96fd73d5f.jpg",
+      "key": "c96fd73d5f",
+      "name": "Salata"
      }
     ],
     "kcal": 1250
@@ -1051,23 +1062,23 @@
    "vegetarian": {
     "items": [
      {
-      "img": "dishes/495fb304f2.jpg",
-      "key": "495fb304f2",
-      "name": "Şehriye Çorbası"
+      "img": "dishes/fec80c98f8.jpg",
+      "key": "fec80c98f8",
+      "name": "Kırmızı Mercimek Çorbası"
      },
      {
-      "key": "1a817ec3d4",
-      "name": "Mantar Sote"
+      "img": "dishes/b6cacec026.jpg",
+      "key": "b6cacec026",
+      "name": "Etsiz Nohut"
      },
      {
-      "img": "dishes/943fe1113c.jpg",
-      "key": "943fe1113c",
-      "name": "Erişte"
+      "key": "f03644afc2",
+      "name": "Melek Pilavı"
      },
      {
-      "img": "dishes/3844b17b36.jpg",
-      "key": "3844b17b36",
-      "name": "Sup"
+      "img": "dishes/c96fd73d5f.jpg",
+      "key": "c96fd73d5f",
+      "name": "Salata"
      }
     ]
    }
@@ -1076,22 +1087,24 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/4fb733faf2.jpg",
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
+      "img": "dishes/da64dc8fd8.jpg",
+      "key": "da64dc8fd8",
+      "name": "Mantar Çorbası"
      },
      {
-      "key": "d62a1a6055",
-      "name": "Tabuk Baget/Patates Kızartması"
+      "img": "dishes/694df91308.jpg",
+      "key": "694df91308",
+      "name": "İzmir Köfte"
      },
      {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
+      "img": "dishes/831b0f20cf.jpg",
+      "key": "831b0f20cf",
+      "name": "Su Böreği"
      },
      {
-      "img": "dishes/53c2975a6e.jpg",
-      "key": "53c2975a6e",
-      "name": "Aşure"
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
      }
     ],
     "kcal": 1250
@@ -1099,23 +1112,24 @@
    "vegetarian": {
     "items": [
      {
-      "img": "dishes/4fb733faf2.jpg",
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
+      "img": "dishes/da64dc8fd8.jpg",
+      "key": "da64dc8fd8",
+      "name": "Mantar Çorbası"
      },
      {
-      "img": "dishes/5751fd53df.jpg",
-      "key": "5751fd53df",
-      "name": "Etsiz Kuru Fasülye Yemeği"
+      "img": "dishes/3b2aaafbc9.jpg",
+      "key": "3b2aaafbc9",
+      "name": "Etsiz Ispanak Yemeği"
      },
      {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
+      "img": "dishes/831b0f20cf.jpg",
+      "key": "831b0f20cf",
+      "name": "Su Böreği"
      },
      {
-      "img": "dishes/53c2975a6e.jpg",
-      "key": "53c2975a6e",
-      "name": "Aşure"
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
      }
     ]
    }
@@ -1124,13 +1138,13 @@
    "lunch": {
     "items": [
      {
-      "key": "783b2a9b05",
-      "name": "Peskütan Çorbası"
+      "img": "dishes/4fb733faf2.jpg",
+      "key": "4fb733faf2",
+      "name": "Ezogelin Çorbası"
      },
      {
-      "img": "dishes/0d8c09beed.jpg",
-      "key": "0d8c09beed",
-      "name": "Etli Taze Fasülye"
+      "key": "ed740539b7",
+      "name": "Kıymalı Pırasa"
      },
      {
       "img": "dishes/18ccb4d264.jpg",
@@ -1138,9 +1152,9 @@
       "name": "Soslu Makarna"
      },
      {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
+      "img": "dishes/53c2975a6e.jpg",
+      "key": "53c2975a6e",
+      "name": "Aşure"
      }
     ],
     "kcal": 1200
@@ -1148,13 +1162,13 @@
    "vegetarian": {
     "items": [
      {
-      "key": "783b2a9b05",
-      "name": "Peskütan Çorbası"
+      "img": "dishes/4fb733faf2.jpg",
+      "key": "4fb733faf2",
+      "name": "Ezogelin Çorbası"
      },
      {
-      "img": "dishes/85a5b51982.jpg",
-      "key": "85a5b51982",
-      "name": "Etsiz Taze Fasülye Yemeği"
+      "key": "360dad4f32",
+      "name": "Etsiz Pırasa"
      },
      {
       "img": "dishes/18ccb4d264.jpg",
@@ -1162,14 +1176,14 @@
       "name": "Soslu Makarna"
      },
      {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
+      "img": "dishes/53c2975a6e.jpg",
+      "key": "53c2975a6e",
+      "name": "Aşure"
      }
     ]
    }
   }
  },
  "university": "gazi",
- "updated": "2026-12-25T13:35:53+03:00"
+ "updated": "2027-01-01T14:07:05+03:00"
 }

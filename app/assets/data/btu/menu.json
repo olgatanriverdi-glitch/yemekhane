@@ -73,6 +73,7 @@
       "name": "Piliç Kalamar/Ispanak Graten"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -225,6 +226,7 @@
       "name": "Gemici Usulü Kuru Fasülye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -284,6 +286,7 @@
       "name": "Ciğer Tava/Bezelye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -384,6 +387,7 @@
       "name": "Nohut"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -415,6 +419,7 @@
       "name": "Patates Musakka/Mevsim Türlü"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -505,6 +510,7 @@
       "name": "Fırın Piliç/Yeşil Mercimek"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -594,6 +600,7 @@
       "name": "Çin Tavuğu/Fırın Sebze"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -642,16 +649,17 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/154f53ef81.jpg",
-      "key": "154f53ef81",
-      "name": "Düğün Çorba"
+      "img": "dishes/6eb67ae880.jpg",
+      "key": "6eb67ae880",
+      "name": "Tavuk Suyu Çorba"
      },
      {
-      "img": "dishes/fb5011ef8b.jpg",
-      "key": "fb5011ef8b",
-      "name": "Kuru Fasülye"
+      "img": "dishes/e2134501b4.jpg",
+      "key": "e2134501b4",
+      "name": "Nohut"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -671,5 +679,5 @@
   }
  },
  "university": "btu",
- "updated": "2026-12-25T13:35:53+03:00"
+ "updated": "2027-01-01T14:07:05+03:00"
 }

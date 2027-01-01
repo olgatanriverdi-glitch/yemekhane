@@ -261,10 +261,11 @@ def _dosyalari_oku(klasor, hedef):
 
 def bugunu_eksikler(uniler, cikti, bugun):
     """Önceki ve sonraki günleri varken yalnızca bugünü olmayan okullar. Bazı siteler bugünün kutusunu farklı
-    işaretler; ayrıştırıcı onu atlarsa menü tam o gün kaybolur ve lastDay ileride olduğu için gecikme görünmez."""
+    işaretler; ayrıştırıcı onu atlarsa menü tam o gün kaybolur ve lastDay ileride olduğu için gecikme görünmez.
+    Bugünü eksik okul, bugün yemeği olan okuldan çoksa gün resmî tatildir; uyarı verilmez."""
     if bugun.weekday() > 4:
         return []
-    eksik = []
+    eksik, dolu = [], 0
     for u in uniler:
         try:
             with open(os.path.join(cikti, u.id, "menu.json"), encoding="utf-8") as f:
@@ -272,9 +273,11 @@ def bugunu_eksikler(uniler, cikti, bugun):
         except (OSError, ValueError, KeyError):
             continue
         b = bugun.isoformat()
-        if b not in gunler and any(g < b for g in gunler) and any(g > b for g in gunler):
+        if b in gunler:
+            dolu += any(o.get("items") for o in gunler[b].values())
+        elif any(g < b for g in gunler) and any(g > b for g in gunler):
             eksik.append(u.id)
-    return eksik
+    return eksik if dolu >= len(eksik) else []
 
 
 def raporla(uniler, liste, hatalilar, basarili, simdi, sure, cikti=None):

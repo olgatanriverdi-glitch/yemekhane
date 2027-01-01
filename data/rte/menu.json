@@ -1,5 +1,35 @@
 {
  "days": {
+  "2026-11-09": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "kcal": 173,
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "img": "dishes/890b8e3990.jpg",
+      "kcal": 350,
+      "key": "890b8e3990",
+      "name": "Etli Nohut"
+     },
+     {
+      "kcal": 336,
+      "key": "fa4decda6a",
+      "name": "Şehriyeli Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/9c8d655ef5.jpg",
+      "kcal": 124,
+      "key": "9c8d655ef5",
+      "name": "Yoğurt"
+     }
+    ],
+    "kcal": 983
+   }
+  },
   "2026-11-10": {
    "lunch": {
     "items": [
@@ -749,6 +779,36 @@
       "name": "Meyve"
      }
     ]
+   }
+  },
+  "2026-12-24": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/5abbdce7b9.jpg",
+      "kcal": 110,
+      "key": "5abbdce7b9",
+      "name": "Sebze Çorba"
+     },
+     {
+      "kcal": 410,
+      "key": "12a66cdf0e",
+      "name": "Tavuk Şnitsel"
+     },
+     {
+      "img": "dishes/fa8ff9292b.jpg",
+      "kcal": 283,
+      "key": "fa8ff9292b",
+      "name": "Yoğurtlu Mantı Makarna"
+     },
+     {
+      "img": "dishes/faa2e9e4f2.jpg",
+      "kcal": 300,
+      "key": "faa2e9e4f2",
+      "name": "Supangle"
+     }
+    ],
+    "kcal": 1103
    }
   },
   "2026-12-25": {

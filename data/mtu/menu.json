@@ -34,6 +34,7 @@
       "name": "Kuru Fasulye"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
      },
@@ -136,6 +137,7 @@
       "name": "Etli Nohut"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -287,6 +289,7 @@
       "name": "Kuru Fasulye"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
      },
@@ -364,6 +367,7 @@
       "name": "Etli Nohut"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -439,6 +443,7 @@
       "name": "Fırın Tavuk Baget"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
      },
@@ -514,6 +519,7 @@
       "name": "Kuru Fasulye"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
      },
@@ -616,6 +622,7 @@
       "name": "Tepsi Kebabı"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -631,8 +638,14 @@
      }
     ]
    }
+  },
+  "2027-01-01": {
+   "lunch": {
+    "items": [],
+    "note": "Resmi tatil"
+   }
   }
  },
  "university": "mtu",
- "updated": "2026-12-24T18:13:39+03:00"
+ "updated": "2027-01-01T14:37:11+03:00"
 }

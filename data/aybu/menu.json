@@ -246,6 +246,7 @@
       "name": "Tavuk Kanat / Elma Dilim Patates"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 330,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -273,6 +274,7 @@
       "name": "Sebzeli Mantar Sote"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 330,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -470,6 +472,7 @@
       "name": "Lavaşlı Izgara Köfte"
      },
      {
+      "img": "dishes/2ed410e92d.jpg",
       "key": "2ed410e92d",
       "name": "Nohutlu Pirinç Pilavı 279"
      },
@@ -495,6 +498,7 @@
       "name": "İmam Bayıldı"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "kcal": 279,
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
@@ -522,6 +526,7 @@
       "name": "Çiftlik Köfte"
      },
      {
+      "img": "dishes/31b5d56712.jpg",
       "kcal": 338,
       "key": "31b5d56712",
       "name": "Mıs. Pirinç Pilavı"
@@ -641,6 +646,7 @@
       "name": "Fırında Kekikli Tavuk Baget"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 330,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -670,6 +676,7 @@
       "name": "Kuru Fasulye"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 330,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -698,6 +705,7 @@
       "name": "Kuru Fasulye"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 330,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -839,6 +847,7 @@
       "name": "Dana Navarin"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 326,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -866,6 +875,7 @@
       "name": "Taze Fasulye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 326,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -1003,6 +1013,7 @@
       "name": "Mevsim Türlü"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 330,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -1030,6 +1041,7 @@
       "name": "Mevsim Türlü"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 330,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -1117,6 +1129,7 @@
       "name": "Tavuk Döner"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 326,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -1145,6 +1158,7 @@
       "name": "Bezelye Yemeği"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 326,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -1160,5 +1174,5 @@
   }
  },
  "university": "aybu",
- "updated": "2026-12-25T13:35:53+03:00"
+ "updated": "2026-12-31T00:25:52+03:00"
 }

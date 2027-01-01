@@ -1,251 +1,5 @@
 {
  "days": {
-  "2026-11-10": {
-   "dinner": {
-    "items": [
-     {
-      "key": "4b88585bc7",
-      "name": "Kıymalı Ispanaklı Hıtap"
-     },
-     {
-      "img": "dishes/22dd093862.jpg",
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/c96fd73d5f.jpg",
-      "key": "c96fd73d5f",
-      "name": "Salata"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 814
-   },
-   "lunch": {
-    "items": [
-     {
-      "key": "71127d15c0",
-      "name": "Sebzeli Misket Köfte"
-     },
-     {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "key": "ec9cd882ff",
-      "name": "Süleymaniye Çorba"
-     },
-     {
-      "img": "dishes/744c584fb4.jpg",
-      "key": "744c584fb4",
-      "name": "Cevizli Kadayıf"
-     }
-    ],
-    "kcal": 1687
-   }
-  },
-  "2026-11-11": {
-   "dinner": {
-    "items": [
-     {
-      "key": "eb695606e6",
-      "name": "Macar Gulaş"
-     },
-     {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "key": "8a51c981b0",
-      "name": "Erişte Çorba"
-     },
-     {
-      "img": "dishes/de8670087d.jpg",
-      "key": "de8670087d",
-      "name": "Baklava"
-     }
-    ],
-    "kcal": 1498
-   },
-   "lunch": {
-    "items": [
-     {
-      "key": "ff961abc5d",
-      "name": "Tavuk But"
-     },
-     {
-      "img": "dishes/6bfa0ca014.jpg",
-      "key": "6bfa0ca014",
-      "name": "Salçalı Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/22dd093862.jpg",
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 1368
-   }
-  },
-  "2026-11-12": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/a4e1e32f07.jpg",
-      "key": "a4e1e32f07",
-      "name": "Kıymalı Dolma"
-     },
-     {
-      "img": "dishes/e5c8d49cb8.jpg",
-      "key": "e5c8d49cb8",
-      "name": "Börek"
-     },
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/a765c7c985.jpg",
-      "key": "a765c7c985",
-      "name": "Komposto"
-     }
-    ],
-    "kcal": 1436
-   },
-   "lunch": {
-    "items": [
-     {
-      "key": "2022863e61",
-      "name": "Çiftlik Kebabı"
-     },
-     {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "key": "7a3b3546ba",
-      "name": "Alaca Çorba"
-     },
-     {
-      "img": "dishes/75fbb01a4f.jpg",
-      "key": "75fbb01a4f",
-      "name": "Damla Sakızlı Muhallebi"
-     }
-    ],
-    "kcal": 1705
-   }
-  },
-  "2026-11-13": {
-   "dinner": {
-    "items": [
-     {
-      "key": "c705096c80",
-      "name": "Etli Sultan Kebabı"
-     },
-     {
-      "img": "dishes/6bfa0ca014.jpg",
-      "key": "6bfa0ca014",
-      "name": "Salçalı Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/f98b465287.jpg",
-      "key": "f98b465287",
-      "name": "Yayla Çorba"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1190
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/e06561b6ca.jpg",
-      "key": "e06561b6ca",
-      "name": "Kıymalı Kol Böreği"
-     },
-     {
-      "img": "dishes/d61d397136.jpg",
-      "key": "d61d397136",
-      "name": "Süzme Mercimek Çorba"
-     },
-     {
-      "img": "dishes/c96fd73d5f.jpg",
-      "key": "c96fd73d5f",
-      "name": "Salata"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 961
-   }
-  },
-  "2026-11-16": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/e06561b6ca.jpg",
-      "key": "e06561b6ca",
-      "name": "Kıymalı Kol Böreği"
-     },
-     {
-      "key": "ec9cd882ff",
-      "name": "Süleymaniye Çorba"
-     },
-     {
-      "img": "dishes/c96fd73d5f.jpg",
-      "key": "c96fd73d5f",
-      "name": "Salata"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     }
-    ],
-    "kcal": 973
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/890b8e3990.jpg",
-      "key": "890b8e3990",
-      "name": "Etli Nohut"
-     },
-     {
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/bf8474c8b9.jpg",
-      "key": "bf8474c8b9",
-      "name": "Ezogelin Çorba"
-     },
-     {
-      "img": "dishes/647ce15e33.jpg",
-      "key": "647ce15e33",
-      "name": "Tulumba"
-     }
-    ],
-    "kcal": 1980
-   }
-  },
   "2026-11-17": {
    "dinner": {
     "items": [
@@ -329,6 +83,7 @@
       "name": "Fırında Tavuk İncik"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -405,6 +160,7 @@
       "name": "Acılı Tava"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -428,6 +184,7 @@
       "name": "Etli Türlü"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -478,6 +235,7 @@
       "name": "Etli Kuru Fasulye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -554,6 +312,7 @@
       "name": "Sebzeli Kağıt Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -605,6 +364,7 @@
       "name": "Tas Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -906,6 +666,7 @@
       "name": "Macar Gulaş"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -1031,6 +792,7 @@
       "name": "İzmir Köfte"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -1056,6 +818,7 @@
       "name": "Çiftlik Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -1180,6 +943,7 @@
       "name": "Etli Türlü"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -1205,6 +969,7 @@
       "name": "Etli Kuru Fasulye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -1229,6 +994,7 @@
       "name": "Etli Kuru Fasulye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -1356,6 +1122,7 @@
       "name": "Karnıyarık"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -1379,6 +1146,7 @@
       "name": "Sebzeli Kağıt Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -1429,6 +1197,7 @@
       "name": "İzmir Köfte"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -1454,6 +1223,7 @@
       "name": "Sebzeli Kağıt Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -1554,6 +1324,7 @@
       "name": "Tavuk Kavurma"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -1732,6 +1503,7 @@
       "name": "Etli Kuru Fasulye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
      },
@@ -1898,8 +1670,510 @@
     ],
     "kcal": 1293
    }
+  },
+  "2027-01-04": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/71fa1d932e.jpg",
+      "key": "71fa1d932e",
+      "name": "Pilav Üzeri Tavuk Döner"
+     },
+     {
+      "img": "dishes/22dd093862.jpg",
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "img": "dishes/c96fd73d5f.jpg",
+      "key": "c96fd73d5f",
+      "name": "Salata"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ]
+   }
+  },
+  "2027-01-05": {
+   "lunch": {
+    "items": [
+     {
+      "key": "2125fef480",
+      "name": "Püreli Et Sote"
+     },
+     {
+      "img": "dishes/8636bfbc0a.jpg",
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "key": "7a3b3546ba",
+      "name": "Alaca Çorba"
+     },
+     {
+      "img": "dishes/e430bca6db.jpg",
+      "key": "e430bca6db",
+      "name": "Haydari"
+     }
+    ]
+   }
+  },
+  "2027-01-06": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/70f9c803ee.jpg",
+      "key": "70f9c803ee",
+      "name": "Sebzeli Şiş Köfte"
+     },
+     {
+      "img": "dishes/8636bfbc0a.jpg",
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "key": "ec9cd882ff",
+      "name": "Süleymaniye Çorba"
+     },
+     {
+      "img": "dishes/1087b76fa2.jpg",
+      "key": "1087b76fa2",
+      "name": "Revani"
+     }
+    ]
+   }
+  },
+  "2027-01-07": {
+   "lunch": {
+    "items": [
+     {
+      "key": "c705096c80",
+      "name": "Etli Sultan Kebabı"
+     },
+     {
+      "img": "dishes/6bfa0ca014.jpg",
+      "key": "6bfa0ca014",
+      "name": "Salçalı Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/609e4d1fa0.jpg",
+      "key": "609e4d1fa0",
+      "name": "Kremalı Sebze Çorba"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ]
+   }
+  },
+  "2027-01-08": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/694df91308.jpg",
+      "key": "694df91308",
+      "name": "İzmir Köfte"
+     },
+     {
+      "key": "57d2d2d906",
+      "name": "Mısırlı Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "img": "dishes/a6607cdb9a.jpg",
+      "key": "a6607cdb9a",
+      "name": "Keşkül"
+     }
+    ]
+   }
+  },
+  "2027-01-11": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/890b8e3990.jpg",
+      "key": "890b8e3990",
+      "name": "Etli Nohut"
+     },
+     {
+      "img": "dishes/25b07cf14e.jpg",
+      "key": "25b07cf14e",
+      "name": "Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/22dd093862.jpg",
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "img": "dishes/2f58be7b7a.jpg",
+      "key": "2f58be7b7a",
+      "name": "Cacık"
+     }
+    ]
+   }
+  },
+  "2027-01-12": {
+   "lunch": {
+    "items": [
+     {
+      "key": "c5a826503e",
+      "name": "Dizi Köfte"
+     },
+     {
+      "img": "dishes/86493234ae.jpg",
+      "key": "86493234ae",
+      "name": "Mercimekli Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/f98b465287.jpg",
+      "key": "f98b465287",
+      "name": "Yayla Çorba"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ]
+   }
+  },
+  "2027-01-13": {
+   "lunch": {
+    "items": [
+     {
+      "key": "5ca1f0b9c4",
+      "name": "Garnitürlü Tavuk Sarma"
+     },
+     {
+      "img": "dishes/7996503754.jpg",
+      "key": "7996503754",
+      "name": "Peynirli Makarna"
+     },
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "img": "dishes/ed47fcacda.jpg",
+      "key": "ed47fcacda",
+      "name": "Pembe Sultan"
+     }
+    ]
+   }
+  },
+  "2027-01-14": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/85b7944a41.jpg",
+      "key": "85b7944a41",
+      "name": "Tas Kebabı"
+     },
+     {
+      "img": "dishes/8636bfbc0a.jpg",
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/41393d3b18.jpg",
+      "key": "41393d3b18",
+      "name": "Kremalı Mantar Çorba"
+     },
+     {
+      "img": "dishes/de8670087d.jpg",
+      "key": "de8670087d",
+      "name": "Baklava"
+     }
+    ]
+   }
+  },
+  "2027-01-15": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/9b6d322e93.jpg",
+      "key": "9b6d322e93",
+      "name": "İslim Kebabı"
+     },
+     {
+      "key": "b9498c0c6f",
+      "name": "Garnitürlü Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/4782e4b30f.jpg",
+      "key": "4782e4b30f",
+      "name": "Şehriye Çorba"
+     },
+     {
+      "img": "dishes/744c584fb4.jpg",
+      "key": "744c584fb4",
+      "name": "Cevizli Kadayıf"
+     }
+    ]
+   }
+  },
+  "2027-01-18": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/fbb76e65c4.jpg",
+      "key": "fbb76e65c4",
+      "name": "Etli Kuru Fasulye"
+     },
+     {
+      "img": "dishes/8636bfbc0a.jpg",
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/22dd093862.jpg",
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "img": "dishes/647ce15e33.jpg",
+      "key": "647ce15e33",
+      "name": "Tulumba"
+     }
+    ]
+   }
+  },
+  "2027-01-19": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/3ba6a3a823.jpg",
+      "key": "3ba6a3a823",
+      "name": "Püreli Dalyan Köfte"
+     },
+     {
+      "img": "dishes/18ccb4d264.jpg",
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
+     },
+     {
+      "img": "dishes/609e4d1fa0.jpg",
+      "key": "609e4d1fa0",
+      "name": "Kremalı Sebze Çorba"
+     },
+     {
+      "key": "79ded7ea04",
+      "name": "Havuç Tarator"
+     }
+    ]
+   }
+  },
+  "2027-01-20": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/fc648efe4b.jpg",
+      "key": "fc648efe4b",
+      "name": "Lahmacun"
+     },
+     {
+      "img": "dishes/bf8474c8b9.jpg",
+      "key": "bf8474c8b9",
+      "name": "Ezogelin Çorba"
+     },
+     {
+      "img": "dishes/c96fd73d5f.jpg",
+      "key": "c96fd73d5f",
+      "name": "Salata"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ]
+   }
+  },
+  "2027-01-21": {
+   "lunch": {
+    "items": [
+     {
+      "key": "76788be639",
+      "name": "Altı Ezmeli Tavuk Biftek"
+     },
+     {
+      "img": "dishes/b81f8dd2b7.jpg",
+      "key": "b81f8dd2b7",
+      "name": "Nohutlu Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/f98b465287.jpg",
+      "key": "f98b465287",
+      "name": "Yayla Çorba"
+     },
+     {
+      "img": "dishes/3a9becbc5a.jpg",
+      "key": "3a9becbc5a",
+      "name": "Kakaolu Islak Kek"
+     }
+    ]
+   }
+  },
+  "2027-01-22": {
+   "lunch": {
+    "items": [
+     {
+      "key": "efb4860eac",
+      "name": "Pilav Üzeri Et Kavurma"
+     },
+     {
+      "img": "dishes/d61d397136.jpg",
+      "key": "d61d397136",
+      "name": "Süzme Mercimek Çorba"
+     },
+     {
+      "img": "dishes/c96fd73d5f.jpg",
+      "key": "c96fd73d5f",
+      "name": "Salata"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ]
+   }
+  },
+  "2027-01-25": {
+   "lunch": {
+    "items": [
+     {
+      "key": "71127d15c0",
+      "name": "Sebzeli Misket Köfte"
+     },
+     {
+      "img": "dishes/18ccb4d264.jpg",
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
+     },
+     {
+      "img": "dishes/41393d3b18.jpg",
+      "key": "41393d3b18",
+      "name": "Kremalı Mantar Çorba"
+     },
+     {
+      "img": "dishes/ed17271d58.jpg",
+      "key": "ed17271d58",
+      "name": "Meyve"
+     }
+    ]
+   }
+  },
+  "2027-01-26": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/27f8bf5206.jpg",
+      "key": "27f8bf5206",
+      "name": "Elbasan Tava"
+     },
+     {
+      "img": "dishes/6bfa0ca014.jpg",
+      "key": "6bfa0ca014",
+      "name": "Salçalı Bulgur Pilavı"
+     },
+     {
+      "key": "ec9cd882ff",
+      "name": "Süleymaniye Çorba"
+     },
+     {
+      "key": "57841f3a58",
+      "name": "Haşhaşlı Şekerpare"
+     }
+    ]
+   }
+  },
+  "2027-01-27": {
+   "lunch": {
+    "items": [
+     {
+      "key": "7bd8c2144e",
+      "name": "Garnitürlü Tavuk Şiş"
+     },
+     {
+      "img": "dishes/8636bfbc0a.jpg",
+      "key": "8636bfbc0a",
+      "name": "Pirinç Pilavı"
+     },
+     {
+      "key": "7a3b3546ba",
+      "name": "Alaca Çorba"
+     },
+     {
+      "key": "509482b84c",
+      "name": "Mısırlı Mor Lahana Salatası"
+     }
+    ]
+   }
+  },
+  "2027-01-28": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/0eeab5ca9e.jpg",
+      "key": "0eeab5ca9e",
+      "name": "Sebzeli Kağıt Kebabı"
+     },
+     {
+      "img": "dishes/fef6adada3.jpg",
+      "key": "fef6adada3",
+      "name": "Nohutlu Pirinç Pilavı"
+     },
+     {
+      "img": "dishes/4782e4b30f.jpg",
+      "key": "4782e4b30f",
+      "name": "Şehriye Çorba"
+     },
+     {
+      "img": "dishes/ba077ec237.jpg",
+      "key": "ba077ec237",
+      "name": "Burma Kadayıf"
+     }
+    ]
+   }
+  },
+  "2027-01-29": {
+   "lunch": {
+    "items": [
+     {
+      "key": "61900ab69d",
+      "name": "Kıyma Şiş"
+     },
+     {
+      "img": "dishes/22dd093862.jpg",
+      "key": "22dd093862",
+      "name": "Mercimek Çorba"
+     },
+     {
+      "img": "dishes/c96fd73d5f.jpg",
+      "key": "c96fd73d5f",
+      "name": "Salata"
+     },
+     {
+      "img": "dishes/16b5c22561.jpg",
+      "key": "16b5c22561",
+      "name": "Ayran"
+     }
+    ]
+   }
   }
  },
  "university": "adiyaman",
- "updated": "2026-12-25T13:35:53+03:00"
+ "updated": "2027-01-01T14:07:05+03:00"
 }

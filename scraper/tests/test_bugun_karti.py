@@ -83,7 +83,8 @@ class BugunuEksikUyarisi(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             for k, g in gunler.items():
                 (Path(d) / k).mkdir()
-                (Path(d) / k / "menu.json").write_text(json.dumps({"days": {t: {} for t in g}}), encoding="utf-8")
+                ogun = {"lunch": {"items": [{"name": "Çorba"}]}}
+                (Path(d) / k / "menu.json").write_text(json.dumps({"days": {t: ogun for t in g}}), encoding="utf-8")
             self.assertEqual(build.bugunu_eksikler(uniler, d, date(2026, 12, 24)), ["atlayan"])
             self.assertEqual(build.bugunu_eksikler(uniler, d, date(2026, 12, 26)), [])
             liste = [{"id": u.id, "lastDay": "2026-12-25"} for u in uniler]
@@ -92,6 +93,16 @@ class BugunuEksikUyarisi(unittest.TestCase):
                 build.raporla(uniler, liste, [], 4, datetime(2026, 12, 24, 12, tzinfo=build.TURKIYE), 1.0, d)
             self.assertIn("::warning::Önceki ve sonraki günleri olup yalnızca bugünü eksik okullar: atlayan", out.getvalue())
             self.assertIn("atlayan", ozet.read_text(encoding="utf-8"))
+
+    def test_resmi_tatilde_uyari_yok(self):
+        cevre = {"2026-12-31": {"lunch": {"items": [{"name": "Çorba"}]}}, "2027-01-04": {"lunch": {"items": [{"name": "Çorba"}]}}}
+        tatil = dict(cevre, **{"2027-01-01": {"lunch": {"items": [], "note": "Resmi tatil"}}})
+        uniler = [SimpleNamespace(id=k) for k in ("yazmayan", "tatil_yazan")]
+        with tempfile.TemporaryDirectory() as d:
+            for u, gunler in zip(uniler, (cevre, tatil)):
+                (Path(d) / u.id).mkdir()
+                (Path(d) / u.id / "menu.json").write_text(json.dumps({"days": gunler}), encoding="utf-8")
+            self.assertEqual(build.bugunu_eksikler(uniler, d, date(2027, 1, 1)), [])
 
 
 if __name__ == "__main__":

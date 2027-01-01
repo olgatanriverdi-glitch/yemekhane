@@ -119,6 +119,7 @@
       "name": "Orman Kebabı"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 250,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -286,6 +287,7 @@
       "name": "Gemici Nohut"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 250,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -349,6 +351,7 @@
       "name": "Tiftiklenmiş Tavuk + Elma Dilim"
      },
      {
+      "img": "dishes/e189a73e74.jpg",
       "kcal": 230,
       "key": "e189a73e74",
       "name": "Patates"
@@ -418,6 +421,7 @@
       "name": "Kuru Fasulye Yemeği"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 250,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -446,6 +450,7 @@
       "name": "Süzme Mercimek Çorba"
      },
      {
+      "img": "dishes/8ee3526444.jpg",
       "kcal": 300,
       "key": "8ee3526444",
       "name": "Tepsi Kebabı/Patates Püresi"
@@ -551,6 +556,7 @@
       "name": "Nohut Yemeği"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 250,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -689,6 +695,7 @@
       "name": "Kuru Fasulye Yemeği"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 250,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -722,9 +729,10 @@
       "name": "Köri Soslu Tavuk"
      },
      {
+      "img": "dishes/18ccb4d264.jpg",
       "kcal": 300,
-      "key": "177a453af1",
-      "name": "Penne Arabiata"
+      "key": "18ccb4d264",
+      "name": "Soslu Makarna"
      },
      {
       "img": "dishes/16b5c22561.jpg",
@@ -770,5 +778,5 @@
   }
  },
  "university": "bilecik",
- "updated": "2026-12-25T13:35:53+03:00"
+ "updated": "2027-01-01T14:07:05+03:00"
 }

@@ -13,6 +13,7 @@
       "name": "İzmir Köfte"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -88,6 +89,7 @@
       "name": "Ispanak Yatağında Tavuk"
      },
      {
+      "img": "dishes/fef6adada3.jpg",
       "kcal": 435,
       "key": "fef6adada3",
       "name": "Nohutlu Pirinç Pilavı"
@@ -540,6 +542,7 @@
       "name": "Etli Patates"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -683,6 +686,7 @@
       "name": "Mitit Köfteli Bezelye"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 435,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -709,6 +713,7 @@
       "name": "Vej. Etsiz Bezelye"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -834,6 +839,7 @@
       "name": "İzmir Köfte"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "kcal": 430,
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
@@ -859,6 +865,7 @@
       "name": "Vej. Etsiz Türlü"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
      },
@@ -987,6 +994,7 @@
       "name": "Etli Taze Fasulye"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
      },
@@ -1264,6 +1272,7 @@
       "name": "Et Tantuni/Lavaş/Turşu"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "kcal": 430,
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
@@ -1476,8 +1485,7 @@
      }
     ],
     "kcal": 1176,
-    "photo": "photos/lib/05a967c1c011.jpg",
-    "photoApprox": true
+    "photo": "photos/lib/ab3ef2416e1f.jpg"
    },
    "vegetarian": {
     "items": [
@@ -1553,8 +1561,7 @@
      }
     ],
     "kcal": 1416,
-    "photo": "photos/lib/21ec6ff38593.jpg",
-    "photoApprox": true
+    "photo": "photos/lib/cf7c0e590a19.jpg"
    },
    "vegetarian": {
     "items": [
@@ -1619,6 +1626,7 @@
       "name": "Orman Kebap"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "kcal": 435,
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
@@ -1630,7 +1638,8 @@
       "name": "Meyve"
      }
     ],
-    "kcal": 1451
+    "kcal": 1451,
+    "photo": "photos/lib/e563fb5f6949.jpg"
    },
    "vegetarian": {
     "items": [
@@ -1644,6 +1653,7 @@
       "name": "Vej. Etsiz Türlü"
      },
      {
+      "img": "dishes/fa4decda6a.jpg",
       "key": "fa4decda6a",
       "name": "Şehriyeli Pirinç Pilavı"
      },
@@ -1705,7 +1715,8 @@
       "name": "Love Bombıng"
      }
     ],
-    "kcal": 1712
+    "kcal": 1712,
+    "photo": "photos/lib/fd86a4602cba.jpg"
    },
    "vegetarian": {
     "items": [
@@ -1732,5 +1743,5 @@
   }
  },
  "university": "ankara",
- "updated": "2026-12-25T13:35:53+03:00"
+ "updated": "2027-01-01T14:07:05+03:00"
 }

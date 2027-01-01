@@ -380,6 +380,7 @@
       "name": "Hünkar Fırında Garnitürlü Piliç Beğendi Baget (Elma Dilim"
      },
      {
+      "img": "dishes/e189a73e74.jpg",
       "key": "e189a73e74",
       "name": "Patates)"
      },
@@ -425,6 +426,7 @@
       "name": "Şehriyeli Pirinç Pilavı/Garnitürlü Bulgur Pilavı"
      },
      {
+      "img": "dishes/903f2b40d2.jpg",
       "key": "903f2b40d2",
       "name": "Yoğurt/Yeşil Salata/Çikolata Soslu Muhallebi"
      }
@@ -610,6 +612,7 @@
       "name": "Şehriyeli Pirinç Pilavı/Meyhane Pilavı"
      },
      {
+      "img": "dishes/97443b886f.jpg",
       "key": "97443b886f",
       "name": "Yoğurt/Mevsim Salata/Şekerpare"
      }
@@ -629,6 +632,7 @@
       "name": "Etli Lavaş Tavuk Tantuni Kurufasülye"
      },
      {
+      "img": "dishes/259fe1443f.jpg",
       "key": "259fe1443f",
       "name": "Garnitürlü Fırın Karnabahar, Brokoli,Havuç"
      },
@@ -710,5 +714,5 @@
   }
  },
  "university": "odu",
- "updated": "2026-12-25T13:35:53+03:00"
+ "updated": "2027-01-01T14:07:05+03:00"
 }
