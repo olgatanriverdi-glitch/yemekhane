@@ -1,35 +1,5 @@
 {
  "days": {
-  "2026-11-17": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/4e30e73821.jpg",
-      "kcal": 231,
-      "key": "4e30e73821",
-      "name": "Kremalı Mantar Çorbası"
-     },
-     {
-      "kcal": 306,
-      "key": "eda9de269b",
-      "name": "Yufka Kebabı"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "kcal": 280,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/35b0e8b136.jpg",
-      "kcal": 252,
-      "key": "35b0e8b136",
-      "name": "Kemal Paşa Tatlısı"
-     }
-    ],
-    "kcal": 1069
-   }
-  },
   "2026-11-18": {
    "lunch": {
     "items": [
@@ -1154,5 +1124,5 @@
   }
  },
  "university": "kafkas",
- "updated": "2027-01-01T14:07:05+03:00"
+ "updated": "2027-01-02T00:42:26+03:00"
 }

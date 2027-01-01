@@ -1,57 +1,5 @@
 {
  "days": {
-  "2026-11-17": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/1e0a78e916.jpg",
-      "key": "1e0a78e916",
-      "name": "Orman Kebabı"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/3ab5b14f23.jpg",
-      "key": "3ab5b14f23",
-      "name": "Kuru Cacık"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 975
-   },
-   "vegetarian": {
-    "items": [
-     {
-      "img": "dishes/497f2a644b.jpg",
-      "key": "497f2a644b",
-      "name": "Orman Kebabı (Etsiz)"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "img": "dishes/ec0228f614.jpg",
-      "key": "ec0228f614",
-      "name": "Turşu"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 830
-   }
-  },
   "2026-11-18": {
    "lunch": {
     "items": [
@@ -1761,5 +1709,5 @@
   }
  },
  "university": "deu",
- "updated": "2027-01-01T14:07:05+03:00"
+ "updated": "2027-01-02T00:42:26+03:00"
 }

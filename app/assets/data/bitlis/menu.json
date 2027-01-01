@@ -1,29 +1,5 @@
 {
  "days": {
-  "2026-11-17": {
-   "lunch": {
-    "items": [
-     {
-      "key": "646360f3fe",
-      "name": "Tavuk Suyu Çorbası"
-     },
-     {
-      "key": "6b1839ec64",
-      "name": "Sebzeli Tavuk Sote/Sultan Kebabı/Fırın Köfte"
-     },
-     {
-      "img": "dishes/cc9c0c4e8a.jpg",
-      "key": "cc9c0c4e8a",
-      "name": "Pirinç Pilavı/Salçalı Makarna"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ]
-   }
-  },
   "2026-11-18": {
    "lunch": {
     "items": [
@@ -850,8 +826,32 @@
      }
     ]
    }
+  },
+  "2027-01-07": {
+   "lunch": {
+    "items": [
+     {
+      "img": "dishes/f98b465287.jpg",
+      "key": "f98b465287",
+      "name": "Yayla Çorba"
+     },
+     {
+      "key": "22ab06383f",
+      "name": "Fırın Köfte/Türlü/Tavuk Haşlama"
+     },
+     {
+      "key": "8af5d75f85",
+      "name": "Pirinç Pilavı/ Bulgur Pilavı"
+     },
+     {
+      "img": "dishes/cfca59afeb.jpg",
+      "key": "cfca59afeb",
+      "name": "Puding"
+     }
+    ]
+   }
   }
  },
  "university": "bitlis",
- "updated": "2027-01-01T14:07:05+03:00"
+ "updated": "2027-01-02T00:42:26+03:00"
 }

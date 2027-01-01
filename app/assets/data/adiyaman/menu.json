@@ -1,55 +1,5 @@
 {
  "days": {
-  "2026-11-17": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/27f8bf5206.jpg",
-      "key": "27f8bf5206",
-      "name": "Elbasan Tava"
-     },
-     {
-      "img": "dishes/6bfa0ca014.jpg",
-      "key": "6bfa0ca014",
-      "name": "Salçalı Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/22dd093862.jpg",
-      "key": "22dd093862",
-      "name": "Mercimek Çorba"
-     },
-     {
-      "key": "57841f3a58",
-      "name": "Haşhaşlı Şekerpare"
-     }
-    ],
-    "kcal": 1906
-   },
-   "lunch": {
-    "items": [
-     {
-      "key": "a595908e72",
-      "name": "Mengen Musakka"
-     },
-     {
-      "img": "dishes/b81f8dd2b7.jpg",
-      "key": "b81f8dd2b7",
-      "name": "Nohutlu Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/d61d397136.jpg",
-      "key": "d61d397136",
-      "name": "Süzme Mercimek Çorba"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 1300
-   }
-  },
   "2026-11-18": {
    "dinner": {
     "items": [
@@ -2175,5 +2125,5 @@
   }
  },
  "university": "adiyaman",
- "updated": "2027-01-01T14:07:05+03:00"
+ "updated": "2027-01-02T00:42:26+03:00"
 }

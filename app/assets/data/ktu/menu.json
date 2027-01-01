@@ -1,41 +1,5 @@
 {
  "days": {
-  "2026-11-17": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/f98b465287.jpg",
-      "kcal": 133,
-      "key": "f98b465287",
-      "name": "Yayla Çorba"
-     },
-     {
-      "img": "dishes/ce994cc2df.jpg",
-      "key": "ce994cc2df",
-      "name": "Terbiyeli Tavuk Haşlama (Baget)"
-     },
-     {
-      "kcal": 455,
-      "key": "3edc3d70e5",
-      "name": "Püreli Rosto Köfte"
-     },
-     {
-      "kcal": 315,
-      "key": "c9bf7aa111",
-      "name": "Meyhane Pilavı"
-     },
-     {
-      "key": "156094a7eb",
-      "name": "Kış Salata"
-     },
-     {
-      "img": "dishes/b180680775.jpg",
-      "key": "b180680775",
-      "name": "Fındıklı Kabak Tatlısı"
-     }
-    ]
-   }
-  },
   "2026-11-18": {
    "lunch": {
     "items": [
@@ -1532,5 +1496,5 @@
   }
  },
  "university": "ktu",
- "updated": "2027-01-01T14:07:05+03:00"
+ "updated": "2027-01-02T00:42:26+03:00"
 }

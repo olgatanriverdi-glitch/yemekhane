@@ -1,65 +1,5 @@
 {
  "days": {
-  "2026-11-17": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/fbb76e65c4.jpg",
-      "kcal": 330,
-      "key": "fbb76e65c4",
-      "name": "Etli Kuru Fasulye"
-     },
-     {
-      "img": "dishes/2356abfde0.jpg",
-      "kcal": 307,
-      "key": "2356abfde0",
-      "name": "Sebzeli Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 115,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     },
-     {
-      "img": "dishes/92485508df.jpg",
-      "kcal": 380,
-      "key": "92485508df",
-      "name": "Tatlı"
-     }
-    ],
-    "kcal": 1132
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/fbb76e65c4.jpg",
-      "kcal": 330,
-      "key": "fbb76e65c4",
-      "name": "Etli Kuru Fasulye"
-     },
-     {
-      "img": "dishes/2356abfde0.jpg",
-      "kcal": 307,
-      "key": "2356abfde0",
-      "name": "Sebzeli Bulgur Pilavı"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 115,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     },
-     {
-      "img": "dishes/92485508df.jpg",
-      "kcal": 380,
-      "key": "92485508df",
-      "name": "Tatlı"
-     }
-    ],
-    "kcal": 1132
-   }
-  },
   "2026-11-18": {
    "dinner": {
     "items": [
@@ -2190,5 +2130,5 @@
   }
  },
  "university": "erciyes",
- "updated": "2027-01-01T14:07:05+03:00"
+ "updated": "2027-01-02T00:42:26+03:00"
 }

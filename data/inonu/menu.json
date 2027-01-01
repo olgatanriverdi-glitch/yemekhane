@@ -1,33 +1,5 @@
 {
  "days": {
-  "2026-11-17": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 230,
-      "key": "256d222c45",
-      "name": "Sebzeli Hamburger Köfte"
-     },
-     {
-      "img": "dishes/8fbf02cc35.jpg",
-      "kcal": 290,
-      "key": "8fbf02cc35",
-      "name": "Bulgur Pilavı (Şehriyeli)"
-     },
-     {
-      "kcal": 260,
-      "key": "7e342f900f",
-      "name": "Ispanak Borani"
-     },
-     {
-      "kcal": 58,
-      "key": "c84cf1351c",
-      "name": "Trabzon Hurması"
-     }
-    ],
-    "kcal": 838
-   }
-  },
   "2026-11-18": {
    "lunch": {
     "items": [
@@ -1153,5 +1125,5 @@
   }
  },
  "university": "inonu",
- "updated": "2027-01-01T14:07:05+03:00"
+ "updated": "2027-01-02T00:42:26+03:00"
 }

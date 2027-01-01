@@ -1,36 +1,5 @@
 {
  "days": {
-  "2026-11-17": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/0c8fb793a8.jpg",
-      "kcal": 310,
-      "key": "0c8fb793a8",
-      "name": "Tavuk Kanat"
-     },
-     {
-      "img": "dishes/8636bfbc0a.jpg",
-      "kcal": 360,
-      "key": "8636bfbc0a",
-      "name": "Pirinç Pilavı"
-     },
-     {
-      "img": "dishes/4fb733faf2.jpg",
-      "kcal": 190,
-      "key": "4fb733faf2",
-      "name": "Ezogelin Çorbası"
-     },
-     {
-      "img": "dishes/2f58be7b7a.jpg",
-      "kcal": 80,
-      "key": "2f58be7b7a",
-      "name": "Cacık"
-     }
-    ],
-    "kcal": 940
-   }
-  },
   "2026-11-18": {
    "lunch": {
     "items": [
@@ -1164,5 +1133,5 @@
   }
  },
  "university": "batman",
- "updated": "2027-01-01T14:07:05+03:00"
+ "updated": "2027-01-02T00:42:26+03:00"
 }

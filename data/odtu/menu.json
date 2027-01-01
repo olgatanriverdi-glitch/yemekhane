@@ -1,59 +1,5 @@
 {
  "days": {
-  "2026-11-17": {
-   "dinner": {
-    "items": [
-     {
-      "kcal": 138,
-      "key": "790d1e72ea",
-      "name": "Köz Domates Çorba"
-     },
-     {
-      "kcal": 544,
-      "key": "57ea04b569",
-      "name": "İç Pilavlı Hindi Tandır (Börek)"
-     },
-     {
-      "kcal": 81,
-      "key": "60808d66ed",
-      "name": "Yoğurtlu Sebze Sote"
-     },
-     {
-      "img": "dishes/ed17271d58.jpg",
-      "kcal": 116,
-      "key": "ed17271d58",
-      "name": "Meyve"
-     }
-    ],
-    "kcal": 879
-   },
-   "lunch": {
-    "items": [
-     {
-      "kcal": 138,
-      "key": "790d1e72ea",
-      "name": "Köz Domates Çorba"
-     },
-     {
-      "img": "dishes/8d23d87120.jpg",
-      "kcal": 650,
-      "key": "8d23d87120",
-      "name": "Yoğurt Soslu İçli Köfte (Patatesli İçli Köfte)"
-     },
-     {
-      "kcal": 157,
-      "key": "fa93566486",
-      "name": "Zeytinyağlı Orbit Fasulye"
-     },
-     {
-      "kcal": 96,
-      "key": "f7b84ad85a",
-      "name": "Meyve Suyu"
-     }
-    ],
-    "kcal": 1041
-   }
-  },
   "2026-11-18": {
    "dinner": {
     "items": [
@@ -2569,5 +2515,5 @@
   }
  },
  "university": "odtu",
- "updated": "2027-01-01T14:07:05+03:00"
+ "updated": "2027-01-02T00:42:26+03:00"
 }

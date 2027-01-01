@@ -1,28 +1,5 @@
 {
  "days": {
-  "2026-11-17": {
-   "lunch": {
-    "items": [
-     {
-      "key": "5d46f04297",
-      "name": "Çatalaşı Çorba"
-     },
-     {
-      "key": "3f21e30c1a",
-      "name": "Akdeniz Usulü Ispanak"
-     },
-     {
-      "key": "46bd021b04",
-      "name": "Yoğurtlu Mantı"
-     },
-     {
-      "img": "dishes/298e68bde8.jpg",
-      "key": "298e68bde8",
-      "name": "İrmik Tatlısı"
-     }
-    ]
-   }
-  },
   "2026-11-18": {
    "lunch": {
     "items": [
@@ -965,5 +942,5 @@
   }
  },
  "university": "hitit",
- "updated": "2027-01-01T14:07:05+03:00"
+ "updated": "2027-01-02T00:42:26+03:00"
 }

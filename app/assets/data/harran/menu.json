@@ -43,6 +43,7 @@
       "name": "Et Döner - Cips"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 290,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -111,6 +112,7 @@
       "name": "Sebzeli Baget - Püre"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 290,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -145,6 +147,7 @@
       "name": "Tavuk Döner - Cips"
      },
      {
+      "img": "dishes/b6a8224fc4.jpg",
       "kcal": 290,
       "key": "b6a8224fc4",
       "name": "Sade Pirinç Pilavı"
@@ -214,6 +217,7 @@
       "name": "Tavuk Tantuni"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 290,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -448,6 +452,7 @@
       "name": "Tavuk Biftek"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 290,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -511,6 +516,7 @@
       "name": "Et Döner - Cips"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 290,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -613,6 +619,7 @@
       "name": "Etli Kurufasulye"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 290,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -646,6 +653,7 @@
       "name": "Etli Nohut"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 290,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -669,10 +677,9 @@
    "lunch": {
     "items": [
      {
-      "img": "dishes/84a1e25e70.jpg",
-      "kcal": 280,
-      "key": "84a1e25e70",
-      "name": "İnegöl Köfte"
+      "kcal": 320,
+      "key": "d8d5c10a5b",
+      "name": "Dana Rosto - Püre"
      },
      {
       "img": "dishes/7e2a438be8.jpg",
@@ -705,9 +712,10 @@
    "lunch": {
     "items": [
      {
+      "img": "dishes/84a1e25e70.jpg",
       "kcal": 320,
-      "key": "d8d5c10a5b",
-      "name": "Dana Rosto - Püre"
+      "key": "84a1e25e70",
+      "name": "İnegöl Köfte"
      },
      {
       "img": "dishes/9c2d10be33.jpg",
@@ -739,9 +747,9 @@
    "lunch": {
     "items": [
      {
-      "kcal": 320,
-      "key": "8a424cee99",
-      "name": "Tiritli Köfte"
+      "kcal": 280,
+      "key": "40a5519e78",
+      "name": "Nuget Köfte"
      },
      {
       "kcal": 280,
@@ -749,6 +757,7 @@
       "name": "Sebzeli Baget"
      },
      {
+      "img": "dishes/8636bfbc0a.jpg",
       "kcal": 290,
       "key": "8636bfbc0a",
       "name": "Pirinç Pilavı"
@@ -770,5 +779,5 @@
   }
  },
  "university": "harran",
- "updated": "2026-12-14T22:19:03+03:00"
+ "updated": "2027-01-02T00:42:26+03:00"
 }

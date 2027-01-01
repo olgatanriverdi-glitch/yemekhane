@@ -1,32 +1,5 @@
 {
  "days": {
-  "2026-11-17": {
-   "lunch": {
-    "items": [
-     {
-      "kcal": 170,
-      "key": "7e85f5098f",
-      "name": "Köylü Çorba"
-     },
-     {
-      "kcal": 480,
-      "key": "e95d82ee32",
-      "name": "Arnavut Usulü Tavuk Ciğeri"
-     },
-     {
-      "img": "dishes/6bfa0ca014.jpg",
-      "kcal": 350,
-      "key": "6bfa0ca014",
-      "name": "Salçalı Bulgur Pilavı"
-     },
-     {
-      "kcal": 390,
-      "key": "188a68dea8",
-      "name": "Dilimli Magnolya"
-     }
-    ]
-   }
-  },
   "2026-11-18": {
    "lunch": {
     "items": [
@@ -1109,5 +1082,5 @@
   }
  },
  "university": "adu",
- "updated": "2027-01-01T14:07:05+03:00"
+ "updated": "2027-01-02T00:42:26+03:00"
 }

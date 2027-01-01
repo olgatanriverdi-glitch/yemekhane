@@ -1,57 +1,5 @@
 {
  "days": {
-  "2026-11-17": {
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/e47540f7f5.jpg",
-      "kcal": 192,
-      "key": "e47540f7f5",
-      "name": "Domates Çorbası"
-     },
-     {
-      "img": "dishes/878b29f656.jpg",
-      "kcal": 336,
-      "key": "878b29f656",
-      "name": "Etli Türlü"
-     },
-     {
-      "kcal": 388,
-      "key": "c9bf7aa111",
-      "name": "Meyhane Pilavı"
-     },
-     {
-      "img": "dishes/bac7d91091.jpg",
-      "kcal": 331,
-      "key": "bac7d91091",
-      "name": "Makarna"
-     },
-     {
-      "kcal": 435,
-      "key": "5f2febc79b",
-      "name": "Balbadem"
-     },
-     {
-      "img": "dishes/feba5fe940.jpg",
-      "kcal": 153,
-      "key": "feba5fe940",
-      "name": "Zeytinyağlı Barbunya"
-     },
-     {
-      "kcal": 26,
-      "key": "4296eb7fda",
-      "name": "Roka Salata"
-     },
-     {
-      "img": "dishes/e430bca6db.jpg",
-      "kcal": 65,
-      "key": "e430bca6db",
-      "name": "Haydari"
-     }
-    ],
-    "note": "Yan yemekler seçeneklidir; kalorileri toplanmaz."
-   }
-  },
   "2026-11-18": {
    "lunch": {
     "items": [
@@ -1421,5 +1369,5 @@
   }
  },
  "university": "gtu",
- "updated": "2027-01-01T14:07:05+03:00"
+ "updated": "2027-01-02T00:42:26+03:00"
 }
