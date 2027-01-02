@@ -9,6 +9,7 @@
       "name": "Domates Çorbası"
      },
      {
+      "img": "dishes/d546892b66.jpg",
       "key": "d546892b66",
       "name": "Tavuk Nugget + Patates Kızartma Makarna"
      },
@@ -17,6 +18,7 @@
       "name": "Yoğurtlu Ispanak"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "kcal": 1467,
       "key": "f8087a8817",
       "name": "Enerji"
@@ -42,6 +44,7 @@
       "name": "Yoğurt"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "key": "f8087a8817",
       "name": "Enerji"
      }
@@ -65,6 +68,7 @@
       "name": "Ayran"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "kcal": 1107,
       "key": "f8087a8817",
       "name": "Enerji"
@@ -81,6 +85,7 @@
       "name": "Yayla Çorbası"
      },
      {
+      "img": "dishes/c1115c2d67.jpg",
       "key": "c1115c2d67",
       "name": "İzmir Köfte/Tavuk Kanat + Patates Kızartma Domatesli Bulgur Pilavı"
      },
@@ -90,6 +95,7 @@
       "name": "Hoşaf"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "key": "f8087a8817",
       "name": "Enerji"
      }
@@ -114,6 +120,7 @@
       "name": "Portakal"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "kcal": 907,
       "key": "f8087a8817",
       "name": "Enerji"
@@ -139,6 +146,7 @@
       "name": "Şekerpare"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "kcal": 1369,
       "key": "f8087a8817",
       "name": "Enerji"
@@ -155,6 +163,7 @@
       "name": "Kremalı Mantar Çorbası"
      },
      {
+      "img": "dishes/82f9943aa2.jpg",
       "key": "82f9943aa2",
       "name": "Arnavut Ciğeri/Sebzeli Tavuk Haşlama Şehriyelibulgurpilavı"
      },
@@ -164,6 +173,7 @@
       "name": "Tarator"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "key": "f8087a8817",
       "name": "Enerji"
      }
@@ -188,6 +198,7 @@
       "name": "Ayran"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "kcal": 1031,
       "key": "f8087a8817",
       "name": "Enerji"
@@ -211,6 +222,7 @@
       "name": "Fındıklı Keşkül"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "key": "f8087a8817",
       "name": "Enerji"
      }
@@ -235,6 +247,7 @@
       "name": "Hoşaf"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "kcal": 1253,
       "key": "f8087a8817",
       "name": "Enerji"
@@ -260,6 +273,7 @@
       "name": "Turşu"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "kcal": 985,
       "key": "f8087a8817",
       "name": "Enerji"
@@ -284,6 +298,7 @@
       "name": "Ayran"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "kcal": 1051,
       "key": "f8087a8817",
       "name": "Enerji"
@@ -309,6 +324,7 @@
       "name": "Portakal"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "kcal": 1214,
       "key": "f8087a8817",
       "name": "Enerji"
@@ -333,6 +349,7 @@
       "name": "Kakaolu Puding"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "kcal": 1173,
       "key": "f8087a8817",
       "name": "Enerji"
@@ -358,6 +375,7 @@
       "name": "Tarator"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "kcal": 1117,
       "key": "f8087a8817",
       "name": "Enerji"
@@ -383,6 +401,7 @@
       "name": "Yoğurt"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "kcal": 1121,
       "key": "f8087a8817",
       "name": "Enerji"
@@ -407,6 +426,7 @@
       "name": "Meyveli Puding"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "kcal": 1137,
       "key": "f8087a8817",
       "name": "Enerji"
@@ -431,6 +451,7 @@
       "name": "Elma"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "kcal": 1360,
       "key": "f8087a8817",
       "name": "Enerji"
@@ -455,6 +476,7 @@
       "name": "Revani"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "kcal": 1380,
       "key": "f8087a8817",
       "name": "Enerji"
@@ -480,6 +502,7 @@
       "name": "Ayran"
      },
      {
+      "img": "dishes/f8087a8817.jpg",
       "kcal": 1111,
       "key": "f8087a8817",
       "name": "Enerji"
@@ -489,5 +512,5 @@
   }
  },
  "university": "giresun",
- "updated": "2027-01-02T00:42:26+03:00"
+ "updated": "2027-01-02T13:25:47+03:00"
 }

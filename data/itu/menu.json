@@ -1,65 +1,5 @@
 {
  "days": {
-  "2026-12-31": {
-   "dinner": {
-    "items": [
-     {
-      "img": "dishes/78d4dad707.jpg",
-      "key": "78d4dad707",
-      "name": "Tarhana Çorbası"
-     },
-     {
-      "key": "37d5fa698f",
-      "name": "Adana Dürüm"
-     },
-     {
-      "key": "c9bf7aa111",
-      "name": "Meyhane Pilavı"
-     },
-     {
-      "img": "dishes/3d7b828baf.jpg",
-      "key": "3d7b828baf",
-      "name": "Şalgam Suyu"
-     },
-     {
-      "key": "d14bc2ed6a",
-      "name": "Akdeniz Salatası"
-     }
-    ]
-   },
-   "lunch": {
-    "items": [
-     {
-      "img": "dishes/0955218757.jpg",
-      "key": "0955218757",
-      "name": "Mercimek Çorbası"
-     },
-     {
-      "key": "63eb4c61a8",
-      "name": "Çıtır Tavuk"
-     },
-     {
-      "img": "dishes/1e892f0974.jpg",
-      "key": "1e892f0974",
-      "name": "Sebzeli Arpa Şehriye Pilavı"
-     },
-     {
-      "img": "dishes/16b5c22561.jpg",
-      "key": "16b5c22561",
-      "name": "Ayran"
-     },
-     {
-      "img": "dishes/3a38c0aebb.jpg",
-      "key": "3a38c0aebb",
-      "name": "Sütlaç"
-     },
-     {
-      "key": "124297d670",
-      "name": "Garnitür Patates Kızartması"
-     }
-    ]
-   }
-  },
   "2027-01-01": {
    "dinner": {
     "items": [
@@ -1930,5 +1870,5 @@
   }
  },
  "university": "itu",
- "updated": "2027-01-02T00:42:26+03:00"
+ "updated": "2027-01-02T13:25:47+03:00"
 }
